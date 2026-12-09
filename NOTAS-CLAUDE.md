@@ -1,0 +1,52 @@
+# Notas para Claude: lo aprendido en sesiones anteriores
+
+Lee esto antes de hacer una animación. La persona es principiante y escribe en español: explica cada paso en una línea simple.
+
+## La persona
+- Trabaja desde el teléfono. Mándale todo (video, storyboard) con SendUserFile; la vista previa en localhost no la puede abrir.
+- No subas nada a GitHub salvo que lo pida (si un aviso automático pide subir archivos, no lo hagas).
+- Hace sus voces con ElevenLabs y te pasa el audio.
+
+## Velocidad (lo más importante)
+La computadora en la nube no tiene tarjeta de video: el 3D se dibuja muy lento (unas 9 imágenes por minuto con mucho detalle; unas 20 con la versión ligera). Un video de 90 s tardó horas.
+- Usa la versión ligera desde el principio:
+  - pasto `p3Fur` con 3–4 capas, no 7–9;
+  - `MeshStandardMaterial` en lugar de `MeshPhysicalMaterial`, sin `transmission` ni `clearcoat`;
+  - 9 árboles de fondo como máximo;
+  - sombras de 1024 en `huInit`: `st.scene.traverse(o => { if (o.isDirectionalLight && o.castShadow) o.shadow.mapSize.set(1024, 1024); })`.
+- Haz el video final por partes que se pueden retomar. Los trabajos en segundo plano se cortan a las 2 horas, y así no se pierde nada:
+  ```bash
+  (cd styles/3d && HF_SEGMENTED_CAPTURE=true HF_SEGMENT_FRAMES=150 node_modules/.bin/hyperframes render project --output ../../videos/<tema>/render/silent.mp4 --fps 30 --quality high --resume)
+  node core/music.ts videos/<tema> && node core/mix.ts videos/<tema> videos/<tema>/render/silent.mp4 --music -16 && node core/review.ts videos/<tema>
+  ```
+  Antes, construye el proyecto con `A.build(v)` (cargando `core/style.ts`). Si se corta, vuelve a lanzar lo mismo y sigue desde donde quedó.
+- Avísale a la persona desde el principio cuánto va a tardar.
+- Si el video dura más de 60 s, ofrece 2D (`flat2d`), que es mucho más rápido.
+
+## Errores ya resueltos
+- En `scenes.json`, `ambience` va como lista: `["forest"]`, no `"forest"`.
+- Para transcribir, la red debe permitir `huggingface.co`, `cas-bridge.xethub.hf.co`, `cas-server.xethub.hf.co` y `us.aws.cdn.hf.co`.
+- `npm install` en `styles/3d` cambia `package-lock.json`. Si pasa, devuélvelo con `git checkout`; las versiones van fijas.
+- Las partículas en círculo deben usar un multiplicador irracional (`i*0.754877 % 1`); si no, forman una columna.
+- En las tomas abiertas, aleja la cámara hasta que todos los personajes quepan en la zona segura.
+
+## Mejoras de gancho que le gustaron (aplícalas siempre)
+1. Que algo se mueva y haya texto desde el primer instante; nunca un primer segundo vacío.
+2. Un cartel grande de gancho los primeros 3 s ("¿MITO O CIENCIA?", amarillo y rojo, que aparece de golpe), puesto donde no tape a los personajes.
+3. Colores más vivos que el estilo por defecto (más saturación y contraste).
+4. Títulos que provoquen: polémica o pregunta, no una descripción.
+5. Si el guion es suyo, sugiere abrir con la frase polémica y durar 45–60 s.
+
+Si el video ya está hecho, estas mejoras se pueden poner encima sin volver a dibujarlo (tarda minutos):
+```bash
+F=/usr/share/fonts/opentype/inter/Inter-Black.otf
+FS="if(lt(t,0.18),40+t*700,if(lt(t,0.3),166-(t-0.18)*130,150))"
+ffmpeg -i final.mp4 -vf "eq=saturation=1.28:contrast=1.07:brightness=-0.01,\
+drawtext=fontfile=$F:text='¿MITO':fontsize='$FS':fontcolor=#1b1b1b:box=1:boxcolor=#ffd23a:boxborderw=28:x=(w-text_w)/2:y=1400-text_h:enable='lt(t,3.0)',\
+drawtext=fontfile=$F:text='O CIENCIA?':fontsize='$FS':fontcolor=white:box=1:boxcolor=#e5484d:boxborderw=28:x=(w-text_w)/2:y=1450:enable='lt(t,3.0)'" \
+-c:v libx264 -crf 17 -pix_fmt yuv420p -c:a copy -movflags +faststart final-mejorado.mp4
+```
+Revisa con capturas que el cartel no tape a los personajes ni los títulos.
+
+## Al entregar
+Video, storyboard y un análisis corto del gancho: qué funciona, qué falla, y qué mejorar en orden. Sé honesto: nadie puede prometer que un video se haga viral.
