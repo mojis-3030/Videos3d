@@ -1,0 +1,15 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-plants", "title": "Plants: pop, ripen, glow", "duration": 4.5, "snap": [0.45, 2.0, 4.2] },
+  { "id": "test-closeups", "title": "Close-ups: marigold, basil, tomato", "duration": 3, "snap": [0.5, 1.5, 2.5] },
+  { "id": "test-flies", "title": "Whitefly: normal, slowed, pushed, confused", "duration": 5.5, "snap": [1.0, 2.5, 3.8, 5.2] },
+  { "id": "test-effects", "title": "Limonene, orange, ?, cross", "duration": 4, "snap": [3.6] },
+  { "id": "test-shield", "title": "Mixed aroma ring", "duration": 3, "snap": [2.2] },
+  { "id": "test-cutaway", "title": "Nematodes and roots", "duration": 4, "snap": [1.5, 3.8] },
+  { "id": "test-harvest", "title": "Crates and balance scale", "duration": 5, "snap": [2.2, 4.6] },
+  { "id": "test-field", "title": "Marigold field", "duration": 2, "snap": [1] },
+  { "id": "test-greenhouse", "title": "Greenhouse freshener", "duration": 4, "snap": [1.4, 3.6] },
+  { "id": "test-days", "title": "Days passing", "duration": 2, "snap": [0.3, 0.6] }
+ ]
+}

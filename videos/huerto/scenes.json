@@ -1,0 +1,552 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 96,
+  "key": "D"
+ },
+ "notes": "3D detallado: huerto con cama de madera texturizada, jitomate (héroe), flor de muerto y albahaca texturizados; mosca blanca, nematodos en un corte de tierra, cajas de cosecha, balanza, campo de tagetes e invernadero. Partículas naranjas = limoneno, verdes = albahaca.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "object",
+   "label": "Huerto",
+   "title": "Este trío tiene ciencia detrás",
+   "highlight": "ciencia",
+   "mood": "wonder",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "garden wide, slow arc: tomato, marigolds and basil pop up as they are named",
+   "keys": [
+    {
+     "id": "jit",
+     "at": 1,
+     "t": 0.6
+    },
+    {
+     "id": "flor",
+     "at": 2,
+     "sfx": "pop",
+     "t": 1.56
+    },
+    {
+     "id": "alb",
+     "at": 6,
+     "sfx": "pop",
+     "t": 2.38
+    }
+   ],
+   "transition": "cut",
+   "t0": 0,
+   "t1": 5
+  },
+  {
+   "id": "myth",
+   "from": 11,
+   "type": "question",
+   "label": "Ojo",
+   "title": "Una creencia sin respaldo",
+   "highlight": "respaldo",
+   "mood": "tense",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "basil and tomato closer; a question mark over the basil, then a red cross pops",
+   "keys": [
+    {
+     "id": "cre",
+     "at": 15,
+     "t": 6.14
+    },
+    {
+     "id": "no",
+     "at": 21,
+     "sfx": "scratch",
+     "t": 8.16
+    }
+   ],
+   "transition": "cut",
+   "t0": 5,
+   "t1": 10.57
+  },
+  {
+   "id": "belief",
+   "from": 25,
+   "type": "process",
+   "label": "Creencia popular",
+   "title": "Espanta plagas y da sabor",
+   "highlight": "plagas",
+   "mood": "curious",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "garden wide: whiteflies around the plants flee when the marigold glows; then the basil glows with green aroma",
+   "keys": [
+    {
+     "id": "espanta",
+     "at": 34,
+     "sfx": "whoosh",
+     "t": 13.28
+    },
+    {
+     "id": "mejora",
+     "at": 40,
+     "sfx": "shimmer",
+     "t": 15.34
+    }
+   ],
+   "transition": "cut",
+   "t0": 10.57,
+   "t1": 17.37
+  },
+  {
+   "id": "limonene",
+   "from": 45,
+   "type": "object",
+   "label": "Tagetes",
+   "title": "Sueltan limoneno",
+   "highlight": "limoneno",
+   "mood": "wonder",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "close-up of the marigold: orange limonene particles rise; an orange half pops in",
+   "keys": [
+    {
+     "id": "suelt",
+     "at": 53,
+     "sfx": "shimmer",
+     "t": 20.2
+    },
+    {
+     "id": "cascara",
+     "at": 59,
+     "sfx": "pop",
+     "t": 22.3
+    }
+   ],
+   "transition": "cut",
+   "t0": 17.37,
+   "t1": 23.51
+  },
+  {
+   "id": "repel",
+   "from": 62,
+   "type": "process",
+   "label": "Mosca blanca",
+   "title": "Repele a la mosca blanca",
+   "highlight": "mosca",
+   "mood": "playful",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "flies around the tomato; limonene drifts in, the flies are pushed away and then slow down",
+   "keys": [
+    {
+     "id": "repele",
+     "at": 67,
+     "sfx": "whoosh",
+     "t": 24.82
+    },
+    {
+     "id": "ralent",
+     "at": 70,
+     "t": 25.78
+    }
+   ],
+   "transition": "cut",
+   "t0": 23.51,
+   "t1": 26.65
+  },
+  {
+   "id": "roots",
+   "from": 71,
+   "type": "process",
+   "label": "Bajo tierra",
+   "title": "Frena a los nematodos",
+   "highlight": "nematodos",
+   "mood": "tense",
+   "visual": "soil cutaway: worms appear and crawl towards the tomato roots; the marigold roots glow and most worms go",
+   "keys": [
+    {
+     "id": "nema",
+     "at": 78,
+     "sfx": "pop",
+     "t": 28.88
+    },
+    {
+     "id": "atacan",
+     "at": 82,
+     "t": 30.78
+    },
+    {
+     "id": "reduce",
+     "at": 84,
+     "sfx": "shimmer",
+     "t": 31.3
+    }
+   ],
+   "transition": "cut",
+   "t0": 26.65,
+   "t1": 32.71
+  },
+  {
+   "id": "dato",
+   "from": 87,
+   "type": "question",
+   "label": "El dato duro",
+   "title": "¿El dato duro? 2019",
+   "highlight": "dato",
+   "mood": "curious",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "garden wide with flies around the tomato; a yellow question mark pops over it",
+   "keys": [
+    {
+     "id": "y2019",
+     "at": 91,
+     "sfx": "hit",
+     "t": 34.34
+    }
+   ],
+   "transition": "cut",
+   "t0": 32.71,
+   "t1": 35.23
+  },
+  {
+   "id": "newcastle",
+   "from": 92,
+   "type": "object",
+   "label": "Inglaterra",
+   "title": "Universidad de Newcastle",
+   "highlight": "Newcastle",
+   "mood": "calm",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "slow push in on the bed: flies around the tomato, limonene rising from the marigolds",
+   "keys": [
+    {
+     "id": "nc",
+     "at": 98,
+     "t": 36.92
+    }
+   ],
+   "transition": "cut",
+   "t0": 35.23,
+   "t1": 38.42
+  },
+  {
+   "id": "days",
+   "from": 101,
+   "type": "stat",
+   "label": "El estudio",
+   "title": "Frenaron la mosca 48 días",
+   "highlight": "mosca",
+   "mood": "epic",
+   "ambience": [
+    "forest"
+   ],
+   "stat": {
+    "value": "48 días",
+    "text": "la mosca blanca fue más lenta con tagetes"
+   },
+   "visual": "the sun crosses the sky again and again (days passing); the flies around the tomato slow down",
+   "keys": [
+    {
+     "id": "ralent",
+     "at": 108,
+     "t": 40.72
+    },
+    {
+     "id": "d48",
+     "at": 113,
+     "sfx": "impact",
+     "t": 42.74
+    }
+   ],
+   "transition": "cut",
+   "t0": 38.42,
+   "t1": 44.53
+  },
+  {
+   "id": "california",
+   "from": 115,
+   "type": "map",
+   "label": "Estados Unidos",
+   "title": "En California",
+   "highlight": "California",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "low glide along a field of marigold rows",
+   "keys": [
+    {
+     "id": "cal",
+     "at": 117,
+     "sfx": "whoosh",
+     "t": 45.14
+    }
+   ],
+   "transition": "cut",
+   "t0": 44.53,
+   "t1": 47.63
+  },
+  {
+   "id": "yield",
+   "from": 123,
+   "type": "stat",
+   "label": "Cosecha",
+   "title": "Rindió casi 50 % más",
+   "highlight": "rindió",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "stat": {
+    "value": "~50 %",
+    "text": "más jitomate que con la tierra vacía"
+   },
+   "visual": "two crates: left the harvest after empty soil, right after marigolds fills up about half more",
+   "keys": [
+    {
+     "id": "rindio",
+     "at": 125,
+     "t": 48.42
+    },
+    {
+     "id": "p50",
+     "at": 128,
+     "sfx": "impact",
+     "t": 49.74
+    }
+   ],
+   "transition": "cut",
+   "t0": 47.63,
+   "t1": 53.03
+  },
+  {
+   "id": "turn",
+   "from": 137,
+   "type": "question",
+   "label": "Entonces…",
+   "title": "¿Para qué la siembran?",
+   "highlight": "siembran",
+   "mood": "curious",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "close-up of the basil; a yellow question mark pops above it",
+   "keys": [
+    {
+     "id": "q",
+     "at": 145,
+     "sfx": "pop",
+     "t": 56.7
+    }
+   ],
+   "transition": "cut",
+   "t0": 53.03,
+   "t1": 58.85
+  },
+  {
+   "id": "flavor",
+   "from": 152,
+   "type": "comparison",
+   "label": "Virginia Occidental",
+   "title": "El sabor no cambió",
+   "highlight": "sabor",
+   "mood": "calm",
+   "visual": "balance scale with a tomato on each pan rocks and settles level",
+   "keys": [
+    {
+     "id": "no",
+     "at": 160,
+     "sfx": "tick",
+     "t": 61.72
+    }
+   ],
+   "transition": "cut",
+   "t0": 58.85,
+   "t1": 63.75
+  },
+  {
+   "id": "assoc",
+   "from": 165,
+   "type": "object",
+   "label": "La explicación",
+   "title": "Resistencia asociativa",
+   "highlight": "resistencia",
+   "mood": "wonder",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "garden: orange and green aromas swirl into a ring around the tomato",
+   "keys": [
+    {
+     "id": "res",
+     "at": 172,
+     "sfx": "shimmer",
+     "t": 66.18
+    }
+   ],
+   "transition": "cut",
+   "t0": 63.75,
+   "t1": 67.77
+  },
+  {
+   "id": "mixed",
+   "from": 174,
+   "type": "process",
+   "label": "Aromas",
+   "title": "Aromas mezclados, plagas perdidas",
+   "highlight": "mezclados",
+   "mood": "playful",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "the aroma ring stays; the flies zigzag, confused",
+   "keys": [
+    {
+     "id": "compl",
+     "at": 177,
+     "sfx": "whoosh",
+     "t": 69.26
+    }
+   ],
+   "transition": "cut",
+   "t0": 67.77,
+   "t1": 71.21
+  },
+  {
+   "id": "basil",
+   "from": 183,
+   "type": "object",
+   "label": "Newcastle",
+   "title": "La albahaca también ayudó",
+   "highlight": "ayudó",
+   "mood": "calm",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "basil glows with green aroma; the flies around the tomato fly off",
+   "keys": [
+    {
+     "id": "alb",
+     "at": 186,
+     "sfx": "shimmer",
+     "t": 72.52
+    },
+    {
+     "id": "ayudo",
+     "at": 188,
+     "sfx": "whoosh",
+     "t": 73.32
+    }
+   ],
+   "transition": "cut",
+   "t0": 71.21,
+   "t1": 75.21
+  },
+  {
+   "id": "partial",
+   "from": 194,
+   "type": "comparison",
+   "label": "Eso sí",
+   "title": "No es magia: es parcial",
+   "highlight": "parcial",
+   "mood": "playful",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "garden wide with flies; a small red cross on 'magia'; on 'parcial' only a few flies stay",
+   "keys": [
+    {
+     "id": "magia",
+     "at": 198,
+     "sfx": "fail",
+     "t": 76.84
+    },
+    {
+     "id": "parcial",
+     "at": 202,
+     "t": 78.16
+    },
+    {
+     "id": "curioso",
+     "at": 205,
+     "sfx": "riser",
+     "t": 79.48
+    }
+   ],
+   "transition": "cut",
+   "t0": 75.21,
+   "t1": 80.53
+  },
+  {
+   "id": "fresh",
+   "from": 207,
+   "type": "object",
+   "label": "Lo más curioso",
+   "title": "Un ambientador de limoneno",
+   "highlight": "ambientador",
+   "mood": "wonder",
+   "ambience": [
+    "room"
+   ],
+   "visual": "inside the greenhouse: the orange freshener drops in, swings, releases limonene and the flies leave",
+   "keys": [
+    {
+     "id": "amb",
+     "at": 213,
+     "sfx": "pop",
+     "t": 83.06
+    },
+    {
+     "id": "colg",
+     "at": 217,
+     "sfx": "shimmer",
+     "t": 84.8
+    }
+   ],
+   "transition": "cut",
+   "t0": 80.53,
+   "t1": 86.59
+  },
+  {
+   "id": "close",
+   "from": 221,
+   "type": "closing",
+   "label": "Tu huerto",
+   "title": "¿Ya probaste este trío?",
+   "highlight": "trío",
+   "mood": "triumphant",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "camera rises and pulls back over the garden; the three plants glow",
+   "keys": [
+    {
+     "id": "tri",
+     "at": 225,
+     "sfx": "pop",
+     "t": 87.94
+    },
+    {
+     "id": "cuent",
+     "at": 229,
+     "t": 89.1
+    }
+   ],
+   "transition": "cut",
+   "t0": 86.59,
+   "t1": 90.671
+  }
+ ],
+ "duration": 90.671
+}
