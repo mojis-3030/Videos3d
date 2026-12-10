@@ -1,0 +1,411 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 100,
+  "key": "E"
+ },
+ "notes": "3D: space (Earth, 30 GPS satellites with gold foil, cyan signal shells and beams, trilateration bubbles) and a sunny city with a giant floating phone. Cyan = signal, red = error, blue dot = you. Every shot has a camera move.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "GPS",
+   "title": "Un satélite sabe dónde estás",
+   "highlight": "estás",
+   "stat": {
+    "value": "20 200 km",
+    "text": "de altura"
+   },
+   "mood": "curious",
+   "visual": "fly-down: from a gold satellite, the camera dives along its beam to Earth; the blue pin pops on 'estás'",
+   "keys": [
+    {
+     "id": "stat",
+     "at": 5,
+     "t": 1.78
+    },
+    {
+     "id": "pin",
+     "at": 13,
+     "sfx": "pop",
+     "t": 5.42
+    }
+   ],
+   "t0": 0,
+   "t1": 6.45
+  },
+  {
+   "id": "reves",
+   "from": 14,
+   "type": "question",
+   "label": "Ojo",
+   "title": "Tu teléfono no manda nada",
+   "highlight": "nada",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "phone-orbit in the city: a yellow arrow grows up from the phone, a red cross pops; on 'revés' the arrow goes and three cyan arrows come down from the sky",
+   "keys": [
+    {
+     "id": "manda",
+     "at": 20,
+     "sfx": "whoosh",
+     "t": 9.52
+    },
+    {
+     "id": "nada",
+     "at": 21,
+     "sfx": "hit",
+     "t": 9.84
+    },
+    {
+     "id": "reves",
+     "at": 24,
+     "sfx": "scratch",
+     "t": 11.3
+    }
+   ],
+   "t0": 6.45,
+   "t1": 12.67
+  },
+  {
+   "id": "constelacion",
+   "from": 27,
+   "type": "stat",
+   "label": "En órbita",
+   "title": "Treinta satélites gritando",
+   "highlight": "satélites",
+   "stat": {
+    "value": "≈ 30",
+    "text": "satélites GPS en órbita"
+   },
+   "mood": "wonder",
+   "visual": "constellation: slow orbit around Earth, the satellites pop in one by one; on 'grita' they all start shouting shells",
+   "keys": [
+    {
+     "id": "stat",
+     "at": 31,
+     "t": 14.3
+    },
+    {
+     "id": "grita",
+     "at": 37,
+     "sfx": "shimmer",
+     "t": 17.2
+    }
+   ],
+   "t0": 12.67,
+   "t1": 19.95
+  },
+  {
+   "id": "frase",
+   "from": 43,
+   "type": "object",
+   "label": "La señal",
+   "title": "«Soy yo, y esta es la hora»",
+   "highlight": "hora",
+   "mood": "curious",
+   "visual": "sat-close: push-in on one satellite shouting; a gold clock pops above it on 'hora'",
+   "keys": [
+    {
+     "id": "soy",
+     "at": 43,
+     "t": 20.2
+    },
+    {
+     "id": "hora",
+     "at": 49,
+     "sfx": "tick",
+     "t": 21.96
+    }
+   ],
+   "t0": 19.95,
+   "t1": 23.03
+  },
+  {
+   "id": "escucha",
+   "from": 51,
+   "type": "process",
+   "label": "Tu teléfono",
+   "title": "Tu teléfono mide el retraso",
+   "highlight": "mide",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "crane-up in the city: beams flow from the sky satellites into the phone; a stopwatch pops on 'mide' and sweeps",
+   "keys": [
+    {
+     "id": "esc",
+     "at": 53,
+     "t": 23.9
+    },
+    {
+     "id": "mide",
+     "at": 57,
+     "sfx": "tick",
+     "t": 25.44
+    }
+   ],
+   "t0": 23.03,
+   "t1": 27
+  },
+  {
+   "id": "milesima",
+   "from": 62,
+   "type": "stat",
+   "label": "Velocidad de la luz",
+   "title": "Una milésima: cientos de km",
+   "highlight": "milésima",
+   "stat": {
+    "value": "300 km",
+    "text": "recorre la señal en una milésima de segundo"
+   },
+   "mood": "epic",
+   "visual": "beam-follow: a pulse travels from a satellite to the pin; on 'cientos' the satellite slides away and the extra distance glows red",
+   "keys": [
+    {
+     "id": "mil",
+     "at": 63,
+     "t": 27.64
+    },
+    {
+     "id": "stat",
+     "at": 68,
+     "sfx": "whoosh",
+     "t": 29.62
+    }
+   ],
+   "t0": 27,
+   "t1": 32.29
+  },
+  {
+   "id": "esferas",
+   "from": 73,
+   "type": "process",
+   "label": "Trilateración",
+   "title": "Tres esferas, un solo punto",
+   "highlight": "esferas",
+   "mood": "wonder",
+   "visual": "tri-wide: three satellites glow, three bubbles grow to the pin, their rings cross on Earth; the pin pops on 'ahí'",
+   "keys": [
+    {
+     "id": "tres",
+     "at": 74,
+     "sfx": "pop",
+     "t": 32.86
+    },
+    {
+     "id": "esf",
+     "at": 78,
+     "sfx": "shimmer",
+     "t": 34.56
+    },
+    {
+     "id": "ahi",
+     "at": 83,
+     "sfx": "impact",
+     "t": 36.64
+    }
+   ],
+   "t0": 32.29,
+   "t1": 37.75
+  },
+  {
+   "id": "cuarto",
+   "from": 86,
+   "type": "process",
+   "label": "El cuarto",
+   "title": "El cuarto corrige tu reloj",
+   "highlight": "reloj",
+   "mood": "calm",
+   "visual": "push toward the pin: a fourth satellite pops and beams in; a blue clock by the pin snaps to the right time on 'corrige'",
+   "keys": [
+    {
+     "id": "cuarto",
+     "at": 88,
+     "sfx": "pop",
+     "t": 38.3
+    },
+    {
+     "id": "corrige",
+     "at": 90,
+     "sfx": "tick",
+     "t": 39.14
+    }
+   ],
+   "t0": 37.75,
+   "t1": 41.31
+  },
+  {
+   "id": "atomicos",
+   "from": 96,
+   "type": "object",
+   "label": "Lo más loco",
+   "title": "Relojes atómicos en órbita",
+   "highlight": "atómicos",
+   "mood": "wonder",
+   "visual": "atom-push: slow orbit on a satellite; an atom hologram pops on 'atómicos' and spins faster on 'Einstein'",
+   "keys": [
+    {
+     "id": "loco",
+     "at": 99,
+     "t": 42.28
+    },
+    {
+     "id": "atom",
+     "at": 106,
+     "sfx": "shimmer",
+     "t": 44.78
+    },
+    {
+     "id": "ein",
+     "at": 110,
+     "t": 46.24
+    }
+   ],
+   "t0": 41.31,
+   "t1": 47.53
+  },
+  {
+   "id": "rapido",
+   "from": 113,
+   "type": "stat",
+   "label": "Relatividad",
+   "title": "Allá arriba el tiempo corre más",
+   "highlight": "tiempo",
+   "stat": {
+    "value": "+38 µs",
+    "text": "se adelanta al día el reloj del satélite"
+   },
+   "mood": "epic",
+   "visual": "relativity: tilt from a blue clock on Earth up to a gold clock by a satellite; the satellite clock runs faster on 'rápido'",
+   "keys": [
+    {
+     "id": "rapido",
+     "at": 119,
+     "t": 49.48
+    },
+    {
+     "id": "stat",
+     "at": 120,
+     "sfx": "hit",
+     "t": 50.26
+    }
+   ],
+   "t0": 47.53,
+   "t1": 52.67
+  },
+  {
+   "id": "error",
+   "from": 126,
+   "type": "stat",
+   "label": "Sin corregir",
+   "title": "Parece nada… pero el mapa falla",
+   "highlight": "mapa",
+   "stat": {
+    "value": "10 km",
+    "text": "de error cada día"
+   },
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "screen-push on the phone: the blue dot drifts away leaving a red trail; the screen flashes red on 'diez'",
+   "keys": [
+    {
+     "id": "mapa",
+     "at": 132,
+     "t": 55.48
+    },
+    {
+     "id": "stat",
+     "at": 136,
+     "sfx": "fail",
+     "t": 56.68
+    }
+   ],
+   "t0": 52.67,
+   "t1": 58.95
+  },
+  {
+   "id": "edificio",
+   "from": 140,
+   "type": "process",
+   "label": "Bajo techo",
+   "title": "Bajo techo: wifi y antenas",
+   "highlight": "antenas",
+   "mood": "calm",
+   "ambience": [
+    "room"
+   ],
+   "visual": "house-dolly: the satellite beams stop at the roof; the router sends green arcs on 'Wi-Fi'; the tower sends orange rings on 'antenas'",
+   "keys": [
+    {
+     "id": "edif",
+     "at": 146,
+     "t": 60.42
+    },
+    {
+     "id": "wifi",
+     "at": 153,
+     "sfx": "pop",
+     "t": 62.46
+    },
+    {
+     "id": "ant",
+     "at": 158,
+     "sfx": "pop",
+     "t": 63.76
+    }
+   ],
+   "t0": 58.95,
+   "t1": 65.15
+  },
+  {
+   "id": "puntito",
+   "from": 161,
+   "type": "object",
+   "label": "La próxima vez",
+   "title": "Ese puntito azul…",
+   "highlight": "puntito",
+   "mood": "wonder",
+   "visual": "screen-push: the camera glides into the phone screen until the blue dot fills the middle; it pulses on 'puntito'",
+   "keys": [
+    {
+     "id": "punto",
+     "at": 169,
+     "sfx": "pop",
+     "t": 67.32
+    }
+   ],
+   "t0": 65.15,
+   "t1": 68.45
+  },
+  {
+   "id": "cierre",
+   "from": 171,
+   "type": "closing",
+   "label": "GPS",
+   "title": "Einstein también te guía",
+   "highlight": "Einstein",
+   "mood": "triumphant",
+   "visual": "pull-out: from the city up to space, the whole constellation beams to the pin",
+   "keys": [
+    {
+     "id": "ein",
+     "at": 173,
+     "sfx": "shimmer",
+     "t": 69.32
+    }
+   ],
+   "t0": 68.45,
+   "t1": 71.706
+  }
+ ],
+ "duration": 71.706
+}

@@ -1,0 +1,13 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-sat", "title": "Satellite: idle, shouting", "duration": 3, "snap": [0.8, 2.3] },
+  { "id": "test-earth", "title": "Earth + constellation", "duration": 3, "snap": [0.5, 2.5] },
+  { "id": "test-tri", "title": "Three spheres, rings, pin", "duration": 4, "snap": [1.2, 3.6] },
+  { "id": "test-clock", "title": "Clock and atom", "duration": 3, "snap": [2.5] },
+  { "id": "test-phone", "title": "Phone: dot, drift, alarm", "duration": 4, "snap": [0.8, 3.6] },
+  { "id": "test-city", "title": "Arrow+cross, arrows down, beams, clock", "duration": 4.5, "snap": [1.6, 3.9] },
+  { "id": "test-sky", "title": "Sky satellites shouting", "duration": 2, "snap": [1.2] },
+  { "id": "test-house", "title": "House, wifi, tower", "duration": 3, "snap": [2.4] }
+ ]
+}

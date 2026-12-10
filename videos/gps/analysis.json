@@ -1,0 +1,428 @@
+{
+ "duration": 71.706,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 0.72,
+   "from": 0,
+   "to": 1,
+   "text": "Ahora mismo,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 1.02,
+   "t1": 5.92,
+   "from": 2,
+   "to": 13,
+   "text": "un satélite a veinte mil kilómetros de altura sabe exactamente dónde estás.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 6.7,
+   "t1": 7.22,
+   "from": 14,
+   "to": 14,
+   "text": "Pero,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 7.54,
+   "t1": 7.86,
+   "from": 15,
+   "to": 15,
+   "text": "espera,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 8.58,
+   "t1": 10.78,
+   "from": 16,
+   "to": 23,
+   "text": "tu teléfono no le manda nada al espacio.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 11.3,
+   "t1": 12.18,
+   "from": 24,
+   "to": 26,
+   "text": "¡Es al revés!",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 12.92,
+   "t1": 13.58,
+   "from": 27,
+   "to": 28,
+   "text": "Sobre nosotros,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 13.9,
+   "t1": 15.86,
+   "from": 29,
+   "to": 33,
+   "text": "giran unos treinta satélites GPS,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 16.4,
+   "t1": 18.3,
+   "from": 34,
+   "to": 39,
+   "text": "y cada uno grita, sin parar,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 18.62,
+   "t1": 19.54,
+   "from": 40,
+   "to": 42,
+   "text": "la misma frase.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 20.2,
+   "t1": 20.72,
+   "from": 43,
+   "to": 44,
+   "text": "Soy yo,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 21,
+   "t1": 22.8,
+   "from": 45,
+   "to": 50,
+   "text": "y esta es la hora exacta.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 23.28,
+   "t1": 26.96,
+   "from": 51,
+   "to": 61,
+   "text": "Tu teléfono escucha esos gritos y mide cuánto tardan en llegar.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 26.96,
+   "t1": 31.94,
+   "from": 62,
+   "to": 72,
+   "text": "Una milésima de segundo más significa cientos de kilómetros más lejos.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 32.54,
+   "t1": 36.2,
+   "from": 73,
+   "to": 82,
+   "text": "Con tres satélites dibuja tres esferas, y donde se cruzan,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 36.64,
+   "t1": 37.44,
+   "from": 83,
+   "to": 85,
+   "text": "ahí estás tú.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 38,
+   "t1": 40.92,
+   "from": 86,
+   "to": 95,
+   "text": "Y un cuarto satélite corrige el reloj de tu teléfono.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 41.56,
+   "t1": 47.4,
+   "from": 96,
+   "to": 112,
+   "text": "Pero lo más loco es que esos satélites llevan relojes atómicos, y por la relatividad de Einstein,",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 47.78,
+   "t1": 49.84,
+   "from": 113,
+   "to": 119,
+   "text": "el tiempo allá arriba va más rápido,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 50.26,
+   "t1": 52.28,
+   "from": 120,
+   "to": 125,
+   "text": "treinta y ocho microsegundos al día.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 52.92,
+   "t1": 53.66,
+   "from": 126,
+   "to": 127,
+   "text": "Parece nada,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 54.18,
+   "t1": 58.5,
+   "from": 128,
+   "to": 139,
+   "text": "pero sin corregirlo, el mapa se equivocaría unos diez kilómetros cada día.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 59.2,
+   "t1": 64.92,
+   "from": 140,
+   "to": 160,
+   "text": "Y cuando estás dentro de un edificio, tu teléfono se ayuda con el Wi -Fi cercano y las antenas de telefonía.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 65.4,
+   "t1": 68.14,
+   "from": 161,
+   "to": 170,
+   "text": "Así que la próxima vez que veas ese puntito azul,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 68.7,
+   "t1": 71.34,
+   "from": 171,
+   "to": 177,
+   "text": "recuerda que Einstein también te está guiando.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 0.72,
+   "t1": 1.02,
+   "dur": 0.3,
+   "after": 1
+  },
+  {
+   "t0": 5.92,
+   "t1": 6.7,
+   "dur": 0.78,
+   "after": 13
+  },
+  {
+   "t0": 7.22,
+   "t1": 7.54,
+   "dur": 0.32,
+   "after": 14
+  },
+  {
+   "t0": 7.86,
+   "t1": 8.58,
+   "dur": 0.72,
+   "after": 15
+  },
+  {
+   "t0": 10.78,
+   "t1": 11.3,
+   "dur": 0.52,
+   "after": 23
+  },
+  {
+   "t0": 12.18,
+   "t1": 12.92,
+   "dur": 0.74,
+   "after": 26
+  },
+  {
+   "t0": 13.58,
+   "t1": 13.9,
+   "dur": 0.32,
+   "after": 28
+  },
+  {
+   "t0": 15.86,
+   "t1": 16.4,
+   "dur": 0.54,
+   "after": 33
+  },
+  {
+   "t0": 18.3,
+   "t1": 18.62,
+   "dur": 0.32,
+   "after": 39
+  },
+  {
+   "t0": 19.54,
+   "t1": 20.2,
+   "dur": 0.66,
+   "after": 42
+  },
+  {
+   "t0": 20.72,
+   "t1": 21,
+   "dur": 0.28,
+   "after": 44
+  },
+  {
+   "t0": 22.8,
+   "t1": 23.28,
+   "dur": 0.48,
+   "after": 50
+  },
+  {
+   "t0": 31.94,
+   "t1": 32.54,
+   "dur": 0.6,
+   "after": 72
+  },
+  {
+   "t0": 36.2,
+   "t1": 36.64,
+   "dur": 0.44,
+   "after": 82
+  },
+  {
+   "t0": 37.44,
+   "t1": 38,
+   "dur": 0.56,
+   "after": 85
+  },
+  {
+   "t0": 40.92,
+   "t1": 41.56,
+   "dur": 0.64,
+   "after": 95
+  },
+  {
+   "t0": 47.4,
+   "t1": 47.78,
+   "dur": 0.38,
+   "after": 112
+  },
+  {
+   "t0": 49.84,
+   "t1": 50.26,
+   "dur": 0.42,
+   "after": 119
+  },
+  {
+   "t0": 52.28,
+   "t1": 52.92,
+   "dur": 0.64,
+   "after": 125
+  },
+  {
+   "t0": 53.66,
+   "t1": 54.18,
+   "dur": 0.52,
+   "after": 127
+  },
+  {
+   "t0": 58.5,
+   "t1": 59.2,
+   "dur": 0.7,
+   "after": 139
+  },
+  {
+   "t0": 64.92,
+   "t1": 65.4,
+   "dur": 0.48,
+   "after": 160
+  },
+  {
+   "t0": 68.14,
+   "t1": 68.7,
+   "dur": 0.56,
+   "after": 170
+  }
+ ],
+ "numbers": [
+  {
+   "i": 5,
+   "w": "veinte",
+   "t0": 1.78
+  },
+  {
+   "i": 6,
+   "w": "mil",
+   "t0": 2.08
+  },
+  {
+   "i": 31,
+   "w": "treinta",
+   "t0": 14.3
+  },
+  {
+   "i": 36,
+   "w": "uno",
+   "t0": 16.92
+  },
+  {
+   "i": 62,
+   "w": "Una",
+   "t0": 26.96
+  },
+  {
+   "i": 63,
+   "w": "milésima",
+   "t0": 27.64
+  },
+  {
+   "i": 74,
+   "w": "tres",
+   "t0": 32.86
+  },
+  {
+   "i": 77,
+   "w": "tres",
+   "t0": 34.24
+  },
+  {
+   "i": 120,
+   "w": "treinta",
+   "t0": 50.26
+  },
+  {
+   "i": 122,
+   "w": "ocho",
+   "t0": 50.78
+  },
+  {
+   "i": 136,
+   "w": "diez",
+   "t0": 56.68
+  }
+ ],
+ "words": 178
+}
