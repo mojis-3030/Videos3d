@@ -31,22 +31,128 @@ const gpFoil = () => p3Shader(new THREE.MeshStandardMaterial({ roughness: 0.28, 
 const gpCells = () => p3Shader(new THREE.MeshStandardMaterial({ roughness: 0.22, metalness: 0.55 }), 'gp-cells', { color: `
   vec2 q = p3Uv * vec2(12.0, 4.0); vec2 g = fract(q); float line = step(0.9, max(g.x, g.y));
   diffuseColor.rgb = mix(vec3(0.04, 0.13, 0.42) * (0.75 + 0.5 * p3N(floor(q) * 3.1)), vec3(0.8, 0.83, 0.9), line);` });
-const gpEarthMat = () => p3Shader(new THREE.MeshStandardMaterial({ roughness: 0.92, envMapIntensity: 0.25 }), 'gp-earth', { bump: 0.03, color: `
-  vec3 p = normalize(p3Pos);
-  float n = (p3F(p.xy * 2.3 + 3.0) + p3F(p.yz * 2.3 + 7.0) + p3F(p.zx * 2.3 + 1.0)) / 3.0;
-  float land = smoothstep(0.5, 0.515, n), coast = smoothstep(0.42, 0.5, n) * (1.0 - land);
-  float d = (p3F(p.xy * 9.0) + p3F(p.yz * 9.0)) * 0.5, dry = smoothstep(0.62, 0.7, n + d * 0.08 - abs(p.y) * 0.05);
-  vec3 ocean = mix(vec3(0.01, 0.06, 0.3), vec3(0.03, 0.3, 0.62), coast);
-  vec3 ground = mix(mix(vec3(0.14, 0.5, 0.18), vec3(0.32, 0.62, 0.22), d), vec3(0.78, 0.62, 0.34), dry);
-  float ice = smoothstep(0.9, 0.94, abs(p.y));
-  diffuseColor.rgb = mix(mix(ocean, ground, land), vec3(0.95, 0.97, 1.0), ice); p3Ht = land * d;` });
-const gpCloudMat = () => p3Shader(new THREE.MeshStandardMaterial({ roughness: 1, transparent: true, depthWrite: false }), 'gp-clouds', { color: `
-  vec3 p = normalize(p3Pos); float c = (p3F(p.xy * 4.0 + 11.0) + p3F(p.yz * 4.0 + 5.0) + p3F(p.zx * 4.0 + 2.0)) / 3.0;
-  diffuseColor.rgb = vec3(1.0); diffuseColor.a = smoothstep(0.6, 0.72, c) * 0.6;` });
-const gpWindows = (color: string) => p3Shader(new THREE.MeshStandardMaterial({ color, roughness: 0.6 }), 'gp-win', { color: `
-  vec2 q = vec2(p3World.x + p3World.z, p3World.y) * vec2(1.3, 1.0); vec2 g = fract(q);
-  float win = step(0.22, g.x) * step(g.x, 0.78) * step(0.28, g.y) * step(g.y, 0.82) * step(0.9, p3World.y);
-  diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.45, 0.68, 0.95) * (0.75 + 0.5 * p3H1(floor(q))), win);` });
+// ---- procedural textures painted once on the CPU (deterministic): the planet and its clouds
+const GP_PERM = (() => { const r = p3Rnd(42), p = Array.from({ length: 256 }, (_, i) => i); for (let i = 255; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [p[i], p[j]] = [p[j], p[i]]; } return Uint8Array.from([...p, ...p]); })();
+const gpN3 = (x: number, y: number, z: number) => {
+  const P = GP_PERM, X = Math.floor(x), Y = Math.floor(y), Z = Math.floor(z), fx = x - X, fy = y - Y, fz = z - Z;
+  const u = fx * fx * (3 - 2 * fx), v = fy * fy * (3 - 2 * fy), w = fz * fz * (3 - 2 * fz), xi = X & 255, yi = Y & 255, zi = Z & 255;
+  const h = (a: number, b: number, c: number) => P[P[P[(xi + a) & 255] + ((yi + b) & 255)] + ((zi + c) & 255)];
+  const l = (a: number, b: number, k: number) => a + (b - a) * k;
+  return l(l(l(h(0, 0, 0), h(1, 0, 0), u), l(h(0, 1, 0), h(1, 1, 0), u), v), l(l(h(0, 0, 1), h(1, 0, 1), u), l(h(0, 1, 1), h(1, 1, 1), u), v), w) / 255;
+};
+const gpFbm = (x: number, y: number, z: number, oct: number, lac = 2.03, gain = 0.5) => { let a = 0.5, s = 0, n = 0; for (let i = 0; i < oct; i++) { s += a * gpN3(x, y, z); n += a; a *= gain; x *= lac; y *= lac; z *= lac; x += 17.1; } return s / n; };
+const gpSS = (a: number, b: number, x: number) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const gpMixC = (a: number[], b: number[], k: number) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+const gpHex = (h: string) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+const GP_EW = 2048, GP_EH = 1024, GP_SEA = 0.53;
+let GP_EARTH_TEX: { map: THREE.Texture; bump: THREE.Texture; rough: THREE.Texture; clouds: THREE.Texture } | null = null;
+const gpEarthTextures = () => {
+  if (GP_EARTH_TEX) return GP_EARTH_TEX;
+  const mk = () => { const c = document.createElement('canvas'); c.width = GP_EW; c.height = GP_EH; const x = c.getContext('2d')!; return { c, x, d: x.createImageData(GP_EW, GP_EH) }; };
+  const C = mk(), B = mk(), R = mk(), K = mk();
+  const deep = gpHex('#071a52'), mid = gpHex('#0d3c8f'), shal = gpHex('#1786b8'), reef = gpHex('#39c6c4');
+  const jungle = gpHex('#1d5f26'), forest = gpHex('#2e6b2f'), grass = gpHex('#6c9a3c'), savan = gpHex('#a59a4d'), sand = gpHex('#d8b77c'), dune = gpHex('#c48f52');
+  const tundra = gpHex('#7f8566'), rock = gpHex('#6f5f4f'), snow = gpHex('#f4f7fb');
+  for (let j = 0; j < GP_EH; j++) {
+    const th = (j + 0.5) / GP_EH * Math.PI, st = Math.sin(th), y = Math.cos(th), lat = Math.abs(y);
+    for (let i = 0; i < GP_EW; i++) {
+      const ph = (i + 0.5) / GP_EW * Math.PI * 2, x = -Math.cos(ph) * st, z = Math.sin(ph) * st, k = (j * GP_EW + i) * 4;
+      const wx = gpFbm(x * 1.4 + 5, y * 1.4, z * 1.4, 3) - 0.5, wy = gpFbm(x * 1.4, y * 1.4 + 9, z * 1.4, 3) - 0.5, wz = gpFbm(x * 1.4, y * 1.4, z * 1.4 + 13, 3) - 0.5;
+      const px = x + wx * 0.9, py = y + wy * 0.9, pz = z + wz * 0.9;
+      const e = gpFbm(px * 1.7, py * 1.7, pz * 1.7, 7), m = gpFbm(px * 2.4 + 40, py * 2.4, pz * 2.4, 4), fine = gpFbm(x * 22, y * 22, z * 22, 3);
+      let col: number[], h = 0, rough = 245;
+      if (e < GP_SEA) {
+        const dpt = GP_SEA - e;
+        col = dpt > 0.09 ? gpMixC(mid, deep, gpSS(0.09, 0.2, dpt)) : dpt > 0.025 ? gpMixC(shal, mid, gpSS(0.025, 0.09, dpt)) : gpMixC(reef, shal, gpSS(0, 0.025, dpt));
+        col = gpMixC(col, gpMixC(col, [255, 255, 255], 0.06), fine); rough = 70;
+      } else {
+        h = e - GP_SEA; const temp = 1 - lat * 1.15 - h * 2.2 + (fine - 0.5) * 0.15;
+        if (temp < 0.12) col = gpMixC(tundra, snow, gpSS(0.12, -0.02, temp));
+        else if (m < 0.42 && temp > 0.42) col = gpMixC(sand, dune, gpSS(0.3, 0.6, fine)), col = gpMixC(savan, col, gpSS(0.42, 0.36, m));
+        else if (temp > 0.62 && m > 0.5) col = gpMixC(forest, jungle, gpSS(0.5, 0.62, m));
+        else col = gpMixC(grass, forest, gpSS(0.45, 0.6, m));
+        col = gpMixC(col, rock, gpSS(0.09, 0.15, h)); col = gpMixC(col, snow, gpSS(0.16, 0.2, h + (fine - 0.5) * 0.05));
+        col = gpMixC(col, gpMixC(col, [0, 0, 0], 0.35), (0.5 - fine) * 0.6 + 0.1);
+        col = gpMixC(col, sand, gpSS(0.012, 0.0, h) * 0.5);
+      }
+      const ice = gpSS(0.91, 0.94, lat + (fine - 0.5) * 0.05); col = gpMixC(col, snow, ice); if (ice > 0.5) rough = 200;
+      C.d.data.set([col[0], col[1], col[2], 255], k);
+      const hb = Math.min(255, h * 1400 + fine * 25 + ice * 30); B.d.data.set([hb, hb, hb, 255], k);
+      R.d.data.set([rough, rough, rough, 255], k);
+      // clouds: swirly bands, thinner over the deserts
+      const cx = x + wx * 1.6, cy = y * 1.3 + wy * 0.8, cz = z + wz * 1.6;
+      const cl = gpFbm(cx * 3.2 + 70, cy * 3.2, cz * 3.2, 6) + 0.08 * Math.cos(y * 9) - (e > GP_SEA && m < 0.42 ? 0.06 : 0);
+      const a = gpSS(0.57, 0.74, cl) * 225, sh = 230 + gpFbm(cx * 9, cy * 9, cz * 9, 2) * 25;
+      K.d.data.set([sh, sh, Math.min(255, sh + 6), a], k);
+    }
+  }
+  const tex = (o: { c: HTMLCanvasElement; x: CanvasRenderingContext2D; d: ImageData }, srgb: boolean) => { o.x.putImageData(o.d, 0, 0); const t = new THREE.CanvasTexture(o.c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+  GP_EARTH_TEX = { map: tex(C, true), bump: tex(B, false), rough: tex(R, false), clouds: tex(K, true) };
+  return GP_EARTH_TEX;
+};
+const gpEarthMat = () => { const T = gpEarthTextures(); return p3Shader(new THREE.MeshStandardMaterial({ map: T.map, bumpMap: T.bump, bumpScale: 2.2, roughnessMap: T.rough, roughness: 1, metalness: 0, envMapIntensity: 0.35 }), 'gp-earth-fine', { color: `
+  vec3 p = normalize(p3Pos) * 60.0; float d = (p3N(p.xy) + p3N(p.yz + 3.1) + p3N(p.zx + 7.3)) / 3.0, d2 = (p3N(p.xy * 3.7) + p3N(p.yz * 3.7)) * 0.5;
+  diffuseColor.rgb *= 0.88 + 0.16 * d + 0.08 * d2;` }); };
+const gpCloudMat = () => new THREE.MeshStandardMaterial({ map: gpEarthTextures().clouds, transparent: true, depthWrite: false, roughness: 1 });
+// ---- building facades (textured): punched windows with frames, floor slabs, shop fronts, grime; or a glass curtain wall
+const GP_FACADE_A = `
+  float fy = p3World.y, sx = p3Pos.x + p3Pos.z; vec2 q = vec2(sx * 1.4, fy * 1.05); vec2 cell = floor(q), g = fract(q);
+  float r = p3H1(cell + 7.0), r2 = p3H1(cell + 31.0);
+  float wx = smoothstep(0.18, 0.2, g.x) * smoothstep(0.82, 0.8, g.x), wy = smoothstep(0.27, 0.29, g.y) * smoothstep(0.86, 0.84, g.y);
+  float up = step(1.05, fy), win = wx * wy * up;
+  float fr = smoothstep(0.13, 0.15, g.x) * smoothstep(0.87, 0.85, g.x) * smoothstep(0.21, 0.23, g.y) * smoothstep(0.92, 0.9, g.y) * up; fr = max(fr - win, 0.0);
+  float mull = win * (1.0 - smoothstep(0.015, 0.03, abs(g.x - 0.5))) + win * (1.0 - smoothstep(0.012, 0.025, abs(g.y - 0.62)));
+  float sill = wx * step(0.2, g.y) * step(g.y, 0.27) * up, slab = (1.0 - smoothstep(0.0, 0.05, g.y)) * up;
+  vec3 base = pow(diffuseColor.rgb, vec3(1.25)) * (0.9 + 0.16 * p3F(vec2(sx, fy) * 2.5)) * (1.0 + 0.05 * (p3N(vec2(sx * 60.0, fy * 60.0)) - 0.5));
+  base *= 1.0 - 0.22 * smoothstep(0.45, 0.9, p3F(vec2(sx * 5.0, fy * 0.5))) * (0.6 + 0.4 * (1.0 - g.y));
+  base *= 0.72 + 0.28 * smoothstep(0.0, 1.4, fy);
+  vec3 sky = mix(vec3(0.42, 0.62, 0.86), vec3(0.07, 0.16, 0.34), g.y) * (0.8 + 0.35 * r);
+  vec3 glass = mix(sky, vec3(0.06, 0.09, 0.15), step(0.72, r) * 0.7);
+  glass = mix(glass, vec3(0.98, 0.86, 0.62), step(0.92, r2) * 0.55);
+  glass += vec3(0.35) * (1.0 - smoothstep(0.0, 0.09, abs(g.x - g.y * 0.7 - 0.05))) * step(0.4, r2);
+  vec3 col = mix(base, min(vec3(1.0), base * 1.25 + 0.08), fr + sill);
+  col = mix(col, base * 0.62, slab);
+  col = mix(col, glass, win); col = mix(col, vec3(0.88, 0.9, 0.92), mull * 0.9);
+  // ground floor: shop windows and an awning
+  float gf = 1.0 - step(1.05, fy), shopX = smoothstep(0.08, 0.1, fract(sx * 0.7)) * smoothstep(0.92, 0.9, fract(sx * 0.7));
+  float shop = gf * shopX * step(0.08, fy) * step(fy, 0.72), awn = gf * shopX * step(0.76, fy) * step(fy, 0.95);
+  float ra = p3H1(vec2(floor(sx * 0.7), 3.0));
+  vec3 awc = mix(vec3(0.85, 0.2, 0.22), vec3(0.1, 0.45, 0.75), step(0.5, ra)) * (0.85 + 0.25 * step(0.5, fract(sx * 6.0)));
+  col = mix(col, vec3(0.1, 0.12, 0.16) + vec3(0.5, 0.38, 0.2) * smoothstep(0.1, 0.5, fy) * 0.6, shop); col = mix(col, awc, awn);
+  diffuseColor.rgb = col; p3Ht = -win * 0.8 + fr * 0.4 + sill * 0.6 - shop * 0.6 + slab * 0.3; p3Rough = 1.0 - 0.85 * max(win, shop);`;
+const GP_FACADE_B = `
+  float fy = p3World.y, sx = p3Pos.x + p3Pos.z; vec2 q = vec2(sx * 2.2, fy * 1.2); vec2 cell = floor(q), g = fract(q);
+  float r = p3H1(cell + 3.0), mul = max(1.0 - smoothstep(0.02, 0.04, min(g.x, 1.0 - g.x)), 1.0 - smoothstep(0.03, 0.06, min(g.y, 1.0 - g.y)));
+  float spand = step(0.8, g.y) * step(1.05, fy);
+  vec3 tint = diffuseColor.rgb;
+  vec3 glass = mix(vec3(0.5, 0.7, 0.92), vec3(0.06, 0.16, 0.34), smoothstep(0.0, 14.0, fy) * 0.6 + g.y * 0.4) * mix(vec3(1.0), tint, 0.45) * (0.88 + 0.22 * r);
+  glass += vec3(0.3) * (1.0 - smoothstep(0.0, 0.25, abs(fract(sx * 0.15 - fy * 0.08) - 0.5)));
+  vec3 col = mix(glass, tint * 0.35, spand); col = mix(col, vec3(0.82, 0.85, 0.9), mul);
+  float gf = 1.0 - step(1.05, fy); col = mix(col, vec3(0.1, 0.12, 0.16) + vec3(0.4, 0.3, 0.15) * smoothstep(0.1, 0.6, fy) * 0.5, gf * (1.0 - mul));
+  diffuseColor.rgb = col * (0.8 + 0.2 * smoothstep(0.0, 1.5, fy)); p3Ht = mul * 0.6 + spand * 0.3; p3Rough = mix(0.12, 1.0, max(mul, spand));`;
+const gpFacade = (color: string, glass = false) => p3Shader(new THREE.MeshStandardMaterial({ color, roughness: glass ? 0.6 : 0.85, metalness: glass ? 0.25 : 0, envMapIntensity: glass ? 1.2 : 0.7 }), glass ? 'gp-fac-b' : 'gp-fac-a', { bump: 0.02, color: glass ? GP_FACADE_B : GP_FACADE_A, roughness: 'roughnessFactor *= p3Rough;' });
+const gpRoofMat = () => p3Shader(new THREE.MeshStandardMaterial({ color: '#b9b4aa', roughness: 0.95 }), 'gp-roof', { bump: 0.02, color: `
+  float n = p3F(p3World.xz * 3.0), tiles = step(0.96, max(fract(p3World.x * 1.5), fract(p3World.z * 1.5)));
+  diffuseColor.rgb *= (0.82 + 0.3 * n) * (1.0 - tiles * 0.15); p3Ht = n * 0.5 - tiles;` });
+const gpRoadMat = (alongX: boolean) => p3Shader(new THREE.MeshStandardMaterial({ color: '#454b58', roughness: 0.92 }), alongX ? 'gp-road-x' : 'gp-road-z', { bump: 0.01, color: `
+  vec2 uv = ${alongX ? 'p3Uv' : 'p3Uv.yx'}; float along = uv.x * 120.0, across = uv.y;
+  float n = p3F(p3World.xz * 4.0), grain = p3N(p3World.xz * 70.0);
+  vec3 c = diffuseColor.rgb * (0.85 + 0.25 * n) * (0.92 + 0.12 * grain);
+  float dash = (1.0 - smoothstep(0.012, 0.02, abs(across - 0.5))) * step(0.5, fract(along * 0.4));
+  float edge = 1.0 - smoothstep(0.012, 0.02, min(abs(across - 0.06), abs(across - 0.94)));
+  diffuseColor.rgb = mix(mix(c, vec3(0.95, 0.78, 0.25), dash), vec3(0.92), edge * 0.8); p3Ht = grain * 0.3;` });
+// rooftop clutter: parapet, AC units, a water tank, an antenna
+const gpRooftop = (x: number, y: number, z: number, w: number, d: number, seed: number) => {
+  const r = p3Rnd(seed), g = p3Group(), par = p3Std('#d9d3c7', 0.85), metal = p3Std('#aab2bd', 0.45, 0.6), roof = gpRoofMat();
+  g.add(p3Mesh(new THREE.BoxGeometry(w + 0.2, 0.12, d + 0.2), roof, { p: [0, 0.06, 0] }));
+  for (const [px, pz, sw, sd] of [[0, d / 2 + 0.07, w + 0.2, 0.08], [0, -d / 2 - 0.07, w + 0.2, 0.08], [w / 2 + 0.07, 0, 0.08, d + 0.2], [-w / 2 - 0.07, 0, 0.08, d + 0.2]]) g.add(p3Mesh(new THREE.BoxGeometry(sw, 0.32, sd), par, { p: [px, 0.2, pz] }));
+  for (let i = 0; i < 2 + Math.floor(r() * 3); i++) { const ax = (r() - 0.5) * (w - 0.8), az = (r() - 0.5) * (d - 0.8); g.add(p3Mesh(new THREE.BoxGeometry(0.5, 0.35, 0.4), metal, { p: [ax, 0.3, az] }), p3Mesh(p3Cyl(0.13, 0.13, 0.04, 16), '#5a6270', { p: [ax, 0.49, az] })); }
+  if (r() > 0.4) { const tx = (r() - 0.5) * (w - 1.2), tz = (r() - 0.5) * (d - 1.2), wood = p3Std('#8a5a3b', 0.8);
+    for (const [lx, lz] of [[-0.3, -0.3], [0.3, -0.3], [-0.3, 0.3], [0.3, 0.3]]) g.add(p3Mesh(p3Cyl(0.04, 0.04, 0.6, 6), metal, { p: [tx + lx, 0.4, tz + lz] }));
+    g.add(p3Mesh(p3Cyl(0.45, 0.45, 0.8, 18), wood, { p: [tx, 1.1, tz] }), p3Mesh(p3Cone(0.5, 0.35, 18), '#5a4030', { p: [tx, 1.67, tz] })); }
+  if (r() > 0.5) g.add(p3Rod([w * 0.3, 0.1, -d * 0.3], [w * 0.3, 1.6, -d * 0.3], 0.025, metal), p3Mesh(p3Ball(0.06, 8, 6), '#ff3b3b', { p: [w * 0.3, 1.62, -d * 0.3], e: 1 }));
+  g.position.set(x, y, z); return g;
+};
 
 // ---- satellite (textured hero): .pose(glow). Dish on +Z (lookAt Earth), wings on ±X
 const gpSat = () => {
@@ -262,8 +368,8 @@ const gpInit = (w: World) => {
   const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(pos, 3)); sg.setAttribute('color', new THREE.BufferAttribute(col, 3));
   st.add(new THREE.Points(sg, new THREE.PointsMaterial({ size: 2.2, sizeAttenuation: false, vertexColors: true })));
   // earth
-  GP.earth = st.add(p3Mesh(new THREE.SphereGeometry(GP_R, 128, 80), gpEarthMat(), { shadow: false }));
-  GP.clouds = st.add(p3Mesh(new THREE.SphereGeometry(GP_R + 0.07, 96, 64), gpCloudMat(), { shadow: false }));
+  GP.earth = st.add(p3Mesh(new THREE.SphereGeometry(GP_R, 192, 128), gpEarthMat(), { shadow: false }));
+  GP.clouds = st.add(p3Mesh(new THREE.SphereGeometry(GP_R + 0.07, 160, 100), gpCloudMat(), { shadow: false }));
   const atm = gpFresnelMat('#4aa8ff', 4.0, THREE.FrontSide, 0.0); atm.uniforms.uOp.value = 0.9; st.add(new THREE.Mesh(new THREE.SphereGeometry(GP_R + 0.45, 64, 40), atm));
   // orbits and the constellation
   GP.rings = []; for (let k = 0; k < 6; k++) { const m = new THREE.Mesh(new THREE.TorusGeometry(GP_RO, 0.03, 4, 200), new THREE.MeshBasicMaterial({ color: '#5fa8ff', transparent: true, opacity: 0.22, depthWrite: false })); m.quaternion.copy(gpOrbitQ(k * 5)).multiply(new THREE.Quaternion().setFromAxisAngle(GP_V(1, 0, 0), Math.PI / 2)); st.add(m); GP.rings.push(m); }
@@ -284,13 +390,15 @@ const gpInit = (w: World) => {
   ca.add(p3Ground('#7fcf6a'));
   const road = p3Std('#4a5160', 0.9), side = p3Std('#d8d4cc', 0.9);
   ca.add(p3Mesh(new THREE.CircleGeometry(4.2, 48), side, { p: [0, 0.02, 0], r: [-Math.PI / 2, 0, 0], shadow: false }));
-  ca.add(p3Mesh(new THREE.PlaneGeometry(120, 3.2), road, { p: [0, 0.015, -7], r: [-Math.PI / 2, 0, 0], shadow: false }), p3Mesh(new THREE.PlaneGeometry(3.2, 120), road, { p: [-7, 0.015, 0], r: [-Math.PI / 2, 0, 0], shadow: false }), p3Mesh(new THREE.PlaneGeometry(3.2, 120), road, { p: [7, 0.016, 0], r: [-Math.PI / 2, 0, 0], shadow: false }));
-  const cols = ['#ff8a5c', '#ffd166', '#7ad3c0', '#c3a6ff', '#f4f1ea', '#ff6b8b'].map(gpWindows), q = p3Rnd(9);
+  const rx = gpRoadMat(true), rz = gpRoadMat(false); for (const m of [rx, rz]) { m.polygonOffset = true; m.polygonOffsetFactor = -1; }
+  ca.add(p3Mesh(new THREE.PlaneGeometry(120, 3.2), rx, { p: [0, 0.015, -7], r: [-Math.PI / 2, 0, 0], shadow: false }), p3Mesh(new THREE.PlaneGeometry(3.2, 120), rz, { p: [-7, 0.015, 0], r: [-Math.PI / 2, 0, 0], shadow: false }), p3Mesh(new THREE.PlaneGeometry(3.2, 120), rz, { p: [7, 0.016, 0], r: [-Math.PI / 2, 0, 0], shadow: false }));
+  const PAL = ['#ff8a5c', '#ffd166', '#7ad3c0', '#c3a6ff', '#f4f1ea', '#ff6b8b'], cols = PAL.map((c) => gpFacade(c)), glassCols = ['#7ad3ff', '#9fe0d0', '#c3b6ff'].map((c) => gpFacade(c, true)), q = p3Rnd(9);
   for (let i = 0; i < 26; i++) {
     const a = i * 2.399 + 0.3, d = 11 + q() * 14, x = Math.cos(a) * d, z = Math.sin(a) * d - 4; if (z > 6) continue;
     const bw = 2.5 + q() * 2.5, bd = 2.5 + q() * 2.5, bh = 4 + q() * 9;
-    ca.add(p3Mesh(new THREE.BoxGeometry(bw, bh, bd), cols[i % cols.length], { p: [x, bh / 2, z] }));
-    ca.add(p3Mesh(new THREE.BoxGeometry(bw + 0.2, 0.25, bd + 0.2), '#e9e4da', { p: [x, bh + 0.12, z] }));
+    const tall = bh > 10.5;
+    ca.add(p3Mesh(new THREE.BoxGeometry(bw, bh, bd), tall ? glassCols[i % 3] : cols[i % cols.length], { p: [x, bh / 2, z] }));
+    ca.add(gpRooftop(x, bh, z, bw, bd, 100 + i));
   }
   for (let i = 0; i < 9; i++) { const a = i * 0.7 + 0.2; ca.add(p3Tree([Math.cos(a) * 5.4, 0, Math.sin(a) * 5.4 - 1.5], 0.55 + q() * 0.2)); }
   GP.phone = ca.add(gpPhone()); GP.phone.position.set(...GP_PHONE);
