@@ -18,12 +18,18 @@ const muConfetti = (t: number, t0: number) => {
 const MU_SHOTS = [
   // whip around the athlete curling; on "rompiendo" the biceps cracks with a punch-in and roll
   { id: 'hook', fn(t: number, u: number, s: Scene) {
-    const ro = muK(s, 'rompe'), k = p3Ramp(t, ro - 0.15, ro + 0.35);
-    const a = p3Lerp(2.6, 0.35, p3Smooth(p3Clamp((t - s.t0) / 1.9))) - (t - s.t0) * 0.05, r = p3Lerp(4.2, 3.4, p3Clamp((t - s.t0) / 2));
-    const wide: Vec3 = [Math.sin(a) * r, 1.45, Math.cos(a) * r], close: Vec3 = [-0.95 - (t - ro) * 0.04, 1.12, 0.78 - (t - ro) * 0.03];
-    MU.st.look(muAdd(muMix(wide, close, k), muShake(t, ro, 0.05)), muMix([0, 1.15, 0], MU_BIC, k), p3Lerp(40, 34, k), k * 0.14);
-    MU.ath.pose({ t, curlR: muCurl(t, s.t0 - 0.6, 3.0), dumbbell: true, eyes: t > ro ? 0.35 : 0.8, crack: p3Ramp(t, ro, ro + 0.6) * 0.62, burn: p3Ramp(t, ro, ro + 1) * 0.6 });
-    muRed(muPulse(t, ro, 0.8) * 0.9);
+    // frame 0: already a close-up of the cracked biceps (red flash + shake); pull out to the athlete, punch back in on "rompiendo"
+    const ro = muK(s, 'rompe'), k0 = t - s.t0, out = p3Smooth(p3Ramp(t, s.t0 + 0.85, s.t0 + 1.3)), k = p3Ramp(t, ro - 0.15, ro + 0.35);
+    const kA = p3Clamp(k0 / 0.9), openA: Vec3 = [-1.08 + 0.22 * kA, 1.04 + 0.1 * kA, 0.66 + 0.12 * kA];
+    const a = p3Lerp(1.25, 0.35, p3Smooth(p3Ramp(t, s.t0 + 0.85, ro))), wide: Vec3 = [Math.sin(a) * 3.5, 1.45, Math.cos(a) * 3.5];
+    const close: Vec3 = [-0.95 - (t - ro) * 0.04, 1.12, 0.78 - (t - ro) * 0.03];
+    const pos = t < ro - 0.15 ? muMix(openA, wide, out) : muMix(wide, close, k), tgt = t < ro - 0.15 ? muMix(MU_BIC, [0, 1.15, 0], out) : muMix([0, 1.15, 0], MU_BIC, k);
+    const fov = t < ro - 0.15 ? p3Lerp(p3Lerp(31, 34, kA), 40, out) : p3Lerp(40, 34, k), roll = t < ro - 0.15 ? p3Lerp(0.14 - 0.06 * kA, 0, out) : k * 0.14;
+    MU.st.look(muAdd(muAdd(pos, muShake(t, s.t0, 0.035)), muShake(t, ro, 0.05)), tgt, fov, roll);
+    const curl = p3Lerp(2.05 + 0.08 * Math.sin(t * 5), muCurl(t, s.t0 - 0.6, 3.0), p3Ramp(t, s.t0 + 0.85, s.t0 + 1.2));
+    const crack = t < ro ? 0.42 * (1 - out * 0.5) + 0.06 * Math.sin(t * 9) : 0.21 + p3Ramp(t, ro, ro + 0.6) * 0.41;
+    MU.ath.pose({ t, curlR: curl, dumbbell: true, eyes: t > ro || out < 0.5 ? 0.35 : 0.8, crack, burn: t < ro ? 0.55 * (1 - out * 0.6) : 0.22 + p3Ramp(t, ro, ro + 1) * 0.38 });
+    muRed(Math.max(muPulse(t, s.t0, 0.7) * 0.8, muPulse(t, ro, 0.8) * 0.9));
   } },
   // crane up over the gym: he grabs the dumbbell and lifts on "pesado"
   { id: 'inicio', fn(t: number, u: number, s: Scene) {
