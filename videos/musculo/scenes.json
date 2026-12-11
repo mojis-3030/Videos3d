@@ -1,0 +1,455 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 104,
+  "key": "A"
+ },
+ "notes": "3D: gym with an original athlete (red headband, teal tank top), the inside of the muscle (red striped fibers, cyan signal, yellow energy, green repair cells, orange mitochondria) and a night bedroom. Every shot moves.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Gym",
+   "title": "Entrenar rompe tus músculos",
+   "highlight": "músculos",
+   "stat": {
+    "value": "A propósito",
+    "text": "cada vez que entrenas"
+   },
+   "mood": "curious",
+   "visual": "whip-in: camera spins around the athlete curling; on 'rompiendo' the biceps cracks red with a punch-in and roll",
+   "keys": [
+    {
+     "id": "rompe",
+     "at": 7,
+     "sfx": "impact",
+     "t": 2.14
+    },
+    {
+     "id": "musculo",
+     "at": 9,
+     "t": 2.98
+    },
+    {
+     "id": "stat",
+     "at": 10,
+     "sfx": "pop",
+     "t": 3.48
+    }
+   ],
+   "t0": 0,
+   "t1": 4.67
+  },
+  {
+   "id": "inicio",
+   "from": 12,
+   "type": "object",
+   "label": "Paso 1",
+   "title": "Levantas algo pesado",
+   "highlight": "pesado",
+   "mood": "calm",
+   "ambience": [
+    "room"
+   ],
+   "visual": "crane up over the gym: athlete grabs the dumbbell and lifts on 'pesado'",
+   "keys": [
+    {
+     "id": "levantas",
+     "at": 17,
+     "sfx": "whoosh",
+     "t": 6.68
+    },
+    {
+     "id": "pesado",
+     "at": 18,
+     "sfx": "thump",
+     "t": 7.2
+    }
+   ],
+   "t0": 4.67,
+   "t1": 7.98
+  },
+  {
+   "id": "senal",
+   "from": 20,
+   "type": "process",
+   "label": "Cerebro",
+   "title": "Tu cerebro manda una señal",
+   "highlight": "señal",
+   "mood": "energetic",
+   "visual": "dive into the muscle: the brain glows, a cyan signal runs down the nerve and the fibers contract at once",
+   "keys": [
+    {
+     "id": "cerebro",
+     "at": 21,
+     "sfx": "shimmer",
+     "t": 8.2
+    },
+    {
+     "id": "senal",
+     "at": 25,
+     "sfx": "zip",
+     "t": 9.5
+    },
+    {
+     "id": "fibras",
+     "at": 29,
+     "t": 10.82
+    },
+    {
+     "id": "contraen",
+     "at": 32,
+     "sfx": "hit",
+     "t": 12
+    }
+   ],
+   "t0": 7.98,
+   "t1": 13.57
+  },
+  {
+   "id": "energia",
+   "from": 36,
+   "type": "stat",
+   "label": "Lo curioso",
+   "title": "Energía para solo tres segundos",
+   "highlight": "energía",
+   "stat": {
+    "value": "2–3 s",
+    "text": "de energía guardada"
+   },
+   "mood": "tense",
+   "visual": "battery rises into frame, full; on 'dos' it drains to red with a dutch tilt",
+   "keys": [
+    {
+     "id": "bateria",
+     "at": 45,
+     "sfx": "pop",
+     "t": 16.54
+    },
+    {
+     "id": "drena",
+     "at": 48,
+     "sfx": "fail",
+     "t": 17.92
+    },
+    {
+     "id": "stat",
+     "at": 49,
+     "t": 18.12
+    }
+   ],
+   "t0": 13.57,
+   "t1": 19.16
+  },
+  {
+   "id": "fabrica",
+   "from": 52,
+   "type": "process",
+   "label": "A toda velocidad",
+   "title": "Fabricar más sube la temperatura",
+   "highlight": "temperatura",
+   "mood": "energetic",
+   "visual": "energy orbs stream into the battery, fast orbit; thermometer pops and boils on 'temperatura'",
+   "keys": [
+    {
+     "id": "fabricar",
+     "at": 58,
+     "sfx": "riser",
+     "t": 20.68
+    },
+    {
+     "id": "temp",
+     "at": 68,
+     "sfx": "pop",
+     "t": 23.9
+    }
+   ],
+   "t0": 19.16,
+   "t1": 24.67
+  },
+  {
+   "id": "acido",
+   "from": 69,
+   "type": "question",
+   "label": "Mito",
+   "title": "¿El ardor es ácido láctico?",
+   "highlight": "láctico",
+   "mood": "curious",
+   "visual": "gym close-up: the biceps burns orange, a giant ? pops on 'láctico', a red cross smashes on 'no'",
+   "keys": [
+    {
+     "id": "ardor",
+     "at": 71,
+     "sfx": "whoosh",
+     "t": 25.32
+    },
+    {
+     "id": "pregunta",
+     "at": 78,
+     "sfx": "pop",
+     "t": 27.82
+    },
+    {
+     "id": "no",
+     "at": 80,
+     "sfx": "scratch",
+     "t": 28.82
+    }
+   ],
+   "t0": 24.67,
+   "t1": 30.26
+  },
+  {
+   "id": "acidez",
+   "from": 84,
+   "type": "process",
+   "label": "La verdad",
+   "title": "Es la acidez y se va en minutos",
+   "highlight": "acidez",
+   "mood": "calm",
+   "visual": "inside the muscle: acid particles swirl and pile up on 'acumula', then vanish on 'desaparece'",
+   "keys": [
+    {
+     "id": "acidez",
+     "at": 89,
+     "sfx": "shimmer",
+     "t": 31.52
+    },
+    {
+     "id": "acumula",
+     "at": 92,
+     "t": 32.18
+    },
+    {
+     "id": "desaparece",
+     "at": 96,
+     "sfx": "whoosh",
+     "t": 33.72
+    }
+   ],
+   "t0": 30.26,
+   "t1": 35.03
+  },
+  {
+   "id": "dolor",
+   "from": 99,
+   "type": "object",
+   "label": "Al día siguiente",
+   "title": "El dolor son pequeñas roturas",
+   "highlight": "roturas",
+   "mood": "tense",
+   "visual": "slow dolly along the fibers, then cracks glow red across them on 'roturas' with a shake",
+   "keys": [
+    {
+     "id": "dolor",
+     "at": 100,
+     "sfx": "thump",
+     "t": 35.4
+    },
+    {
+     "id": "roturas",
+     "at": 110,
+     "sfx": "impact",
+     "t": 38.6
+    }
+   ],
+   "t0": 35.03,
+   "t1": 41.81
+  },
+  {
+   "id": "magia",
+   "from": 116,
+   "type": "question",
+   "label": "La magia",
+   "title": "Aquí ocurre la magia",
+   "highlight": "magia",
+   "mood": "wonder",
+   "visual": "camera rises over the cracked fiber; green sparks swirl in on 'magia'",
+   "keys": [
+    {
+     "id": "magia",
+     "at": 120,
+     "sfx": "shimmer",
+     "t": 43.24
+    },
+    {
+     "id": "celulas",
+     "at": 122,
+     "sfx": "pop",
+     "t": 44.1
+    }
+   ],
+   "t0": 41.81,
+   "t1": 45.26
+  },
+  {
+   "id": "satelite",
+   "from": 124,
+   "type": "process",
+   "label": "Reparación",
+   "title": "Células satélite al rescate",
+   "highlight": "satélite",
+   "mood": "wonder",
+   "visual": "green satellite cells fly in and land on the cracks; the cracks heal green and the fiber gets thicker on 'gruesa' and 'fuerte'",
+   "keys": [
+    {
+     "id": "satelite",
+     "at": 126,
+     "t": 45.96
+    },
+    {
+     "id": "llegan",
+     "at": 127,
+     "sfx": "whoosh",
+     "t": 46.84
+    },
+    {
+     "id": "reparar",
+     "at": 129,
+     "sfx": "shimmer",
+     "t": 47.2
+    },
+    {
+     "id": "gruesa",
+     "at": 137,
+     "sfx": "thump",
+     "t": 49.34
+    },
+    {
+     "id": "fuerte",
+     "at": 140,
+     "sfx": "hit",
+     "t": 50.34
+    }
+   ],
+   "t0": 45.26,
+   "t1": 51.43
+  },
+  {
+   "id": "mito",
+   "from": 143,
+   "type": "object",
+   "label": "Además",
+   "title": "Nuevas mitocondrias",
+   "highlight": "mitocondrias",
+   "mood": "playful",
+   "visual": "orange mitochondria pop onto the fiber one by one, camera swings past",
+   "keys": [
+    {
+     "id": "mito",
+     "at": 148,
+     "sfx": "pop",
+     "t": 53.64
+    }
+   ],
+   "t0": 51.43,
+   "t1": 54.48
+  },
+  {
+   "id": "central",
+   "from": 149,
+   "type": "stat",
+   "label": "Energía",
+   "title": "Pequeñas centrales de energía",
+   "highlight": "centrales",
+   "stat": {
+    "value": "+ aguante",
+    "text": "la próxima vez"
+   },
+   "mood": "energetic",
+   "visual": "the mitochondria glow and pump yellow orbs up into a full battery; push-in",
+   "keys": [
+    {
+     "id": "centrales",
+     "at": 151,
+     "sfx": "shimmer",
+     "t": 55.26
+    },
+    {
+     "id": "aguantes",
+     "at": 159,
+     "sfx": "riser",
+     "t": 57.52
+    }
+   ],
+   "t0": 54.48,
+   "t1": 58.95
+  },
+  {
+   "id": "descanso",
+   "from": 161,
+   "type": "comparison",
+   "label": "El secreto",
+   "title": "Creces mientras descansas",
+   "highlight": "descansas",
+   "mood": "calm",
+   "ambience": [
+    "room"
+   ],
+   "visual": "night bedroom: crane over the sleeping athlete, Z's float; the biceps grows and glows on 'crece'",
+   "keys": [
+    {
+     "id": "entrenas",
+     "at": 168,
+     "t": 60.82
+    },
+    {
+     "id": "crece",
+     "at": 169,
+     "sfx": "pop",
+     "t": 61.74
+    },
+    {
+     "id": "descansas",
+     "at": 171,
+     "sfx": "shimmer",
+     "t": 62.52
+    }
+   ],
+   "t0": 58.95,
+   "t1": 63.61
+  },
+  {
+   "id": "cierre",
+   "from": 172,
+   "type": "closing",
+   "label": "Resumen",
+   "title": "Entrena, come y duerme",
+   "highlight": "duerme",
+   "mood": "triumphant",
+   "visual": "gym: athlete flexes, dumbbell, bowl and moon icons pop above on each word, confetti, orbit",
+   "keys": [
+    {
+     "id": "entrena",
+     "at": 172,
+     "sfx": "pop",
+     "t": 63.86
+    },
+    {
+     "id": "come",
+     "at": 173,
+     "sfx": "pop",
+     "t": 64.58
+    },
+    {
+     "id": "duerme",
+     "at": 176,
+     "sfx": "pop",
+     "t": 65.4
+    },
+    {
+     "id": "confeti",
+     "at": 179,
+     "sfx": "impact",
+     "t": 66.4
+    }
+   ],
+   "t0": 63.61,
+   "t1": 67.866
+  }
+ ],
+ "duration": 67.866
+}

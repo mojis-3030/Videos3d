@@ -1,0 +1,14 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-athlete", "title": "Atleta: curl, flex, grieta", "duration": 4.5, "snap": [0.8, 3.0, 4.2] },
+  { "id": "test-closeup", "title": "Bíceps con grietas", "duration": 2, "snap": [1.8] },
+  { "id": "test-micro", "title": "Cerebro, señal, fibras", "duration": 3, "snap": [1.0, 2.6] },
+  { "id": "test-energy", "title": "Batería, energía, termómetro", "duration": 4, "snap": [1.2, 3.5] },
+  { "id": "test-acid", "title": "Acidez", "duration": 3, "snap": [1.8] },
+  { "id": "test-repair", "title": "Células satélite reparan", "duration": 4, "snap": [1.6, 3.8] },
+  { "id": "test-mito", "title": "Mitocondrias", "duration": 3, "snap": [2.4] },
+  { "id": "test-bed", "title": "Duerme y crece", "duration": 3, "snap": [2.5] },
+  { "id": "test-icons", "title": "Flex + iconos", "duration": 2.5, "snap": [2.2] }
+ ]
+}

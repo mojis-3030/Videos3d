@@ -1,0 +1,265 @@
+{
+ "duration": 67.866,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 4.26,
+   "from": 0,
+   "to": 11,
+   "text": "¿Sabías que cada vez que entrenas, estás rompiendo tus músculos a propósito?",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 4.92,
+   "t1": 6.18,
+   "from": 12,
+   "to": 15,
+   "text": "Empecemos por el principio.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 6.54,
+   "t1": 13.42,
+   "from": 16,
+   "to": 35,
+   "text": "Cuando levantas algo pesado, tu cerebro manda una señal eléctrica, y miles de fibras musculares se contraen al mismo tiempo.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 13.82,
+   "t1": 15.24,
+   "from": 36,
+   "to": 40,
+   "text": "Pero aquí viene lo curioso.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 15.36,
+   "t1": 17.58,
+   "from": 41,
+   "to": 47,
+   "text": "Tu músculo solo guarda energía para unos,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 17.92,
+   "t1": 22.56,
+   "from": 48,
+   "to": 62,
+   "text": "dos o tres segundos, así que tu cuerpo empieza a fabricar más, a toda velocidad,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 22.92,
+   "t1": 24.28,
+   "from": 63,
+   "to": 68,
+   "text": "y por eso sube tu temperatura.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 24.92,
+   "t1": 28.34,
+   "from": 69,
+   "to": 78,
+   "text": "¿Y ese ardor que sientes es el famoso ácido láctico?",
+   "question": true
+  },
+  {
+   "n": 9,
+   "t0": 28.34,
+   "t1": 29.2,
+   "from": 79,
+   "to": 80,
+   "text": "En realidad,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 29.58,
+   "t1": 30.22,
+   "from": 81,
+   "to": 83,
+   "text": "no del todo.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 30.44,
+   "t1": 34.74,
+   "from": 84,
+   "to": 98,
+   "text": "Ese ardor viene de la acidez que se acumula mientras trabajas y desaparece en minutos.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 35.28,
+   "t1": 37.64,
+   "from": 99,
+   "to": 107,
+   "text": "El dolor de los días siguientes es otra cosa.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 37.94,
+   "t1": 41.6,
+   "from": 108,
+   "to": 115,
+   "text": "Son pequeñas roturas, microscópicas en tus fibras musculares.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 42.06,
+   "t1": 43.66,
+   "from": 116,
+   "to": 120,
+   "text": "Y aquí ocurre la magia.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 43.86,
+   "t1": 51.22,
+   "from": 121,
+   "to": 142,
+   "text": "Unas células especiales, llamadas células satélite, llegan a reparar el daño y dejan la fibra más gruesa y más fuerte que antes.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 51.68,
+   "t1": 58.6,
+   "from": 143,
+   "to": 160,
+   "text": "Además, tus músculos fabrican nuevas mitocondrias, las pequeñas centrales de energía para que la próxima vez aguantes más.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 59.2,
+   "t1": 63.52,
+   "from": 161,
+   "to": 171,
+   "text": "Así que el músculo no crece mientras entrenas, crece mientras descansas.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 63.86,
+   "t1": 67.56,
+   "from": 172,
+   "to": 182,
+   "text": "Entrena, come bien y duerme, tu cuerpo se encarga del resto.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 4.26,
+   "t1": 4.92,
+   "dur": 0.66,
+   "after": 11
+  },
+  {
+   "t0": 6.18,
+   "t1": 6.54,
+   "dur": 0.36,
+   "after": 15
+  },
+  {
+   "t0": 13.42,
+   "t1": 13.82,
+   "dur": 0.4,
+   "after": 35
+  },
+  {
+   "t0": 17.58,
+   "t1": 17.92,
+   "dur": 0.34,
+   "after": 47
+  },
+  {
+   "t0": 22.56,
+   "t1": 22.92,
+   "dur": 0.36,
+   "after": 62
+  },
+  {
+   "t0": 24.28,
+   "t1": 24.92,
+   "dur": 0.64,
+   "after": 68
+  },
+  {
+   "t0": 29.2,
+   "t1": 29.58,
+   "dur": 0.38,
+   "after": 80
+  },
+  {
+   "t0": 34.74,
+   "t1": 35.28,
+   "dur": 0.54,
+   "after": 98
+  },
+  {
+   "t0": 37.64,
+   "t1": 37.94,
+   "dur": 0.3,
+   "after": 107
+  },
+  {
+   "t0": 41.6,
+   "t1": 42.06,
+   "dur": 0.46,
+   "after": 115
+  },
+  {
+   "t0": 51.22,
+   "t1": 51.68,
+   "dur": 0.46,
+   "after": 142
+  },
+  {
+   "t0": 58.6,
+   "t1": 59.2,
+   "dur": 0.6,
+   "after": 160
+  },
+  {
+   "t0": 63.52,
+   "t1": 63.86,
+   "dur": 0.34,
+   "after": 171
+  }
+ ],
+ "numbers": [
+  {
+   "i": 23,
+   "w": "una",
+   "t0": 8.9
+  },
+  {
+   "i": 48,
+   "w": "dos",
+   "t0": 17.92
+  },
+  {
+   "i": 50,
+   "w": "tres",
+   "t0": 18.48
+  }
+ ],
+ "words": 183
+}
