@@ -1,0 +1,11 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-room", "title": "Room + hook mess (shoes rain)", "duration": 2.5, "snap": [0.3, 2.2] },
+  { "id": "test-tube", "title": "Tube end, print, connectors", "duration": 2, "snap": [1.5] },
+  { "id": "test-build", "title": "Build: every step", "duration": 6, "snap": [1.0, 2.6, 4.0, 5.8] },
+  { "id": "test-paint", "title": "Paint, spray, shoes fly", "duration": 3.5, "snap": [1.1, 3.4] },
+  { "id": "test-tools", "title": "Saw, tape, glue, labels, check", "duration": 2, "snap": [1.6] },
+  { "id": "test-final", "title": "Finished rack turntable", "duration": 3, "snap": [0.5, 1.6] }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 112,
+  "key": "C"
+ },
+ "notes": "3D tutorial in one room (oak floor, warm wall, window). Hero: white PVC tubes (textured) and grey connectors; pieces drop and click into place. Yellow labels = measures/counts, flash = milestone, coral = paint. Step counter in the label. Hook sign ¿TUBOS DE AGUA? the first 3 s.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Tutorial",
+   "title": "¿Zapatos por todo el piso?",
+   "highlight": "piso",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "mess-push: shoes rain down and bounce on the oak floor from frame 0; big HTML sign ¿TUBOS DE AGUA? slams in at the bottom",
+   "keys": [
+    {
+     "id": "land",
+     "at": 1,
+     "sfx": "thump",
+     "t": 0.58
+    }
+   ],
+   "t0": 0,
+   "t1": 2.24
+  },
+  {
+   "id": "reveal",
+   "from": 6,
+   "type": "object",
+   "label": "En 1 hora",
+   "title": "Puedes hacer esto",
+   "highlight": "esto",
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "visual": "orbit-fast around the finished coral rack with the shoes; on 'esto' the rack pops and a white flash",
+   "keys": [
+    {
+     "id": "esto",
+     "at": 12,
+     "sfx": "impact",
+     "t": 4.02
+    }
+   ],
+   "t0": 2.24,
+   "t1": 5.3
+  },
+  {
+   "id": "tubos",
+   "from": 16,
+   "type": "object",
+   "label": "Materiales",
+   "title": "Tubos de PVC de una pulgada",
+   "highlight": "pulgada",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "pile-slide: six white tubes drop into a row on the floor, camera low along the hollow ends; label '1 pulgada' on 'pulgada'",
+   "keys": [
+    {
+     "id": "tubos",
+     "at": 17,
+     "sfx": "whoosh",
+     "t": 6.04
+    },
+    {
+     "id": "pulgada",
+     "at": 21,
+     "sfx": "pop",
+     "t": 7.22
+    }
+   ],
+   "t0": 5.3,
+   "t1": 7.96
+  },
+  {
+   "id": "conectores",
+   "from": 23,
+   "type": "object",
+   "label": "Materiales",
+   "title": "Conectores y una segueta",
+   "highlight": "segueta",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "top-push: eight 3-way connectors pop in a row ('ocho', label ×8), four 4-way ('cuatro', label ×4), the hacksaw drops on 'segueta'",
+   "keys": [
+    {
+     "id": "ocho",
+     "at": 23,
+     "sfx": "pop",
+     "t": 8.14
+    },
+    {
+     "id": "cuatro",
+     "at": 30,
+     "sfx": "pop",
+     "t": 10.32
+    },
+    {
+     "id": "segueta",
+     "at": 35,
+     "sfx": "hit",
+     "t": 11.86
+    }
+   ],
+   "t0": 7.96,
+   "t1": 12.59
+  },
+  {
+   "id": "corte1",
+   "from": 37,
+   "type": "process",
+   "label": "Paso 1/5",
+   "title": "Seis tubos de 60 cm",
+   "highlight": "60",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "cut-track: the tape measure runs along a tube, the hacksaw saws on 'corta', six long tubes drop in a row on 'seis', label '60 cm' on '60'",
+   "keys": [
+    {
+     "id": "corta",
+     "at": 38,
+     "sfx": "zip",
+     "t": 13.18
+    },
+    {
+     "id": "seis",
+     "at": 39,
+     "t": 13.64
+    },
+    {
+     "id": "l60",
+     "at": 42,
+     "sfx": "tick",
+     "t": 14.4
+    }
+   ],
+   "t0": 12.59,
+   "t1": 17.23
+  },
+  {
+   "id": "corte2",
+   "from": 52,
+   "type": "process",
+   "label": "Paso 1/5",
+   "title": "Seis de 30 y ocho de 25",
+   "highlight": "25",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "rows-high: six 30 cm tubes drop next to the long ones (label '30 cm'), eight 25 cm legs on 'ocho' (label '25 cm')",
+   "keys": [
+    {
+     "id": "l30",
+     "at": 54,
+     "sfx": "tick",
+     "t": 17.92
+    },
+    {
+     "id": "ocho",
+     "at": 59,
+     "t": 19.46
+    },
+    {
+     "id": "l25",
+     "at": 61,
+     "sfx": "tick",
+     "t": 19.82
+    }
+   ],
+   "t0": 17.23,
+   "t1": 21.42
+  },
+  {
+   "id": "base",
+   "from": 65,
+   "type": "process",
+   "label": "Paso 2/5",
+   "title": "Arma el piso de abajo",
+   "highlight": "abajo",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "build-orbit: bottom 3-way corners drop on 'rectángulo', the four tubes click in on 'esquinas', the four legs drop in pointing up on 'patas'",
+   "keys": [
+    {
+     "id": "rect",
+     "at": 72,
+     "sfx": "tick",
+     "t": 23.56
+    },
+    {
+     "id": "esq",
+     "at": 75,
+     "sfx": "tick",
+     "t": 24.56
+    },
+    {
+     "id": "patas",
+     "at": 82,
+     "sfx": "thump",
+     "t": 26.4
+    }
+   ],
+   "t0": 21.42,
+   "t1": 27.8
+  },
+  {
+   "id": "medio",
+   "from": 86,
+   "type": "process",
+   "label": "Paso 3/5",
+   "title": "Esquinas de cuatro vías",
+   "highlight": "cuatro",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "build-orbit higher: the four 4-way corners drop onto the legs on 'esquinas', the middle rectangle clicks in on 'repite'",
+   "keys": [
+    {
+     "id": "esq",
+     "at": 89,
+     "sfx": "tick",
+     "t": 28.96
+    },
+    {
+     "id": "repite",
+     "at": 94,
+     "sfx": "tick",
+     "t": 30.48
+    }
+   ],
+   "t0": 27.8,
+   "t1": 31.62
+  },
+  {
+   "id": "segundo",
+   "from": 97,
+   "type": "process",
+   "label": "Paso 3/5",
+   "title": "¡Segundo piso listo!",
+   "highlight": "segundo",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "kick: camera jump + white flash at the start, the two-level rack shines; the upper legs drop in on 'Para'",
+   "keys": [
+    {
+     "id": "ya",
+     "at": 97,
+     "sfx": "shimmer",
+     "t": 31.86
+    },
+    {
+     "id": "para",
+     "at": 101,
+     "sfx": "whoosh",
+     "t": 32.98
+    }
+   ],
+   "t0": 31.62,
+   "t1": 34.43
+  },
+  {
+   "id": "ultimo",
+   "from": 105,
+   "type": "process",
+   "label": "Paso 4/5",
+   "title": "Cierra con tres vías",
+   "highlight": "tres",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "build-orbit from above: top 3-way corners drop facing down on 'esquinas', the top rectangle clicks in on 'tres'",
+   "keys": [
+    {
+     "id": "esq",
+     "at": 108,
+     "sfx": "tick",
+     "t": 35.22
+    },
+    {
+     "id": "tres",
+     "at": 110,
+     "sfx": "tick",
+     "t": 35.76
+    }
+   ],
+   "t0": 34.43,
+   "t1": 37.44
+  },
+  {
+   "id": "consejo",
+   "from": 115,
+   "type": "process",
+   "label": "Paso 5/5",
+   "title": "Primero sin pegamento",
+   "highlight": "pegamento",
+   "mood": "calm",
+   "ambience": [
+    "room"
+   ],
+   "visual": "joint-close: a side tube slides out and back in (dry fit) on 'sin', green check on 'encaja', the glue can appears and every joint glows yellow on 'pega'",
+   "keys": [
+    {
+     "id": "sin",
+     "at": 120,
+     "sfx": "tick",
+     "t": 39.18
+    },
+    {
+     "id": "encaja",
+     "at": 125,
+     "sfx": "pop",
+     "t": 40.78
+    },
+    {
+     "id": "pega",
+     "at": 126,
+     "sfx": "shimmer",
+     "t": 41.46
+    }
+   ],
+   "t0": 37.44,
+   "t1": 42.5
+  },
+  {
+   "id": "pintar",
+   "from": 129,
+   "type": "object",
+   "label": "Bonus",
+   "title": "Nadie va a creer",
+   "highlight": "creer",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "paint-track: the spray can sweeps left to right and the rack turns coral; on 'nadie' the shoes fly into their levels",
+   "keys": [
+    {
+     "id": "spray",
+     "at": 134,
+     "sfx": "whoosh",
+     "t": 43.54
+    },
+    {
+     "id": "nadie",
+     "at": 135,
+     "t": 44.16
+    },
+    {
+     "id": "creer",
+     "at": 138,
+     "sfx": "shimmer",
+     "t": 44.86
+    }
+   ],
+   "t0": 42.5,
+   "t1": 46.39
+  },
+  {
+   "id": "cierre",
+   "from": 144,
+   "type": "closing",
+   "label": "Listo",
+   "title": "Para tu próximo fin de semana",
+   "highlight": "semana",
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "visual": "turntable: the finished rack spins a full turn; big HTML GUÁRDALO with a save icon pops on 'Guárdalo'",
+   "keys": [
+    {
+     "id": "guarda",
+     "at": 144,
+     "sfx": "pop",
+     "t": 46.64
+    }
+   ],
+   "t0": 46.39,
+   "t1": 49.319
+  }
+ ],
+ "duration": 49.319
+}

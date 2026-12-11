@@ -1,0 +1,394 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 116,
+  "key": "D"
+ },
+ "notes": "3D tutorial in a sunny back yard (lawn, wooden fence, patio). Hero: white PVC frame 2 x 1 m, blue tarp liner, turquoise water. Pieces drop and click; yellow labels = measures; flash = milestone. Step counter in the label. Hook sign ¿UNA PISCINA CON TUBOS? from frame 0. Second video of the 'tubos de agua' series.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Tutorial",
+   "title": "¿No tienes piscina?",
+   "highlight": "piscina",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "hook-up: a giant thermometer rises to red under a glaring sun from frame 0, label 38 °C; sign slams in",
+   "keys": [
+    {
+     "id": "calor",
+     "at": 1,
+     "sfx": "riser",
+     "t": 0.28
+    }
+   ],
+   "t0": 0,
+   "t1": 2.07
+  },
+  {
+   "id": "reveal",
+   "from": 6,
+   "type": "object",
+   "label": "Con tubos",
+   "title": "Una piscina en tu patio",
+   "highlight": "patio",
+   "mood": "triumphant",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "orbit-reveal: the finished pool with water, duck and ball; pop + flash on 'agua'",
+   "keys": [
+    {
+     "id": "agua",
+     "at": 9,
+     "sfx": "impact",
+     "t": 2.96
+    }
+   ],
+   "t0": 2.07,
+   "t1": 5.35
+  },
+  {
+   "id": "tubos",
+   "from": 16,
+   "type": "object",
+   "label": "Materiales",
+   "title": "Tubos de PVC de una pulgada",
+   "highlight": "pulgada",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "rows-top: tubes drop in a row on the lawn; label '1 pulgada'",
+   "keys": [
+    {
+     "id": "tubos",
+     "at": 17,
+     "sfx": "whoosh",
+     "t": 6.16
+    },
+    {
+     "id": "pvc",
+     "at": 19,
+     "sfx": "pop",
+     "t": 6.68
+    }
+   ],
+   "t0": 5.35,
+   "t1": 8.08
+  },
+  {
+   "id": "piezas",
+   "from": 23,
+   "type": "object",
+   "label": "Materiales",
+   "title": "Conectores y una lona",
+   "highlight": "lona",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "rows-top: 8 corners pop (×8), 4 T's (×4), the folded blue tarp drops (label 3 × 2 m)",
+   "keys": [
+    {
+     "id": "ocho",
+     "at": 23,
+     "sfx": "pop",
+     "t": 8.28
+    },
+    {
+     "id": "cuatro",
+     "at": 30,
+     "sfx": "pop",
+     "t": 10.42
+    },
+    {
+     "id": "lona",
+     "at": 36,
+     "sfx": "thump",
+     "t": 12.18
+    },
+    {
+     "id": "tres",
+     "at": 39,
+     "sfx": "tick",
+     "t": 13.12
+    }
+   ],
+   "t0": 8.08,
+   "t1": 14.53
+  },
+  {
+   "id": "corte",
+   "from": 43,
+   "type": "process",
+   "label": "Paso 1/5",
+   "title": "Doce tubos de un metro",
+   "highlight": "metro",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "rows-top: twelve 1 m tubes drop (labels ×12, 1 m), six posts (×6, 40 cm)",
+   "keys": [
+    {
+     "id": "doce",
+     "at": 45,
+     "sfx": "tick",
+     "t": 15.74
+    },
+    {
+     "id": "seis",
+     "at": 51,
+     "sfx": "tick",
+     "t": 17.46
+    },
+    {
+     "id": "c40",
+     "at": 53,
+     "t": 17.86
+    }
+   ],
+   "t0": 14.53,
+   "t1": 20.01
+  },
+  {
+   "id": "base",
+   "from": 58,
+   "type": "process",
+   "label": "Paso 2/5",
+   "title": "Un rectángulo en el piso",
+   "highlight": "rectángulo",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "build-orbit: bottom corners drop on 'rectángulo', long halves on 'dos' (label 2 m), short sides on 'y' (label 1 m)",
+   "keys": [
+    {
+     "id": "rect",
+     "at": 61,
+     "sfx": "tick",
+     "t": 21.26
+    },
+    {
+     "id": "dos",
+     "at": 66,
+     "sfx": "tick",
+     "t": 22.6
+    },
+    {
+     "id": "uno",
+     "at": 70,
+     "sfx": "tick",
+     "t": 23.62
+    }
+   ],
+   "t0": 20.01,
+   "t1": 24.7
+  },
+  {
+   "id": "postes",
+   "from": 74,
+   "type": "process",
+   "label": "Paso 2/5",
+   "title": "Una T y los postes",
+   "highlight": "postes",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "build-orbit: glow at the middle of the long sides, the T's drop on 'una'; corner posts on 'esquinas', middle posts on 'y'",
+   "keys": [
+    {
+     "id": "centro",
+     "at": 76,
+     "t": 25.12
+    },
+    {
+     "id": "t",
+     "at": 82,
+     "sfx": "tick",
+     "t": 26.82
+    },
+    {
+     "id": "esq",
+     "at": 92,
+     "sfx": "tick",
+     "t": 29.86
+    },
+    {
+     "id": "mid",
+     "at": 93,
+     "sfx": "tick",
+     "t": 30.36
+    }
+   ],
+   "t0": 24.7,
+   "t1": 31.14
+  },
+  {
+   "id": "arriba",
+   "from": 97,
+   "type": "process",
+   "label": "Paso 3/5",
+   "title": "Repite el rectángulo arriba",
+   "highlight": "arriba",
+   "mood": "energetic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "kick: the whole top rectangle drops in piece by piece on 'repite', flash",
+   "keys": [
+    {
+     "id": "repite",
+     "at": 98,
+     "sfx": "whoosh",
+     "t": 31.46
+    }
+   ],
+   "t0": 31.14,
+   "t1": 33.07
+  },
+  {
+   "id": "lona",
+   "from": 102,
+   "type": "process",
+   "label": "Paso 4/5",
+   "title": "Una manta y la lona",
+   "highlight": "lona",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "crane: the frame lifts, the blanket unrolls under it on 'manta', the frame lands; the tarp drops inside on 'mete'",
+   "keys": [
+    {
+     "id": "manta",
+     "at": 104,
+     "sfx": "whoosh",
+     "t": 33.68
+    },
+    {
+     "id": "mete",
+     "at": 113,
+     "sfx": "thump",
+     "t": 36.06
+    }
+   ],
+   "t0": 33.07,
+   "t1": 38.07
+  },
+  {
+   "id": "dobla",
+   "from": 120,
+   "type": "process",
+   "label": "Paso 5/5",
+   "title": "Dobla y sujeta con pinzas",
+   "highlight": "pinzas",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "close-rim: the flaps fold over the top tubes on 'encima', the clips pop one by one on 'pinzas'",
+   "keys": [
+    {
+     "id": "encima",
+     "at": 124,
+     "sfx": "whoosh",
+     "t": 39.18
+    },
+    {
+     "id": "pinzas",
+     "at": 133,
+     "sfx": "tick",
+     "t": 41.52
+    }
+   ],
+   "t0": 38.07,
+   "t1": 42.93
+  },
+  {
+   "id": "agua",
+   "from": 136,
+   "type": "object",
+   "label": "¡Listo!",
+   "title": "¡Ya tienes tu piscina!",
+   "highlight": "piscina",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "crane: the hose fills the pool, label 30 cm on 'treinta'; duck and ball splash in on 'ya', flash",
+   "keys": [
+    {
+     "id": "treinta",
+     "at": 139,
+     "sfx": "tick",
+     "t": 43.92
+    },
+    {
+     "id": "ya",
+     "at": 144,
+     "sfx": "shimmer",
+     "t": 45.88
+    }
+   ],
+   "t0": 42.93,
+   "t1": 47.11
+  },
+  {
+   "id": "seguridad",
+   "from": 148,
+   "type": "object",
+   "label": "Importante",
+   "title": "Nunca los dejes solos",
+   "highlight": "solos",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "slow push on the pool; big HTML warning card 'VIGILA SIEMPRE' pops on 'nunca'",
+   "keys": [
+    {
+     "id": "nunca",
+     "at": 150,
+     "sfx": "hit",
+     "t": 48.2
+    }
+   ],
+   "t0": 47.11,
+   "t1": 51.71
+  },
+  {
+   "id": "cierre",
+   "from": 162,
+   "type": "closing",
+   "label": "Serie: tubos de agua",
+   "title": "¡Para este verano!",
+   "highlight": "verano",
+   "mood": "triumphant",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "top-down: crane up above the pool, sparkles on the water; GUÁRDALO pops on 'Guárdalo'",
+   "keys": [
+    {
+     "id": "guarda",
+     "at": 162,
+     "sfx": "pop",
+     "t": 51.96
+    }
+   ],
+   "t0": 51.71,
+   "t1": 54.047
+  }
+ ],
+ "duration": 54.047
+}

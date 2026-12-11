@@ -22,8 +22,12 @@ La computadora en la nube no tiene tarjeta de video: el 3D se dibuja muy lento (
   Antes, construye el proyecto con `A.build(v)` (cargando `core/style.ts`). Si se corta, vuelve a lanzar lo mismo y sigue desde donde quedó.
 - Avísale a la persona desde el principio cuánto va a tardar.
 - Si el video dura más de 60 s, ofrece 2D (`flat2d`), que es mucho más rápido.
+- Un set interior sencillo (un cuarto o un patio, sin pasto `p3Fur` ni árboles) sale a unas 35–40 imágenes por minuto: un video de 50 s tarda unos 40 min.
+- No pruebes ni hagas el storyboard de otro video mientras uno se está renderizando: todos usan la misma carpeta `styles/3d/project` y se pisarían. Sí puedes escribir su plan, mundo y escenas.
 
 ## Errores ya resueltos
+- Cada sesión en la nube empieza en una computadora nueva: hay que volver a instalar (`.venv`, `npm install` en la raíz y en `styles/3d`) y devolver `styles/3d/package-lock.json` con `git checkout`.
+- Si el audio de ElevenLabs trae también notas que no eran del guion (por ejemplo "Cómo encajan las piezas…"), córtalo con ffmpeg tras la última frase del guion y vuelve a transcribir. Avísale.
 - En `scenes.json`, `ambience` va como lista: `["forest"]`, no `"forest"`.
 - Para transcribir, la red debe permitir `huggingface.co`, `cas-bridge.xethub.hf.co`, `cas-server.xethub.hf.co` y `us.aws.cdn.hf.co`.
 - `npm install` en `styles/3d` cambia `package-lock.json`. Si pasa, devuélvelo con `git checkout`; las versiones van fijas.
@@ -36,6 +40,9 @@ La computadora en la nube no tiene tarjeta de video: el 3D se dibuja muy lento (
 3. Colores más vivos que el estilo por defecto (más saturación y contraste).
 4. Títulos que provoquen: polémica o pregunta, no una descripción.
 5. Si el guion es suyo, sugiere abrir con la frase polémica y durar 45–60 s.
+6. El cartel de gancho debe verse ya en el cuadro 0 (empieza grande y opaco y se encoge con un golpe, no aparece desde cero).
+7. En tutoriales: contador "PASO 1/5" grande (agranda `.label` con un `<style>` desde el html de la primera escena), medidas como etiquetas amarillas en la palabra exacta, cada pieza cae y encaja con un "tick", y al final "GUÁRDALO" con ícono de guardar.
+8. Destellos suaves (opacidad 0,55 como máximo) y herramientas en primer plano sin tapar el título.
 
 Si el video ya está hecho, estas mejoras se pueden poner encima sin volver a dibujarlo (tarda minutos):
 ```bash
