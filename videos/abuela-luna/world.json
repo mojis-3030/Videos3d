@@ -1,0 +1,8 @@
+{ "style": "2.5d_cartoon", "shots": [
+  { "id": "test-room", "title": "Cuarto: abuela teclea y se ríe", "duration": 2, "snap": [0.4, 1.6] },
+  { "id": "test-wardrobe", "title": "Armario: cerrado, abierto, llora", "duration": 3, "snap": [0.4, 1.4, 2.5] },
+  { "id": "test-hill", "title": "Colina: lobos y farola", "duration": 2, "snap": [0.4, 1.6] },
+  { "id": "test-norway", "title": "Noruega: señor feliz / pijama", "duration": 2, "snap": [0.4, 1.6] },
+  { "id": "test-moon", "title": "Luna: caras", "duration": 5, "snap": [0.5, 1.5, 2.5, 3.5, 4.5] },
+  { "id": "test-props", "title": "Anuncio, cupones, etiqueta, lágrima", "duration": 2, "snap": [0.4, 1.6] }
+] }
