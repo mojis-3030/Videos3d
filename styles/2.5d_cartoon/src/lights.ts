@@ -31,14 +31,14 @@ export const LIGHTS: Record<"day" | "golden" | "night", LightPreset> = {
     sunCol: "#ffab5e", sunI: 5.5, sky: "#d8b0b8", ground: "#8a6a60", hemiI: 0.5,
     bias: -0.0006, normalBias: 0.03,
   },
-  // night (added for videos that happen after dark): cool moonlight key, deep blue shades; lamps and neon come from the video's own glow cards
+  // night: cool moonlight from the side, deep blue shadows, characters kept readable (neon pieces glow through the bloom)
   night: {
-    az: 60, el: 35,
-    lit: [0.4, 0.47, 0.82], shade: [0.05, 0.06, 0.13], lift: [0.02, 0.03, 0.08], lambert: 0.35, sideK: 0.84, term: 0.15,
-    charTint: [0.78, 0.84, 1.05], charShade: 0.84, charGrad: 0.1, bodyGrad: 0.25, sideTint: [0.8, 0.84, 1.0],
-    blob: [0.4, 0.42, 0.6], actorShadow: false,
-    top: "#0b1030", hor: "#26305c", skyCurve: [0.0, 0.5, 0.6], fog: "#1a2248", fogNear: 25, fogFar: 260, sunDisc: "#000000",
-    sunCol: "#a9bcff", sunI: 1.6, sky: "#3a4a80", ground: "#1c1a2a", hemiI: 0.35,
+    az: 70, el: 30,
+    lit: [0.62, 0.78, 1.25], shade: [0.1, 0.11, 0.26], lift: [0.05, 0.05, 0.14], lambert: 0.35, sideK: 0.84, term: 0.15,
+    charTint: [0.86, 0.9, 1.08], charShade: 0.84, charGrad: 0.08, bodyGrad: 0.22, sideTint: [0.8, 0.82, 1.0],
+    blob: [0.4, 0.4, 0.6], actorShadow: false,
+    top: "#0b0f2e", hor: "#3a2a6e", skyCurve: [0.0, 0.5, 0.6], fog: "#1c1a4a", fogNear: 30, fogFar: 260, sunDisc: "#000000",
+    sunCol: "#b8ccff", sunI: 2.0, sky: "#5060a0", ground: "#2a2440", hemiI: 0.45,
     bias: -0.00025, normalBias: 0.015,
   },
 };
@@ -71,10 +71,10 @@ export const LOOK: Record<"day" | "golden" | "night", WorldLook> = {
     sat: 1.1,
   },
   night: {
-    sky: { c: ["#2a3366", "#1f2856", "#161e46", "#0f1638", "#0a0f28"], e: [0, 3, 8, 16, 40] },
-    water: { near: "#10284a", mid: "#0c2040", far: "#1c2a55", crest: "#5c7ac0", trough: "#081530", glint: "#cfe0ff", shade: [0.4, 0.45, 0.7] },
-    cloud: { lit: "#56649a", mid: "#3a4574", shade: "#232b4c" },
-    bounce: [0, 0, 0],
-    sat: 1.1,
+    sky: { c: ["#5a2f8a", "#3d2a7c", "#22205e", "#141640", "#080a22"], e: [0, 4, 10, 20, 45] },
+    water: { near: "#10204a", mid: "#182c60", far: "#2a2a70", crest: "#6a7ad0", trough: "#0a1430", glint: "#d0e0ff", shade: [0.4, 0.44, 0.7] },
+    cloud: { lit: "#5a5a9a", mid: "#3a3a78", shade: "#26265a" },
+    bounce: [0.0, 0.0, 0.03],
+    sat: 1.25,
   },
 };

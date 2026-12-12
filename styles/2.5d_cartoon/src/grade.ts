@@ -167,10 +167,10 @@ export const GRADE_GOLDEN2: GradeParams = {
   vig: [0.2, 0.4],
 };
 export const GRADE_NIGHT: GradeParams = {
-  ky: [0, 0.085, 0.24, 0.52, 0.8, 0.94, 1],
-  sat: [1.0, 1.15, 1.2],
-  tintS: [0.02, 0.004], tintM: [0, 0], tintH: [0, 0],
-  vig: [0.28, 0.4],
+  ky: [0, 0.11, 0.28, 0.6, 0.84, 0.95, 1],
+  sat: [1.1, 1.25, 1.15],
+  tintS: [0.03, 0.01], tintM: [0.01, 0], tintH: [0, 0.01],
+  vig: [0.22, 0.42],
 };
 export const GRADES: Record<"day" | "golden" | "night", GradeParams> = { day: GRADE_DAY2, golden: GRADE_GOLDEN2, night: GRADE_NIGHT };
 /** One strength (0..1, the effect's `amount`) per preset, set against the NEW world (bridge_world, 2026-10-31): full-strength
