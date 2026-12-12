@@ -1,0 +1,11 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-hero", "title": "Phone with clips, cards orbit", "duration": 2, "snap": [0.3, 1.8] },
+  { "id": "test-search", "title": "Search screen", "duration": 2, "snap": [0.8, 1.9] },
+  { "id": "test-props", "title": "Props dropping, crossed", "duration": 2, "snap": [1.9] },
+  { "id": "test-hours", "title": "Laptop and clock", "duration": 2, "snap": [1.5] },
+  { "id": "test-lock", "title": "Lock and ¿CÓMO?", "duration": 2, "snap": [1.6] },
+  { "id": "test-cta", "title": "Profile, follow, comments", "duration": 2.5, "snap": [2.3] }
+ ]
+}

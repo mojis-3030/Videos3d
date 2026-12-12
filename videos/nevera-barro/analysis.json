@@ -1,0 +1,277 @@
+{
+ "duration": 55.876,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 2.7,
+   "from": 0,
+   "to": 5,
+   "text": "¿Una nevera que funciona sin electricidad?",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 2.98,
+   "t1": 3.68,
+   "from": 6,
+   "to": 7,
+   "text": "¡Sí existe!",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 3.96,
+   "t1": 6.22,
+   "from": 8,
+   "to": 16,
+   "text": "Y la puedes hacer con dos ollas de barro.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 6.44,
+   "t1": 9,
+   "from": 17,
+   "to": 23,
+   "text": "Necesitas dos macetas de barro, sin pintar.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 9.18,
+   "t1": 10.8,
+   "from": 24,
+   "to": 29,
+   "text": "Una grande y una más pequeña.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 11.18,
+   "t1": 11.48,
+   "from": 30,
+   "to": 30,
+   "text": "Arena,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 11.94,
+   "t1": 13.58,
+   "from": 31,
+   "to": 36,
+   "text": "agua y un trapo de algodón.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 13.8,
+   "t1": 18.58,
+   "from": 37,
+   "to": 54,
+   "text": "Primero, tapa el agujero de abajo de cada maceta, con un corcho o con un poco de barro.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 18.76,
+   "t1": 23.86,
+   "from": 55,
+   "to": 75,
+   "text": "Pon una capa de arena en la maceta grande y mete la pequeña adentro con los bordes a la misma altura.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 24.22,
+   "t1": 24.56,
+   "from": 76,
+   "to": 76,
+   "text": "Ahora,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 24.84,
+   "t1": 27.68,
+   "from": 77,
+   "to": 86,
+   "text": "llena el espacio entre las dos con arena hasta arriba.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 27.68,
+   "t1": 29.2,
+   "from": 87,
+   "to": 91,
+   "text": "Echa agua sobre la arena.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 29.64,
+   "t1": 31.84,
+   "from": 92,
+   "to": 97,
+   "text": "Despacio, hasta que quede bien mojada.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 32.12,
+   "t1": 33.54,
+   "from": 98,
+   "to": 102,
+   "text": "Y aquí viene la magia.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 33.76,
+   "t1": 37.96,
+   "from": 103,
+   "to": 117,
+   "text": "El agua sale por el barro y al evaporarse se lleva el calor de adentro.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 38.18,
+   "t1": 40.34,
+   "from": 118,
+   "to": 126,
+   "text": "Es lo mismo que hace tu cuerpo cuando suda.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 40.58,
+   "t1": 41.86,
+   "from": 127,
+   "to": 131,
+   "text": "Mete tus frutas y verduras.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 42.18,
+   "t1": 45.84,
+   "from": 132,
+   "to": 145,
+   "text": "Tápala con el trapo mojado y déjala a la sombra, donde corra el aire.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 46.14,
+   "t1": 51.88,
+   "from": 146,
+   "to": 162,
+   "text": "En un lugar caluroso y seco, puede quedar hasta 10 grados más fresca, sin un solo enchufe.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 52.06,
+   "t1": 55.66,
+   "from": 163,
+   "to": 174,
+   "text": "Solo agrégale agua dos veces al día y guárdalo para el verano.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 10.8,
+   "t1": 11.18,
+   "dur": 0.38,
+   "after": 29
+  },
+  {
+   "t0": 11.48,
+   "t1": 11.94,
+   "dur": 0.46,
+   "after": 30
+  },
+  {
+   "t0": 23.86,
+   "t1": 24.22,
+   "dur": 0.36,
+   "after": 75
+  },
+  {
+   "t0": 24.56,
+   "t1": 24.84,
+   "dur": 0.28,
+   "after": 76
+  },
+  {
+   "t0": 29.2,
+   "t1": 29.64,
+   "dur": 0.44,
+   "after": 91
+  },
+  {
+   "t0": 41.86,
+   "t1": 42.18,
+   "dur": 0.32,
+   "after": 131
+  },
+  {
+   "t0": 45.84,
+   "t1": 46.14,
+   "dur": 0.3,
+   "after": 145
+  }
+ ],
+ "numbers": [
+  {
+   "i": 0,
+   "w": "¿Una",
+   "t0": 0
+  },
+  {
+   "i": 13,
+   "w": "dos",
+   "t0": 4.98
+  },
+  {
+   "i": 18,
+   "w": "dos",
+   "t0": 6.96
+  },
+  {
+   "i": 24,
+   "w": "Una",
+   "t0": 9.18
+  },
+  {
+   "i": 27,
+   "w": "una",
+   "t0": 10.06
+  },
+  {
+   "i": 56,
+   "w": "una",
+   "t0": 18.88
+  },
+  {
+   "i": 82,
+   "w": "dos",
+   "t0": 25.84
+  },
+  {
+   "i": 155,
+   "w": "10",
+   "t0": 48.58
+  },
+  {
+   "i": 166,
+   "w": "dos",
+   "t0": 53.02
+  }
+ ],
+ "words": 175
+}

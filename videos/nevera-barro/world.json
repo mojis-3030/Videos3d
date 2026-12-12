@@ -1,0 +1,11 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-hero", "title": "Finished fridge, cloth, vapor, thermometer", "duration": 2, "snap": [0.2, 1.8] },
+  { "id": "test-materials", "title": "Materials on the deck", "duration": 1.5, "snap": [1.4] },
+  { "id": "test-corks", "title": "Pots upside down, corks", "duration": 1.6, "snap": [1.5] },
+  { "id": "test-cut", "title": "Cut view: sand fill, heat, seep", "duration": 4.5, "snap": [1.2, 2.6, 4.3] },
+  { "id": "test-pour", "title": "Watering can pours on the sand", "duration": 2, "snap": [1.0] },
+  { "id": "test-cloth", "title": "Fruits, cloth drape, awning, wind", "duration": 4.2, "snap": [0.9, 1.8, 4.1] }
+ ]
+}

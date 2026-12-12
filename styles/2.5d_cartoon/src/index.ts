@@ -24,7 +24,7 @@ export type { Outfit, Expr, FrontOpts, SideOpts, VegKind };
 export * as paint from "./paint";
 
 type V3 = [number, number, number];
-export type Light = "day" | "golden";
+export type Light = "day" | "golden" | "night";
 export const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
 const FPS = 30;
 
@@ -94,7 +94,7 @@ const lidAt = (t: number, i: number) => {
 };
 const toSrgb = (v: number) => { const c = clamp01(v); return c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055; };
 const hexOf = (c: V3, k: number) => "#" + c.map((v) => Math.round(255 * toSrgb(1 - (1 - v) * k)).toString(16).padStart(2, "0")).join("");
-const CONTACT: Record<Light, V3> = { day: [0.2, 0.21, 0.33], golden: [0.24, 0.2, 0.33] };
+const CONTACT: Record<Light, V3> = { day: [0.2, 0.21, 0.33], golden: [0.24, 0.2, 0.33], night: [0.08, 0.09, 0.16] };
 const TAIL: V3 = [0.42, 0.44, 0.62];
 
 /** one character this frame. `who` = an outfit (KID, PARENT, townsfolk(i)…) or your own drawing in the 600 x 1000
@@ -160,7 +160,7 @@ export const stage = (w: World, o: StageOptions = {}): Stage => {
   sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
   scene.add(hemi, sun, sun.target);
   const fog = new THREE.Fog("#bccbec", 25, 420);
-  const clouds: THREE.Mesh[] = [], cloudMaps = { day: [0, 1, 2, 3].map((k) => cloudHD(k, LOOK.day.cloud)), golden: [0, 1, 2, 3].map((k) => cloudHD(k, LOOK.golden.cloud)) };
+  const clouds: THREE.Mesh[] = [], cloudMaps = { day: [0, 1, 2, 3].map((k) => cloudHD(k, LOOK.day.cloud)), golden: [0, 1, 2, 3].map((k) => cloudHD(k, LOOK.golden.cloud)), night: [0, 1, 2, 3].map((k) => cloudHD(k, LOOK.night.cloud)) };
   if (o.clouds !== false) for (let i = 0; i < 9; i++) {
     const a = (i / 9) * Math.PI * 2 + 0.3, d = 620 + (i % 3) * 60, s = 130 + (i % 4) * 30;
     const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: cloudMaps.day[i % 4], color: new THREE.Color(1.1, 1.1, 1.1), transparent: true, depthWrite: false, fog: false }));

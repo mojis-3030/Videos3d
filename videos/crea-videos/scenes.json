@@ -1,0 +1,327 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 112,
+  "key": "A"
+ },
+ "notes": "3D teaser for creators in a dark neon room. Hero: a giant phone showing stills of the previous videos; cards orbit. Props crossed out, padlock, follow button, QUIERO bubbles. Sign ¿QUIERES HACER VIDEOS ASÍ? from frame 0.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Para creadores",
+   "title": "¿Quieres hacer videos así?",
+   "highlight": "así",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "hero-orbit: giant phone playing your videos, cards orbit; sign ¿QUIERES HACER VIDEOS ASÍ? from frame 0",
+   "keys": [
+    {
+     "id": "videos",
+     "at": 2,
+     "sfx": "whoosh",
+     "t": 0.58
+    }
+   ],
+   "t0": 0,
+   "t1": 1.6
+  },
+  {
+   "id": "nadie",
+   "from": 5,
+   "type": "question",
+   "label": "El problema",
+   "title": "Y nadie te enseña cómo",
+   "highlight": "nadie",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "push: the phone screen types 'cómo hacer videos así' -> Sin resultados; cards fall away",
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 6,
+     "sfx": "fail",
+     "t": 2.04
+    }
+   ],
+   "t0": 1.6,
+   "t1": 3.53
+  },
+  {
+   "id": "secreto",
+   "from": 10,
+   "type": "object",
+   "label": "Un secreto",
+   "title": "No lo grabé con cámara",
+   "highlight": "cámara",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "side-table: a film camera drops and gets crossed out",
+   "keys": [
+    {
+     "id": "contar",
+     "at": 13,
+     "sfx": "tick",
+     "t": 4.16
+    },
+    {
+     "id": "grabe",
+     "at": 19,
+     "sfx": "scratch",
+     "t": 6.28
+    }
+   ],
+   "t0": 3.53,
+   "t1": 7.23
+  },
+  {
+   "id": "sin",
+   "from": 22,
+   "type": "object",
+   "label": "Sin nada",
+   "title": "Sin estudio ni equipo caro",
+   "highlight": "caro",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "side-table: softbox crossed, mic + $$$ crossed, pencil ANIMAR crossed",
+   "keys": [
+    {
+     "id": "estudio",
+     "at": 24,
+     "sfx": "scratch",
+     "t": 7.82
+    },
+    {
+     "id": "equipo",
+     "at": 27,
+     "sfx": "scratch",
+     "t": 8.92
+    },
+    {
+     "id": "se",
+     "at": 31,
+     "sfx": "scratch",
+     "t": 10.24
+    }
+   ],
+   "t0": 7.23,
+   "t1": 11.06
+  },
+  {
+   "id": "asi",
+   "from": 33,
+   "type": "object",
+   "label": "Y aun así",
+   "title": "Cada video se ve así",
+   "highlight": "así",
+   "mood": "epic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "whip orbit: the cards explode out around the phone, flash",
+   "keys": [
+    {
+     "id": "cada",
+     "at": 36,
+     "sfx": "impact",
+     "t": 12.2
+    },
+    {
+     "id": "subo",
+     "at": 39,
+     "sfx": "shimmer",
+     "t": 12.96
+    }
+   ],
+   "t0": 11.06,
+   "t1": 14.17
+  },
+  {
+   "id": "todo",
+   "from": 43,
+   "type": "object",
+   "label": "Todo",
+   "title": "Animación, voz y cámara",
+   "highlight": "cámara",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "fast orbits: labels ANIMACIONES, VOCES, CÁMARA pop with camera whips",
+   "keys": [
+    {
+     "id": "anim",
+     "at": 43,
+     "sfx": "pop",
+     "t": 14.42
+    },
+    {
+     "id": "voces",
+     "at": 44,
+     "sfx": "pop",
+     "t": 15.36
+    },
+    {
+     "id": "mov",
+     "at": 45,
+     "sfx": "whoosh",
+     "t": 16.02
+    },
+    {
+     "id": "cam",
+     "at": 47,
+     "sfx": "pop",
+     "t": 16.66
+    }
+   ],
+   "t0": 14.17,
+   "t1": 17.73
+  },
+  {
+   "id": "horas",
+   "from": 49,
+   "type": "comparison",
+   "label": "Ellos vs yo",
+   "title": "Horas editando… o tu teléfono",
+   "highlight": "teléfono",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "laptop with a timeline and a spinning clock (HORAS), then the phone slides in and the laptop drops away",
+   "keys": [
+    {
+     "id": "horas",
+     "at": 52,
+     "sfx": "tick",
+     "t": 19
+    },
+    {
+     "id": "yo",
+     "at": 54,
+     "sfx": "whoosh",
+     "t": 20.3
+    },
+    {
+     "id": "hago",
+     "at": 56,
+     "sfx": "pop",
+     "t": 20.62
+    }
+   ],
+   "t0": 17.73,
+   "t1": 21.8
+  },
+  {
+   "id": "como",
+   "from": 60,
+   "type": "question",
+   "label": "¿Cómo?",
+   "title": "Eso no te lo cuento aquí",
+   "highlight": "aquí",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "lock: ¿CÓMO? sign, the screen blurs and a padlock snaps shut",
+   "keys": [
+    {
+     "id": "como",
+     "at": 60,
+     "sfx": "hit",
+     "t": 22.04
+    },
+    {
+     "id": "eso",
+     "at": 61,
+     "sfx": "tick",
+     "t": 22.64
+    },
+    {
+     "id": "contar",
+     "at": 63,
+     "sfx": "thump",
+     "t": 23.42
+    }
+   ],
+   "t0": 21.8,
+   "t1": 24.48
+  },
+  {
+   "id": "cta",
+   "from": 68,
+   "type": "closing",
+   "label": "Tu turno",
+   "title": "Sígueme y comenta QUIERO",
+   "highlight": "QUIERO",
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "visual": "push: the profile screen, SEGUIR is pressed -> SIGUIENDO, hearts and QUIERO bubbles rise",
+   "keys": [
+    {
+     "id": "verdad",
+     "at": 71,
+     "sfx": "riser",
+     "t": 25.1
+    },
+    {
+     "id": "sigueme",
+     "at": 79,
+     "sfx": "pop",
+     "t": 27.54
+    },
+    {
+     "id": "comenta",
+     "at": 81,
+     "sfx": "pop",
+     "t": 28.68
+    }
+   ],
+   "t0": 24.48,
+   "t1": 29.85
+  },
+  {
+   "id": "final",
+   "from": 83,
+   "type": "closing",
+   "label": "Lo que viene",
+   "title": "Lo que viene te va a cambiar",
+   "highlight": "cambiar",
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "visual": "push into the glowing screen LO QUE VIENE…, sign SÍGUEME + COMENTA QUIERO",
+   "keys": [
+    {
+     "id": "despues",
+     "at": 87,
+     "sfx": "riser",
+     "t": 30.78
+    },
+    {
+     "id": "cambiar",
+     "at": 91,
+     "sfx": "impact",
+     "t": 31.96
+    }
+   ],
+   "t0": 29.85,
+   "t1": 33.802
+  }
+ ],
+ "duration": 33.802
+}
