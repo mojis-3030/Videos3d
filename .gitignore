@@ -43,3 +43,6 @@ videos/hello-cartoon/
 # final videos go in GitHub releases, not in the repo
 videos/*/final.mp4
 .DS_Store
+
+# finished videos are too big for GitHub (>100 MB): they stay local
+videos/*/*.mp4

@@ -1,0 +1,361 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,600,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.48,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Imagina{\c&H00FFFFFF&} que un
+Dialogue: 0,0:00:00.48,0:00:00.62,Cap,,0,0,0,,Imagina {\c&H003AD2FF&}que{\c&H00FFFFFF&} un
+Dialogue: 0,0:00:00.62,0:00:00.74,Cap,,0,0,0,,Imagina que {\c&H003AD2FF&}un{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.74,0:00:00.98,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}país{\c&H00FFFFFF&} crea un
+Dialogue: 0,0:00:00.98,0:00:01.40,Cap,,0,0,0,,país {\c&H003AD2FF&}crea{\c&H00FFFFFF&} un
+Dialogue: 0,0:00:01.40,0:00:01.56,Cap,,0,0,0,,país crea {\c&H003AD2FF&}un{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.56,0:00:01.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}fondo{\c&H00FFFFFF&} para impulsar
+Dialogue: 0,0:00:01.90,0:00:02.14,Cap,,0,0,0,,fondo {\c&H003AD2FF&}para{\c&H00FFFFFF&} impulsar
+Dialogue: 0,0:00:02.14,0:00:02.64,Cap,,0,0,0,,fondo para {\c&H003AD2FF&}impulsar{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.64,0:00:02.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}su{\c&H00FFFFFF&} economía.
+Dialogue: 0,0:00:02.78,0:00:03.58,Cap,,0,0,0,,su {\c&H003AD2FF&}economía.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.88,0:00:04.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Ahora{\c&H00FFFFFF&} imagina que
+Dialogue: 0,0:00:04.08,0:00:04.56,Cap,,0,0,0,,Ahora {\c&H003AD2FF&}imagina{\c&H00FFFFFF&} que
+Dialogue: 0,0:00:04.56,0:00:04.76,Cap,,0,0,0,,Ahora imagina {\c&H003AD2FF&}que{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.76,0:00:05.14,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}miles{\c&H00FFFFFF&} de millones
+Dialogue: 0,0:00:05.14,0:00:05.38,Cap,,0,0,0,,miles {\c&H003AD2FF&}de{\c&H00FFFFFF&} millones
+Dialogue: 0,0:00:05.38,0:00:05.66,Cap,,0,0,0,,miles de {\c&H003AD2FF&}millones{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.66,0:00:05.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} dólares de
+Dialogue: 0,0:00:05.90,0:00:06.22,Cap,,0,0,0,,de {\c&H003AD2FF&}dólares{\c&H00FFFFFF&} de
+Dialogue: 0,0:00:06.22,0:00:06.44,Cap,,0,0,0,,de dólares {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.44,0:00:06.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}ese{\c&H00FFFFFF&} fondo terminan
+Dialogue: 0,0:00:06.60,0:00:06.98,Cap,,0,0,0,,ese {\c&H003AD2FF&}fondo{\c&H00FFFFFF&} terminan
+Dialogue: 0,0:00:06.98,0:00:07.58,Cap,,0,0,0,,ese fondo {\c&H003AD2FF&}terminan{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.58,0:00:08.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}relacionados{\c&H00FFFFFF&} con
+Dialogue: 0,0:00:08.22,0:00:08.44,Cap,,0,0,0,,relacionados {\c&H003AD2FF&}con{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.44,0:00:08.82,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}cuentas{\c&H00FFFFFF&} privadas,
+Dialogue: 0,0:00:08.82,0:00:09.64,Cap,,0,0,0,,cuentas {\c&H003AD2FF&}privadas,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.68,0:00:09.98,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}empresas{\c&H00FFFFFF&} pantalla
+Dialogue: 0,0:00:09.98,0:00:10.52,Cap,,0,0,0,,empresas {\c&H003AD2FF&}pantalla{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.52,0:00:10.96,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}y{\c&H00FFFFFF&} lujos extraordinarios.
+Dialogue: 0,0:00:10.96,0:00:11.38,Cap,,0,0,0,,y {\c&H003AD2FF&}lujos{\c&H00FFFFFF&} extraordinarios.
+Dialogue: 0,0:00:11.38,0:00:12.48,Cap,,0,0,0,,y lujos {\c&H003AD2FF&}extraordinarios.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.80,0:00:13.02,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Eso{\c&H00FFFFFF&} fue lo
+Dialogue: 0,0:00:13.02,0:00:13.20,Cap,,0,0,0,,Eso {\c&H003AD2FF&}fue{\c&H00FFFFFF&} lo
+Dialogue: 0,0:00:13.20,0:00:13.30,Cap,,0,0,0,,Eso fue {\c&H003AD2FF&}lo{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.30,0:00:13.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}que{\c&H00FFFFFF&} ocurrió con
+Dialogue: 0,0:00:13.40,0:00:13.78,Cap,,0,0,0,,que {\c&H003AD2FF&}ocurrió{\c&H00FFFFFF&} con
+Dialogue: 0,0:00:13.78,0:00:14.02,Cap,,0,0,0,,que ocurrió {\c&H003AD2FF&}con{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.02,0:00:15.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}1MDB,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.32,0:00:15.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}el{\c&H00FFFFFF&} Fondo Estatal
+Dialogue: 0,0:00:15.40,0:00:15.64,Cap,,0,0,0,,el {\c&H003AD2FF&}Fondo{\c&H00FFFFFF&} Estatal
+Dialogue: 0,0:00:15.64,0:00:16.04,Cap,,0,0,0,,el Fondo {\c&H003AD2FF&}Estatal{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.04,0:00:16.20,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} Desarrollo creado
+Dialogue: 0,0:00:16.20,0:00:16.70,Cap,,0,0,0,,de {\c&H003AD2FF&}Desarrollo{\c&H00FFFFFF&} creado
+Dialogue: 0,0:00:16.70,0:00:17.14,Cap,,0,0,0,,de Desarrollo {\c&H003AD2FF&}creado{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.14,0:00:17.26,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}en{\c&H00FFFFFF&} Malasia en
+Dialogue: 0,0:00:17.26,0:00:17.70,Cap,,0,0,0,,en {\c&H003AD2FF&}Malasia{\c&H00FFFFFF&} en
+Dialogue: 0,0:00:17.70,0:00:17.86,Cap,,0,0,0,,en Malasia {\c&H003AD2FF&}en{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.86,0:00:18.68,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}2009.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.08,0:00:19.20,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}El{\c&H00FFFFFF&} proyecto prometía
+Dialogue: 0,0:00:19.20,0:00:19.48,Cap,,0,0,0,,El {\c&H003AD2FF&}proyecto{\c&H00FFFFFF&} prometía
+Dialogue: 0,0:00:19.48,0:00:20.16,Cap,,0,0,0,,El proyecto {\c&H003AD2FF&}prometía{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.16,0:00:20.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}atraer{\c&H00FFFFFF&} inversiones
+Dialogue: 0,0:00:20.50,0:00:21.10,Cap,,0,0,0,,atraer {\c&H003AD2FF&}inversiones{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.10,0:00:21.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}y{\c&H00FFFFFF&} financiar el
+Dialogue: 0,0:00:21.40,0:00:21.92,Cap,,0,0,0,,y {\c&H003AD2FF&}financiar{\c&H00FFFFFF&} el
+Dialogue: 0,0:00:21.92,0:00:22.04,Cap,,0,0,0,,y financiar {\c&H003AD2FF&}el{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.04,0:00:22.52,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}crecimiento{\c&H00FFFFFF&} del país.
+Dialogue: 0,0:00:22.52,0:00:22.76,Cap,,0,0,0,,crecimiento {\c&H003AD2FF&}del{\c&H00FFFFFF&} país.
+Dialogue: 0,0:00:22.76,0:00:23.34,Cap,,0,0,0,,crecimiento del {\c&H003AD2FF&}país.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.50,0:00:23.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Pero{\c&H00FFFFFF&} las investigaciones
+Dialogue: 0,0:00:23.74,0:00:23.90,Cap,,0,0,0,,Pero {\c&H003AD2FF&}las{\c&H00FFFFFF&} investigaciones
+Dialogue: 0,0:00:23.90,0:00:24.70,Cap,,0,0,0,,Pero las {\c&H003AD2FF&}investigaciones{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.70,0:00:25.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}revelaron{\c&H00FFFFFF&} una red
+Dialogue: 0,0:00:25.28,0:00:25.50,Cap,,0,0,0,,revelaron {\c&H003AD2FF&}una{\c&H00FFFFFF&} red
+Dialogue: 0,0:00:25.50,0:00:25.70,Cap,,0,0,0,,revelaron una {\c&H003AD2FF&}red{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.70,0:00:25.82,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} operaciones internacionales
+Dialogue: 0,0:00:25.82,0:00:26.28,Cap,,0,0,0,,de {\c&H003AD2FF&}operaciones{\c&H00FFFFFF&} internacionales
+Dialogue: 0,0:00:26.28,0:00:27.32,Cap,,0,0,0,,de operaciones {\c&H003AD2FF&}internacionales{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.32,0:00:27.44,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}que{\c&H00FFFFFF&} habría desviado
+Dialogue: 0,0:00:27.44,0:00:27.70,Cap,,0,0,0,,que {\c&H003AD2FF&}habría{\c&H00FFFFFF&} desviado
+Dialogue: 0,0:00:27.70,0:00:28.20,Cap,,0,0,0,,que habría {\c&H003AD2FF&}desviado{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.20,0:00:28.94,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}enormes{\c&H00FFFFFF&} cantidades
+Dialogue: 0,0:00:28.94,0:00:29.44,Cap,,0,0,0,,enormes {\c&H003AD2FF&}cantidades{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.44,0:00:29.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} dinero.
+Dialogue: 0,0:00:29.66,0:00:30.26,Cap,,0,0,0,,de {\c&H003AD2FF&}dinero.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.62,0:00:30.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}En{\c&H00FFFFFF&} el centro
+Dialogue: 0,0:00:30.80,0:00:30.92,Cap,,0,0,0,,En {\c&H003AD2FF&}el{\c&H00FFFFFF&} centro
+Dialogue: 0,0:00:30.92,0:00:31.14,Cap,,0,0,0,,En el {\c&H003AD2FF&}centro{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.14,0:00:31.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} la trama
+Dialogue: 0,0:00:31.32,0:00:31.44,Cap,,0,0,0,,de {\c&H003AD2FF&}la{\c&H00FFFFFF&} trama
+Dialogue: 0,0:00:31.44,0:00:31.74,Cap,,0,0,0,,de la {\c&H003AD2FF&}trama{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.74,0:00:32.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}apareció{\c&H00FFFFFF&} Jho Low,
+Dialogue: 0,0:00:32.30,0:00:32.62,Cap,,0,0,0,,apareció {\c&H003AD2FF&}Jho{\c&H00FFFFFF&} Low,
+Dialogue: 0,0:00:32.62,0:00:33.16,Cap,,0,0,0,,apareció Jho {\c&H003AD2FF&}Low,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.26,0:00:33.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}un{\c&H00FFFFFF&} financiero malasio
+Dialogue: 0,0:00:33.40,0:00:33.86,Cap,,0,0,0,,un {\c&H003AD2FF&}financiero{\c&H00FFFFFF&} malasio
+Dialogue: 0,0:00:33.86,0:00:34.38,Cap,,0,0,0,,un financiero {\c&H003AD2FF&}malasio{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.38,0:00:34.62,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}sin{\c&H00FFFFFF&} cargo oficial,
+Dialogue: 0,0:00:34.62,0:00:34.86,Cap,,0,0,0,,sin {\c&H003AD2FF&}cargo{\c&H00FFFFFF&} oficial,
+Dialogue: 0,0:00:34.86,0:00:35.64,Cap,,0,0,0,,sin cargo {\c&H003AD2FF&}oficial,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.66,0:00:35.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}pero{\c&H00FFFFFF&} con conexiones
+Dialogue: 0,0:00:35.74,0:00:35.94,Cap,,0,0,0,,pero {\c&H003AD2FF&}con{\c&H00FFFFFF&} conexiones
+Dialogue: 0,0:00:35.94,0:00:36.40,Cap,,0,0,0,,pero con {\c&H003AD2FF&}conexiones{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.40,0:00:36.62,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}en{\c&H00FFFFFF&} los círculos
+Dialogue: 0,0:00:36.62,0:00:36.76,Cap,,0,0,0,,en {\c&H003AD2FF&}los{\c&H00FFFFFF&} círculos
+Dialogue: 0,0:00:36.76,0:00:37.06,Cap,,0,0,0,,en los {\c&H003AD2FF&}círculos{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.06,0:00:38.00,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}políticos,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.00,0:00:38.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}empresariales{\c&H00FFFFFF&} y del
+Dialogue: 0,0:00:38.78,0:00:38.92,Cap,,0,0,0,,empresariales {\c&H003AD2FF&}y{\c&H00FFFFFF&} del
+Dialogue: 0,0:00:38.92,0:00:39.04,Cap,,0,0,0,,empresariales y {\c&H003AD2FF&}del{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.04,0:00:40.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}entretenimiento.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.38,0:00:40.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Según{\c&H00FFFFFF&} las autoridades
+Dialogue: 0,0:00:40.66,0:00:40.82,Cap,,0,0,0,,Según {\c&H003AD2FF&}las{\c&H00FFFFFF&} autoridades
+Dialogue: 0,0:00:40.82,0:00:41.32,Cap,,0,0,0,,Según las {\c&H003AD2FF&}autoridades{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.32,0:00:42.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}estadounidenses,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.50,0:00:42.98,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}desempeñó{\c&H00FFFFFF&} un papel
+Dialogue: 0,0:00:42.98,0:00:43.06,Cap,,0,0,0,,desempeñó {\c&H003AD2FF&}un{\c&H00FFFFFF&} papel
+Dialogue: 0,0:00:43.06,0:00:43.28,Cap,,0,0,0,,desempeñó un {\c&H003AD2FF&}papel{\c&H00FFFFFF&}
+Dialogue: 0,0:00:43.28,0:00:43.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}central{\c&H00FFFFFF&} en el
+Dialogue: 0,0:00:43.84,0:00:44.06,Cap,,0,0,0,,central {\c&H003AD2FF&}en{\c&H00FFFFFF&} el
+Dialogue: 0,0:00:44.06,0:00:44.18,Cap,,0,0,0,,central en {\c&H003AD2FF&}el{\c&H00FFFFFF&}
+Dialogue: 0,0:00:44.18,0:00:44.94,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}entramado.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.20,0:00:45.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Los{\c&H00FFFFFF&} investigadores
+Dialogue: 0,0:00:45.32,0:00:45.98,Cap,,0,0,0,,Los {\c&H003AD2FF&}investigadores{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.98,0:00:46.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}reconstruyeron{\c&H00FFFFFF&} transferencias
+Dialogue: 0,0:00:46.78,0:00:47.42,Cap,,0,0,0,,reconstruyeron {\c&H003AD2FF&}transferencias{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.42,0:00:47.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}a{\c&H00FFFFFF&} través de
+Dialogue: 0,0:00:47.60,0:00:47.82,Cap,,0,0,0,,a {\c&H003AD2FF&}través{\c&H00FFFFFF&} de
+Dialogue: 0,0:00:47.82,0:00:47.98,Cap,,0,0,0,,a través {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.98,0:00:48.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}bancos,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:48.60,0:00:49.18,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}sociedades{\c&H00FFFFFF&} y cuentas
+Dialogue: 0,0:00:49.18,0:00:49.46,Cap,,0,0,0,,sociedades {\c&H003AD2FF&}y{\c&H00FFFFFF&} cuentas
+Dialogue: 0,0:00:49.46,0:00:49.84,Cap,,0,0,0,,sociedades y {\c&H003AD2FF&}cuentas{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.84,0:00:49.98,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}en{\c&H00FFFFFF&} distintos países.
+Dialogue: 0,0:00:49.98,0:00:50.36,Cap,,0,0,0,,en {\c&H003AD2FF&}distintos{\c&H00FFFFFF&} países.
+Dialogue: 0,0:00:50.36,0:00:50.84,Cap,,0,0,0,,en distintos {\c&H003AD2FF&}países.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.84,0:00:51.68,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Estados{\c&H00FFFFFF&} Unidos estimó
+Dialogue: 0,0:00:51.68,0:00:52.14,Cap,,0,0,0,,Estados {\c&H003AD2FF&}Unidos{\c&H00FFFFFF&} estimó
+Dialogue: 0,0:00:52.14,0:00:52.62,Cap,,0,0,0,,Estados Unidos {\c&H003AD2FF&}estimó{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.62,0:00:52.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}que{\c&H00FFFFFF&} más de
+Dialogue: 0,0:00:52.74,0:00:52.92,Cap,,0,0,0,,que {\c&H003AD2FF&}más{\c&H00FFFFFF&} de
+Dialogue: 0,0:00:52.92,0:00:53.08,Cap,,0,0,0,,que más {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:00:53.08,0:00:53.96,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}4.500{\c&H00FFFFFF&} millones de
+Dialogue: 0,0:00:53.96,0:00:54.54,Cap,,0,0,0,,4.500 {\c&H003AD2FF&}millones{\c&H00FFFFFF&} de
+Dialogue: 0,0:00:54.54,0:00:54.76,Cap,,0,0,0,,4.500 millones {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.76,0:00:55.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}dólares{\c&H00FFFFFF&} fueron malversados
+Dialogue: 0,0:00:55.10,0:00:55.42,Cap,,0,0,0,,dólares {\c&H003AD2FF&}fueron{\c&H00FFFFFF&} malversados
+Dialogue: 0,0:00:55.42,0:00:56.06,Cap,,0,0,0,,dólares fueron {\c&H003AD2FF&}malversados{\c&H00FFFFFF&}
+Dialogue: 0,0:00:56.06,0:00:56.38,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}entre{\c&H00FFFFFF&} 2009 y
+Dialogue: 0,0:00:56.38,0:00:56.96,Cap,,0,0,0,,entre {\c&H003AD2FF&}2009{\c&H00FFFFFF&} y
+Dialogue: 0,0:00:56.96,0:00:57.34,Cap,,0,0,0,,entre 2009 {\c&H003AD2FF&}y{\c&H00FFFFFF&}
+Dialogue: 0,0:00:57.34,0:00:58.24,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}2015.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:58.62,0:00:58.94,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Parte{\c&H00FFFFFF&} del dinero
+Dialogue: 0,0:00:58.94,0:00:59.20,Cap,,0,0,0,,Parte {\c&H003AD2FF&}del{\c&H00FFFFFF&} dinero
+Dialogue: 0,0:00:59.20,0:00:59.44,Cap,,0,0,0,,Parte del {\c&H003AD2FF&}dinero{\c&H00FFFFFF&}
+Dialogue: 0,0:00:59.44,0:01:00.16,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}investigado{\c&H00FFFFFF&} habría
+Dialogue: 0,0:01:00.16,0:01:00.56,Cap,,0,0,0,,investigado {\c&H003AD2FF&}habría{\c&H00FFFFFF&}
+Dialogue: 0,0:01:00.56,0:01:00.96,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}llegado{\c&H00FFFFFF&} incluso a
+Dialogue: 0,0:01:00.96,0:01:01.36,Cap,,0,0,0,,llegado {\c&H003AD2FF&}incluso{\c&H00FFFFFF&} a
+Dialogue: 0,0:01:01.36,0:01:01.58,Cap,,0,0,0,,llegado incluso {\c&H003AD2FF&}a{\c&H00FFFFFF&}
+Dialogue: 0,0:01:01.58,0:01:02.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Hollywood.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:02.62,0:01:02.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Las{\c&H00FFFFFF&} autoridades estadounidenses
+Dialogue: 0,0:01:02.80,0:01:03.32,Cap,,0,0,0,,Las {\c&H003AD2FF&}autoridades{\c&H00FFFFFF&} estadounidenses
+Dialogue: 0,0:01:03.32,0:01:04.20,Cap,,0,0,0,,Las autoridades {\c&H003AD2FF&}estadounidenses{\c&H00FFFFFF&}
+Dialogue: 0,0:01:04.20,0:01:04.82,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}sostuvieron{\c&H00FFFFFF&} que fondos
+Dialogue: 0,0:01:04.82,0:01:05.00,Cap,,0,0,0,,sostuvieron {\c&H003AD2FF&}que{\c&H00FFFFFF&} fondos
+Dialogue: 0,0:01:05.00,0:01:05.36,Cap,,0,0,0,,sostuvieron que {\c&H003AD2FF&}fondos{\c&H00FFFFFF&}
+Dialogue: 0,0:01:05.36,0:01:05.88,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}desviados{\c&H00FFFFFF&} de 1MDB
+Dialogue: 0,0:01:05.88,0:01:06.08,Cap,,0,0,0,,desviados {\c&H003AD2FF&}de{\c&H00FFFFFF&} 1MDB
+Dialogue: 0,0:01:06.08,0:01:06.80,Cap,,0,0,0,,desviados de {\c&H003AD2FF&}1MDB{\c&H00FFFFFF&}
+Dialogue: 0,0:01:06.80,0:01:07.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}ayudaron{\c&H00FFFFFF&} a financiar
+Dialogue: 0,0:01:07.46,0:01:07.60,Cap,,0,0,0,,ayudaron {\c&H003AD2FF&}a{\c&H00FFFFFF&} financiar
+Dialogue: 0,0:01:07.60,0:01:08.18,Cap,,0,0,0,,ayudaron a {\c&H003AD2FF&}financiar{\c&H00FFFFFF&}
+Dialogue: 0,0:01:08.18,0:01:08.42,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}el{\c&H00FFFFFF&} Lobo de
+Dialogue: 0,0:01:08.42,0:01:08.76,Cap,,0,0,0,,el {\c&H003AD2FF&}Lobo{\c&H00FFFFFF&} de
+Dialogue: 0,0:01:08.76,0:01:08.84,Cap,,0,0,0,,el Lobo {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:01:08.84,0:01:09.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Wall{\c&H00FFFFFF&} Street,
+Dialogue: 0,0:01:09.08,0:01:09.68,Cap,,0,0,0,,Wall {\c&H003AD2FF&}Street,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:09.70,0:01:09.82,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}la{\c&H00FFFFFF&} película protagonizada
+Dialogue: 0,0:01:09.82,0:01:10.10,Cap,,0,0,0,,la {\c&H003AD2FF&}película{\c&H00FFFFFF&} protagonizada
+Dialogue: 0,0:01:10.10,0:01:10.84,Cap,,0,0,0,,la película {\c&H003AD2FF&}protagonizada{\c&H00FFFFFF&}
+Dialogue: 0,0:01:10.84,0:01:11.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}por{\c&H00FFFFFF&} Leonardo DiCaprio
+Dialogue: 0,0:01:11.12,0:01:11.40,Cap,,0,0,0,,por {\c&H003AD2FF&}Leonardo{\c&H00FFFFFF&} DiCaprio
+Dialogue: 0,0:01:11.40,0:01:12.06,Cap,,0,0,0,,por Leonardo {\c&H003AD2FF&}DiCaprio{\c&H00FFFFFF&}
+Dialogue: 0,0:01:12.06,0:01:12.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}y{\c&H00FFFFFF&} producida por
+Dialogue: 0,0:01:12.30,0:01:12.74,Cap,,0,0,0,,y {\c&H003AD2FF&}producida{\c&H00FFFFFF&} por
+Dialogue: 0,0:01:12.74,0:01:12.98,Cap,,0,0,0,,y producida {\c&H003AD2FF&}por{\c&H00FFFFFF&}
+Dialogue: 0,0:01:12.98,0:01:13.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}una{\c&H00FFFFFF&} compañía cofundada
+Dialogue: 0,0:01:13.10,0:01:13.64,Cap,,0,0,0,,una {\c&H003AD2FF&}compañía{\c&H00FFFFFF&} cofundada
+Dialogue: 0,0:01:13.64,0:01:14.26,Cap,,0,0,0,,una compañía {\c&H003AD2FF&}cofundada{\c&H00FFFFFF&}
+Dialogue: 0,0:01:14.26,0:01:14.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}por{\c&H00FFFFFF&} Riza Aziz,
+Dialogue: 0,0:01:14.50,0:01:14.80,Cap,,0,0,0,,por {\c&H003AD2FF&}Riza{\c&H00FFFFFF&} Aziz,
+Dialogue: 0,0:01:14.80,0:01:15.52,Cap,,0,0,0,,por Riza {\c&H003AD2FF&}Aziz,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:15.52,0:01:15.96,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}hijastro{\c&H00FFFFFF&} del entonces
+Dialogue: 0,0:01:15.96,0:01:16.12,Cap,,0,0,0,,hijastro {\c&H003AD2FF&}del{\c&H00FFFFFF&} entonces
+Dialogue: 0,0:01:16.12,0:01:16.50,Cap,,0,0,0,,hijastro del {\c&H003AD2FF&}entonces{\c&H00FFFFFF&}
+Dialogue: 0,0:01:16.50,0:01:16.86,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}primer{\c&H00FFFFFF&} ministro.
+Dialogue: 0,0:01:16.86,0:01:17.40,Cap,,0,0,0,,primer {\c&H003AD2FF&}ministro.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:17.40,0:01:18.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Otro{\c&H00FFFFFF&} símbolo del
+Dialogue: 0,0:01:18.22,0:01:18.62,Cap,,0,0,0,,Otro {\c&H003AD2FF&}símbolo{\c&H00FFFFFF&} del
+Dialogue: 0,0:01:18.62,0:01:18.76,Cap,,0,0,0,,Otro símbolo {\c&H003AD2FF&}del{\c&H00FFFFFF&}
+Dialogue: 0,0:01:18.76,0:01:19.26,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}escándalo{\c&H00FFFFFF&} fue el
+Dialogue: 0,0:01:19.26,0:01:19.50,Cap,,0,0,0,,escándalo {\c&H003AD2FF&}fue{\c&H00FFFFFF&} el
+Dialogue: 0,0:01:19.50,0:01:19.62,Cap,,0,0,0,,escándalo fue {\c&H003AD2FF&}el{\c&H00FFFFFF&}
+Dialogue: 0,0:01:19.62,0:01:20.24,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}superyate{\c&H00FFFFFF&} Equanimity,
+Dialogue: 0,0:01:20.24,0:01:21.30,Cap,,0,0,0,,superyate {\c&H003AD2FF&}Equanimity,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:21.30,0:01:21.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}que{\c&H00FFFFFF&} las autoridades
+Dialogue: 0,0:01:21.40,0:01:21.56,Cap,,0,0,0,,que {\c&H003AD2FF&}las{\c&H00FFFFFF&} autoridades
+Dialogue: 0,0:01:21.56,0:01:22.06,Cap,,0,0,0,,que las {\c&H003AD2FF&}autoridades{\c&H00FFFFFF&}
+Dialogue: 0,0:01:22.06,0:01:22.68,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}alegaron{\c&H00FFFFFF&} había sido
+Dialogue: 0,0:01:22.68,0:01:22.88,Cap,,0,0,0,,alegaron {\c&H003AD2FF&}había{\c&H00FFFFFF&} sido
+Dialogue: 0,0:01:22.88,0:01:23.18,Cap,,0,0,0,,alegaron había {\c&H003AD2FF&}sido{\c&H00FFFFFF&}
+Dialogue: 0,0:01:23.18,0:01:23.70,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}comprado{\c&H00FFFFFF&} con dinero
+Dialogue: 0,0:01:23.70,0:01:23.90,Cap,,0,0,0,,comprado {\c&H003AD2FF&}con{\c&H00FFFFFF&} dinero
+Dialogue: 0,0:01:23.90,0:01:24.14,Cap,,0,0,0,,comprado con {\c&H003AD2FF&}dinero{\c&H00FFFFFF&}
+Dialogue: 0,0:01:24.14,0:01:24.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}vinculado{\c&H00FFFFFF&} al fondo.
+Dialogue: 0,0:01:24.74,0:01:24.92,Cap,,0,0,0,,vinculado {\c&H003AD2FF&}al{\c&H00FFFFFF&} fondo.
+Dialogue: 0,0:01:24.92,0:01:25.50,Cap,,0,0,0,,vinculado al {\c&H003AD2FF&}fondo.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:25.62,0:01:25.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Fue{\c&H00FFFFFF&} incautado en
+Dialogue: 0,0:01:25.80,0:01:26.30,Cap,,0,0,0,,Fue {\c&H003AD2FF&}incautado{\c&H00FFFFFF&} en
+Dialogue: 0,0:01:26.30,0:01:26.40,Cap,,0,0,0,,Fue incautado {\c&H003AD2FF&}en{\c&H00FFFFFF&}
+Dialogue: 0,0:01:26.40,0:01:26.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}2018{\c&H00FFFFFF&} y vendido
+Dialogue: 0,0:01:26.90,0:01:27.52,Cap,,0,0,0,,2018 {\c&H003AD2FF&}y{\c&H00FFFFFF&} vendido
+Dialogue: 0,0:01:27.52,0:01:27.92,Cap,,0,0,0,,2018 y {\c&H003AD2FF&}vendido{\c&H00FFFFFF&}
+Dialogue: 0,0:01:27.92,0:01:29.02,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}posteriormente.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:29.36,0:01:29.58,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Ese{\c&H00FFFFFF&} mismo año,
+Dialogue: 0,0:01:29.58,0:01:29.82,Cap,,0,0,0,,Ese {\c&H003AD2FF&}mismo{\c&H00FFFFFF&} año,
+Dialogue: 0,0:01:29.82,0:01:30.54,Cap,,0,0,0,,Ese mismo {\c&H003AD2FF&}año,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:30.54,0:01:30.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Najib{\c&H00FFFFFF&} Razak perdió
+Dialogue: 0,0:01:30.80,0:01:31.22,Cap,,0,0,0,,Najib {\c&H003AD2FF&}Razak{\c&H00FFFFFF&} perdió
+Dialogue: 0,0:01:31.22,0:01:31.66,Cap,,0,0,0,,Najib Razak {\c&H003AD2FF&}perdió{\c&H00FFFFFF&}
+Dialogue: 0,0:01:31.66,0:01:31.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}las{\c&H00FFFFFF&} elecciones.
+Dialogue: 0,0:01:31.78,0:01:32.52,Cap,,0,0,0,,las {\c&H003AD2FF&}elecciones.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:32.88,0:01:33.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Más{\c&H00FFFFFF&} tarde fue
+Dialogue: 0,0:01:33.08,0:01:33.32,Cap,,0,0,0,,Más {\c&H003AD2FF&}tarde{\c&H00FFFFFF&} fue
+Dialogue: 0,0:01:33.32,0:01:33.54,Cap,,0,0,0,,Más tarde {\c&H003AD2FF&}fue{\c&H00FFFFFF&}
+Dialogue: 0,0:01:33.54,0:01:34.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}condenado{\c&H00FFFFFF&} en un
+Dialogue: 0,0:01:34.08,0:01:34.20,Cap,,0,0,0,,condenado {\c&H003AD2FF&}en{\c&H00FFFFFF&} un
+Dialogue: 0,0:01:34.20,0:01:34.28,Cap,,0,0,0,,condenado en {\c&H003AD2FF&}un{\c&H00FFFFFF&}
+Dialogue: 0,0:01:34.28,0:01:34.62,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}proceso{\c&H00FFFFFF&} relacionado
+Dialogue: 0,0:01:34.62,0:01:35.36,Cap,,0,0,0,,proceso {\c&H003AD2FF&}relacionado{\c&H00FFFFFF&}
+Dialogue: 0,0:01:35.36,0:01:35.54,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}con{\c&H00FFFFFF&} SRC International,
+Dialogue: 0,0:01:35.54,0:01:36.38,Cap,,0,0,0,,con {\c&H003AD2FF&}SRC{\c&H00FFFFFF&} International,
+Dialogue: 0,0:01:36.38,0:01:37.16,Cap,,0,0,0,,con SRC {\c&H003AD2FF&}International,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:37.34,0:01:37.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}una{\c&H00FFFFFF&} antigua filial
+Dialogue: 0,0:01:37.46,0:01:37.88,Cap,,0,0,0,,una {\c&H003AD2FF&}antigua{\c&H00FFFFFF&} filial
+Dialogue: 0,0:01:37.88,0:01:38.26,Cap,,0,0,0,,una antigua {\c&H003AD2FF&}filial{\c&H00FFFFFF&}
+Dialogue: 0,0:01:38.26,0:01:38.44,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} 1MDB.
+Dialogue: 0,0:01:38.44,0:01:39.42,Cap,,0,0,0,,de {\c&H003AD2FF&}1MDB.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:39.62,0:01:39.72,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}La{\c&H00FFFFFF&} máxima Corte
+Dialogue: 0,0:01:39.72,0:01:40.20,Cap,,0,0,0,,La {\c&H003AD2FF&}máxima{\c&H00FFFFFF&} Corte
+Dialogue: 0,0:01:40.20,0:01:40.42,Cap,,0,0,0,,La máxima {\c&H003AD2FF&}Corte{\c&H00FFFFFF&}
+Dialogue: 0,0:01:40.42,0:01:40.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} Malasia confirmó
+Dialogue: 0,0:01:40.60,0:01:41.04,Cap,,0,0,0,,de {\c&H003AD2FF&}Malasia{\c&H00FFFFFF&} confirmó
+Dialogue: 0,0:01:41.04,0:01:41.62,Cap,,0,0,0,,de Malasia {\c&H003AD2FF&}confirmó{\c&H00FFFFFF&}
+Dialogue: 0,0:01:41.62,0:01:41.72,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}la{\c&H00FFFFFF&} condena en
+Dialogue: 0,0:01:41.72,0:01:42.16,Cap,,0,0,0,,la {\c&H003AD2FF&}condena{\c&H00FFFFFF&} en
+Dialogue: 0,0:01:42.16,0:01:42.26,Cap,,0,0,0,,la condena {\c&H003AD2FF&}en{\c&H00FFFFFF&}
+Dialogue: 0,0:01:42.26,0:01:43.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}2022.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:43.48,0:01:43.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}La{\c&H00FFFFFF&} investigación
+Dialogue: 0,0:01:43.84,0:01:44.16,Cap,,0,0,0,,La {\c&H003AD2FF&}investigación{\c&H00FFFFFF&}
+Dialogue: 0,0:01:44.16,0:01:44.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}también{\c&H00FFFFFF&} alcanzó a
+Dialogue: 0,0:01:44.80,0:01:45.34,Cap,,0,0,0,,también {\c&H003AD2FF&}alcanzó{\c&H00FFFFFF&} a
+Dialogue: 0,0:01:45.34,0:01:45.42,Cap,,0,0,0,,también alcanzó {\c&H003AD2FF&}a{\c&H00FFFFFF&}
+Dialogue: 0,0:01:45.42,0:01:45.68,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Goldman{\c&H00FFFFFF&} Sachs,
+Dialogue: 0,0:01:45.68,0:01:46.38,Cap,,0,0,0,,Goldman {\c&H003AD2FF&}Sachs,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:46.38,0:01:46.44,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}que{\c&H00FFFFFF&} había ayudado
+Dialogue: 0,0:01:46.44,0:01:46.64,Cap,,0,0,0,,que {\c&H003AD2FF&}había{\c&H00FFFFFF&} ayudado
+Dialogue: 0,0:01:46.64,0:01:47.10,Cap,,0,0,0,,que había {\c&H003AD2FF&}ayudado{\c&H00FFFFFF&}
+Dialogue: 0,0:01:47.10,0:01:47.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}a{\c&H00FFFFFF&} 1MDB a
+Dialogue: 0,0:01:47.22,0:01:47.86,Cap,,0,0,0,,a {\c&H003AD2FF&}1MDB{\c&H00FFFFFF&} a
+Dialogue: 0,0:01:47.86,0:01:48.06,Cap,,0,0,0,,a 1MDB {\c&H003AD2FF&}a{\c&H00FFFFFF&}
+Dialogue: 0,0:01:48.06,0:01:48.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}recaudar{\c&H00FFFFFF&} dinero mediante
+Dialogue: 0,0:01:48.50,0:01:48.84,Cap,,0,0,0,,recaudar {\c&H003AD2FF&}dinero{\c&H00FFFFFF&} mediante
+Dialogue: 0,0:01:48.84,0:01:49.26,Cap,,0,0,0,,recaudar dinero {\c&H003AD2FF&}mediante{\c&H00FFFFFF&}
+Dialogue: 0,0:01:49.26,0:01:50.04,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}bonos.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:50.12,0:01:50.62,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Antiguos{\c&H00FFFFFF&} banqueros
+Dialogue: 0,0:01:50.62,0:01:51.10,Cap,,0,0,0,,Antiguos {\c&H003AD2FF&}banqueros{\c&H00FFFFFF&}
+Dialogue: 0,0:01:51.10,0:01:51.34,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}fueron{\c&H00FFFFFF&} procesados.
+Dialogue: 0,0:01:51.34,0:01:52.26,Cap,,0,0,0,,fueron {\c&H003AD2FF&}procesados.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:52.40,0:01:52.72,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Roger{\c&H00FFFFFF&} Ng fue
+Dialogue: 0,0:01:52.72,0:01:53.02,Cap,,0,0,0,,Roger {\c&H003AD2FF&}Ng{\c&H00FFFFFF&} fue
+Dialogue: 0,0:01:53.02,0:01:53.30,Cap,,0,0,0,,Roger Ng {\c&H003AD2FF&}fue{\c&H00FFFFFF&}
+Dialogue: 0,0:01:53.30,0:01:53.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}condenado{\c&H00FFFFFF&} en Estados
+Dialogue: 0,0:01:53.80,0:01:53.92,Cap,,0,0,0,,condenado {\c&H003AD2FF&}en{\c&H00FFFFFF&} Estados
+Dialogue: 0,0:01:53.92,0:01:54.14,Cap,,0,0,0,,condenado en {\c&H003AD2FF&}Estados{\c&H00FFFFFF&}
+Dialogue: 0,0:01:54.14,0:01:54.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Unidos{\c&H00FFFFFF&} y Tim
+Dialogue: 0,0:01:54.60,0:01:55.00,Cap,,0,0,0,,Unidos {\c&H003AD2FF&}y{\c&H00FFFFFF&} Tim
+Dialogue: 0,0:01:55.00,0:01:55.22,Cap,,0,0,0,,Unidos y {\c&H003AD2FF&}Tim{\c&H00FFFFFF&}
+Dialogue: 0,0:01:55.22,0:01:55.64,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Leissner{\c&H00FFFFFF&} se declaró
+Dialogue: 0,0:01:55.64,0:01:55.82,Cap,,0,0,0,,Leissner {\c&H003AD2FF&}se{\c&H00FFFFFF&} declaró
+Dialogue: 0,0:01:55.82,0:01:56.22,Cap,,0,0,0,,Leissner se {\c&H003AD2FF&}declaró{\c&H00FFFFFF&}
+Dialogue: 0,0:01:56.22,0:01:57.00,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}culpable.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:57.36,0:01:57.52,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}El{\c&H00FFFFFF&} caso dejó
+Dialogue: 0,0:01:57.52,0:01:57.78,Cap,,0,0,0,,El {\c&H003AD2FF&}caso{\c&H00FFFFFF&} dejó
+Dialogue: 0,0:01:57.78,0:01:58.12,Cap,,0,0,0,,El caso {\c&H003AD2FF&}dejó{\c&H00FFFFFF&}
+Dialogue: 0,0:01:58.12,0:01:58.20,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}al{\c&H00FFFFFF&} descubierto cómo
+Dialogue: 0,0:01:58.20,0:01:58.76,Cap,,0,0,0,,al {\c&H003AD2FF&}descubierto{\c&H00FFFFFF&} cómo
+Dialogue: 0,0:01:58.76,0:01:59.16,Cap,,0,0,0,,al descubierto {\c&H003AD2FF&}cómo{\c&H00FFFFFF&}
+Dialogue: 0,0:01:59.16,0:01:59.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}el{\c&H00FFFFFF&} dinero público
+Dialogue: 0,0:01:59.30,0:01:59.54,Cap,,0,0,0,,el {\c&H003AD2FF&}dinero{\c&H00FFFFFF&} público
+Dialogue: 0,0:01:59.54,0:02:00.06,Cap,,0,0,0,,el dinero {\c&H003AD2FF&}público{\c&H00FFFFFF&}
+Dialogue: 0,0:02:00.06,0:02:00.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}puede{\c&H00FFFFFF&} ocultarse detrás
+Dialogue: 0,0:02:00.32,0:02:00.94,Cap,,0,0,0,,puede {\c&H003AD2FF&}ocultarse{\c&H00FFFFFF&} detrás
+Dialogue: 0,0:02:00.94,0:02:01.32,Cap,,0,0,0,,puede ocultarse {\c&H003AD2FF&}detrás{\c&H00FFFFFF&}
+Dialogue: 0,0:02:01.32,0:02:01.42,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} operaciones financieras
+Dialogue: 0,0:02:01.42,0:02:01.86,Cap,,0,0,0,,de {\c&H003AD2FF&}operaciones{\c&H00FFFFFF&} financieras
+Dialogue: 0,0:02:01.86,0:02:02.44,Cap,,0,0,0,,de operaciones {\c&H003AD2FF&}financieras{\c&H00FFFFFF&}
+Dialogue: 0,0:02:02.44,0:02:03.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}complejas{\c&H00FFFFFF&} que cruzan
+Dialogue: 0,0:02:03.10,0:02:03.32,Cap,,0,0,0,,complejas {\c&H003AD2FF&}que{\c&H00FFFFFF&} cruzan
+Dialogue: 0,0:02:03.32,0:02:03.68,Cap,,0,0,0,,complejas que {\c&H003AD2FF&}cruzan{\c&H00FFFFFF&}
+Dialogue: 0,0:02:03.68,0:02:04.56,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}fronteras.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:04.60,0:02:04.98,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}También{\c&H00FFFFFF&} mostró la
+Dialogue: 0,0:02:04.98,0:02:05.36,Cap,,0,0,0,,También {\c&H003AD2FF&}mostró{\c&H00FFFFFF&} la
+Dialogue: 0,0:02:05.36,0:02:05.50,Cap,,0,0,0,,También mostró {\c&H003AD2FF&}la{\c&H00FFFFFF&}
+Dialogue: 0,0:02:05.50,0:02:06.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}dificultad{\c&H00FFFFFF&} de seguir
+Dialogue: 0,0:02:06.12,0:02:06.26,Cap,,0,0,0,,dificultad {\c&H003AD2FF&}de{\c&H00FFFFFF&} seguir
+Dialogue: 0,0:02:06.26,0:02:06.50,Cap,,0,0,0,,dificultad de {\c&H003AD2FF&}seguir{\c&H00FFFFFF&}
+Dialogue: 0,0:02:06.50,0:02:06.68,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}el{\c&H00FFFFFF&} rastro de
+Dialogue: 0,0:02:06.68,0:02:07.04,Cap,,0,0,0,,el {\c&H003AD2FF&}rastro{\c&H00FFFFFF&} de
+Dialogue: 0,0:02:07.04,0:02:07.14,Cap,,0,0,0,,el rastro {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:02:07.14,0:02:07.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}los{\c&H00FFFFFF&} fondos y
+Dialogue: 0,0:02:07.28,0:02:07.74,Cap,,0,0,0,,los {\c&H003AD2FF&}fondos{\c&H00FFFFFF&} y
+Dialogue: 0,0:02:07.74,0:02:07.90,Cap,,0,0,0,,los fondos {\c&H003AD2FF&}y{\c&H00FFFFFF&}
+Dialogue: 0,0:02:07.90,0:02:08.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}exigir{\c&H00FFFFFF&} responsabilidades
+Dialogue: 0,0:02:08.28,0:02:09.18,Cap,,0,0,0,,exigir {\c&H003AD2FF&}responsabilidades{\c&H00FFFFFF&}
+Dialogue: 0,0:02:09.18,0:02:09.48,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}a{\c&H00FFFFFF&} todos los
+Dialogue: 0,0:02:09.48,0:02:09.78,Cap,,0,0,0,,a {\c&H003AD2FF&}todos{\c&H00FFFFFF&} los
+Dialogue: 0,0:02:09.78,0:02:10.00,Cap,,0,0,0,,a todos {\c&H003AD2FF&}los{\c&H00FFFFFF&}
+Dialogue: 0,0:02:10.00,0:02:10.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}involucrados.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:11.36,0:02:12.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}1MDB{\c&H00FFFFFF&} comenzó como
+Dialogue: 0,0:02:12.12,0:02:12.76,Cap,,0,0,0,,1MDB {\c&H003AD2FF&}comenzó{\c&H00FFFFFF&} como
+Dialogue: 0,0:02:12.76,0:02:12.96,Cap,,0,0,0,,1MDB comenzó {\c&H003AD2FF&}como{\c&H00FFFFFF&}
+Dialogue: 0,0:02:12.96,0:02:13.20,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}una{\c&H00FFFFFF&} promesa de
+Dialogue: 0,0:02:13.20,0:02:13.76,Cap,,0,0,0,,una {\c&H003AD2FF&}promesa{\c&H00FFFFFF&} de
+Dialogue: 0,0:02:13.76,0:02:13.90,Cap,,0,0,0,,una promesa {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:02:13.90,0:02:14.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}desarrollo.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:14.80,0:02:15.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Terminó{\c&H00FFFFFF&} convertido
+Dialogue: 0,0:02:15.28,0:02:15.94,Cap,,0,0,0,,Terminó {\c&H003AD2FF&}convertido{\c&H00FFFFFF&}
+Dialogue: 0,0:02:15.94,0:02:16.18,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}en{\c&H00FFFFFF&} uno de
+Dialogue: 0,0:02:16.18,0:02:16.32,Cap,,0,0,0,,en {\c&H003AD2FF&}uno{\c&H00FFFFFF&} de
+Dialogue: 0,0:02:16.32,0:02:16.46,Cap,,0,0,0,,en uno {\c&H003AD2FF&}de{\c&H00FFFFFF&}
+Dialogue: 0,0:02:16.46,0:02:16.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}los{\c&H00FFFFFF&} mayores escándalos
+Dialogue: 0,0:02:16.60,0:02:17.20,Cap,,0,0,0,,los {\c&H003AD2FF&}mayores{\c&H00FFFFFF&} escándalos
+Dialogue: 0,0:02:17.20,0:02:17.92,Cap,,0,0,0,,los mayores {\c&H003AD2FF&}escándalos{\c&H00FFFFFF&}
+Dialogue: 0,0:02:17.92,0:02:18.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}financieros{\c&H00FFFFFF&} internacionales
+Dialogue: 0,0:02:18.46,0:02:19.42,Cap,,0,0,0,,financieros {\c&H003AD2FF&}internacionales{\c&H00FFFFFF&}
+Dialogue: 0,0:02:19.42,0:02:19.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}de{\c&H00FFFFFF&} nuestra época.
+Dialogue: 0,0:02:19.50,0:02:19.66,Cap,,0,0,0,,de {\c&H003AD2FF&}nuestra{\c&H00FFFFFF&} época.
+Dialogue: 0,0:02:19.66,0:02:20.48,Cap,,0,0,0,,de nuestra {\c&H003AD2FF&}época.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:20.82,0:02:21.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}Porque,{\c&H00FFFFFF&}
+Dialogue: 0,0:02:21.58,0:02:21.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}a{\c&H00FFFFFF&} veces,
+Dialogue: 0,0:02:21.66,0:02:22.22,Cap,,0,0,0,,a {\c&H003AD2FF&}veces,{\c&H00FFFFFF&}
+Dialogue: 0,0:02:22.42,0:02:22.52,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}la{\c&H00FFFFFF&} realidad supera
+Dialogue: 0,0:02:22.52,0:02:22.90,Cap,,0,0,0,,la {\c&H003AD2FF&}realidad{\c&H00FFFFFF&} supera
+Dialogue: 0,0:02:22.90,0:02:23.46,Cap,,0,0,0,,la realidad {\c&H003AD2FF&}supera{\c&H00FFFFFF&}
+Dialogue: 0,0:02:23.46,0:02:23.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,90,\fscx100\fscy100)}{\c&H003AD2FF&}cualquier{\c&H00FFFFFF&} película.
+Dialogue: 0,0:02:23.80,0:02:24.82,Cap,,0,0,0,,cualquier {\c&H003AD2FF&}película.{\c&H00FFFFFF&}

@@ -1,0 +1,16 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-akh", "title": "Akenatón: de pie, anuncia, brazos al sol, sentado, reverencia", "duration": 5, "snap": [0.8, 1.8, 2.8, 3.8, 4.8] },
+  { "id": "test-face", "title": "Caras: Akenatón y Nefertiti", "duration": 2, "snap": [1.0] },
+  { "id": "test-family", "title": "Familia real bajo los rayos de Atón", "duration": 3, "snap": [0.6, 2.6] },
+  { "id": "test-cast", "title": "Faraón antiguo, sacerdotes con incensario", "duration": 3, "snap": [0.8, 2.6] },
+  { "id": "test-valley", "title": "Valle del Nilo desde el aire", "duration": 3, "snap": [0.3, 2.7] },
+  { "id": "test-temple", "title": "Templo: colosos, obeliscos, pilono", "duration": 2, "snap": [1.0] },
+  { "id": "test-gods", "title": "Avenida de los dioses", "duration": 2, "snap": [1.0] },
+  { "id": "test-court", "title": "Patio de Atón y disco en el cielo", "duration": 2, "snap": [1.0] },
+  { "id": "test-hall", "title": "Sala de Amón: rayos, polvo, sacerdotes", "duration": 3, "snap": [0.5, 2.6] },
+  { "id": "test-amun", "title": "Amón dorado y ofrendas", "duration": 2.5, "snap": [2.2] },
+  { "id": "test-cart", "title": "Cartucho: viejo, cincelado, nuevo", "duration": 3, "snap": [0.5, 1.6, 2.8] }
+ ]
+}

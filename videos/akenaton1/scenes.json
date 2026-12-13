@@ -1,0 +1,466 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 72,
+  "key": "D"
+ },
+ "notes": "3D historical documentary: Akhenaten part 1. Golden light, deep shadows, Nile valley, temple of Amun, Aten court. Same skeleton and look for Akhenaten across the 3 parts.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "EGIPTO · SIGLO XIV a. C.",
+   "title": "Hace 3.300 años",
+   "highlight": "años",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "aerial drone high over the Nile at golden hour, moving forward over palms and fields",
+   "keys": [
+    {
+     "id": "nilo",
+     "at": 7,
+     "sfx": "whoosh",
+     "t": 3.12
+    }
+   ],
+   "t0": 0,
+   "t1": 4.19
+  },
+  {
+   "id": "reino",
+   "from": 10,
+   "type": "object",
+   "label": "EL ANTIGUO EGIPTO",
+   "title": "El reino más poderoso",
+   "highlight": "poderoso",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "drone descends toward the temple: pylon, colossi, obelisks, town",
+   "keys": [
+    {
+     "id": "poderoso",
+     "at": 14,
+     "sfx": "impact",
+     "t": 6.06
+    }
+   ],
+   "t0": 4.19,
+   "t1": 7.71
+  },
+  {
+   "id": "templos",
+   "from": 18,
+   "type": "object",
+   "label": "TEMPLOS",
+   "title": "Templos gigantes",
+   "highlight": "templos",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "crane up the pylon front with flags",
+   "keys": [
+    {
+     "id": "templos",
+     "at": 22,
+     "sfx": "thump",
+     "t": 9.82
+    }
+   ],
+   "t0": 7.71,
+   "t1": 11.01
+  },
+  {
+   "id": "estatuas",
+   "from": 24,
+   "type": "object",
+   "label": "COLOSOS",
+   "title": "Estatuas hasta el cielo",
+   "highlight": "cielo",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "low angle rising up a seated colossus to the sky",
+   "keys": [
+    {
+     "id": "cielo",
+     "at": 27,
+     "sfx": "whoosh",
+     "t": 11.96
+    }
+   ],
+   "t0": 11.01,
+   "t1": 13.13
+  },
+  {
+   "id": "dioses",
+   "from": 30,
+   "type": "object",
+   "label": "CIENTOS DE DIOSES",
+   "title": "Cientos de dioses",
+   "highlight": "dioses",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "dolly along the avenue of stone gods",
+   "keys": [
+    {
+     "id": "dioses",
+     "at": 35,
+     "sfx": "shimmer",
+     "t": 15.26
+    }
+   ],
+   "t0": 13.13,
+   "t1": 16.07
+  },
+  {
+   "id": "siglos",
+   "from": 36,
+   "type": "process",
+   "label": "DURANTE SIGLOS",
+   "title": "Cada faraón se inclinó",
+   "highlight": "inclinó",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "an old pharaoh in nemes bows before the stone Amun",
+   "keys": [
+    {
+     "id": "inclino",
+     "at": 41,
+     "sfx": "thump",
+     "t": 18.14
+    }
+   ],
+   "t0": 16.07,
+   "t1": 19.27
+  },
+  {
+   "id": "amon",
+   "from": 44,
+   "type": "object",
+   "label": "TEBAS",
+   "title": "Amón, el dios oculto",
+   "highlight": "oculto",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "INT dark hypostyle hall: dolly between columns to the golden Amun; lamps flare on 'Amón'",
+   "keys": [
+    {
+     "id": "amon",
+     "at": 56,
+     "sfx": "impact",
+     "t": 22.52
+    }
+   ],
+   "t0": 19.27,
+   "t1": 25.15
+  },
+  {
+   "id": "sacerdotes",
+   "from": 60,
+   "type": "process",
+   "label": "LOS SACERDOTES DE AMÓN",
+   "title": "Campos, ganado y oro",
+   "highlight": "oro",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "priests with censers walk to the altar; wheat, bull and gold pop onto the offering table",
+   "keys": [
+    {
+     "id": "campos",
+     "at": 65,
+     "sfx": "pop",
+     "t": 28.34
+    },
+    {
+     "id": "ganado",
+     "at": 66,
+     "sfx": "pop",
+     "t": 29.12
+    }
+   ],
+   "t0": 25.15,
+   "t1": 30.41
+  },
+  {
+   "id": "rivalizar",
+   "from": 68,
+   "type": "comparison",
+   "label": "ALGUNOS HISTORIADORES CREEN",
+   "title": "¿Tan poderosos como el faraón?",
+   "highlight": "faraón",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "terrace: the old king on his throne, the high priest standing beside him, low angle, slow push",
+   "keys": [
+    {
+     "id": "rival",
+     "at": 76,
+     "sfx": "riser",
+     "t": 33.04
+    }
+   ],
+   "t0": 30.41,
+   "t1": 35.33
+  },
+  {
+   "id": "joven",
+   "from": 82,
+   "type": "object",
+   "label": "EL NUEVO REY",
+   "title": "Amenhotep IV",
+   "highlight": "Amenhotep",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "young Amenhotep IV walks up the dais and sits on the throne",
+   "keys": [
+    {
+     "id": "trono",
+     "at": 87,
+     "sfx": "thump",
+     "t": 37.68
+    },
+    {
+     "id": "nombre",
+     "at": 90,
+     "sfx": "shimmer",
+     "t": 38.9
+    }
+   ],
+   "t0": 35.33,
+   "t1": 40.35
+  },
+  {
+   "id": "normal",
+   "from": 92,
+   "type": "object",
+   "label": "AL PRINCIPIO",
+   "title": "Todo parecía normal",
+   "highlight": "normal",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "wide on the terrace: the king seated, priests bow",
+   "keys": [
+    {
+     "id": "normal",
+     "at": 95,
+     "t": 41.54
+    }
+   ],
+   "t0": 40.35,
+   "t1": 42.51
+  },
+  {
+   "id": "aton",
+   "from": 97,
+   "type": "object",
+   "label": "UN DIOS CASI OLVIDADO",
+   "title": "Atón, el disco del sol",
+   "highlight": "Atón",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the open Aten court; the sun disc rises over it, rays fan out",
+   "keys": [
+    {
+     "id": "aton",
+     "at": 108,
+     "sfx": "shimmer",
+     "t": 46.56
+    }
+   ],
+   "t0": 42.51,
+   "t1": 48.44
+  },
+  {
+   "id": "impensable",
+   "from": 113,
+   "type": "question",
+   "label": "UN DÍA…",
+   "title": "Lo impensable",
+   "highlight": "impensable",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the sky darkens; the king rises from the throne, push in",
+   "keys": [
+    {
+     "id": "impensable",
+     "at": 118,
+     "sfx": "impact",
+     "t": 50.26
+    }
+   ],
+   "t0": 48.44,
+   "t1": 51.03
+  },
+  {
+   "id": "nombre",
+   "from": 119,
+   "type": "object",
+   "label": "UN NUEVO NOMBRE",
+   "title": "Akenatón: útil a Atón",
+   "highlight": "Akenatón",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the cartouche: old name is chiselled away on 'padre', the new golden name glows on 'Akenatón'",
+   "keys": [
+    {
+     "id": "padre",
+     "at": 124,
+     "sfx": "thump",
+     "t": 52.5
+    },
+    {
+     "id": "akenaton",
+     "at": 129,
+     "sfx": "impact",
+     "t": 54
+    }
+   ],
+   "t0": 51.03,
+   "t1": 56.87
+  },
+  {
+   "id": "rostro",
+   "from": 136,
+   "type": "object",
+   "label": "ATÓN",
+   "title": "Atón no tenía rostro",
+   "highlight": "rostro",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the sun disc in the sky, pure light, slow orbit",
+   "keys": [
+    {
+     "id": "rostro",
+     "at": 139,
+     "sfx": "shimmer",
+     "t": 57.98
+    }
+   ],
+   "t0": 56.87,
+   "t1": 61.07
+  },
+  {
+   "id": "manos",
+   "from": 149,
+   "type": "process",
+   "label": "RAYOS CON MANOS",
+   "title": "Manos que daban la vida",
+   "highlight": "vida",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "rays grow from the disc down to the royal family; ankh hands reach their faces on 'vida'",
+   "keys": [
+    {
+     "id": "vida",
+     "at": 159,
+     "sfx": "shimmer",
+     "t": 64.52
+    }
+   ],
+   "t0": 61.07,
+   "t1": 65.93
+  },
+  {
+   "id": "himnos",
+   "from": 164,
+   "type": "object",
+   "label": "SEGÚN SUS HIMNOS",
+   "title": "Solo él conocía a su dios",
+   "highlight": "dios",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "Akhenaten alone in the light, arms raised; priests bow in the shade behind",
+   "keys": [
+    {
+     "id": "solo",
+     "at": 169,
+     "t": 68
+    }
+   ],
+   "t0": 65.93,
+   "t1": 71.17
+  },
+  {
+   "id": "temblar",
+   "from": 178,
+   "type": "question",
+   "label": "LOS SACERDOTES DE AMÓN",
+   "title": "Su mundo empezó a temblar",
+   "highlight": "temblar",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "INT dark hall: priests look up, dust and stones fall, camera shakes on 'temblar'",
+   "keys": [
+    {
+     "id": "temblar",
+     "at": 186,
+     "sfx": "impact",
+     "t": 74.22
+    }
+   ],
+   "t0": 71.17,
+   "t1": 75.57
+  },
+  {
+   "id": "cierre",
+   "from": 189,
+   "type": "closing",
+   "label": "AKENATÓN",
+   "title": "Un hombre contra la tradición",
+   "highlight": "tradición",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "Akhenaten on the avenue facing the huge temple, arms raised to the sun; slow pull back",
+   "keys": [
+    {
+     "id": "tradicion",
+     "at": 199,
+     "sfx": "impact",
+     "t": 79.38
+    }
+   ],
+   "t0": 75.57,
+   "t1": 80.274
+  }
+ ],
+ "duration": 80.274
+}
