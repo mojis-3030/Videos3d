@@ -1,0 +1,10 @@
+{ "style": "2.5d_cartoon", "shots": [
+  { "id": "test-airport", "title": "Aeropuerto (golden) + escalera", "duration": 2, "snap": [0.2, 1.8] },
+  { "id": "test-seattle", "title": "Seattle de noche, lluvia, rayo", "duration": 2, "snap": [0.33, 1.5] },
+  { "id": "test-hall", "title": "Mostrador + boleto", "duration": 1, "snap": [0.5] },
+  { "id": "test-cabin", "title": "Cabina + maletín", "duration": 2, "snap": [0.3, 1.8] },
+  { "id": "test-storm", "title": "Tormenta, avión, salto", "duration": 2, "snap": [0.45, 1.5] },
+  { "id": "test-forest", "title": "Bosque de día", "duration": 1, "snap": [0.5] },
+  { "id": "test-river", "title": "Río 1980", "duration": 2, "snap": [1.5] },
+  { "id": "test-office", "title": "Oficina FBI", "duration": 1, "snap": [0.5] }
+] }

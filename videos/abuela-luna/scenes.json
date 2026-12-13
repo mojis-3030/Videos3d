@@ -1,0 +1,312 @@
+{
+ "style": "2.5d_cartoon",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 104,
+  "key": "D"
+ },
+ "notes": "Absurd story told like gossip. Night with neon (night light), saturated colours. Grandma's cut-away room, the wolves' hill, Norway with aurora. Hook sign ¿LA LUNA EN VENTA? the first 3 s (added on top).",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Historia absurda",
+   "title": "Mi abuela vendió la Luna",
+   "highlight": "Luna",
+   "visual": "giant moon in the starry sky; crane down to grandma's neon room where she types on her laptop",
+   "keys": [
+    {
+     "id": "laptop",
+     "at": 6,
+     "sfx": "pop",
+     "t": 1.6
+    },
+    {
+     "id": "days",
+     "at": 16,
+     "t": 4.4
+    }
+   ],
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "t0": 0,
+   "t1": 5.31
+  },
+  {
+   "id": "ad",
+   "from": 18,
+   "type": "object",
+   "label": "El anuncio",
+   "title": "Luna. Poco uso. Un lado feo.",
+   "highlight": "feo",
+   "visual": "push in on grandma; the listing window pops above the laptop; on 'feo' the moon shows its ugly side; the price tag pops",
+   "keys": [
+    {
+     "id": "clock",
+     "at": 22,
+     "sfx": "tick",
+     "t": 6.32
+    },
+    {
+     "id": "list",
+     "at": 26,
+     "sfx": "pop",
+     "t": 7.62
+    },
+    {
+     "id": "ugly",
+     "at": 33,
+     "sfx": "fail",
+     "t": 9.8
+    },
+    {
+     "id": "tag",
+     "at": 35,
+     "sfx": "pop",
+     "t": 10.78
+    }
+   ],
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "t0": 5.31,
+   "t1": 11.59
+  },
+  {
+   "id": "buyer",
+   "from": 36,
+   "type": "object",
+   "label": "El comprador",
+   "title": "Pagó con cupones",
+   "highlight": "cupones",
+   "visual": "grandma laughs; cut to Norway with aurora: the tall man hugs the moon; coupons rain down",
+   "keys": [
+    {
+     "id": "norway",
+     "at": 37,
+     "sfx": "whoosh",
+     "t": 12.44
+    },
+    {
+     "id": "coupons",
+     "at": 45,
+     "sfx": "pop",
+     "t": 14.5
+    }
+   ],
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "t0": 11.59,
+   "t1": 15.85
+  },
+  {
+   "id": "empty",
+   "from": 48,
+   "type": "object",
+   "label": "Esa noche",
+   "title": "El cielo estaba vacío",
+   "highlight": "vacío",
+   "visual": "camera tilts up into the starry sky: there is no moon",
+   "keys": [
+    {
+     "id": "empty",
+     "at": 51,
+     "sfx": "fail",
+     "t": 16.76
+    }
+   ],
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "t0": 15.85,
+   "t1": 17.95
+  },
+  {
+   "id": "wolves",
+   "from": 54,
+   "type": "object",
+   "label": "Los lobos",
+   "title": "¿A qué aúllan los lobos?",
+   "highlight": "lobos",
+   "visual": "the hill: three confused wolves; one howls at the flickering neon street lamp",
+   "keys": [
+    {
+     "id": "confused",
+     "at": 56,
+     "t": 18.72
+    },
+    {
+     "id": "howl",
+     "at": 63,
+     "sfx": "whoosh",
+     "t": 20.6
+    }
+   ],
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "t0": 17.95,
+   "t1": 22.52
+  },
+  {
+   "id": "twist",
+   "from": 70,
+   "type": "question",
+   "label": "Lo raro",
+   "title": "¡Y la devolvió!",
+   "highlight": "devolvió",
+   "visual": "snap zoom on the howling wolf; cut to Norway: the man kicks the moon back, it flies away",
+   "keys": [
+    {
+     "id": "snap",
+     "at": 75,
+     "sfx": "scratch",
+     "t": 23.64
+    },
+    {
+     "id": "back",
+     "at": 82,
+     "sfx": "whoosh",
+     "t": 25.3
+    }
+   ],
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "t0": 22.52,
+   "t1": 26.22
+  },
+  {
+   "id": "bright",
+   "from": 84,
+   "type": "object",
+   "label": "Su excusa",
+   "title": "Brillaba demasiado",
+   "highlight": "demasiado",
+   "visual": "the man in pajamas, sleepy, next to the moon that glows brighter and brighter",
+   "keys": [
+    {
+     "id": "glow",
+     "at": 89,
+     "sfx": "shimmer",
+     "t": 27.64
+    }
+   ],
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "t0": 26.22,
+   "t1": 29.83
+  },
+  {
+   "id": "closet",
+   "from": 96,
+   "type": "object",
+   "label": "Ahora",
+   "title": "La Luna, en el armario",
+   "highlight": "armario",
+   "visual": "back in the room: grandma opens the wardrobe, the moon glows among the coats",
+   "keys": [
+    {
+     "id": "open",
+     "at": 105,
+     "sfx": "shimmer",
+     "t": 32.1
+    }
+   ],
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "t0": 29.83,
+   "t1": 33.87
+  },
+  {
+   "id": "cry",
+   "from": 110,
+   "type": "object",
+   "label": "Anoche",
+   "title": "La escuché llorar",
+   "highlight": "llorar",
+   "visual": "closed wardrobe, light leaking through the gap, slow push in; tears drip out",
+   "keys": [
+    {
+     "id": "tears",
+     "at": 114,
+     "sfx": "thump",
+     "t": 35.54
+    }
+   ],
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "t0": 33.87,
+   "t1": 36.53
+  },
+  {
+   "id": "question",
+   "from": 117,
+   "type": "comparison",
+   "label": "Tú decides",
+   "title": "¿Vender o colgar en el cielo?",
+   "highlight": "vender",
+   "visual": "the sad moon between a sale tag (left) and the starry sky (right)",
+   "keys": [
+    {
+     "id": "sell",
+     "at": 120,
+     "sfx": "pop",
+     "t": 37.28
+    },
+    {
+     "id": "sky",
+     "at": 123,
+     "sfx": "shimmer",
+     "t": 38.02
+    }
+   ],
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "t0": 36.53,
+   "t1": 39.41
+  },
+  {
+   "id": "loop",
+   "from": 129,
+   "type": "closing",
+   "label": "Comenta",
+   "title": "Ya escribe otro anuncio",
+   "highlight": "anuncio",
+   "visual": "grandma back at her laptop with a sly grin, the listing pops again: loops to the start",
+   "keys": [
+    {
+     "id": "again",
+     "at": 135,
+     "sfx": "pop",
+     "t": 41.42
+    }
+   ],
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "t0": 39.41,
+   "t1": 42.841
+  }
+ ],
+ "duration": 42.841
+}

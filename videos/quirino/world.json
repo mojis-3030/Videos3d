@@ -1,0 +1,10 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-truck", "title": "Truck charging, rain, traffic", "duration": 2, "snap": [0.1, 1.9] },
+  { "id": "test-police", "title": "Police, agents, rear doors", "duration": 2, "snap": [1.9] },
+  { "id": "test-noir", "title": "Noir studio: man, newspaper, pile", "duration": 2, "snap": [1.5] },
+  { "id": "test-map", "title": "Map flight", "duration": 2, "snap": [1.0] },
+  { "id": "test-props", "title": "Gavel, calendar, hourglass, dominoes", "duration": 2, "snap": [1.9] }
+ ]
+}

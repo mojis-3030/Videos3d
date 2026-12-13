@@ -1,0 +1,786 @@
+{
+ "style": "2.5d_cartoon",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 88,
+  "key": "D"
+ },
+ "notes": "True-crime 2.5D cartoon with an added night light: D. B. Cooper. Hook: the airliner thunders over the camera in a storm from frame 0. Re-hooks every 10-15 s.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Caso sin resolver",
+   "title": "24 de noviembre de 1971",
+   "highlight": "1971",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "storm: the airliner thunders over the camera from frame 0, lightning; sign 1971 CASO SIN RESOLVER",
+   "keys": [
+    {
+     "id": "y1971",
+     "at": 4,
+     "sfx": "riser",
+     "t": 1.48
+    }
+   ],
+   "t0": 0,
+   "t1": 5.03
+  },
+  {
+   "id": "portland",
+   "from": 10,
+   "type": "object",
+   "label": "Portland",
+   "title": "Un hombre tranquilo",
+   "highlight": "hombre",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "airport golden: crane down from the tower to the man in a dark suit walking to the terminal",
+   "keys": [
+    {
+     "id": "hombre",
+     "at": 16,
+     "sfx": "whoosh",
+     "t": 6.96
+    },
+    {
+     "id": "corbata",
+     "at": 22,
+     "t": 8.92
+    }
+   ],
+   "t0": 5.03,
+   "t1": 9.74
+  },
+  {
+   "id": "boleto",
+   "from": 24,
+   "type": "stat",
+   "label": "El boleto",
+   "title": "Un boleto de ida",
+   "highlight": "boleto",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "ticket hall: he pays cash, ticket card pops: $18.52",
+   "keys": [
+    {
+     "id": "boleto",
+     "at": 26,
+     "sfx": "pop",
+     "t": 10.32
+    },
+    {
+     "id": "precio",
+     "at": 34,
+     "sfx": "tick",
+     "t": 13
+    }
+   ],
+   "t0": 9.74,
+   "t1": 15.37
+  },
+  {
+   "id": "nombre",
+   "from": 39,
+   "type": "object",
+   "label": "Su nombre",
+   "title": "Dice llamarse Dan Cooper",
+   "highlight": "Cooper",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "push-in on his face with sunglasses, tag DAN COOPER",
+   "keys": [
+    {
+     "id": "dan",
+     "at": 43,
+     "sfx": "hit",
+     "t": 16.42
+    }
+   ],
+   "t0": 15.37,
+   "t1": 17.57
+  },
+  {
+   "id": "sube",
+   "from": 45,
+   "type": "object",
+   "label": "El vuelo 305",
+   "title": "Sube al avión",
+   "highlight": "avión",
+   "mood": "calm",
+   "ambience": [
+    "room"
+   ],
+   "visual": "cabin: he walks the aisle, sits in the last row, a bourbon appears",
+   "keys": [
+    {
+     "id": "bourbon",
+     "at": 55,
+     "sfx": "pop",
+     "t": 20.3
+    }
+   ],
+   "t0": 17.57,
+   "t1": 21.27
+  },
+  {
+   "id": "nota",
+   "from": 58,
+   "type": "object",
+   "label": "La nota",
+   "title": "Nada raro… hasta la nota",
+   "highlight": "nota",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "cabin: he hands a folded note to the flight attendant",
+   "keys": [
+    {
+     "id": "nota",
+     "at": 65,
+     "sfx": "zip",
+     "t": 23.18
+    }
+   ],
+   "t0": 21.27,
+   "t1": 24.17
+  },
+  {
+   "id": "telefono",
+   "from": 69,
+   "type": "object",
+   "label": "La azafata",
+   "title": "Cree que es su teléfono",
+   "highlight": "teléfono",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "she pockets the note smiling; a heart effect",
+   "keys": [
+    {
+     "id": "telefono",
+     "at": 78,
+     "sfx": "pop",
+     "t": 26.54
+    }
+   ],
+   "t0": 24.17,
+   "t1": 27.4
+  },
+  {
+   "id": "susurra",
+   "from": 81,
+   "type": "object",
+   "label": "El susurro",
+   "title": "Él se acerca y susurra",
+   "highlight": "susurra",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "slow push-in, he leans toward her",
+   "keys": [
+    {
+     "id": "susurra",
+     "at": 84,
+     "sfx": "whoosh",
+     "t": 28.4
+    }
+   ],
+   "t0": 27.4,
+   "t1": 29.45
+  },
+  {
+   "id": "bomba",
+   "from": 87,
+   "type": "question",
+   "label": "La amenaza",
+   "title": "Tengo una bomba",
+   "highlight": "bomba",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "snap zoom: her face in shock, red flash, sign ¿UNA BOMBA?",
+   "keys": [
+    {
+     "id": "bomba",
+     "at": 94,
+     "sfx": "impact",
+     "t": 32.3
+    }
+   ],
+   "t0": 29.45,
+   "t1": 33.12
+  },
+  {
+   "id": "maletin",
+   "from": 95,
+   "type": "object",
+   "label": "El maletín",
+   "title": "Cables y cilindros rojos",
+   "highlight": "cilindros",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the briefcase opens: red cylinders and wires, camera dives in",
+   "keys": [
+    {
+     "id": "abre",
+     "at": 96,
+     "sfx": "scratch",
+     "t": 33.3
+    },
+    {
+     "id": "cilindros",
+     "at": 103,
+     "sfx": "thump",
+     "t": 35.42
+    }
+   ],
+   "t0": 33.12,
+   "t1": 36.43
+  },
+  {
+   "id": "exigencias",
+   "from": 105,
+   "type": "stat",
+   "label": "Sus exigencias",
+   "title": "200 mil dólares y paracaídas",
+   "highlight": "paracaídas",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "money stacks and four parachutes drop in around him",
+   "keys": [
+    {
+     "id": "dinero",
+     "at": 107,
+     "sfx": "hit",
+     "t": 37.92
+    },
+    {
+     "id": "paracaidas",
+     "at": 115,
+     "sfx": "thump",
+     "t": 40.46
+    }
+   ],
+   "t0": 36.43,
+   "t1": 41.71
+  },
+  {
+   "id": "seattle",
+   "from": 117,
+   "type": "process",
+   "label": "Seattle",
+   "title": "El FBI le entrega el dinero",
+   "highlight": "dinero",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "Seattle at night in the rain: agents hand the bag at the aft stair; passengers walk off",
+   "keys": [
+    {
+     "id": "entrega",
+     "at": 122,
+     "sfx": "thump",
+     "t": 43.38
+    },
+    {
+     "id": "bajar",
+     "at": 127,
+     "sfx": "whoosh",
+     "t": 44.92
+    },
+    {
+     "id": "n36",
+     "at": 130,
+     "sfx": "tick",
+     "t": 45.46
+    }
+   ],
+   "t0": 41.71,
+   "t1": 46.66
+  },
+  {
+   "id": "orden",
+   "from": 132,
+   "type": "question",
+   "label": "La orden",
+   "title": "Despegar rumbo a México",
+   "highlight": "México",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the plane rolls and takes off in the rain, landing lights; tags RUMBO A MÉXICO / BAJO Y LENTO",
+   "keys": [
+    {
+     "id": "mexico",
+     "at": 144,
+     "sfx": "whoosh",
+     "t": 50.12
+    },
+    {
+     "id": "lento",
+     "at": 146,
+     "sfx": "tick",
+     "t": 51.14
+    }
+   ],
+   "t0": 46.66,
+   "t1": 52.51
+  },
+  {
+   "id": "aire",
+   "from": 149,
+   "type": "process",
+   "label": "En el aire",
+   "title": "De noche y con lluvia",
+   "highlight": "lluvia",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "storm flight beside the plane; the rear stair lowers into the wind",
+   "keys": [
+    {
+     "id": "abre",
+     "at": 158,
+     "sfx": "riser",
+     "t": 55.08
+    }
+   ],
+   "t0": 52.51,
+   "t1": 56.8
+  },
+  {
+   "id": "salta",
+   "from": 164,
+   "type": "object",
+   "label": "El salto",
+   "title": "Y salta",
+   "highlight": "salta",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "he jumps from the stair; camera falls with him; lightning; the chute opens",
+   "keys": [
+    {
+     "id": "salta",
+     "at": 165,
+     "sfx": "impact",
+     "t": 57.26
+    },
+    {
+     "id": "tormenta",
+     "at": 174,
+     "sfx": "hit",
+     "t": 60.08
+    }
+   ],
+   "t0": 56.8,
+   "t1": 61.02
+  },
+  {
+   "id": "bosques",
+   "from": 177,
+   "type": "question",
+   "label": "Desapareció",
+   "title": "Nunca lo volvieron a ver",
+   "highlight": "ver",
+   "mood": "dark",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the canopy sinks into the black forest; camera pulls back; NUNCA LO ENCONTRARON",
+   "keys": [
+    {
+     "id": "bosques",
+     "at": 179,
+     "sfx": "whoosh",
+     "t": 61.48
+    },
+    {
+     "id": "nunca",
+     "at": 185,
+     "sfx": "thump",
+     "t": 63.68
+    }
+   ],
+   "t0": 61.02,
+   "t1": 65.15
+  },
+  {
+   "id": "busqueda",
+   "from": 190,
+   "type": "process",
+   "label": "La búsqueda",
+   "title": "Cientos de agentes buscaron",
+   "highlight": "agentes",
+   "mood": "dark",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "day forest: agents search with flashlights, three red X: cuerpo, paracaídas, rastro",
+   "keys": [
+    {
+     "id": "cuerpo",
+     "at": 199,
+     "sfx": "fail",
+     "t": 68.24
+    },
+    {
+     "id": "paracaidas",
+     "at": 201,
+     "sfx": "fail",
+     "t": 69.38
+    },
+    {
+     "id": "rastro",
+     "at": 202,
+     "sfx": "fail",
+     "t": 69.52
+    }
+   ],
+   "t0": 65.15,
+   "t1": 71.17
+  },
+  {
+   "id": "corbata",
+   "from": 205,
+   "type": "object",
+   "label": "La pista",
+   "title": "Solo dejó su corbata",
+   "highlight": "corbata",
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "visual": "empty cabin seat at night, the black tie glows in a spotlight",
+   "keys": [
+    {
+     "id": "corbata",
+     "at": 211,
+     "sfx": "shimmer",
+     "t": 72.78
+    }
+   ],
+   "t0": 71.17,
+   "t1": 74.35
+  },
+  {
+   "id": "nueve",
+   "from": 214,
+   "type": "stat",
+   "label": "1980",
+   "title": "Nueve años después",
+   "highlight": "después",
+   "mood": "wonder",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "time jump to golden river bank: a kid plays in the sand",
+   "keys": [
+    {
+     "id": "y1980",
+     "at": 218,
+     "sfx": "riser",
+     "t": 75.78
+    },
+    {
+     "id": "nino",
+     "at": 220,
+     "t": 77.22
+    }
+   ],
+   "t0": 74.35,
+   "t1": 79.76
+  },
+  {
+   "id": "encontro",
+   "from": 231,
+   "type": "stat",
+   "label": "El hallazgo",
+   "title": "Billetes enterrados en la arena",
+   "highlight": "arena",
+   "mood": "wonder",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "the kid digs up rotten bills, they flutter up: $5.800",
+   "keys": [
+    {
+     "id": "billetes",
+     "at": 233,
+     "sfx": "pop",
+     "t": 80.4
+    },
+    {
+     "id": "dolares",
+     "at": 239,
+     "sfx": "hit",
+     "t": 82.7
+    }
+   ],
+   "t0": 79.76,
+   "t1": 84.83
+  },
+  {
+   "id": "serie",
+   "from": 242,
+   "type": "object",
+   "label": "La prueba",
+   "title": "Los números coincidían",
+   "highlight": "coincidían",
+   "mood": "energetic",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "close on a bill: serial numbers match, green check",
+   "keys": [
+    {
+     "id": "era",
+     "at": 247,
+     "sfx": "impact",
+     "t": 86.92
+    }
+   ],
+   "t0": 84.83,
+   "t1": 88.15
+  },
+  {
+   "id": "unico",
+   "from": 252,
+   "type": "stat",
+   "label": "El resto",
+   "title": "Ni un billete más",
+   "highlight": "billete",
+   "mood": "dark",
+   "ambience": [
+    "forest"
+   ],
+   "visual": "the bills blow away and vanish into the dusk",
+   "keys": [
+    {
+     "id": "ni",
+     "at": 260,
+     "sfx": "fail",
+     "t": 91.16
+    }
+   ],
+   "t0": 88.15,
+   "t1": 92.69
+  },
+  {
+   "id": "murio",
+   "from": 265,
+   "type": "question",
+   "label": "Las preguntas",
+   "title": "¿Murió en el salto?",
+   "highlight": "salto",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "night forest: the torn chute hanging in a pine, question mark",
+   "keys": [
+    {
+     "id": "murio",
+     "at": 270,
+     "sfx": "thump",
+     "t": 94.6
+    }
+   ],
+   "t0": 92.69,
+   "t1": 95.69
+  },
+  {
+   "id": "otro",
+   "from": 274,
+   "type": "question",
+   "label": "Las preguntas",
+   "title": "¿O vivió con otro nombre?",
+   "highlight": "nombre",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "golden suburb: a quiet man in sunglasses waters his lawn; then the river money",
+   "keys": [
+    {
+     "id": "nombre",
+     "at": 279,
+     "sfx": "pop",
+     "t": 97.7
+    },
+    {
+     "id": "rio",
+     "at": 284,
+     "sfx": "whoosh",
+     "t": 99.2
+    }
+   ],
+   "t0": 95.69,
+   "t1": 100.01
+  },
+  {
+   "id": "cerrado",
+   "from": 287,
+   "type": "stat",
+   "label": "2016",
+   "title": "El FBI cerró el caso",
+   "highlight": "caso",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "FBI office at night, neon: the NORJAK file gets stamped CERRADO",
+   "keys": [
+    {
+     "id": "cerro",
+     "at": 295,
+     "sfx": "impact",
+     "t": 103.48
+    },
+    {
+     "id": "sin",
+     "at": 300,
+     "sfx": "thump",
+     "t": 105.7
+    }
+   ],
+   "t0": 100.01,
+   "t1": 106.51
+  },
+  {
+   "id": "unico2",
+   "from": 302,
+   "type": "stat",
+   "label": "Historia",
+   "title": "Único secuestro sin resolver",
+   "highlight": "resolver",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the plane flies away into the storm, wide; tag ÚNICO SIN RESOLVER",
+   "keys": [
+    {
+     "id": "unico",
+     "at": 304,
+     "sfx": "hit",
+     "t": 107.08
+    },
+    {
+     "id": "resolver",
+     "at": 308,
+     "sfx": "shimmer",
+     "t": 108.52
+    }
+   ],
+   "t0": 106.51,
+   "t1": 110.38
+  },
+  {
+   "id": "periodista",
+   "from": 315,
+   "type": "object",
+   "label": "Un error",
+   "title": "Fue un error de un periodista",
+   "highlight": "periodista",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "newspaper D. B. COOPER; a red line strikes D. B.; a reporter at the typewriter",
+   "keys": [
+    {
+     "id": "db",
+     "at": 317,
+     "sfx": "scratch",
+     "t": 111.48
+    },
+    {
+     "id": "error",
+     "at": 326,
+     "sfx": "pop",
+     "t": 113.96
+    }
+   ],
+   "t0": 110.38,
+   "t1": 115.11
+  },
+  {
+   "id": "tuque",
+   "from": 330,
+   "type": "question",
+   "label": "Tu opinión",
+   "title": "¿Murió o se salió con la suya?",
+   "highlight": "suya",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "night hill under the moon: the man in sunglasses looks back and smiles",
+   "keys": [
+    {
+     "id": "murio",
+     "at": 333,
+     "sfx": "thump",
+     "t": 116.22
+    },
+    {
+     "id": "salio",
+     "at": 336,
+     "sfx": "pop",
+     "t": 117.02
+    }
+   ],
+   "t0": 115.11,
+   "t1": 117.96
+  },
+  {
+   "id": "cta",
+   "from": 340,
+   "type": "closing",
+   "label": "Sígueme",
+   "title": "Más casos reales",
+   "highlight": "casos",
+   "mood": "triumphant",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the plane crosses the moon; CTA SÍGUEME + COMENTA",
+   "keys": [
+    {
+     "id": "sigueme",
+     "at": 346,
+     "sfx": "pop",
+     "t": 119.48
+    }
+   ],
+   "t0": 117.96,
+   "t1": 121.287
+  }
+ ],
+ "duration": 121.287
+}

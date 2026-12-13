@@ -1,0 +1,743 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 92,
+  "key": "D"
+ },
+ "notes": "True-crime 3D story at night. The man is always a faceless silhouette. Hook: a giant truck charging at the camera in the rain, sign 18 DIC 2004 from frame 0. Highway set, noir studio set, map set.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Caso real",
+   "title": "18 de diciembre de 2004",
+   "highlight": "2004",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "road-low: the giant truck charges at the camera in the rain, headlights blinding; sign 18 DIC 2004 from frame 0",
+   "keys": [
+    {
+     "id": "dic",
+     "at": 2,
+     "sfx": "riser",
+     "t": 0.78
+    }
+   ],
+   "t0": 0,
+   "t1": 2.81
+  },
+  {
+   "id": "navidad",
+   "from": 5,
+   "type": "object",
+   "label": "Caso real",
+   "title": "Siete días antes de Navidad",
+   "highlight": "Navidad",
+   "mood": "dark",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "track-side: tracking alongside the truck past lamps with Christmas bulbs; label 7 DÍAS PARA NAVIDAD",
+   "keys": [
+    {
+     "id": "siete",
+     "at": 6,
+     "sfx": "tick",
+     "t": 3.68
+    }
+   ],
+   "t0": 2.81,
+   "t1": 5.43
+  },
+  {
+   "id": "autopista",
+   "from": 10,
+   "type": "object",
+   "label": "Autopista Duarte",
+   "title": "Un camión entre los carros",
+   "highlight": "camión",
+   "mood": "dark",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "crane-high: over the highway, traffic, the truck among the cars",
+   "keys": [
+    {
+     "id": "avanza",
+     "at": 23,
+     "sfx": "whoosh",
+     "t": 9.46
+    }
+   ],
+   "t0": 5.43,
+   "t1": 10.73
+  },
+  {
+   "id": "nadie",
+   "from": 26,
+   "type": "object",
+   "label": "Autopista Duarte",
+   "title": "Nadie lo mira dos veces",
+   "highlight": "nadie",
+   "mood": "dark",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "road-low behind: cars pass, the truck passes by, nobody looks",
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 28,
+     "sfx": "whoosh",
+     "t": 12.04
+    }
+   ],
+   "t0": 10.73,
+   "t1": 13.59
+  },
+  {
+   "id": "detienen",
+   "from": 33,
+   "type": "object",
+   "label": "El operativo",
+   "title": "Hasta que lo detienen",
+   "highlight": "detienen",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "orbit-truck: sirens flash red/blue, the truck stops, agents surround it with flashlights",
+   "keys": [
+    {
+     "id": "detienen",
+     "at": 36,
+     "sfx": "hit",
+     "t": 14.36
+    },
+    {
+     "id": "rodean",
+     "at": 39,
+     "sfx": "thump",
+     "t": 15.72
+    }
+   ],
+   "t0": 13.59,
+   "t1": 16.91
+  },
+  {
+   "id": "carga",
+   "from": 42,
+   "type": "object",
+   "label": "El operativo",
+   "title": "Abren la carga",
+   "highlight": "carga",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "rear-doors: the doors swing open, cold light, a wall of packages; +1.300 KG",
+   "keys": [
+    {
+     "id": "abren",
+     "at": 42,
+     "sfx": "zip",
+     "t": 17.16
+    },
+    {
+     "id": "encuentran",
+     "at": 47,
+     "sfx": "impact",
+     "t": 18.86
+    },
+    {
+     "id": "kilos",
+     "at": 52,
+     "sfx": "tick",
+     "t": 20.42
+    }
+   ],
+   "t0": 16.91,
+   "t1": 21.91
+  },
+  {
+   "id": "dinero",
+   "from": 55,
+   "type": "stat",
+   "label": "Según la prensa",
+   "title": "Unos 30 millones de dólares",
+   "highlight": "30 millones",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "noir: bills rain over the package pile; $30 MILLONES",
+   "keys": [
+    {
+     "id": "treinta",
+     "at": 62,
+     "sfx": "impact",
+     "t": 24.44
+    }
+   ],
+   "t0": 21.91,
+   "t1": 26.19
+  },
+  {
+   "id": "sorpresa",
+   "from": 66,
+   "type": "question",
+   "label": "El giro",
+   "title": "La sorpresa no era la droga",
+   "highlight": "sorpresa",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "noir-push: darkness, the spotlight snaps on a faceless man in a fedora",
+   "keys": [
+    {
+     "id": "sorpresa",
+     "at": 69,
+     "sfx": "whoosh",
+     "t": 27.28
+    },
+    {
+     "id": "nombre",
+     "at": 78,
+     "sfx": "hit",
+     "t": 30.3
+    }
+   ],
+   "t0": 26.19,
+   "t1": 31.45
+  },
+  {
+   "id": "nombre",
+   "from": 81,
+   "type": "object",
+   "label": "El dueño",
+   "title": "Quirino Paulino",
+   "highlight": "Quirino",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "newspaper spins in: QUIRINO PAULINO; a military cap drops on him: EXCAPITÁN",
+   "keys": [
+    {
+     "id": "quirino",
+     "at": 81,
+     "sfx": "impact",
+     "t": 31.7
+    },
+    {
+     "id": "capitan",
+     "at": 90,
+     "sfx": "thump",
+     "t": 35.06
+    }
+   ],
+   "t0": 31.45,
+   "t1": 36.85
+  },
+  {
+   "id": "adentro",
+   "from": 94,
+   "type": "object",
+   "label": "El dueño",
+   "title": "Conocía el sistema por dentro",
+   "highlight": "dentro",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "noir-orbit low around the silhouette, long shadow; DESDE ADENTRO",
+   "keys": [
+    {
+     "id": "adentro",
+     "at": 98,
+     "sfx": "tick",
+     "t": 38.08
+    }
+   ],
+   "t0": 36.85,
+   "t1": 40.3
+  },
+  {
+   "id": "toneladas",
+   "from": 104,
+   "type": "stat",
+   "label": "Según EE. UU.",
+   "title": "Más de 30 toneladas",
+   "highlight": "30 toneladas",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "pile-crane: the package pile grows huge, dwarfing the man; +30 TONELADAS",
+   "keys": [
+    {
+     "id": "autoridades",
+     "at": 107,
+     "sfx": "tick",
+     "t": 41.02
+    },
+    {
+     "id": "treinta",
+     "at": 117,
+     "sfx": "impact",
+     "t": 44.56
+    }
+   ],
+   "t0": 40.3,
+   "t1": 46.41
+  },
+  {
+   "id": "fachada",
+   "from": 121,
+   "type": "object",
+   "label": "Por fuera",
+   "title": "Dinero, propiedades y amigos",
+   "highlight": "amigos",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "crane: money stacks, a mansion with lit windows, two silhouettes shaking hands on a tall tower",
+   "keys": [
+    {
+     "id": "dinero",
+     "at": 129,
+     "sfx": "pop",
+     "t": 49
+    },
+    {
+     "id": "propiedades",
+     "at": 131,
+     "sfx": "pop",
+     "t": 49.82
+    },
+    {
+     "id": "altos",
+     "at": 142,
+     "sfx": "whoosh",
+     "t": 53.3
+    }
+   ],
+   "t0": 46.41,
+   "t1": 54.66
+  },
+  {
+   "id": "intocable",
+   "from": 145,
+   "type": "question",
+   "label": "¿Intocable?",
+   "title": "Pero EE. UU. lo buscaba",
+   "highlight": "buscaba",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "INTOCABLE stamp; searchlight sweeps and a red crosshair locks on him: BUSCADO",
+   "keys": [
+    {
+     "id": "intocable",
+     "at": 151,
+     "sfx": "hit",
+     "t": 56.34
+    },
+    {
+     "id": "buscando",
+     "at": 156,
+     "sfx": "riser",
+     "t": 58.62
+    }
+   ],
+   "t0": 54.66,
+   "t1": 59.61
+  },
+  {
+   "id": "extradicion",
+   "from": 158,
+   "type": "object",
+   "label": "Febrero 2005",
+   "title": "Extraditado a Nueva York",
+   "highlight": "Nueva York",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "map-follow: plane flies from Santo Domingo to New York with a glowing trail; FEB 2005",
+   "keys": [
+    {
+     "id": "febrero",
+     "at": 162,
+     "sfx": "tick",
+     "t": 61.08
+    },
+    {
+     "id": "extraditado",
+     "at": 167,
+     "sfx": "whoosh",
+     "t": 63.2
+    }
+   ],
+   "t0": 59.61,
+   "t1": 64.61
+  },
+  {
+   "id": "pregunta",
+   "from": 171,
+   "type": "question",
+   "label": "La pregunta",
+   "title": "¿Qué iba a decir?",
+   "highlight": "decir",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "table-close: interrogation table under a swinging lamp, tape recorder; ghost silhouettes appear behind: NO TRABAJA SOLO",
+   "keys": [
+    {
+     "id": "decir",
+     "at": 180,
+     "sfx": "tick",
+     "t": 67.6
+    },
+    {
+     "id": "hombre",
+     "at": 182,
+     "sfx": "riser",
+     "t": 68.48
+    }
+   ],
+   "t0": 64.61,
+   "t1": 70.53
+  },
+  {
+   "id": "culpable",
+   "from": 188,
+   "type": "object",
+   "label": "En Nueva York",
+   "title": "Se declaró culpable",
+   "highlight": "culpable",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "gavel-close: the gavel slams; CULPABLE stamp",
+   "keys": [
+    {
+     "id": "culpable",
+     "at": 193,
+     "sfx": "hit",
+     "t": 71.94
+    }
+   ],
+   "t0": 70.53,
+   "t1": 74.61
+  },
+  {
+   "id": "trato",
+   "from": 202,
+   "type": "object",
+   "label": "El trato",
+   "title": "Testigo cooperante",
+   "highlight": "cooperante",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the agreement is signed with a pen; TESTIGO COOPERANTE",
+   "keys": [
+    {
+     "id": "trato",
+     "at": 205,
+     "sfx": "pop",
+     "t": 75.98
+    },
+    {
+     "id": "testigo",
+     "at": 210,
+     "sfx": "tick",
+     "t": 77.56
+    }
+   ],
+   "t0": 74.61,
+   "t1": 78.77
+  },
+  {
+   "id": "filtrados",
+   "from": 212,
+   "type": "object",
+   "label": "Documentos filtrados",
+   "title": "Política y ejército",
+   "highlight": "ejército",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "papers CONFIDENCIAL fly around the man; labels POLÍTICA, EJÉRCITO",
+   "keys": [
+    {
+     "id": "documentos",
+     "at": 213,
+     "sfx": "whoosh",
+     "t": 79.36
+    },
+    {
+     "id": "politica",
+     "at": 228,
+     "sfx": "pop",
+     "t": 83.82
+    }
+   ],
+   "t0": 78.77,
+   "t1": 85.24
+  },
+  {
+   "id": "misterio",
+   "from": 233,
+   "type": "question",
+   "label": "El misterio",
+   "title": "Lo que contó sigue oculto",
+   "highlight": "oculto",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the papers fall into the dark, the light dims; a big ? and SECRETO stamp",
+   "keys": [
+    {
+     "id": "misterio",
+     "at": 237,
+     "sfx": "shimmer",
+     "t": 86.78
+    }
+   ],
+   "t0": 85.24,
+   "t1": 88.38
+  },
+  {
+   "id": "carteles",
+   "from": 242,
+   "type": "object",
+   "label": "Según la prensa",
+   "title": "Golpe a un cartel colombiano",
+   "highlight": "cartel",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "domino-track: a long row of dominoes falls in a chain; CARTEL COLOMBIANO",
+   "keys": [
+    {
+     "id": "golpear",
+     "at": 250,
+     "sfx": "tick",
+     "t": 91.2
+    },
+    {
+     "id": "carteles",
+     "at": 256,
+     "sfx": "impact",
+     "t": 92.48
+    }
+   ],
+   "t0": 88.38,
+   "t1": 93.69
+  },
+  {
+   "id": "celda",
+   "from": 259,
+   "type": "object",
+   "label": "Los años",
+   "title": "Años en una celda",
+   "highlight": "celda",
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "visual": "cell-push: bars, bunk, the calendar flips 2006, 2008, 2010",
+   "keys": [
+    {
+     "id": "y2006",
+     "at": 265,
+     "sfx": "tick",
+     "t": 96.36
+    },
+    {
+     "id": "y2008",
+     "at": 266,
+     "sfx": "tick",
+     "t": 96.82
+    },
+    {
+     "id": "y2010",
+     "at": 267,
+     "sfx": "tick",
+     "t": 97.94
+    }
+   ],
+   "t0": 93.69,
+   "t1": 98.77
+  },
+  {
+   "id": "libre",
+   "from": 268,
+   "type": "object",
+   "label": "2014",
+   "title": "Libre y de vuelta a RD",
+   "highlight": "libre",
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the calendar reaches 2014, the cell door slides open, the man walks into the light; LIBRE, VUELVE A RD",
+   "keys": [
+    {
+     "id": "y2014",
+     "at": 274,
+     "sfx": "impact",
+     "t": 100.74
+    },
+    {
+     "id": "libre",
+     "at": 277,
+     "sfx": "whoosh",
+     "t": 102.44
+    }
+   ],
+   "t0": 98.77,
+   "t1": 104.79
+  },
+  {
+   "id": "indigno",
+   "from": 284,
+   "type": "question",
+   "label": "Lo que indignó",
+   "title": "Aquí ya no lo podían juzgar",
+   "highlight": "juzgar",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "hourglass runs out (EL TIEMPO PASÓ), the gavel freezes, stamp SIN JUICIO AQUÍ",
+   "keys": [
+    {
+     "id": "indigno",
+     "at": 290,
+     "sfx": "riser",
+     "t": 106.12
+    },
+    {
+     "id": "pasado",
+     "at": 298,
+     "sfx": "tick",
+     "t": 108.2
+    },
+    {
+     "id": "juzgar",
+     "at": 304,
+     "sfx": "hit",
+     "t": 109.94
+    }
+   ],
+   "t0": 104.79,
+   "t1": 111.47
+  },
+  {
+   "id": "sinpoder",
+   "from": 310,
+   "type": "object",
+   "label": "Hoy",
+   "title": "Sin poder, con un nombre",
+   "highlight": "nombre",
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the mansion goes dark, money blows away, the man alone under the light; newspaper LIBRE",
+   "keys": [
+    {
+     "id": "poder",
+     "at": 316,
+     "sfx": "whoosh",
+     "t": 113.12
+    },
+    {
+     "id": "nombre",
+     "at": 323,
+     "sfx": "pop",
+     "t": 115.2
+    }
+   ],
+   "t0": 111.47,
+   "t1": 117.12
+  },
+  {
+   "id": "final",
+   "from": 329,
+   "type": "closing",
+   "label": "Caso real",
+   "title": "Más preguntas que respuestas",
+   "highlight": "preguntas",
+   "mood": "dark",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "final-rise: back to the highway in the rain, the truck passes and the camera rises to the night",
+   "keys": [
+    {
+     "id": "duarte",
+     "at": 339,
+     "sfx": "whoosh",
+     "t": 119.66
+    },
+    {
+     "id": "preguntas",
+     "at": 346,
+     "sfx": "shimmer",
+     "t": 122.16
+    }
+   ],
+   "t0": 117.12,
+   "t1": 123.49
+  },
+  {
+   "id": "cta",
+   "from": 349,
+   "type": "closing",
+   "label": "Sígueme",
+   "title": "¿Qué caso quieres que cuente?",
+   "highlight": "caso",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the highway at night with police lights in the distance; SÍGUEME + COMENTA EL CASO",
+   "keys": [
+    {
+     "id": "sigueme",
+     "at": 357,
+     "sfx": "pop",
+     "t": 127.06
+    },
+    {
+     "id": "comenta",
+     "at": 359,
+     "sfx": "pop",
+     "t": 127.66
+    }
+   ],
+   "t0": 123.49,
+   "t1": 129.881
+  }
+ ],
+ "duration": 129.881
+}
