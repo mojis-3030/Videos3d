@@ -1,0 +1,522 @@
+{
+ "duration": 80.274,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 2.42,
+   "from": 0,
+   "to": 5,
+   "text": "Hace más de 3 .300 años,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 2.9,
+   "t1": 4.06,
+   "from": 6,
+   "to": 9,
+   "text": "a orillas del Nilo,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 4.44,
+   "t1": 7.24,
+   "from": 10,
+   "to": 17,
+   "text": "existía el reino más poderoso de la tierra.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 7.96,
+   "t1": 8.6,
+   "from": 18,
+   "to": 18,
+   "text": "Egipto,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 9.16,
+   "t1": 10.8,
+   "from": 19,
+   "to": 23,
+   "text": "una tierra de templos gigantes,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 11.26,
+   "t1": 12.78,
+   "from": 24,
+   "to": 29,
+   "text": "de estatuas que tocaban el cielo,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 13.38,
+   "t1": 13.88,
+   "from": 30,
+   "to": 32,
+   "text": "y de dioses,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 14.52,
+   "t1": 15.62,
+   "from": 33,
+   "to": 35,
+   "text": "cientos de dioses.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 16.32,
+   "t1": 17.02,
+   "from": 36,
+   "to": 37,
+   "text": "Durante siglos,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 17.34,
+   "t1": 19.1,
+   "from": 38,
+   "to": 43,
+   "text": "cada faraón se inclinó ante ellos,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 19.52,
+   "t1": 22.52,
+   "from": 44,
+   "to": 55,
+   "text": "y en la ciudad de Tebas uno estaba por encima de todos.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 22.52,
+   "t1": 23.5,
+   "from": 56,
+   "to": 56,
+   "text": "Amón,",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 23.94,
+   "t1": 24.9,
+   "from": 57,
+   "to": 59,
+   "text": "el dios oculto.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 25.4,
+   "t1": 27.96,
+   "from": 60,
+   "to": 64,
+   "text": "Sus sacerdotes controlaban templos inmensos,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 28.34,
+   "t1": 29.52,
+   "from": 65,
+   "to": 66,
+   "text": "campos, ganado,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 29.86,
+   "t1": 30.1,
+   "from": 67,
+   "to": 67,
+   "text": "oro.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 30.66,
+   "t1": 34.82,
+   "from": 68,
+   "to": 81,
+   "text": "Algunos historiadores creen que su poder llegó a rivalizar con el del propio faraón.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 35.58,
+   "t1": 36.3,
+   "from": 82,
+   "to": 82,
+   "text": "Entonces,",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 36.7,
+   "t1": 37.94,
+   "from": 83,
+   "to": 87,
+   "text": "un joven subió al trono.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 38.34,
+   "t1": 39.92,
+   "from": 88,
+   "to": 91,
+   "text": "Se llamaba Amenhotep IV.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 40.6,
+   "t1": 42.36,
+   "from": 92,
+   "to": 96,
+   "text": "Al principio todo parecía normal,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 42.76,
+   "t1": 46.12,
+   "from": 97,
+   "to": 107,
+   "text": "pero pronto empezó a levantar templos a un dios casi olvidado.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 46.56,
+   "t1": 46.98,
+   "from": 108,
+   "to": 108,
+   "text": "Atón,",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 47.54,
+   "t1": 49.44,
+   "from": 109,
+   "to": 115,
+   "text": "el disco del sol, y un día,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 49.8,
+   "t1": 50.92,
+   "from": 116,
+   "to": 118,
+   "text": "hizo lo impensable.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 51.28,
+   "t1": 54.76,
+   "from": 119,
+   "to": 129,
+   "text": "Abandonó el nombre de su padre y se hizo llamar Akenatón,",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 55.12,
+   "t1": 56.66,
+   "from": 130,
+   "to": 135,
+   "text": "el que es útil a Atón.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 57.12,
+   "t1": 59.46,
+   "from": 136,
+   "to": 142,
+   "text": "Atón no tenía rostro ni forma humana.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 59.68,
+   "t1": 61.02,
+   "from": 143,
+   "to": 148,
+   "text": "Era sólo un disco de luz,",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 61.32,
+   "t1": 65.68,
+   "from": 149,
+   "to": 163,
+   "text": "con rayos que terminaban en pequeñas manos que ofrecían la vida a la familia real.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 66.18,
+   "t1": 67.58,
+   "from": 164,
+   "to": 168,
+   "text": "Y según sus propios himnos,",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 68,
+   "t1": 70.52,
+   "from": 169,
+   "to": 177,
+   "text": "sólo el faraón conocía de verdad a su dios.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 71.42,
+   "t1": 75.32,
+   "from": 178,
+   "to": 188,
+   "text": "Los sacerdotes de Amón vieron cómo su mundo empezaba a temblar.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 75.82,
+   "t1": 79.88,
+   "from": 189,
+   "to": 199,
+   "text": "Un solo hombre acababa de desafiar miles de años de tradición.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 2.42,
+   "t1": 2.9,
+   "dur": 0.48,
+   "after": 5
+  },
+  {
+   "t0": 4.06,
+   "t1": 4.44,
+   "dur": 0.38,
+   "after": 9
+  },
+  {
+   "t0": 7.24,
+   "t1": 7.96,
+   "dur": 0.72,
+   "after": 17
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.16,
+   "dur": 0.56,
+   "after": 18
+  },
+  {
+   "t0": 10.8,
+   "t1": 11.26,
+   "dur": 0.46,
+   "after": 23
+  },
+  {
+   "t0": 12.78,
+   "t1": 13.38,
+   "dur": 0.6,
+   "after": 29
+  },
+  {
+   "t0": 13.88,
+   "t1": 14.52,
+   "dur": 0.64,
+   "after": 32
+  },
+  {
+   "t0": 15.62,
+   "t1": 16.32,
+   "dur": 0.7,
+   "after": 35
+  },
+  {
+   "t0": 17.02,
+   "t1": 17.34,
+   "dur": 0.32,
+   "after": 37
+  },
+  {
+   "t0": 19.1,
+   "t1": 19.52,
+   "dur": 0.42,
+   "after": 43
+  },
+  {
+   "t0": 23.5,
+   "t1": 23.94,
+   "dur": 0.44,
+   "after": 56
+  },
+  {
+   "t0": 24.9,
+   "t1": 25.4,
+   "dur": 0.5,
+   "after": 59
+  },
+  {
+   "t0": 27.96,
+   "t1": 28.34,
+   "dur": 0.38,
+   "after": 64
+  },
+  {
+   "t0": 29.52,
+   "t1": 29.86,
+   "dur": 0.34,
+   "after": 66
+  },
+  {
+   "t0": 30.1,
+   "t1": 30.66,
+   "dur": 0.56,
+   "after": 67
+  },
+  {
+   "t0": 34.82,
+   "t1": 35.58,
+   "dur": 0.76,
+   "after": 81
+  },
+  {
+   "t0": 36.3,
+   "t1": 36.7,
+   "dur": 0.4,
+   "after": 82
+  },
+  {
+   "t0": 37.94,
+   "t1": 38.34,
+   "dur": 0.4,
+   "after": 87
+  },
+  {
+   "t0": 39.92,
+   "t1": 40.6,
+   "dur": 0.68,
+   "after": 91
+  },
+  {
+   "t0": 42.36,
+   "t1": 42.76,
+   "dur": 0.4,
+   "after": 96
+  },
+  {
+   "t0": 46.12,
+   "t1": 46.56,
+   "dur": 0.44,
+   "after": 107
+  },
+  {
+   "t0": 46.98,
+   "t1": 47.54,
+   "dur": 0.56,
+   "after": 108
+  },
+  {
+   "t0": 49.44,
+   "t1": 49.8,
+   "dur": 0.36,
+   "after": 115
+  },
+  {
+   "t0": 50.92,
+   "t1": 51.28,
+   "dur": 0.36,
+   "after": 118
+  },
+  {
+   "t0": 54.76,
+   "t1": 55.12,
+   "dur": 0.36,
+   "after": 129
+  },
+  {
+   "t0": 56.66,
+   "t1": 57.12,
+   "dur": 0.46,
+   "after": 135
+  },
+  {
+   "t0": 61.02,
+   "t1": 61.32,
+   "dur": 0.3,
+   "after": 148
+  },
+  {
+   "t0": 65.68,
+   "t1": 66.18,
+   "dur": 0.5,
+   "after": 163
+  },
+  {
+   "t0": 67.58,
+   "t1": 68,
+   "dur": 0.42,
+   "after": 168
+  },
+  {
+   "t0": 70.52,
+   "t1": 71.42,
+   "dur": 0.9,
+   "after": 177
+  },
+  {
+   "t0": 75.32,
+   "t1": 75.82,
+   "dur": 0.5,
+   "after": 188
+  }
+ ],
+ "numbers": [
+  {
+   "i": 3,
+   "w": "3",
+   "t0": 0.82
+  },
+  {
+   "i": 19,
+   "w": "una",
+   "t0": 9.16
+  },
+  {
+   "i": 50,
+   "w": "uno",
+   "t0": 20.62
+  },
+  {
+   "i": 138,
+   "w": "tenía",
+   "t0": 57.72
+  }
+ ],
+ "words": 200
+}

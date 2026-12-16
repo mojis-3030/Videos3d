@@ -1,0 +1,16 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-people", "title": "Figuras en traje: poses", "duration": 6, "snap": [0.8, 1.8, 2.8, 3.8, 4.8, 5.8] },
+  { "id": "test-desk", "title": "Escritorio: documentos, carpeta, billetes, monedas", "duration": 3, "snap": [0.2, 2.8] },
+  { "id": "test-board", "title": "Tablero con hilo rojo", "duration": 2.5, "snap": [0.6, 2.3] },
+  { "id": "test-stamp", "title": "Foto del yate + sello INCAUTADO", "duration": 2, "snap": [0.9, 1.6] },
+  { "id": "test-vault", "title": "Bóveda: 4.500 millones", "duration": 3, "snap": [1.0, 2.8] },
+  { "id": "test-map", "title": "Mapa: rutas del dinero", "duration": 3, "snap": [0.6, 2.8] },
+  { "id": "test-city", "title": "Kuala Lumpur: atardecer a noche", "duration": 2, "snap": [0.2, 1.8] },
+  { "id": "test-lux", "title": "Fiesta de lujo", "duration": 2, "snap": [1.0] },
+  { "id": "test-film", "title": "Set de cine", "duration": 2.5, "snap": [0.2, 2.3] },
+  { "id": "test-sea", "title": "Superyate al atardecer", "duration": 2, "snap": [1.0] },
+  { "id": "test-court", "title": "Tribunal", "duration": 2, "snap": [1.5] }
+ ]
+}

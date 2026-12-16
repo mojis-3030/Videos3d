@@ -1,0 +1,14 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-brain", "title": "Neuro: saluda, bosteza, mareo, rabia", "duration": 4.8, "snap": [0.6, 1.8, 3.0, 4.3] },
+  { "id": "test-brain2", "title": "Neuro: sucio, apagones, lavado, pulgar", "duration": 4.8, "snap": [0.6, 1.8, 3.0, 4.3] },
+  { "id": "test-room", "title": "Cuarto: noche a amanecer", "duration": 3, "snap": [0.3, 2.7] },
+  { "id": "test-props", "title": "Reloj de arena, medidor, copas, calendario", "duration": 3, "snap": [0.4, 2.6] },
+  { "id": "test-props2", "title": "Peligro, corazón, cheque, sombra", "duration": 2, "snap": [1.2] },
+  { "id": "test-clock", "title": "Reloj digital", "duration": 2, "snap": [0.5, 1.5] },
+  { "id": "test-inside", "title": "Interior: neuronas y adenosina", "duration": 3, "snap": [0.3, 2.6] },
+  { "id": "test-amyg", "title": "Amígdala", "duration": 2, "snap": [1.6] },
+  { "id": "test-clean", "title": "Basura y líquido que barre", "duration": 3, "snap": [0.6, 2.4] }
+ ]
+}

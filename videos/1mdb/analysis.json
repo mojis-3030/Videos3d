@@ -1,0 +1,607 @@
+{
+ "duration": 144.927,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 3.28,
+   "from": 0,
+   "to": 10,
+   "text": "Imagina que un país crea un fondo para impulsar su economía.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 3.88,
+   "t1": 9.34,
+   "from": 11,
+   "to": 26,
+   "text": "Ahora imagina que miles de millones de dólares de ese fondo terminan relacionados con cuentas privadas,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 9.68,
+   "t1": 12.18,
+   "from": 27,
+   "to": 31,
+   "text": "empresas pantalla y lujos extraordinarios.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 12.8,
+   "t1": 14.82,
+   "from": 32,
+   "to": 38,
+   "text": "Eso fue lo que ocurrió con 1MDB,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 15.32,
+   "t1": 18.38,
+   "from": 39,
+   "to": 48,
+   "text": "el Fondo Estatal de Desarrollo creado en Malasia en 2009.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 19.08,
+   "t1": 23.04,
+   "from": 49,
+   "to": 59,
+   "text": "El proyecto prometía atraer inversiones y financiar el crecimiento del país.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 23.5,
+   "t1": 29.96,
+   "from": 60,
+   "to": 75,
+   "text": "Pero las investigaciones revelaron una red de operaciones internacionales que habría desviado enormes cantidades de dinero.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 30.62,
+   "t1": 32.86,
+   "from": 76,
+   "to": 84,
+   "text": "En el centro de la trama apareció Joe Low,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 33.26,
+   "t1": 35.34,
+   "from": 85,
+   "to": 90,
+   "text": "un financiero malasio sin cargo oficial,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 35.66,
+   "t1": 39.78,
+   "from": 91,
+   "to": 101,
+   "text": "pero con conexiones en los círculos políticos, empresariales y del entretenimiento.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 40.38,
+   "t1": 42.22,
+   "from": 102,
+   "to": 105,
+   "text": "Según las autoridades estadounidenses,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 42.5,
+   "t1": 44.64,
+   "from": 106,
+   "to": 112,
+   "text": "desempeñó un papel central en el entramado.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 45.2,
+   "t1": 50.84,
+   "from": 113,
+   "to": 126,
+   "text": "Los investigadores reconstruyeron transferencias a través de bancos, sociedades y cuentas en distintos países.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 50.84,
+   "t1": 57.94,
+   "from": 127,
+   "to": 143,
+   "text": "Estados Unidos estimó que más de 4 .500 millones de dólares fueron malversados entre 2009 y 2015.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 58.62,
+   "t1": 62,
+   "from": 144,
+   "to": 152,
+   "text": "Parte del dinero investigado habría llegado incluso a Hollywood.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 62.62,
+   "t1": 69.38,
+   "from": 153,
+   "to": 169,
+   "text": "Las autoridades estadounidenses sostuvieron que fondos desviados de 1MDB ayudaron a financiar el Lobo de Wall Street,",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 69.7,
+   "t1": 75.24,
+   "from": 170,
+   "to": 184,
+   "text": "la película protagonizada por Leonardo DiCaprio y producida por una compañía cofundada por Risa Aziz,",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 75.52,
+   "t1": 77.4,
+   "from": 185,
+   "to": 189,
+   "text": "hijastro del entonces primer ministro.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 77.4,
+   "t1": 85.2,
+   "from": 190,
+   "to": 209,
+   "text": "Otro símbolo del escándalo fue el superyate Equanimity, que las autoridades alegaron había sido comprado con dinero vinculado al fondo.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 85.62,
+   "t1": 88.72,
+   "from": 210,
+   "to": 216,
+   "text": "Fue incautado en 2018 y vendido posteriormente.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 89.36,
+   "t1": 90.24,
+   "from": 217,
+   "to": 219,
+   "text": "Ese mismo año,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 90.54,
+   "t1": 92.22,
+   "from": 220,
+   "to": 224,
+   "text": "Najib Razzak perdió las elecciones.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 92.88,
+   "t1": 96.86,
+   "from": 225,
+   "to": 235,
+   "text": "Más tarde fue condenado en un proceso relacionado con SRC International,",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 97.34,
+   "t1": 99.12,
+   "from": 236,
+   "to": 240,
+   "text": "una antigua filial de 1MDB.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 99.62,
+   "t1": 102.92,
+   "from": 241,
+   "to": 250,
+   "text": "La máxima Corte de Malasia confirmó la condena en 2022.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 103.48,
+   "t1": 109.74,
+   "from": 251,
+   "to": 267,
+   "text": "La investigación también alcanzó a Goldman Sachs, que había ayudado a 1MDB a recaudar dinero mediante bonos.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 110.12,
+   "t1": 111.96,
+   "from": 268,
+   "to": 271,
+   "text": "Antiguos banqueros fueron procesados.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 112.4,
+   "t1": 116.7,
+   "from": 272,
+   "to": 284,
+   "text": "Roger Eng fue condenado en Estados Unidos y Tim Leisner se declaró culpable.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 117.36,
+   "t1": 124.26,
+   "from": 285,
+   "to": 303,
+   "text": "El caso dejó al descubierto cómo el dinero público puede ocultarse detrás de operaciones financieras complejas que cruzan fronteras.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 124.6,
+   "t1": 130.6,
+   "from": 304,
+   "to": 321,
+   "text": "También mostró la dificultad de seguir el rastro de los fondos y exigir responsabilidades a todos los involucrados.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 131.36,
+   "t1": 134.44,
+   "from": 322,
+   "to": 328,
+   "text": "1MDB comenzó como una promesa de desarrollo.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 134.8,
+   "t1": 140.18,
+   "from": 329,
+   "to": 341,
+   "text": "Terminó convertido en uno de los mayores escándalos financieros internacionales de nuestra época.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 140.82,
+   "t1": 141.2,
+   "from": 342,
+   "to": 342,
+   "text": "Porque,",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 141.58,
+   "t1": 141.92,
+   "from": 343,
+   "to": 344,
+   "text": "a veces,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 142.42,
+   "t1": 144.52,
+   "from": 345,
+   "to": 349,
+   "text": "la realidad supera cualquier película.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 3.28,
+   "t1": 3.88,
+   "dur": 0.6,
+   "after": 10
+  },
+  {
+   "t0": 9.34,
+   "t1": 9.68,
+   "dur": 0.34,
+   "after": 26
+  },
+  {
+   "t0": 12.18,
+   "t1": 12.8,
+   "dur": 0.62,
+   "after": 31
+  },
+  {
+   "t0": 14.82,
+   "t1": 15.32,
+   "dur": 0.5,
+   "after": 38
+  },
+  {
+   "t0": 18.38,
+   "t1": 19.08,
+   "dur": 0.7,
+   "after": 48
+  },
+  {
+   "t0": 23.04,
+   "t1": 23.5,
+   "dur": 0.46,
+   "after": 59
+  },
+  {
+   "t0": 29.96,
+   "t1": 30.62,
+   "dur": 0.66,
+   "after": 75
+  },
+  {
+   "t0": 32.86,
+   "t1": 33.26,
+   "dur": 0.4,
+   "after": 84
+  },
+  {
+   "t0": 35.34,
+   "t1": 35.66,
+   "dur": 0.32,
+   "after": 90
+  },
+  {
+   "t0": 39.78,
+   "t1": 40.38,
+   "dur": 0.6,
+   "after": 101
+  },
+  {
+   "t0": 42.22,
+   "t1": 42.5,
+   "dur": 0.28,
+   "after": 105
+  },
+  {
+   "t0": 44.64,
+   "t1": 45.2,
+   "dur": 0.56,
+   "after": 112
+  },
+  {
+   "t0": 57.94,
+   "t1": 58.62,
+   "dur": 0.68,
+   "after": 143
+  },
+  {
+   "t0": 62,
+   "t1": 62.62,
+   "dur": 0.62,
+   "after": 152
+  },
+  {
+   "t0": 69.38,
+   "t1": 69.7,
+   "dur": 0.32,
+   "after": 169
+  },
+  {
+   "t0": 75.24,
+   "t1": 75.52,
+   "dur": 0.28,
+   "after": 184
+  },
+  {
+   "t0": 85.2,
+   "t1": 85.62,
+   "dur": 0.42,
+   "after": 209
+  },
+  {
+   "t0": 88.72,
+   "t1": 89.36,
+   "dur": 0.64,
+   "after": 216
+  },
+  {
+   "t0": 90.24,
+   "t1": 90.54,
+   "dur": 0.3,
+   "after": 219
+  },
+  {
+   "t0": 92.22,
+   "t1": 92.88,
+   "dur": 0.66,
+   "after": 224
+  },
+  {
+   "t0": 96.86,
+   "t1": 97.34,
+   "dur": 0.48,
+   "after": 235
+  },
+  {
+   "t0": 99.12,
+   "t1": 99.62,
+   "dur": 0.5,
+   "after": 240
+  },
+  {
+   "t0": 102.92,
+   "t1": 103.48,
+   "dur": 0.56,
+   "after": 250
+  },
+  {
+   "t0": 109.74,
+   "t1": 110.12,
+   "dur": 0.38,
+   "after": 267
+  },
+  {
+   "t0": 111.96,
+   "t1": 112.4,
+   "dur": 0.44,
+   "after": 271
+  },
+  {
+   "t0": 116.7,
+   "t1": 117.36,
+   "dur": 0.66,
+   "after": 284
+  },
+  {
+   "t0": 124.26,
+   "t1": 124.6,
+   "dur": 0.34,
+   "after": 303
+  },
+  {
+   "t0": 130.6,
+   "t1": 131.36,
+   "dur": 0.76,
+   "after": 321
+  },
+  {
+   "t0": 134.44,
+   "t1": 134.8,
+   "dur": 0.36,
+   "after": 328
+  },
+  {
+   "t0": 140.18,
+   "t1": 140.82,
+   "dur": 0.64,
+   "after": 341
+  },
+  {
+   "t0": 141.2,
+   "t1": 141.58,
+   "dur": 0.38,
+   "after": 342
+  },
+  {
+   "t0": 141.92,
+   "t1": 142.42,
+   "dur": 0.5,
+   "after": 344
+  }
+ ],
+ "numbers": [
+  {
+   "i": 16,
+   "w": "millones",
+   "t0": 5.38
+  },
+  {
+   "i": 38,
+   "w": "1MDB,",
+   "t0": 14.02
+  },
+  {
+   "i": 48,
+   "w": "2009.",
+   "t0": 17.86
+  },
+  {
+   "i": 64,
+   "w": "una",
+   "t0": 25.28
+  },
+  {
+   "i": 133,
+   "w": "4",
+   "t0": 53.08
+  },
+  {
+   "i": 135,
+   "w": "millones",
+   "t0": 53.96
+  },
+  {
+   "i": 141,
+   "w": "2009",
+   "t0": 56.38
+  },
+  {
+   "i": 143,
+   "w": "2015.",
+   "t0": 57.34
+  },
+  {
+   "i": 161,
+   "w": "1MDB",
+   "t0": 66.08
+  },
+  {
+   "i": 179,
+   "w": "una",
+   "t0": 72.98
+  },
+  {
+   "i": 213,
+   "w": "2018",
+   "t0": 86.4
+  },
+  {
+   "i": 236,
+   "w": "una",
+   "t0": 97.34
+  },
+  {
+   "i": 240,
+   "w": "1MDB.",
+   "t0": 98.44
+  },
+  {
+   "i": 250,
+   "w": "2022.",
+   "t0": 102.26
+  },
+  {
+   "i": 262,
+   "w": "1MDB",
+   "t0": 107.22
+  },
+  {
+   "i": 322,
+   "w": "1MDB",
+   "t0": 131.36
+  },
+  {
+   "i": 325,
+   "w": "una",
+   "t0": 132.96
+  },
+  {
+   "i": 332,
+   "w": "uno",
+   "t0": 136.18
+  }
+ ],
+ "words": 350
+}

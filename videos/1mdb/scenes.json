@@ -1,0 +1,909 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 70,
+  "key": "D"
+ },
+ "notes": "3D investigative documentary about the 1MDB scandal. Night, hard lamp light, gold and money green. Real people never get a face: suited figures from behind, named only in titles. Claims follow the narration exactly ('según EE. UU.').",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "MALASIA · 2009",
+   "title": "Un país crea un fondo",
+   "highlight": "fondo",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "hook",
+   "keys": [
+    {
+     "id": "fondo",
+     "at": 6,
+     "sfx": "whoosh",
+     "t": 1.56
+    }
+   ],
+   "t0": 0,
+   "t1": 3.63
+  },
+  {
+   "id": "millones",
+   "from": 11,
+   "type": "object",
+   "label": "¿A DÓNDE FUE?",
+   "title": "Miles de millones de dólares",
+   "highlight": "millones",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "millones",
+   "keys": [
+    {
+     "id": "millones",
+     "at": 16,
+     "sfx": "impact",
+     "t": 5.38
+    },
+    {
+     "id": "cuentas",
+     "at": 25,
+     "t": 8.44
+    }
+   ],
+   "t0": 3.63,
+   "t1": 9.43
+  },
+  {
+   "id": "pantalla",
+   "from": 27,
+   "type": "object",
+   "label": "EMPRESAS PANTALLA",
+   "title": "Empresas pantalla y lujos",
+   "highlight": "lujos",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "pantalla",
+   "keys": [
+    {
+     "id": "pantalla",
+     "at": 28,
+     "sfx": "pop",
+     "t": 9.98
+    },
+    {
+     "id": "lujos",
+     "at": 30,
+     "sfx": "shimmer",
+     "t": 10.96
+    }
+   ],
+   "t0": 9.43,
+   "t1": 12.55
+  },
+  {
+   "id": "fondo1mdb",
+   "from": 32,
+   "type": "object",
+   "label": "EL CASO",
+   "title": "Esto pasó con 1MDB",
+   "highlight": "1MDB",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "fondo1mdb",
+   "keys": [
+    {
+     "id": "mdb",
+     "at": 38,
+     "sfx": "hit",
+     "t": 14.02
+    }
+   ],
+   "t0": 12.55,
+   "t1": 15.07
+  },
+  {
+   "id": "malasia",
+   "from": 39,
+   "type": "stat",
+   "label": "FONDO ESTATAL",
+   "title": "Creado en Malasia",
+   "highlight": "Malasia",
+   "mood": "wonder",
+   "stat": {
+    "value": "2009",
+    "text": "fondo estatal de desarrollo"
+   },
+   "ambience": [
+    "wind"
+   ],
+   "visual": "malasia",
+   "keys": [
+    {
+     "id": "malasia",
+     "at": 46,
+     "sfx": "whoosh",
+     "t": 17.26
+    }
+   ],
+   "t0": 15.07,
+   "t1": 18.83
+  },
+  {
+   "id": "crecer",
+   "from": 49,
+   "type": "object",
+   "label": "LA PROMESA",
+   "title": "Prometía crecimiento",
+   "highlight": "crecimiento",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "crecer",
+   "keys": [
+    {
+     "id": "crecimiento",
+     "at": 57,
+     "sfx": "riser",
+     "t": 22.04
+    }
+   ],
+   "t0": 18.83,
+   "t1": 23.25
+  },
+  {
+   "id": "red",
+   "from": 60,
+   "type": "map",
+   "label": "LAS INVESTIGACIONES",
+   "title": "Una red internacional",
+   "highlight": "red",
+   "mood": "tense",
+   "visual": "red",
+   "keys": [
+    {
+     "id": "red",
+     "at": 65,
+     "sfx": "zip",
+     "t": 25.5
+    },
+    {
+     "id": "desviado",
+     "at": 71,
+     "sfx": "hit",
+     "t": 27.7
+    }
+   ],
+   "t0": 23.25,
+   "t1": 30.37
+  },
+  {
+   "id": "jholow",
+   "from": 76,
+   "type": "object",
+   "label": "EN EL CENTRO",
+   "title": "Apareció Jho Low",
+   "highlight": "Low",
+   "mood": "tense",
+   "ambience": [
+    "crowd"
+   ],
+   "visual": "jholow",
+   "keys": [
+    {
+     "id": "low",
+     "at": 82,
+     "sfx": "impact",
+     "t": 31.74
+    }
+   ],
+   "t0": 30.37,
+   "t1": 33.01
+  },
+  {
+   "id": "financiero",
+   "from": 85,
+   "type": "object",
+   "label": "FINANCIERO MALASIO",
+   "title": "Sin cargo oficial",
+   "highlight": "oficial",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "financiero",
+   "keys": [
+    {
+     "id": "oficial",
+     "at": 87,
+     "sfx": "tick",
+     "t": 33.86
+    }
+   ],
+   "t0": 33.01,
+   "t1": 35.41
+  },
+  {
+   "id": "conexiones",
+   "from": 91,
+   "type": "object",
+   "label": "POLÍTICA · NEGOCIOS · CINE",
+   "title": "Conexiones en todas partes",
+   "highlight": "conexiones",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "conexiones",
+   "keys": [
+    {
+     "id": "conexiones",
+     "at": 93,
+     "sfx": "zip",
+     "t": 35.94
+    },
+    {
+     "id": "entre",
+     "at": 101,
+     "sfx": "pop",
+     "t": 39.04
+    }
+   ],
+   "t0": 35.41,
+   "t1": 40.13
+  },
+  {
+   "id": "eeuu",
+   "from": 102,
+   "type": "object",
+   "label": "SEGÚN EE. UU.",
+   "title": "Según las autoridades",
+   "highlight": "autoridades",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "eeuu",
+   "keys": [
+    {
+     "id": "autoridades",
+     "at": 104,
+     "sfx": "thump",
+     "t": 40.82
+    }
+   ],
+   "t0": 40.13,
+   "t1": 42.26
+  },
+  {
+   "id": "central",
+   "from": 106,
+   "type": "object",
+   "label": "SEGÚN EE. UU.",
+   "title": "Un papel central",
+   "highlight": "central",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "central",
+   "keys": [
+    {
+     "id": "central",
+     "at": 109,
+     "sfx": "hit",
+     "t": 43.28
+    }
+   ],
+   "t0": 42.26,
+   "t1": 44.95
+  },
+  {
+   "id": "transfer",
+   "from": 113,
+   "type": "map",
+   "label": "EL RASTRO",
+   "title": "Bancos, sociedades y cuentas",
+   "highlight": "bancos",
+   "mood": "tense",
+   "visual": "transfer",
+   "keys": [
+    {
+     "id": "bancos",
+     "at": 119,
+     "sfx": "pop",
+     "t": 47.82
+    },
+    {
+     "id": "sociedades",
+     "at": 121,
+     "sfx": "pop",
+     "t": 48.6
+    },
+    {
+     "id": "cuentas",
+     "at": 123,
+     "sfx": "pop",
+     "t": 49.46
+    }
+   ],
+   "t0": 44.95,
+   "t1": 50.88
+  },
+  {
+   "id": "cifra",
+   "from": 127,
+   "type": "stat",
+   "label": "SEGÚN EE. UU.",
+   "title": "Más de 4.500 millones",
+   "highlight": "millones",
+   "mood": "dark",
+   "stat": {
+    "value": "4.500 M$",
+    "text": "de dólares"
+   },
+   "ambience": [
+    "room"
+   ],
+   "visual": "cifra",
+   "keys": [
+    {
+     "id": "cifra",
+     "at": 133,
+     "sfx": "impact",
+     "t": 53.08
+    }
+   ],
+   "t0": 50.88,
+   "t1": 55.14
+  },
+  {
+   "id": "malversados",
+   "from": 138,
+   "type": "object",
+   "label": "ENTRE 2009 Y 2015",
+   "title": "Malversados en seis años",
+   "highlight": "malversados",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "malversados",
+   "keys": [
+    {
+     "id": "malversados",
+     "at": 139,
+     "sfx": "hit",
+     "t": 55.42
+    }
+   ],
+   "t0": 55.14,
+   "t1": 58.37
+  },
+  {
+   "id": "hollywood",
+   "from": 144,
+   "type": "object",
+   "label": "EL DINERO INVESTIGADO",
+   "title": "Llegó hasta Hollywood",
+   "highlight": "Hollywood",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "hollywood",
+   "keys": [
+    {
+     "id": "hollywood",
+     "at": 152,
+     "sfx": "impact",
+     "t": 61.58
+    }
+   ],
+   "t0": 58.37,
+   "t1": 62.37
+  },
+  {
+   "id": "desviados",
+   "from": 153,
+   "type": "object",
+   "label": "SEGÚN EE. UU.",
+   "title": "Fondos desviados de 1MDB",
+   "highlight": "desviados",
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "visual": "desviados",
+   "keys": [
+    {
+     "id": "desviados",
+     "at": 159,
+     "sfx": "whoosh",
+     "t": 65.36
+    }
+   ],
+   "t0": 62.37,
+   "t1": 66.84
+  },
+  {
+   "id": "lobo",
+   "from": 162,
+   "type": "object",
+   "label": "FINANCIARON",
+   "title": "El Lobo de Wall Street",
+   "highlight": "Lobo",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "lobo",
+   "keys": [
+    {
+     "id": "lobo",
+     "at": 166,
+     "sfx": "hit",
+     "t": 68.42
+    }
+   ],
+   "t0": 66.84,
+   "t1": 69.45
+  },
+  {
+   "id": "pelicula",
+   "from": 170,
+   "type": "object",
+   "label": "LA PELÍCULA",
+   "title": "Con Leonardo DiCaprio",
+   "highlight": "DiCaprio",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "pelicula",
+   "keys": [
+    {
+     "id": "dicaprio",
+     "at": 175,
+     "sfx": "shimmer",
+     "t": 71.4
+    }
+   ],
+   "t0": 69.45,
+   "t1": 72.34
+  },
+  {
+   "id": "aziz",
+   "from": 177,
+   "type": "object",
+   "label": "LA PRODUCTORA",
+   "title": "Cofundada por Riza Aziz",
+   "highlight": "Aziz",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "aziz",
+   "keys": [
+    {
+     "id": "aziz",
+     "at": 184,
+     "sfx": "pop",
+     "t": 74.8
+    }
+   ],
+   "t0": 72.34,
+   "t1": 77.44
+  },
+  {
+   "id": "yate",
+   "from": 190,
+   "type": "object",
+   "label": "OTRO SÍMBOLO",
+   "title": "El superyate Equanimity",
+   "highlight": "Equanimity",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "yate",
+   "keys": [
+    {
+     "id": "yate",
+     "at": 196,
+     "sfx": "whoosh",
+     "t": 79.62
+    }
+   ],
+   "t0": 77.44,
+   "t1": 81.12
+  },
+  {
+   "id": "comprado",
+   "from": 198,
+   "type": "object",
+   "label": "SEGÚN LAS AUTORIDADES",
+   "title": "Comprado con dinero del fondo",
+   "highlight": "dinero",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "comprado",
+   "keys": [
+    {
+     "id": "dinero",
+     "at": 206,
+     "sfx": "thump",
+     "t": 83.9
+    }
+   ],
+   "t0": 81.12,
+   "t1": 85.37
+  },
+  {
+   "id": "incautado",
+   "from": 210,
+   "type": "object",
+   "label": "2018",
+   "title": "Incautado y vendido",
+   "highlight": "incautado",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "incautado",
+   "keys": [
+    {
+     "id": "incautado",
+     "at": 211,
+     "sfx": "impact",
+     "t": 85.8
+    },
+    {
+     "id": "vendido",
+     "at": 215,
+     "sfx": "hit",
+     "t": 87.52
+    }
+   ],
+   "t0": 85.37,
+   "t1": 89.11
+  },
+  {
+   "id": "elecciones",
+   "from": 217,
+   "type": "object",
+   "label": "ESE MISMO AÑO",
+   "title": "Najib perdió las elecciones",
+   "highlight": "elecciones",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "elecciones",
+   "keys": [
+    {
+     "id": "perdio",
+     "at": 222,
+     "sfx": "thump",
+     "t": 91.22
+    }
+   ],
+   "t0": 89.11,
+   "t1": 92.63
+  },
+  {
+   "id": "condenado",
+   "from": 225,
+   "type": "object",
+   "label": "NAJIB RAZAK",
+   "title": "Condenado en el caso SRC",
+   "highlight": "condenado",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "condenado",
+   "keys": [
+    {
+     "id": "condenado",
+     "at": 228,
+     "sfx": "impact",
+     "t": 93.54
+    }
+   ],
+   "t0": 92.63,
+   "t1": 97.09
+  },
+  {
+   "id": "filial",
+   "from": 236,
+   "type": "object",
+   "label": "SRC INTERNATIONAL",
+   "title": "Una antigua filial de 1MDB",
+   "highlight": "filial",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "filial",
+   "keys": [
+    {
+     "id": "filial",
+     "at": 238,
+     "sfx": "pop",
+     "t": 97.88
+    }
+   ],
+   "t0": 97.09,
+   "t1": 99.37
+  },
+  {
+   "id": "corte",
+   "from": 241,
+   "type": "stat",
+   "label": "MÁXIMA CORTE DE MALASIA",
+   "title": "La máxima corte lo confirmó",
+   "highlight": "confirmó",
+   "mood": "dark",
+   "stat": {
+    "value": "2022",
+    "text": "condena confirmada"
+   },
+   "ambience": [
+    "room"
+   ],
+   "visual": "corte",
+   "keys": [
+    {
+     "id": "confirmo",
+     "at": 246,
+     "sfx": "impact",
+     "t": 101.04
+    }
+   ],
+   "t0": 99.37,
+   "t1": 103.23
+  },
+  {
+   "id": "goldman",
+   "from": 251,
+   "type": "object",
+   "label": "LOS BANCOS",
+   "title": "También Goldman Sachs",
+   "highlight": "Goldman",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "goldman",
+   "keys": [
+    {
+     "id": "goldman",
+     "at": 256,
+     "sfx": "hit",
+     "t": 105.42
+    },
+    {
+     "id": "bonos",
+     "at": 264,
+     "sfx": "whoosh",
+     "t": 108.06
+    }
+   ],
+   "t0": 103.23,
+   "t1": 109.87
+  },
+  {
+   "id": "banqueros",
+   "from": 268,
+   "type": "object",
+   "label": "ESTADOS UNIDOS",
+   "title": "Banqueros procesados",
+   "highlight": "banqueros",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "banqueros",
+   "keys": [
+    {
+     "id": "banqueros",
+     "at": 269,
+     "sfx": "thump",
+     "t": 110.62
+    }
+   ],
+   "t0": 109.87,
+   "t1": 112.15
+  },
+  {
+   "id": "eng",
+   "from": 272,
+   "type": "object",
+   "label": "ROGER NG · TIM LEISSNER",
+   "title": "Condenado y culpable",
+   "highlight": "culpable",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "eng",
+   "keys": [
+    {
+     "id": "ng",
+     "at": 275,
+     "sfx": "impact",
+     "t": 113.3
+    },
+    {
+     "id": "culpable",
+     "at": 284,
+     "sfx": "impact",
+     "t": 116.22
+    }
+   ],
+   "t0": 112.15,
+   "t1": 117.11
+  },
+  {
+   "id": "publico",
+   "from": 285,
+   "type": "object",
+   "label": "LA LECCIÓN",
+   "title": "Dinero público",
+   "highlight": "público",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "publico",
+   "keys": [
+    {
+     "id": "publico",
+     "at": 289,
+     "sfx": "thump",
+     "t": 118.2
+    }
+   ],
+   "t0": 117.11,
+   "t1": 120.1
+  },
+  {
+   "id": "fronteras",
+   "from": 294,
+   "type": "map",
+   "label": "OPERACIONES COMPLEJAS",
+   "title": "Operaciones que cruzan fronteras",
+   "highlight": "fronteras",
+   "mood": "tense",
+   "visual": "fronteras",
+   "keys": [
+    {
+     "id": "ocultarse",
+     "at": 295,
+     "sfx": "whoosh",
+     "t": 120.32
+    },
+    {
+     "id": "fronteras",
+     "at": 302,
+     "sfx": "zip",
+     "t": 123.32
+    }
+   ],
+   "t0": 120.1,
+   "t1": 124.35
+  },
+  {
+   "id": "rastro",
+   "from": 304,
+   "type": "object",
+   "label": "LA DIFICULTAD",
+   "title": "Seguir el rastro",
+   "highlight": "rastro",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "rastro",
+   "keys": [
+    {
+     "id": "rastro",
+     "at": 311,
+     "sfx": "tick",
+     "t": 126.68
+    },
+    {
+     "id": "resp",
+     "at": 317,
+     "sfx": "thump",
+     "t": 128.28
+    }
+   ],
+   "t0": 124.35,
+   "t1": 131.11
+  },
+  {
+   "id": "promesa",
+   "from": 322,
+   "type": "object",
+   "label": "1MDB",
+   "title": "Comenzó como una promesa",
+   "highlight": "promesa",
+   "mood": "sad",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "promesa",
+   "keys": [
+    {
+     "id": "promesa",
+     "at": 326,
+     "sfx": "shimmer",
+     "t": 133.2
+    }
+   ],
+   "t0": 131.11,
+   "t1": 134.55
+  },
+  {
+   "id": "escandalo",
+   "from": 329,
+   "type": "closing",
+   "label": "DE NUESTRA ÉPOCA",
+   "title": "Uno de los mayores escándalos",
+   "highlight": "escándalos",
+   "mood": "epic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "escandalo",
+   "keys": [
+    {
+     "id": "mayores",
+     "at": 335,
+     "sfx": "impact",
+     "t": 136.6
+    }
+   ],
+   "t0": 134.55,
+   "t1": 140.57
+  },
+  {
+   "id": "final",
+   "from": 342,
+   "type": "closing",
+   "label": "1MDB",
+   "title": "La realidad supera cualquier película",
+   "highlight": "película",
+   "mood": "epic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "final",
+   "keys": [
+    {
+     "id": "pelicula",
+     "at": 349,
+     "sfx": "hit",
+     "t": 143.8
+    }
+   ],
+   "t0": 140.57,
+   "t1": 144.927
+  }
+ ],
+ "duration": 144.927
+}

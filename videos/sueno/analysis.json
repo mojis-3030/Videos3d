@@ -1,0 +1,476 @@
+{
+ "duration": 63.713,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 2.08,
+   "from": 0,
+   "to": 5,
+   "text": "Si pasas 24 horas sin dormir,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 2.48,
+   "t1": 4.82,
+   "from": 6,
+   "to": 12,
+   "text": "tu cerebro funciona como si estuvieras borracho.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 5.3,
+   "t1": 6.64,
+   "from": 13,
+   "to": 17,
+   "text": "Y no es una exageración.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 7.14,
+   "t1": 8.04,
+   "from": 18,
+   "to": 22,
+   "text": "Mira lo que te pasa,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 8.42,
+   "t1": 9.1,
+   "from": 23,
+   "to": 25,
+   "text": "hora por hora.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 9.6,
+   "t1": 10.72,
+   "from": 26,
+   "to": 28,
+   "text": "Mientras estás despierto,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 11.06,
+   "t1": 14.34,
+   "from": 29,
+   "to": 38,
+   "text": "en tu cerebro se va acumulando una sustancia llamada adenosina.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 14.76,
+   "t1": 16.12,
+   "from": 39,
+   "to": 45,
+   "text": "Es como la arena de un reloj.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 16.38,
+   "t1": 17.18,
+   "from": 46,
+   "to": 49,
+   "text": "Cuanto más se llena,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 17.5,
+   "t1": 18.22,
+   "from": 50,
+   "to": 52,
+   "text": "más sueño tienes.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 18.74,
+   "t1": 19.68,
+   "from": 53,
+   "to": 56,
+   "text": "A las 17 horas,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 20.08,
+   "t1": 23.2,
+   "from": 57,
+   "to": 68,
+   "text": "reaccionas igual de lento que alguien que ya se tomó unas copas.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 23.2,
+   "t1": 24.24,
+   "from": 69,
+   "to": 71,
+   "text": "A las 24,",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 24.7,
+   "t1": 27.08,
+   "from": 72,
+   "to": 81,
+   "text": "la amígdala, tu centro del miedo y de la rabia,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 27.36,
+   "t1": 29.88,
+   "from": 82,
+   "to": 88,
+   "text": "se vuelve un 60 % más reactiva.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 30.36,
+   "t1": 32.24,
+   "from": 89,
+   "to": 93,
+   "text": "Por eso todo te molesta.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 32.68,
+   "t1": 33.6,
+   "from": 94,
+   "to": 97,
+   "text": "Y hay algo peor.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 34.06,
+   "t1": 35.94,
+   "from": 98,
+   "to": 103,
+   "text": "Cuando duermes, tu cerebro se lava.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 36.66,
+   "t1": 37.22,
+   "from": 104,
+   "to": 104,
+   "text": "Literalmente,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 37.58,
+   "t1": 40.7,
+   "from": 105,
+   "to": 116,
+   "text": "un líquido barre la basura tóxica que se juntó durante el día.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 41.06,
+   "t1": 41.84,
+   "from": 117,
+   "to": 119,
+   "text": "Si no duermes,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 42.22,
+   "t1": 43.58,
+   "from": 120,
+   "to": 124,
+   "text": "esa basura se queda ahí.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 44,
+   "t1": 45.78,
+   "from": 125,
+   "to": 131,
+   "text": "Después de una noche entera sin dormir,",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 46.2,
+   "t1": 49.16,
+   "from": 132,
+   "to": 141,
+   "text": "partes de tu cerebro se apagan solas durante unos segundos,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 49.44,
+   "t1": 51.3,
+   "from": 142,
+   "to": 146,
+   "text": "aunque tengas los ojos abiertos.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 51.3,
+   "t1": 54.6,
+   "from": 147,
+   "to": 157,
+   "text": "Al segundo día, empiezas a ver cosas que no están ahí.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 55.04,
+   "t1": 57.28,
+   "from": 158,
+   "to": 164,
+   "text": "El récord es de 11 días despierto,",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 57.76,
+   "t1": 59.22,
+   "from": 165,
+   "to": 168,
+   "text": "y nadie debería intentarlo.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 59.68,
+   "t1": 61.48,
+   "from": 169,
+   "to": 173,
+   "text": "Así que esta noche duerme.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 61.9,
+   "t1": 63.4,
+   "from": 174,
+   "to": 180,
+   "text": "Tu cerebro te lo va a agradecer.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 2.08,
+   "t1": 2.48,
+   "dur": 0.4,
+   "after": 5
+  },
+  {
+   "t0": 4.82,
+   "t1": 5.3,
+   "dur": 0.48,
+   "after": 12
+  },
+  {
+   "t0": 6.64,
+   "t1": 7.14,
+   "dur": 0.5,
+   "after": 17
+  },
+  {
+   "t0": 8.04,
+   "t1": 8.42,
+   "dur": 0.38,
+   "after": 22
+  },
+  {
+   "t0": 9.1,
+   "t1": 9.6,
+   "dur": 0.5,
+   "after": 25
+  },
+  {
+   "t0": 10.72,
+   "t1": 11.06,
+   "dur": 0.34,
+   "after": 28
+  },
+  {
+   "t0": 14.34,
+   "t1": 14.76,
+   "dur": 0.42,
+   "after": 38
+  },
+  {
+   "t0": 17.18,
+   "t1": 17.5,
+   "dur": 0.32,
+   "after": 49
+  },
+  {
+   "t0": 18.22,
+   "t1": 18.74,
+   "dur": 0.52,
+   "after": 52
+  },
+  {
+   "t0": 19.68,
+   "t1": 20.08,
+   "dur": 0.4,
+   "after": 56
+  },
+  {
+   "t0": 24.24,
+   "t1": 24.7,
+   "dur": 0.46,
+   "after": 71
+  },
+  {
+   "t0": 27.08,
+   "t1": 27.36,
+   "dur": 0.28,
+   "after": 81
+  },
+  {
+   "t0": 29.88,
+   "t1": 30.36,
+   "dur": 0.48,
+   "after": 88
+  },
+  {
+   "t0": 32.24,
+   "t1": 32.68,
+   "dur": 0.44,
+   "after": 93
+  },
+  {
+   "t0": 33.6,
+   "t1": 34.06,
+   "dur": 0.46,
+   "after": 97
+  },
+  {
+   "t0": 35.94,
+   "t1": 36.66,
+   "dur": 0.72,
+   "after": 103
+  },
+  {
+   "t0": 37.22,
+   "t1": 37.58,
+   "dur": 0.36,
+   "after": 104
+  },
+  {
+   "t0": 40.7,
+   "t1": 41.06,
+   "dur": 0.36,
+   "after": 116
+  },
+  {
+   "t0": 41.84,
+   "t1": 42.22,
+   "dur": 0.38,
+   "after": 119
+  },
+  {
+   "t0": 43.58,
+   "t1": 44,
+   "dur": 0.42,
+   "after": 124
+  },
+  {
+   "t0": 45.78,
+   "t1": 46.2,
+   "dur": 0.42,
+   "after": 131
+  },
+  {
+   "t0": 49.16,
+   "t1": 49.44,
+   "dur": 0.28,
+   "after": 141
+  },
+  {
+   "t0": 54.6,
+   "t1": 55.04,
+   "dur": 0.44,
+   "after": 157
+  },
+  {
+   "t0": 57.28,
+   "t1": 57.76,
+   "dur": 0.48,
+   "after": 164
+  },
+  {
+   "t0": 59.22,
+   "t1": 59.68,
+   "dur": 0.46,
+   "after": 168
+  },
+  {
+   "t0": 61.48,
+   "t1": 61.9,
+   "dur": 0.42,
+   "after": 173
+  }
+ ],
+ "numbers": [
+  {
+   "i": 2,
+   "w": "24",
+   "t0": 0.58
+  },
+  {
+   "i": 16,
+   "w": "una",
+   "t0": 5.9
+  },
+  {
+   "i": 35,
+   "w": "una",
+   "t0": 12.4
+  },
+  {
+   "i": 55,
+   "w": "17",
+   "t0": 18.98
+  },
+  {
+   "i": 71,
+   "w": "24,",
+   "t0": 23.86
+  },
+  {
+   "i": 85,
+   "w": "60",
+   "t0": 27.88
+  },
+  {
+   "i": 127,
+   "w": "una",
+   "t0": 44.5
+  },
+  {
+   "i": 162,
+   "w": "11",
+   "t0": 56.08
+  }
+ ],
+ "words": 181
+}
