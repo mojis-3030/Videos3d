@@ -1,0 +1,738 @@
+{
+ "duration": 160.5,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 0.98,
+   "from": 0,
+   "to": 2,
+   "text": "La Dalia Negra,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 1.5,
+   "t1": 4.06,
+   "from": 3,
+   "to": 10,
+   "text": "el caso que el FBI resolvió a medias.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 4.72,
+   "t1": 9.64,
+   "from": 11,
+   "to": 23,
+   "text": "¿Cómo puede el FBI descubrir quién es una víctima en apenas 56 minutos",
+   "question": true
+  },
+  {
+   "n": 4,
+   "t0": 10.08,
+   "t1": 13.62,
+   "from": 24,
+   "to": 33,
+   "text": "y pasar casi 80 años sin descubrir quién la asesinó?",
+   "question": true
+  },
+  {
+   "n": 5,
+   "t0": 14.5,
+   "t1": 15.28,
+   "from": 34,
+   "to": 35,
+   "text": "Los Ángeles,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 15.84,
+   "t1": 17.26,
+   "from": 36,
+   "to": 38,
+   "text": "enero de 1947.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 18.58,
+   "t1": 23.16,
+   "from": 39,
+   "to": 51,
+   "text": "Elizabeth Short tenía 22 años y había llegado a California con un sueño,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 23.66,
+   "t1": 25.18,
+   "from": 52,
+   "to": 55,
+   "text": "abrirse camino en Hollywood.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 25.94,
+   "t1": 31.94,
+   "from": 56,
+   "to": 74,
+   "text": "El 15 de enero, su historia se convirtió en uno de los misterios criminales más famosos de Estados Unidos.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 32.68,
+   "t1": 35.38,
+   "from": 75,
+   "to": 82,
+   "text": "Su cuerpo fue encontrado en un terreno vacío.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 36.02,
+   "t1": 40.42,
+   "from": 83,
+   "to": 97,
+   "text": "La prensa difundió la noticia y le dio un apodo que terminaría eclipsando su nombre.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 41.16,
+   "t1": 42.22,
+   "from": 98,
+   "to": 100,
+   "text": "La Dalia Negra.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 42.82,
+   "t1": 43.3,
+   "from": 101,
+   "to": 102,
+   "text": "Pero atención,",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 43.98,
+   "t1": 45.36,
+   "from": 103,
+   "to": 107,
+   "text": "antes de buscar al asesino,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 45.7,
+   "t1": 48.5,
+   "from": 108,
+   "to": 115,
+   "text": "la policía necesitaba descubrir quién era la víctima.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 49.2,
+   "t1": 54.64,
+   "from": 116,
+   "to": 131,
+   "text": "Las huellas dactilares fueron enviadas a Washington mediante un sistema de transmisión de imágenes por cable.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 55.24,
+   "t1": 62.72,
+   "from": 132,
+   "to": 146,
+   "text": "El FBI recibió impresiones borrosas y, contra todo pronóstico, logró identificarla en apenas 56 minutos.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 63.26,
+   "t1": 65.1,
+   "from": 147,
+   "to": 150,
+   "text": "Se llamaba Elizabeth Short.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 65.9,
+   "t1": 67.82,
+   "from": 151,
+   "to": 156,
+   "text": "Y aquí aparece un detalle inesperado.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 68.32,
+   "t1": 71.94,
+   "from": 157,
+   "to": 167,
+   "text": "Sus huellas ya estaban en los archivos federales por dos motivos.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 72.4,
+   "t1": 79.68,
+   "from": 168,
+   "to": 187,
+   "text": "Había solicitado trabajo en una instalación militar y meses después había sido detenida por beber alcohol siendo menor de edad.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 80.4,
+   "t1": 81.88,
+   "from": 188,
+   "to": 191,
+   "text": "La víctima tenía nombre,",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 82.28,
+   "t1": 84.84,
+   "from": 192,
+   "to": 198,
+   "text": "pero el asesino seguía siendo un desconocido.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 85.4,
+   "t1": 92.38,
+   "from": 199,
+   "to": 217,
+   "text": "La policía de Los Ángeles investigó pistas, entrevistó a personas en distintas partes del país y examinó posibles conexiones.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 92.94,
+   "t1": 97.6,
+   "from": 218,
+   "to": 231,
+   "text": "También revisó las huellas de una carta anónima que quizá había enviado el responsable.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 98.14,
+   "t1": 101.42,
+   "from": 232,
+   "to": 241,
+   "text": "Pero esas huellas no coincidieron con los registros del FBI.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 102.12,
+   "t1": 109.16,
+   "from": 242,
+   "to": 260,
+   "text": "La escribió el asesino o alguien intentaba confundir a los investigadores aprovechándose de la atención que recibía el caso.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 109.84,
+   "t1": 111.38,
+   "from": 261,
+   "to": 263,
+   "text": "Nadie pudo demostrarlo.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 112,
+   "t1": 114.68,
+   "from": 264,
+   "to": 270,
+   "text": "Con el tiempo aparecieron sospechosos y teorías.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 114.68,
+   "t1": 118.02,
+   "from": 271,
+   "to": 279,
+   "text": "La prensa convirtió el caso en una obsesión nacional.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 118.5,
+   "t1": 119,
+   "from": 280,
+   "to": 281,
+   "text": "Sin embargo,",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 119.44,
+   "t1": 124.48,
+   "from": 282,
+   "to": 293,
+   "text": "ninguna investigación consiguió identificar de forma concluyente al asesino de Elizabeth Short.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 125.06,
+   "t1": 127.06,
+   "from": 294,
+   "to": 300,
+   "text": "Y ese es el giro más inquietante.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 127.6,
+   "t1": 130.64,
+   "from": 301,
+   "to": 312,
+   "text": "El FBI puso nombre a la víctima en menos de una hora,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 131.04,
+   "t1": 135.24,
+   "from": 313,
+   "to": 322,
+   "text": "pero décadas de investigación no consiguieron ponerle nombre al responsable.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 135.86,
+   "t1": 138.92,
+   "from": 323,
+   "to": 331,
+   "text": "Detrás del apodo había una joven de 22 años,",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 139.34,
+   "t1": 141.6,
+   "from": 332,
+   "to": 339,
+   "text": "con una familia y un sueño de Hollywood.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 142.18,
+   "t1": 146.06,
+   "from": 340,
+   "to": 348,
+   "text": "Su historia quedó cubierta por titulares, rumores y teorías.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 146.68,
+   "t1": 148.38,
+   "from": 349,
+   "to": 352,
+   "text": "Casi 80 años después,",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 148.94,
+   "t1": 150.66,
+   "from": 353,
+   "to": 357,
+   "text": "el caso sigue sin resolverse.",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 151.06,
+   "t1": 152.64,
+   "from": 358,
+   "to": 363,
+   "text": "¿Quién mató a la Dalia Negra?",
+   "question": true
+  },
+  {
+   "n": 42,
+   "t0": 153.26,
+   "t1": 154.12,
+   "from": 364,
+   "to": 366,
+   "text": "Y, sobre todo,",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 154.74,
+   "t1": 158.12,
+   "from": 367,
+   "to": 376,
+   "text": "¿qué ocurrió realmente durante los últimos días de Elizabeth Short?",
+   "question": true
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 0.98,
+   "t1": 1.5,
+   "dur": 0.52,
+   "after": 2
+  },
+  {
+   "t0": 4.06,
+   "t1": 4.72,
+   "dur": 0.66,
+   "after": 10
+  },
+  {
+   "t0": 9.64,
+   "t1": 10.08,
+   "dur": 0.44,
+   "after": 23
+  },
+  {
+   "t0": 13.62,
+   "t1": 14.5,
+   "dur": 0.88,
+   "after": 33
+  },
+  {
+   "t0": 15.28,
+   "t1": 15.84,
+   "dur": 0.56,
+   "after": 35
+  },
+  {
+   "t0": 17.26,
+   "t1": 18.58,
+   "dur": 1.32,
+   "after": 38
+  },
+  {
+   "t0": 23.16,
+   "t1": 23.66,
+   "dur": 0.5,
+   "after": 51
+  },
+  {
+   "t0": 25.18,
+   "t1": 25.94,
+   "dur": 0.76,
+   "after": 55
+  },
+  {
+   "t0": 31.94,
+   "t1": 32.68,
+   "dur": 0.74,
+   "after": 74
+  },
+  {
+   "t0": 35.38,
+   "t1": 36.02,
+   "dur": 0.64,
+   "after": 82
+  },
+  {
+   "t0": 40.42,
+   "t1": 41.16,
+   "dur": 0.74,
+   "after": 97
+  },
+  {
+   "t0": 42.22,
+   "t1": 42.82,
+   "dur": 0.6,
+   "after": 100
+  },
+  {
+   "t0": 43.3,
+   "t1": 43.98,
+   "dur": 0.68,
+   "after": 102
+  },
+  {
+   "t0": 45.36,
+   "t1": 45.7,
+   "dur": 0.34,
+   "after": 107
+  },
+  {
+   "t0": 48.5,
+   "t1": 49.2,
+   "dur": 0.7,
+   "after": 115
+  },
+  {
+   "t0": 54.64,
+   "t1": 55.24,
+   "dur": 0.6,
+   "after": 131
+  },
+  {
+   "t0": 62.72,
+   "t1": 63.26,
+   "dur": 0.54,
+   "after": 146
+  },
+  {
+   "t0": 65.1,
+   "t1": 65.9,
+   "dur": 0.8,
+   "after": 150
+  },
+  {
+   "t0": 67.82,
+   "t1": 68.32,
+   "dur": 0.5,
+   "after": 156
+  },
+  {
+   "t0": 71.94,
+   "t1": 72.4,
+   "dur": 0.46,
+   "after": 167
+  },
+  {
+   "t0": 79.68,
+   "t1": 80.4,
+   "dur": 0.72,
+   "after": 187
+  },
+  {
+   "t0": 81.88,
+   "t1": 82.28,
+   "dur": 0.4,
+   "after": 191
+  },
+  {
+   "t0": 84.84,
+   "t1": 85.4,
+   "dur": 0.56,
+   "after": 198
+  },
+  {
+   "t0": 92.38,
+   "t1": 92.94,
+   "dur": 0.56,
+   "after": 217
+  },
+  {
+   "t0": 97.6,
+   "t1": 98.14,
+   "dur": 0.54,
+   "after": 231
+  },
+  {
+   "t0": 101.42,
+   "t1": 102.12,
+   "dur": 0.7,
+   "after": 241
+  },
+  {
+   "t0": 109.16,
+   "t1": 109.84,
+   "dur": 0.68,
+   "after": 260
+  },
+  {
+   "t0": 111.38,
+   "t1": 112,
+   "dur": 0.62,
+   "after": 263
+  },
+  {
+   "t0": 118.02,
+   "t1": 118.5,
+   "dur": 0.48,
+   "after": 279
+  },
+  {
+   "t0": 119,
+   "t1": 119.44,
+   "dur": 0.44,
+   "after": 281
+  },
+  {
+   "t0": 124.48,
+   "t1": 125.06,
+   "dur": 0.58,
+   "after": 293
+  },
+  {
+   "t0": 127.06,
+   "t1": 127.6,
+   "dur": 0.54,
+   "after": 300
+  },
+  {
+   "t0": 130.64,
+   "t1": 131.04,
+   "dur": 0.4,
+   "after": 312
+  },
+  {
+   "t0": 135.24,
+   "t1": 135.86,
+   "dur": 0.62,
+   "after": 322
+  },
+  {
+   "t0": 138.92,
+   "t1": 139.34,
+   "dur": 0.42,
+   "after": 331
+  },
+  {
+   "t0": 141.6,
+   "t1": 142.18,
+   "dur": 0.58,
+   "after": 339
+  },
+  {
+   "t0": 146.06,
+   "t1": 146.68,
+   "dur": 0.62,
+   "after": 348
+  },
+  {
+   "t0": 148.38,
+   "t1": 148.94,
+   "dur": 0.56,
+   "after": 352
+  },
+  {
+   "t0": 150.66,
+   "t1": 151.06,
+   "dur": 0.4,
+   "after": 357
+  },
+  {
+   "t0": 152.64,
+   "t1": 153.26,
+   "dur": 0.62,
+   "after": 363
+  },
+  {
+   "t0": 154.12,
+   "t1": 154.74,
+   "dur": 0.62,
+   "after": 366
+  }
+ ],
+ "numbers": [
+  {
+   "i": 18,
+   "w": "una",
+   "t0": 7.08
+  },
+  {
+   "i": 22,
+   "w": "56",
+   "t0": 8.12
+  },
+  {
+   "i": 27,
+   "w": "80",
+   "t0": 10.9
+  },
+  {
+   "i": 38,
+   "w": "1947.",
+   "t0": 16.3
+  },
+  {
+   "i": 41,
+   "w": "tenía",
+   "t0": 19.38
+  },
+  {
+   "i": 42,
+   "w": "22",
+   "t0": 19.84
+  },
+  {
+   "i": 57,
+   "w": "15",
+   "t0": 26.14
+  },
+  {
+   "i": 65,
+   "w": "uno",
+   "t0": 28.56
+  },
+  {
+   "i": 145,
+   "w": "56",
+   "t0": 61.24
+  },
+  {
+   "i": 166,
+   "w": "dos",
+   "t0": 71.14
+  },
+  {
+   "i": 172,
+   "w": "una",
+   "t0": 73.88
+  },
+  {
+   "i": 190,
+   "w": "tenía",
+   "t0": 81.1
+  },
+  {
+   "i": 223,
+   "w": "una",
+   "t0": 94.38
+  },
+  {
+   "i": 277,
+   "w": "una",
+   "t0": 116.8
+  },
+  {
+   "i": 311,
+   "w": "una",
+   "t0": 130.14
+  },
+  {
+   "i": 327,
+   "w": "una",
+   "t0": 137.3
+  },
+  {
+   "i": 330,
+   "w": "22",
+   "t0": 138.08
+  },
+  {
+   "i": 333,
+   "w": "una",
+   "t0": 139.5
+  },
+  {
+   "i": 350,
+   "w": "80",
+   "t0": 147.1
+  }
+ ],
+ "words": 377
+}

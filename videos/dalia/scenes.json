@@ -1,0 +1,877 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D de misterio, Los Ángeles 1947. Sin violencia gráfica: nunca se muestra el cuerpo. Elizabeth Short tratada con respeto. Ningún sospechoso real señalado. Documentos son recreaciones ilustrativas. Subtítulos palabra a palabra. Final con pregunta y silencio.",
+ "music": {
+  "bpm": 76,
+  "key": "C"
+ },
+ "duration": 160.5,
+ "scenes": [
+  {
+   "id": "intro",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "LOS ÁNGELES · 1947",
+   "visual": "calle de Los Ángeles de noche, niebla, coches de época; cartel de gancho",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "dalia",
+     "at": 1,
+     "sfx": "hit",
+     "t": 0.28
+    },
+    {
+     "id": "fbi",
+     "at": 7,
+     "t": 2.28
+    },
+    {
+     "id": "medias",
+     "at": 10,
+     "t": 3.64
+    }
+   ],
+   "t0": 0,
+   "t1": 4.47
+  },
+  {
+   "id": "q1",
+   "from": 11,
+   "type": "question",
+   "mood": "tense",
+   "label": "EL CASO",
+   "title": "¿Identificada en 56 minutos?",
+   "visual": "oficina: carpeta 1947 sobre el escritorio, la cámara se acerca; reloj",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "fbi",
+     "at": 14,
+     "t": 5.52
+    },
+    {
+     "id": "victima",
+     "at": 19,
+     "t": 7.26
+    },
+    {
+     "id": "n56",
+     "at": 22,
+     "sfx": "impact",
+     "t": 8.12
+    },
+    {
+     "id": "min",
+     "at": 23,
+     "t": 8.9
+    }
+   ],
+   "t0": 4.47,
+   "t1": 9.83
+  },
+  {
+   "id": "q2",
+   "from": 24,
+   "type": "question",
+   "mood": "dark",
+   "label": "EL CASO",
+   "title": "¿Y el asesino?",
+   "visual": "carpeta abierta: ASESINO con espacio vacío; 80 años",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n80",
+     "at": 27,
+     "sfx": "hit",
+     "t": 10.9
+    },
+    {
+     "id": "asesino",
+     "at": 33,
+     "t": 13.12
+    }
+   ],
+   "t0": 9.83,
+   "t1": 14.25
+  },
+  {
+   "id": "la",
+   "from": 34,
+   "type": "object",
+   "mood": "curious",
+   "label": "ENERO · 1947",
+   "visual": "grúa sobre la calle de Los Ángeles, marquesinas, coches",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "la",
+     "at": 35,
+     "t": 14.86
+    },
+    {
+     "id": "n1947",
+     "at": 38,
+     "sfx": "whoosh",
+     "t": 16.3
+    }
+   ],
+   "t0": 14.25,
+   "t1": 18.33
+  },
+  {
+   "id": "eliz",
+   "from": 39,
+   "type": "process",
+   "mood": "wonder",
+   "label": "ELIZABETH SHORT",
+   "visual": "atardecer: Elizabeth camina frente al cine; sueño de Hollywood",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "eliz",
+     "at": 39,
+     "t": 18.58
+    },
+    {
+     "id": "n22",
+     "at": 42,
+     "sfx": "pop",
+     "t": 19.84
+    },
+    {
+     "id": "sueno",
+     "at": 51,
+     "t": 22.72
+    },
+    {
+     "id": "hollywood",
+     "at": 55,
+     "sfx": "shimmer",
+     "t": 24.8
+    }
+   ],
+   "t0": 18.33,
+   "t1": 25.69
+  },
+  {
+   "id": "dia15",
+   "from": 56,
+   "type": "object",
+   "mood": "tense",
+   "label": "15 DE ENERO",
+   "visual": "calendario 15 ENERO 1947 en el escritorio, periódico",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n15",
+     "at": 57,
+     "sfx": "tick",
+     "t": 26.14
+    },
+    {
+     "id": "misterio",
+     "at": 68,
+     "t": 28.96
+    }
+   ],
+   "t0": 25.69,
+   "t1": 32.43
+  },
+  {
+   "id": "hallazgo",
+   "from": 75,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL HALLAZGO",
+   "visual": "a lo lejos: terreno acordonado, patrullas de época, agentes con libretas",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "terreno",
+     "at": 81,
+     "t": 34.48
+    }
+   ],
+   "t0": 32.43,
+   "t1": 35.77
+  },
+  {
+   "id": "prensa",
+   "from": 83,
+   "type": "process",
+   "mood": "tense",
+   "label": "LA PRENSA",
+   "visual": "periódicos: el apodo tapa el nombre de Elizabeth",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "prensa",
+     "at": 84,
+     "sfx": "whoosh",
+     "t": 36.18
+    },
+    {
+     "id": "apodo",
+     "at": 92,
+     "t": 38.28
+    },
+    {
+     "id": "nombre",
+     "at": 97,
+     "t": 40.16
+    },
+    {
+     "id": "dalia",
+     "at": 99,
+     "sfx": "thump",
+     "t": 41.3
+    }
+   ],
+   "t0": 35.77,
+   "t1": 42.57
+  },
+  {
+   "id": "atencion",
+   "from": 101,
+   "type": "question",
+   "mood": "curious",
+   "label": "LA PREGUNTA",
+   "title": "¿Quién era la víctima?",
+   "visual": "detectives en la oficina, carpeta VÍCTIMA: ?",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "atencion",
+     "at": 102,
+     "sfx": "riser",
+     "t": 42.98
+    },
+    {
+     "id": "asesino",
+     "at": 107,
+     "t": 44.9
+    },
+    {
+     "id": "victima",
+     "at": 115,
+     "t": 48.06
+    }
+   ],
+   "t0": 42.57,
+   "t1": 48.95
+  },
+  {
+   "id": "huellas",
+   "from": 116,
+   "type": "process",
+   "mood": "tense",
+   "label": "LAS HUELLAS",
+   "visual": "tarjeta de huellas en la máquina de transmisión por cable; línea LA → Washington",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "huellas",
+     "at": 117,
+     "t": 49.42
+    },
+    {
+     "id": "washington",
+     "at": 122,
+     "sfx": "whoosh",
+     "t": 51.3
+    },
+    {
+     "id": "transmision",
+     "at": 127,
+     "t": 52.96
+    }
+   ],
+   "t0": 48.95,
+   "t1": 54.99
+  },
+  {
+   "id": "fbi",
+   "from": 132,
+   "type": "stat",
+   "mood": "energetic",
+   "label": "FBI · WASHINGTON",
+   "visual": "laboratorio del FBI: fichas, comparación, reloj; revelación 56 minutos",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "borrosas",
+     "at": 136,
+     "t": 56.92
+    },
+    {
+     "id": "pronostico",
+     "at": 140,
+     "t": 58.68
+    },
+    {
+     "id": "n56",
+     "at": 145,
+     "sfx": "impact",
+     "t": 61.24
+    },
+    {
+     "id": "min",
+     "at": 146,
+     "t": 62.06
+    }
+   ],
+   "t0": 54.99,
+   "t1": 63.01
+  },
+  {
+   "id": "nombre",
+   "from": 147,
+   "type": "object",
+   "mood": "sad",
+   "label": "IDENTIFICADA",
+   "visual": "ficha con sello ELIZABETH SHORT",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "eliz",
+     "at": 149,
+     "sfx": "hit",
+     "t": 63.98
+    }
+   ],
+   "t0": 63.01,
+   "t1": 65.65
+  },
+  {
+   "id": "detalle",
+   "from": 151,
+   "type": "question",
+   "mood": "curious",
+   "label": "UN DETALLE",
+   "visual": "se abre un cajón de archivo con luz",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "detalle",
+     "at": 155,
+     "sfx": "shimmer",
+     "t": 66.84
+    }
+   ],
+   "t0": 65.65,
+   "t1": 68.07
+  },
+  {
+   "id": "archivos",
+   "from": 157,
+   "type": "process",
+   "mood": "curious",
+   "label": "ARCHIVOS FEDERALES",
+   "visual": "dos fichas suben del cajón: 1 y 2",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "archivos",
+     "at": 163,
+     "t": 69.94
+    },
+    {
+     "id": "dos",
+     "at": 166,
+     "sfx": "tick",
+     "t": 71.14
+    }
+   ],
+   "t0": 68.07,
+   "t1": 72.15
+  },
+  {
+   "id": "militar",
+   "from": 168,
+   "type": "object",
+   "mood": "curious",
+   "label": "MOTIVO 1",
+   "visual": "ficha: solicitud de empleo, instalación militar",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "militar",
+     "at": 174,
+     "sfx": "tick",
+     "t": 74.58
+    }
+   ],
+   "t0": 72.15,
+   "t1": 75.52
+  },
+  {
+   "id": "menor",
+   "from": 176,
+   "type": "object",
+   "mood": "curious",
+   "label": "MOTIVO 2",
+   "visual": "ficha: detención por beber siendo menor",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "detenida",
+     "at": 180,
+     "sfx": "thump",
+     "t": 77.1
+    },
+    {
+     "id": "menor",
+     "at": 185,
+     "t": 78.78
+    }
+   ],
+   "t0": 75.52,
+   "t1": 80.15
+  },
+  {
+   "id": "nombre2",
+   "from": 188,
+   "type": "comparison",
+   "mood": "dark",
+   "label": "LA VÍCTIMA TENÍA NOMBRE",
+   "visual": "carpeta: VÍCTIMA con nombre, ASESINO vacío",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "nombre",
+     "at": 191,
+     "t": 81.56
+    },
+    {
+     "id": "asesino",
+     "at": 194,
+     "t": 82.72
+    },
+    {
+     "id": "desconocido",
+     "at": 198,
+     "sfx": "hit",
+     "t": 84.2
+    }
+   ],
+   "t0": 80.15,
+   "t1": 85.15
+  },
+  {
+   "id": "lapd",
+   "from": 199,
+   "type": "process",
+   "mood": "tense",
+   "label": "LA INVESTIGACIÓN",
+   "visual": "mapa de Estados Unidos con pines e hilos, detectives al teléfono",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "pistas",
+     "at": 205,
+     "sfx": "pop",
+     "t": 87.2
+    },
+    {
+     "id": "pais",
+     "at": 213,
+     "t": 90.14
+    },
+    {
+     "id": "conexiones",
+     "at": 217,
+     "t": 91.78
+    }
+   ],
+   "t0": 85.15,
+   "t1": 92.69
+  },
+  {
+   "id": "carta",
+   "from": 218,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA CARTA",
+   "visual": "sobre sin remitente en una mesa forense, lupa, polvo para huellas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "carta",
+     "at": 224,
+     "sfx": "zip",
+     "t": 94.54
+    },
+    {
+     "id": "anonima",
+     "at": 225,
+     "t": 94.84
+    },
+    {
+     "id": "responsable",
+     "at": 231,
+     "t": 96.92
+    }
+   ],
+   "t0": 92.69,
+   "t1": 97.89
+  },
+  {
+   "id": "nocoinc",
+   "from": 232,
+   "type": "comparison",
+   "mood": "dark",
+   "label": "SIN COINCIDENCIA",
+   "visual": "dos fichas de huellas lado a lado: NO COINCIDE",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "no",
+     "at": 235,
+     "t": 99.1
+    },
+    {
+     "id": "coincidieron",
+     "at": 236,
+     "sfx": "fail",
+     "t": 99.34
+    }
+   ],
+   "t0": 97.89,
+   "t1": 101.87
+  },
+  {
+   "id": "escribio",
+   "from": 242,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA DUDA",
+   "visual": "la carta con signos de interrogación",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "asesino",
+     "at": 245,
+     "t": 102.92
+    },
+    {
+     "id": "alguien",
+     "at": 247,
+     "t": 104.02
+    },
+    {
+     "id": "confundir",
+     "at": 249,
+     "t": 104.9
+    }
+   ],
+   "t0": 101.87,
+   "t1": 109.59
+  },
+  {
+   "id": "nadie",
+   "from": 261,
+   "type": "object",
+   "mood": "dark",
+   "label": "LA DUDA",
+   "visual": "sello SIN PRUEBAS",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 261,
+     "t": 109.84
+    },
+    {
+     "id": "demostrar",
+     "at": 263,
+     "sfx": "thump",
+     "t": 110.64
+    }
+   ],
+   "t0": 109.59,
+   "t1": 111.75
+  },
+  {
+   "id": "teorias",
+   "from": 264,
+   "type": "process",
+   "mood": "tense",
+   "label": "TEORÍAS",
+   "visual": "tablero con siluetas sin rostro e hilos; periódicos volando",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "sospechosos",
+     "at": 268,
+     "t": 113.3
+    },
+    {
+     "id": "teorias",
+     "at": 270,
+     "t": 114.24
+    },
+    {
+     "id": "obsesion",
+     "at": 278,
+     "sfx": "whoosh",
+     "t": 116.94
+    }
+   ],
+   "t0": 111.75,
+   "t1": 118.25
+  },
+  {
+   "id": "ninguna",
+   "from": 280,
+   "type": "comparison",
+   "mood": "dark",
+   "label": "CALLEJONES SIN SALIDA",
+   "visual": "los hilos acaban en una ficha vacía; cruces rojas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "ninguna",
+     "at": 282,
+     "sfx": "fail",
+     "t": 119.44
+    },
+    {
+     "id": "identificar",
+     "at": 285,
+     "t": 121.08
+    },
+    {
+     "id": "short",
+     "at": 293,
+     "t": 124.02
+    }
+   ],
+   "t0": 118.25,
+   "t1": 124.81
+  },
+  {
+   "id": "giro",
+   "from": 294,
+   "type": "question",
+   "mood": "dark",
+   "label": "EL GIRO",
+   "title": "El giro más inquietante",
+   "visual": "apagón y una lámpara se enciende sobre la carpeta",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "giro",
+     "at": 298,
+     "sfx": "impact",
+     "t": 125.82
+    }
+   ],
+   "t0": 124.81,
+   "t1": 127.35
+  },
+  {
+   "id": "contraste",
+   "from": 301,
+   "type": "comparison",
+   "mood": "tense",
+   "label": "EL CONTRASTE",
+   "visual": "reloj: menos de 1 hora contra años que pasan",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "hora",
+     "at": 312,
+     "sfx": "tick",
+     "t": 130.34
+    },
+    {
+     "id": "decadas",
+     "at": 314,
+     "sfx": "whoosh",
+     "t": 131.26
+    },
+    {
+     "id": "responsable",
+     "at": 322,
+     "t": 134.54
+    }
+   ],
+   "t0": 127.35,
+   "t1": 135.61
+  },
+  {
+   "id": "detras",
+   "from": 323,
+   "type": "process",
+   "mood": "sad",
+   "label": "ELIZABETH SHORT",
+   "visual": "Elizabeth al atardecer frente al cine, con respeto",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "apodo",
+     "at": 325,
+     "t": 136.52
+    },
+    {
+     "id": "joven",
+     "at": 328,
+     "t": 137.56
+    },
+    {
+     "id": "familia",
+     "at": 334,
+     "t": 139.66
+    },
+    {
+     "id": "hollywood",
+     "at": 339,
+     "sfx": "shimmer",
+     "t": 141.22
+    }
+   ],
+   "t0": 135.61,
+   "t1": 141.93
+  },
+  {
+   "id": "titulares",
+   "from": 340,
+   "type": "process",
+   "mood": "tense",
+   "label": "TITULARES",
+   "visual": "periódicos caen y cubren la calle",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "titulares",
+     "at": 345,
+     "sfx": "whoosh",
+     "t": 143.72
+    },
+    {
+     "id": "rumores",
+     "at": 346,
+     "t": 144.28
+    },
+    {
+     "id": "teorias",
+     "at": 348,
+     "t": 145.5
+    }
+   ],
+   "t0": 141.93,
+   "t1": 146.43
+  },
+  {
+   "id": "ochenta",
+   "from": 349,
+   "type": "stat",
+   "mood": "dark",
+   "label": "HOY",
+   "visual": "la carpeta polvorienta en el archivo: SIN RESOLVER",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n80",
+     "at": 350,
+     "t": 147.1
+    },
+    {
+     "id": "resolver",
+     "at": 357,
+     "sfx": "thump",
+     "t": 150.04
+    }
+   ],
+   "t0": 146.43,
+   "t1": 150.81
+  },
+  {
+   "id": "final",
+   "from": 358,
+   "type": "closing",
+   "mood": "dark",
+   "visual": "la carpeta: el nombre de Elizabeth y el espacio vacío; la cámara se aleja; pregunta final y silencio",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "quien",
+     "at": 358,
+     "sfx": "hit",
+     "t": 151.06
+    },
+    {
+     "id": "eliz",
+     "at": 375,
+     "t": 157.46
+    }
+   ],
+   "t0": 150.81,
+   "t1": 160.5
+  }
+ ]
+}

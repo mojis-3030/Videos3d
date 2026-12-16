@@ -1,0 +1,97 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Flat 2D. Un presentador original de casos reales habla a cámara en su escritorio de noche, con un tablero de pruebas detrás. Lip sync por sílabas, parpadeos, cejas y gestos con las manos. Voz generada (piper, es_MX).",
+ "music": {
+  "bpm": 96,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Caso real",
+   "title": "¿Condenado a 209 años?",
+   "highlight": "años",
+   "visual": "presentador hablando, cartel ¿209 AÑOS? visible desde el cuadro 0, cejas arriba en Sabías, mano levantada en 209",
+   "keys": [
+    {
+     "id": "sabias",
+     "at": 0,
+     "t": 0
+    },
+    {
+     "id": "n209",
+     "at": 6,
+     "sfx": "hit",
+     "t": 1.68
+    }
+   ],
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "t0": 0,
+   "t1": 2.98
+  },
+  {
+   "id": "puerta",
+   "from": 8,
+   "type": "object",
+   "label": "Caso real",
+   "title": "Salió por la puerta principal",
+   "highlight": "puerta",
+   "visual": "presentador hablando, foto de la reja aparece en el tablero con SALIÓ y destello de la lámpara",
+   "keys": [
+    {
+     "id": "puerta",
+     "at": 15,
+     "sfx": "impact",
+     "t": 4.66
+    }
+   ],
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "t0": 2.98,
+   "t1": 5.71
+  },
+  {
+   "id": "sigueme",
+   "from": 17,
+   "type": "closing",
+   "label": "Sígueme",
+   "title": "Casos reales que nadie te explicó",
+   "highlight": "reales",
+   "visual": "presentador señala a la cámara en Sígueme, botón SÍGUEME, sonríe al final",
+   "keys": [
+    {
+     "id": "sig",
+     "at": 17,
+     "sfx": "pop",
+     "t": 5.96
+    },
+    {
+     "id": "casos",
+     "at": 23,
+     "t": 7.54
+    },
+    {
+     "id": "nadie",
+     "at": 26,
+     "t": 8.46
+    }
+   ],
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "t0": 5.71,
+   "t1": 9.966
+  }
+ ],
+ "duration": 9.966
+}

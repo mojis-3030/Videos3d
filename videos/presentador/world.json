@@ -1,0 +1,9 @@
+{ "style": "flat2d", "shots": [
+  { "id": "test-set", "title": "Set y pose de reposo", "duration": 2, "snap": [1] },
+  { "id": "test-talk", "title": "Habla: boca abierta y cerrada", "duration": 3.2, "snap": [0.3, 0.42, 1.1, 2.6] },
+  { "id": "test-face", "title": "Cejas, parpadeo, sonrisa", "duration": 3, "snap": [0.5, 0.97, 2.6], "keys": [{ "id": "brows", "t": 0.3 }, { "id": "smile", "t": 2.2 }] },
+  { "id": "test-raise", "title": "Levanta la mano", "duration": 2.4, "snap": [0.3, 1.0, 2.3], "keys": [{ "id": "raise", "t": 0.5 }] },
+  { "id": "test-point", "title": "Señala a la cámara", "duration": 2.4, "snap": [0.3, 1.0], "keys": [{ "id": "point", "t": 0.5 }] },
+  { "id": "test-fx", "title": "Cartel gancho y foto de la reja", "duration": 2.4, "snap": [0.02, 1.5], "keys": [{ "id": "gate", "t": 0.8 }] },
+  { "id": "test-follow", "title": "Sígueme", "duration": 2, "snap": [1.2], "keys": [{ "id": "follow", "t": 0.5 }] }
+] }

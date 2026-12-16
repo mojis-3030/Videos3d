@@ -1,0 +1,10 @@
+{ "style": "3d", "shots": [
+  { "id": "test-hill", "title": "Colina bajo la lluvia, el hallazgo a distancia", "duration": 2, "snap": [1.2] },
+  { "id": "test-dusk", "title": "Atardecer, policías con linternas", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-masks", "title": "Máscaras de plomo", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-shop", "title": "Tienda de radio y TV", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-bus", "title": "Terminal de autobuses", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-table", "title": "Mesa de la policía: libreta y máscaras", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-lab", "title": "Laboratorio forense", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-road", "title": "Carretera: la luz sobre la colina", "duration": 1.5, "snap": [0.8] }
+] }

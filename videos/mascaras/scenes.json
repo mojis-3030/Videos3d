@@ -1,0 +1,879 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D de misterio, Niterói 1966. Sin violencia gráfica: los dos hombres solo a distancia, respetuosamente. La luz es un testimonio no verificado. Las explicaciones son hipótesis. Documentos son recreaciones ilustrativas. Subtítulos palabra a palabra. Final con título y silencio.",
+ "music": {
+  "bpm": 72,
+  "key": "A"
+ },
+ "duration": 159.2,
+ "scenes": [
+  {
+   "id": "intro",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "CASO REAL · 1966",
+   "visual": "colina oscura con lluvia y niebla; la cámara avanza entre la vegetación hasta dos siluetas inmóviles; máscaras en primer plano",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "mascaras",
+     "at": 1,
+     "sfx": "hit",
+     "t": 0.28
+    },
+    {
+     "id": "nota",
+     "at": 7,
+     "t": 3.24
+    },
+    {
+     "id": "senal",
+     "at": 10,
+     "t": 4.24
+    }
+   ],
+   "t0": 0,
+   "t1": 6.21
+  },
+  {
+   "id": "q1",
+   "from": 14,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA COLINA",
+   "title": "¿Qué harías tú?",
+   "visual": "la cima al anochecer: dos figuras con trajes e impermeables, a distancia; las máscaras de plomo",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "hombres",
+     "at": 20,
+     "t": 8.26
+    },
+    {
+     "id": "traje",
+     "at": 27,
+     "t": 11.02
+    },
+    {
+     "id": "mascaras",
+     "at": 32,
+     "sfx": "impact",
+     "t": 13.88
+    }
+   ],
+   "t0": 6.21,
+   "t1": 16.29
+  },
+  {
+   "id": "nota",
+   "from": 39,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA NOTA",
+   "visual": "la libreta sobre la hierba mojada, linterna; cápsulas, metal, señal",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "nota",
+     "at": 48,
+     "sfx": "pop",
+     "t": 19.46
+    },
+    {
+     "id": "capsulas",
+     "at": 54,
+     "t": 21.22
+    },
+    {
+     "id": "metal",
+     "at": 57,
+     "t": 22.92
+    },
+    {
+     "id": "senal",
+     "at": 61,
+     "sfx": "hit",
+     "t": 24.4
+    }
+   ],
+   "t0": 16.29,
+   "t1": 25.25
+  },
+  {
+   "id": "brasil",
+   "from": 62,
+   "type": "object",
+   "mood": "curious",
+   "label": "BRASIL · 1966",
+   "visual": "Niterói desde la colina: la bahía y la ciudad",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "agosto",
+     "at": 63,
+     "t": 26.44
+    },
+    {
+     "id": "n1966",
+     "at": 65,
+     "sfx": "whoosh",
+     "t": 27.12
+    }
+   ],
+   "t0": 25.25,
+   "t1": 29.07
+  },
+  {
+   "id": "hombres",
+   "from": 66,
+   "type": "process",
+   "mood": "curious",
+   "label": "DOS TÉCNICOS",
+   "visual": "taller de electrónica de los 60: los dos hombres en el mostrador con radios y válvulas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "miguel",
+     "at": 66,
+     "t": 29.32
+    },
+    {
+     "id": "manoel",
+     "at": 70,
+     "t": 30.7
+    },
+    {
+     "id": "electronica",
+     "at": 77,
+     "sfx": "tick",
+     "t": 33.18
+    }
+   ],
+   "t0": 29.07,
+   "t1": 34.01
+  },
+  {
+   "id": "viaje",
+   "from": 78,
+   "type": "process",
+   "mood": "curious",
+   "label": "EL VIAJE",
+   "visual": "terminal de autobuses de los 60; luego la colina al atardecer",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "salido",
+     "at": 79,
+     "t": 34.56
+    },
+    {
+     "id": "equipos",
+     "at": 88,
+     "t": 37.52
+    },
+    {
+     "id": "morro",
+     "at": 93,
+     "sfx": "whoosh",
+     "t": 39.48
+    },
+    {
+     "id": "niteroi",
+     "at": 97,
+     "t": 40.9
+    }
+   ],
+   "t0": 34.01,
+   "t1": 41.69
+  },
+  {
+   "id": "cuerpos",
+   "from": 98,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL HALLAZGO",
+   "visual": "días después: policías en la cima bajo la lluvia, a distancia",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "dias",
+     "at": 98,
+     "t": 41.94
+    },
+    {
+     "id": "cima",
+     "at": 106,
+     "t": 45.02
+    },
+    {
+     "id": "heridas",
+     "at": 109,
+     "sfx": "thump",
+     "t": 46.26
+    },
+    {
+     "id": "capas",
+     "at": 114,
+     "t": 48.7
+    }
+   ],
+   "t0": 41.69,
+   "t1": 49.73
+  },
+  {
+   "id": "objetos",
+   "from": 117,
+   "type": "object",
+   "mood": "tense",
+   "label": "JUNTO A ELLOS",
+   "visual": "primeros planos: las dos máscaras de plomo, una botella de agua, la libreta",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "mascaras",
+     "at": 123,
+     "sfx": "hit",
+     "t": 52.04
+    },
+    {
+     "id": "botella",
+     "at": 128,
+     "sfx": "pop",
+     "t": 53.94
+    },
+    {
+     "id": "libreta",
+     "at": 133,
+     "sfx": "pop",
+     "t": 55.34
+    }
+   ],
+   "t0": 49.73,
+   "t1": 58.07
+  },
+  {
+   "id": "plan",
+   "from": 137,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA NOTA",
+   "visual": "la libreta sobre una mesa oscura de la policía, lupa",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "fragmento",
+     "at": 141,
+     "sfx": "thump",
+     "t": 59.4
+    }
+   ],
+   "t0": 58.07,
+   "t1": 60.83
+  },
+  {
+   "id": "l1",
+   "from": 145,
+   "type": "process",
+   "mood": "tense",
+   "label": "INSTRUCCIÓN 1",
+   "visual": "línea 1 aparece bajo la lupa: 16:30",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "hora",
+     "at": 145,
+     "sfx": "tick",
+     "t": 61.08
+    },
+    {
+     "id": "lugar",
+     "at": 151,
+     "t": 62.66
+    }
+   ],
+   "t0": 60.83,
+   "t1": 63.71
+  },
+  {
+   "id": "l2",
+   "from": 153,
+   "type": "process",
+   "mood": "tense",
+   "label": "INSTRUCCIÓN 2",
+   "visual": "línea 2: 18:30 ingerir cápsulas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "hora",
+     "at": 153,
+     "sfx": "tick",
+     "t": 63.96
+    },
+    {
+     "id": "capsulas",
+     "at": 157,
+     "sfx": "hit",
+     "t": 65.44
+    }
+   ],
+   "t0": 63.71,
+   "t1": 66.19
+  },
+  {
+   "id": "l3",
+   "from": 158,
+   "type": "process",
+   "mood": "dark",
+   "label": "INSTRUCCIÓN 3",
+   "visual": "línea 3: proteger los metales, esperar la señal, máscara",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "despues",
+     "at": 158,
+     "t": 66.44
+    },
+    {
+     "id": "metales",
+     "at": 163,
+     "t": 68.34
+    },
+    {
+     "id": "senal",
+     "at": 167,
+     "sfx": "impact",
+     "t": 69.74
+    },
+    {
+     "id": "mascara",
+     "at": 168,
+     "t": 70.78
+    }
+   ],
+   "t0": 66.19,
+   "t1": 71.53
+  },
+  {
+   "id": "hipotesis",
+   "from": 169,
+   "type": "question",
+   "mood": "curious",
+   "label": "HIPÓTESIS",
+   "visual": "expedientes que se abren con preguntas: experimento, ritual, una cita",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "experiencia",
+     "at": 170,
+     "sfx": "pop",
+     "t": 71.96
+    },
+    {
+     "id": "ritual",
+     "at": 173,
+     "sfx": "pop",
+     "t": 73.54
+    },
+    {
+     "id": "alguien",
+     "at": 175,
+     "sfx": "pop",
+     "t": 74.68
+    },
+    {
+     "id": "nunca",
+     "at": 184,
+     "t": 77.04
+    }
+   ],
+   "t0": 71.53,
+   "t1": 78.83
+  },
+  {
+   "id": "policia",
+   "from": 188,
+   "type": "process",
+   "mood": "tense",
+   "label": "LA POLICÍA",
+   "visual": "oficina policial de los 60: agentes examinan las máscaras, máquina de escribir",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "policia",
+     "at": 189,
+     "t": 79.28
+    },
+    {
+     "id": "posibilidades",
+     "at": 192,
+     "t": 80.56
+    },
+    {
+     "id": "explicacion",
+     "at": 199,
+     "sfx": "thump",
+     "t": 83.98
+    }
+   ],
+   "t0": 78.83,
+   "t1": 85.09
+  },
+  {
+   "id": "tox",
+   "from": 201,
+   "type": "stat",
+   "mood": "dark",
+   "label": "EL DETALLE",
+   "visual": "laboratorio forense de los 60: tubos, microscopio; ANÁLISIS TOXICOLÓGICO INCONCLUSO",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "detalle",
+     "at": 203,
+     "sfx": "shimmer",
+     "t": 85.6
+    },
+    {
+     "id": "toxicologico",
+     "at": 216,
+     "t": 89.7
+    },
+    {
+     "id": "nunca",
+     "at": 217,
+     "sfx": "fail",
+     "t": 90.52
+    }
+   ],
+   "t0": 85.09,
+   "t1": 92.29
+  },
+  {
+   "id": "muestras",
+   "from": 220,
+   "type": "object",
+   "mood": "dark",
+   "label": "LAS MUESTRAS",
+   "visual": "tubos de ensayo que se oscurecen",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "deteriorado",
+     "at": 225,
+     "sfx": "thump",
+     "t": 94.2
+    }
+   ],
+   "t0": 92.29,
+   "t1": 95.11
+  },
+  {
+   "id": "testigo",
+   "from": 226,
+   "type": "object",
+   "mood": "wonder",
+   "label": "LA TESTIGO",
+   "visual": "desde una carretera: luz naranja y azul sobre la colina, niebla; TESTIMONIO NO VERIFICADO",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "testigo",
+     "at": 227,
+     "t": 95.58
+    },
+    {
+     "id": "luz",
+     "at": 232,
+     "sfx": "shimmer",
+     "t": 97.1
+    },
+    {
+     "id": "colina",
+     "at": 236,
+     "t": 98.32
+    }
+   ],
+   "t0": 95.11,
+   "t1": 99.61
+  },
+  {
+   "id": "teorias",
+   "from": 239,
+   "type": "process",
+   "mood": "curious",
+   "label": "TEORÍAS",
+   "visual": "periódicos volando: ¿OVNIS? ¿EXPERIMENTOS?",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "ovnis",
+     "at": 244,
+     "sfx": "whoosh",
+     "t": 101.56
+    },
+    {
+     "id": "experimentos",
+     "at": 246,
+     "t": 102.22
+    }
+   ],
+   "t0": 99.61,
+   "t1": 103.57
+  },
+  {
+   "id": "prueba",
+   "from": 248,
+   "type": "comparison",
+   "mood": "tense",
+   "label": "HECHOS Y TEORÍAS",
+   "visual": "dos expedientes: TESTIMONIO y PRUEBAS (vacío)",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "visto",
+     "at": 257,
+     "t": 105.66
+    },
+    {
+     "id": "demostrar",
+     "at": 263,
+     "sfx": "hit",
+     "t": 108.04
+    }
+   ],
+   "t0": 103.57,
+   "t1": 109.43
+  },
+  {
+   "id": "psiquicas",
+   "from": 266,
+   "type": "object",
+   "mood": "curious",
+   "label": "HIPÓTESIS POLICIAL",
+   "visual": "expediente policial: experimento de fuerzas psíquicas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "autoridades",
+     "at": 267,
+     "t": 110.06
+    },
+    {
+     "id": "experimento",
+     "at": 278,
+     "t": 113.34
+    },
+    {
+     "id": "psiquicas",
+     "at": 282,
+     "sfx": "pop",
+     "t": 115.22
+    }
+   ],
+   "t0": 109.43,
+   "t1": 116.03
+  },
+  {
+   "id": "interpretacion",
+   "from": 283,
+   "type": "object",
+   "mood": "dark",
+   "label": "HIPÓTESIS POLICIAL",
+   "visual": "sello: NO DEMOSTRADO",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "interpretacion",
+     "at": 286,
+     "t": 116.86
+    },
+    {
+     "id": "demostrada",
+     "at": 292,
+     "sfx": "thump",
+     "t": 119.96
+    }
+   ],
+   "t0": 116.03,
+   "t1": 120.73
+  },
+  {
+   "id": "causa",
+   "from": 293,
+   "type": "stat",
+   "mood": "dark",
+   "label": "SIN RESPUESTA",
+   "visual": "expediente: CAUSA DE MUERTE: NO DETERMINADA",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 293,
+     "t": 120.98
+    },
+    {
+     "id": "causa",
+     "at": 298,
+     "t": 122.66
+    },
+    {
+     "id": "nunca",
+     "at": 303,
+     "sfx": "hit",
+     "t": 124.08
+    }
+   ],
+   "t0": 120.73,
+   "t1": 125.81
+  },
+  {
+   "id": "regreso",
+   "from": 306,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA NOTA",
+   "visual": "la cámara vuelve a la libreta",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "regresamos",
+     "at": 308,
+     "sfx": "whoosh",
+     "t": 126.58
+    }
+   ],
+   "t0": 125.81,
+   "t1": 128.13
+  },
+  {
+   "id": "qcaps",
+   "from": 312,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA NOTA",
+   "title": "¿Qué cápsulas?",
+   "visual": "la línea de las cápsulas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "capsulas",
+     "at": 313,
+     "t": 128.52
+    }
+   ],
+   "t0": 128.13,
+   "t1": 129.85
+  },
+  {
+   "id": "qmet",
+   "from": 317,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA NOTA",
+   "title": "¿Qué metales?",
+   "visual": "las máscaras de plomo",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "metales",
+     "at": 318,
+     "t": 130.28
+    }
+   ],
+   "t0": 129.85,
+   "t1": 131.81
+  },
+  {
+   "id": "qsenal",
+   "from": 321,
+   "type": "question",
+   "mood": "calm",
+   "label": "LA NOTA",
+   "title": "¿Qué señal esperaban?",
+   "visual": "la cámara se detiene en ESPERAR LA SEÑAL",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "senal",
+     "at": 325,
+     "sfx": "impact",
+     "t": 133.26
+    }
+   ],
+   "t0": 131.81,
+   "t1": 134.99
+  },
+  {
+   "id": "subieron",
+   "from": 328,
+   "type": "process",
+   "mood": "sad",
+   "label": "LA COLINA",
+   "visual": "dos hombres suben la colina al atardecer",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "subieron",
+     "at": 330,
+     "t": 135.86
+    }
+   ],
+   "t0": 134.99,
+   "t1": 137.16
+  },
+  {
+   "id": "mascaras2",
+   "from": 334,
+   "type": "object",
+   "mood": "dark",
+   "label": "LA COLINA",
+   "visual": "dos máscaras de plomo sobre la hierba mojada",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "mascaras",
+     "at": 335,
+     "sfx": "hit",
+     "t": 137.74
+    }
+   ],
+   "t0": 137.16,
+   "t1": 140.29
+  },
+  {
+   "id": "instruccion",
+   "from": 342,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA NOTA",
+   "visual": "la instrucción escrita en el papel",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "instruccion",
+     "at": 344,
+     "t": 140.86
+    },
+    {
+     "id": "nadie",
+     "at": 352,
+     "t": 143.5
+    },
+    {
+     "id": "significado",
+     "at": 357,
+     "t": 145.52
+    }
+   ],
+   "t0": 140.29,
+   "t1": 146.49
+  },
+  {
+   "id": "conoce",
+   "from": 358,
+   "type": "object",
+   "mood": "dark",
+   "visual": "las máscaras bajo la lluvia",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "misterio",
+     "at": 364,
+     "sfx": "hit",
+     "t": 148.12
+    }
+   ],
+   "t0": 146.49,
+   "t1": 150.12
+  },
+  {
+   "id": "final",
+   "from": 370,
+   "type": "closing",
+   "mood": "dark",
+   "visual": "la cámara se aleja: la colina vacía bajo la lluvia; título y silencio",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "pregunta",
+     "at": 374,
+     "t": 151.4
+    },
+    {
+     "id": "cima",
+     "at": 384,
+     "sfx": "whoosh",
+     "t": 155.5
+    }
+   ],
+   "t0": 150.12,
+   "t1": 159.2
+  }
+ ]
+}

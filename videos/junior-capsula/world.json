@@ -1,0 +1,12 @@
+{
+ "style": "3d",
+ "shots": [
+  { "id": "test-gate", "title": "Prison gate sliding, searchlight, rain", "duration": 2, "snap": [1.9] },
+  { "id": "test-cell", "title": "Cell: bars, bunk, calendar, moonbeam", "duration": 2, "snap": [1.0] },
+  { "id": "test-studio", "title": "Studio: lamp, order, typewriter, cash", "duration": 2, "snap": [1.0] },
+  { "id": "test-sea", "title": "Sea at night, speedboat, island lights", "duration": 2, "snap": [1.0] },
+  { "id": "test-city", "title": "Santo Domingo street: SUV, police, neon", "duration": 2, "snap": [1.0] },
+  { "id": "test-sj", "title": "San Juan: blue cobbles, man with wig, agents", "duration": 2, "snap": [1.0] },
+  { "id": "test-map", "title": "Map", "duration": 2, "snap": [1.0] }
+ ]
+}

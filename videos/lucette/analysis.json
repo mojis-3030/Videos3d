@@ -1,0 +1,884 @@
+{
+ "duration": 153.287,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 6.06,
+   "from": 0,
+   "to": 20,
+   "text": "¿Qué harías si estuvieras con tu familia a cientos de kilómetros de tierra y de repente tu barco empezara a hundirse?",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 6.76,
+   "t1": 8.16,
+   "from": 21,
+   "to": 26,
+   "text": "¿Y si solo tuvieras una balsa,",
+   "question": true
+  },
+  {
+   "n": 3,
+   "t0": 8.58,
+   "t1": 10.94,
+   "from": 27,
+   "to": 35,
+   "text": "una pequeña lancha y agua para unos diez días?",
+   "question": true
+  },
+  {
+   "n": 4,
+   "t0": 11.58,
+   "t1": 12.92,
+   "from": 36,
+   "to": 40,
+   "text": "Esto no es una película.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 13.44,
+   "t1": 15.16,
+   "from": 41,
+   "to": 46,
+   "text": "Le ocurrió a la familia Robertson.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 15.98,
+   "t1": 18.04,
+   "from": 47,
+   "to": 52,
+   "text": "El 15 de junio de 1972,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 18.88,
+   "t1": 23.1,
+   "from": 53,
+   "to": 65,
+   "text": "el velero Lucette navegaba por el Pacífico, al oeste de las Islas Galápagos.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 23.5,
+   "t1": 26.86,
+   "from": 66,
+   "to": 75,
+   "text": "A bordo iban Dougal y Lyn Robertson, sus hijos Douglas,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 27.34,
+   "t1": 28.2,
+   "from": 76,
+   "to": 78,
+   "text": "Neil y Sandy,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 28.62,
+   "t1": 30.2,
+   "from": 79,
+   "to": 84,
+   "text": "y un viajero galés llamado Robin.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 30.9,
+   "t1": 31.34,
+   "from": 85,
+   "to": 86,
+   "text": "De pronto,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 31.74,
+   "t1": 33.4,
+   "from": 87,
+   "to": 91,
+   "text": "tres orcas golpearon el casco.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 33.9,
+   "t1": 37.76,
+   "from": 92,
+   "to": 105,
+   "text": "El barco comenzó a llenarse de agua y en cuestión de minutos se hundió.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 38.34,
+   "t1": 44.74,
+   "from": 106,
+   "to": 125,
+   "text": "Las seis personas tuvieron que abandonarlo y refugiarse en una balsa salvavidas y una diminuta lancha de fibra de vidrio.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 45.36,
+   "t1": 47.3,
+   "from": 126,
+   "to": 132,
+   "text": "Habían perdido su hogar en el mar.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 47.92,
+   "t1": 48.88,
+   "from": 133,
+   "to": 135,
+   "text": "No tenían mapas,",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 49.2,
+   "t1": 51.14,
+   "from": 136,
+   "to": 140,
+   "text": "brújula ni instrumentos de navegación.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 51.78,
+   "t1": 55.94,
+   "from": 141,
+   "to": 153,
+   "text": "Llevaban comida de emergencia para apenas tres días y agua para unos diez.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 56.56,
+   "t1": 58.76,
+   "from": 154,
+   "to": 159,
+   "text": "Y nadie sabía que estaban desaparecidos,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 59.34,
+   "t1": 61.82,
+   "from": 160,
+   "to": 166,
+   "text": "pero lo peor todavía no había ocurrido.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 62.48,
+   "t1": 64.44,
+   "from": 167,
+   "to": 172,
+   "text": "Al sexto día, vieron un barco.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 65.02,
+   "t1": 66.44,
+   "from": 173,
+   "to": 176,
+   "text": "Lanzaron señales de auxilio.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 66.88,
+   "t1": 69.68,
+   "from": 177,
+   "to": 184,
+   "text": "La embarcación pasó cerca y siguió de largo.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 70.36,
+   "t1": 71.26,
+   "from": 185,
+   "to": 188,
+   "text": "No los había visto.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 72.02,
+   "t1": 77.5,
+   "from": 189,
+   "to": 206,
+   "text": "¿Cómo se mantiene la esperanza cuando el rescate pasa delante de tus ojos y desaparece en el horizonte?",
+   "question": true
+  },
+  {
+   "n": 26,
+   "t0": 78.16,
+   "t1": 80.04,
+   "from": 207,
+   "to": 211,
+   "text": "La balsa comenzó a desinflarse.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 80.58,
+   "t1": 85.3,
+   "from": 212,
+   "to": 225,
+   "text": "Después de unos 17 días, tuvieron que abandonarla y apiñarse en la lancha Ednamair,",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 85.58,
+   "t1": 87,
+   "from": 226,
+   "to": 231,
+   "text": "de apenas nueve pies de largo.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 87.56,
+   "t1": 92.62,
+   "from": 232,
+   "to": 244,
+   "text": "Para seguir vivos, recogieron agua de lluvia, pescaron y consiguieron alimento del océano.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 93.24,
+   "t1": 95.38,
+   "from": 245,
+   "to": 250,
+   "text": "Las olas golpeaban la pequeña embarcación.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 96.02,
+   "t1": 98.2,
+   "from": 251,
+   "to": 258,
+   "text": "El cansancio y la sed no daban tregua.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 98.86,
+   "t1": 100.8,
+   "from": 259,
+   "to": 264,
+   "text": "Cada día era una nueva lucha.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 101.52,
+   "t1": 103.52,
+   "from": 265,
+   "to": 270,
+   "text": "Y entonces llegó el día 38.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 104.46,
+   "t1": 106.38,
+   "from": 271,
+   "to": 276,
+   "text": "Dougal vio un barco pesquero japonés,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 106.9,
+   "t1": 107.94,
+   "from": 277,
+   "to": 279,
+   "text": "el Toka Maru II.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 108.54,
+   "t1": 112.76,
+   "from": 280,
+   "to": 295,
+   "text": "Encendía una bengala y la sostuvo mientras ardía, hasta que el calor le quemó la mano.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 113.22,
+   "t1": 115.3,
+   "from": 296,
+   "to": 301,
+   "text": "Esta vez la señal fue vista.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 115.94,
+   "t1": 117.4,
+   "from": 302,
+   "to": 306,
+   "text": "El barco cambió de rumbo.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 117.82,
+   "t1": 119.26,
+   "from": 307,
+   "to": 311,
+   "text": "Una cuerda cayó hacia ellos.",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 119.9,
+   "t1": 121.94,
+   "from": 312,
+   "to": 320,
+   "text": "Después de más de cinco semanas a la deriva,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 122.34,
+   "t1": 123.88,
+   "from": 321,
+   "to": 324,
+   "text": "los seis fueron rescatados.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 124.48,
+   "t1": 129.7,
+   "from": 325,
+   "to": 337,
+   "text": "Habían recorrido más de 750 millas sobre una balsa y una lancha diminuta.",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 130.26,
+   "t1": 132.06,
+   "from": 338,
+   "to": 341,
+   "text": "Sobrevivieron porque se organizaron,",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 132.34,
+   "t1": 136.48,
+   "from": 342,
+   "to": 353,
+   "text": "compartieron tareas y siguieron luchando cuando el primer barco pasó de largo.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 137.1,
+   "t1": 138.12,
+   "from": 354,
+   "to": 355,
+   "text": "38 días,",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 138.82,
+   "t1": 139.6,
+   "from": 356,
+   "to": 357,
+   "text": "seis vidas,",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 140.08,
+   "t1": 141.36,
+   "from": 358,
+   "to": 360,
+   "text": "un océano inmenso.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 141.82,
+   "t1": 143.28,
+   "from": 361,
+   "to": 364,
+   "text": "Y ahora imagina esto.",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 143.9,
+   "t1": 145.94,
+   "from": 365,
+   "to": 373,
+   "text": "¿Ya viste pasar un barco sin que te rescatara?",
+   "question": true
+  },
+  {
+   "n": 50,
+   "t0": 146.52,
+   "t1": 150.92,
+   "from": 374,
+   "to": 384,
+   "text": "¿Habrías tenido fuerzas para seguir lanzando señales esperando que otro apareciera?",
+   "question": true
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 6.06,
+   "t1": 6.76,
+   "dur": 0.7,
+   "after": 20
+  },
+  {
+   "t0": 8.16,
+   "t1": 8.58,
+   "dur": 0.42,
+   "after": 26
+  },
+  {
+   "t0": 10.94,
+   "t1": 11.58,
+   "dur": 0.64,
+   "after": 35
+  },
+  {
+   "t0": 12.92,
+   "t1": 13.44,
+   "dur": 0.52,
+   "after": 40
+  },
+  {
+   "t0": 15.16,
+   "t1": 15.98,
+   "dur": 0.82,
+   "after": 46
+  },
+  {
+   "t0": 18.04,
+   "t1": 18.88,
+   "dur": 0.84,
+   "after": 52
+  },
+  {
+   "t0": 23.1,
+   "t1": 23.5,
+   "dur": 0.4,
+   "after": 65
+  },
+  {
+   "t0": 26.86,
+   "t1": 27.34,
+   "dur": 0.48,
+   "after": 75
+  },
+  {
+   "t0": 28.2,
+   "t1": 28.62,
+   "dur": 0.42,
+   "after": 78
+  },
+  {
+   "t0": 30.2,
+   "t1": 30.9,
+   "dur": 0.7,
+   "after": 84
+  },
+  {
+   "t0": 31.34,
+   "t1": 31.74,
+   "dur": 0.4,
+   "after": 86
+  },
+  {
+   "t0": 33.4,
+   "t1": 33.9,
+   "dur": 0.5,
+   "after": 91
+  },
+  {
+   "t0": 37.76,
+   "t1": 38.34,
+   "dur": 0.58,
+   "after": 105
+  },
+  {
+   "t0": 44.74,
+   "t1": 45.36,
+   "dur": 0.62,
+   "after": 125
+  },
+  {
+   "t0": 47.3,
+   "t1": 47.92,
+   "dur": 0.62,
+   "after": 132
+  },
+  {
+   "t0": 48.88,
+   "t1": 49.2,
+   "dur": 0.32,
+   "after": 135
+  },
+  {
+   "t0": 51.14,
+   "t1": 51.78,
+   "dur": 0.64,
+   "after": 140
+  },
+  {
+   "t0": 55.94,
+   "t1": 56.56,
+   "dur": 0.62,
+   "after": 153
+  },
+  {
+   "t0": 58.76,
+   "t1": 59.34,
+   "dur": 0.58,
+   "after": 159
+  },
+  {
+   "t0": 61.82,
+   "t1": 62.48,
+   "dur": 0.66,
+   "after": 166
+  },
+  {
+   "t0": 64.44,
+   "t1": 65.02,
+   "dur": 0.58,
+   "after": 172
+  },
+  {
+   "t0": 66.44,
+   "t1": 66.88,
+   "dur": 0.44,
+   "after": 176
+  },
+  {
+   "t0": 69.68,
+   "t1": 70.36,
+   "dur": 0.68,
+   "after": 184
+  },
+  {
+   "t0": 71.26,
+   "t1": 72.02,
+   "dur": 0.76,
+   "after": 188
+  },
+  {
+   "t0": 77.5,
+   "t1": 78.16,
+   "dur": 0.66,
+   "after": 206
+  },
+  {
+   "t0": 80.04,
+   "t1": 80.58,
+   "dur": 0.54,
+   "after": 211
+  },
+  {
+   "t0": 85.3,
+   "t1": 85.58,
+   "dur": 0.28,
+   "after": 225
+  },
+  {
+   "t0": 87,
+   "t1": 87.56,
+   "dur": 0.56,
+   "after": 231
+  },
+  {
+   "t0": 92.62,
+   "t1": 93.24,
+   "dur": 0.62,
+   "after": 244
+  },
+  {
+   "t0": 95.38,
+   "t1": 96.02,
+   "dur": 0.64,
+   "after": 250
+  },
+  {
+   "t0": 98.2,
+   "t1": 98.86,
+   "dur": 0.66,
+   "after": 258
+  },
+  {
+   "t0": 100.8,
+   "t1": 101.52,
+   "dur": 0.72,
+   "after": 264
+  },
+  {
+   "t0": 103.52,
+   "t1": 104.46,
+   "dur": 0.94,
+   "after": 270
+  },
+  {
+   "t0": 106.38,
+   "t1": 106.9,
+   "dur": 0.52,
+   "after": 276
+  },
+  {
+   "t0": 107.94,
+   "t1": 108.54,
+   "dur": 0.6,
+   "after": 279
+  },
+  {
+   "t0": 112.76,
+   "t1": 113.22,
+   "dur": 0.46,
+   "after": 295
+  },
+  {
+   "t0": 115.3,
+   "t1": 115.94,
+   "dur": 0.64,
+   "after": 301
+  },
+  {
+   "t0": 117.4,
+   "t1": 117.82,
+   "dur": 0.42,
+   "after": 306
+  },
+  {
+   "t0": 119.26,
+   "t1": 119.9,
+   "dur": 0.64,
+   "after": 311
+  },
+  {
+   "t0": 121.94,
+   "t1": 122.34,
+   "dur": 0.4,
+   "after": 320
+  },
+  {
+   "t0": 123.88,
+   "t1": 124.48,
+   "dur": 0.6,
+   "after": 324
+  },
+  {
+   "t0": 129.7,
+   "t1": 130.26,
+   "dur": 0.56,
+   "after": 337
+  },
+  {
+   "t0": 132.06,
+   "t1": 132.34,
+   "dur": 0.28,
+   "after": 341
+  },
+  {
+   "t0": 136.48,
+   "t1": 137.1,
+   "dur": 0.62,
+   "after": 353
+  },
+  {
+   "t0": 138.12,
+   "t1": 138.82,
+   "dur": 0.7,
+   "after": 355
+  },
+  {
+   "t0": 139.6,
+   "t1": 140.08,
+   "dur": 0.48,
+   "after": 357
+  },
+  {
+   "t0": 141.36,
+   "t1": 141.82,
+   "dur": 0.46,
+   "after": 360
+  },
+  {
+   "t0": 143.28,
+   "t1": 143.9,
+   "dur": 0.62,
+   "after": 364
+  },
+  {
+   "t0": 145.94,
+   "t1": 146.52,
+   "dur": 0.58,
+   "after": 373
+  }
+ ],
+ "numbers": [
+  {
+   "i": 25,
+   "w": "una",
+   "t0": 7.64
+  },
+  {
+   "i": 27,
+   "w": "una",
+   "t0": 8.58
+  },
+  {
+   "i": 34,
+   "w": "diez",
+   "t0": 10.38
+  },
+  {
+   "i": 39,
+   "w": "una",
+   "t0": 12.36
+  },
+  {
+   "i": 48,
+   "w": "15",
+   "t0": 16.24
+  },
+  {
+   "i": 52,
+   "w": "1972,",
+   "t0": 17.14
+  },
+  {
+   "i": 87,
+   "w": "tres",
+   "t0": 31.74
+  },
+  {
+   "i": 107,
+   "w": "seis",
+   "t0": 38.54
+  },
+  {
+   "i": 115,
+   "w": "una",
+   "t0": 41.26
+  },
+  {
+   "i": 119,
+   "w": "una",
+   "t0": 42.76
+  },
+  {
+   "i": 134,
+   "w": "tenían",
+   "t0": 48.06
+  },
+  {
+   "i": 147,
+   "w": "tres",
+   "t0": 53.64
+  },
+  {
+   "i": 153,
+   "w": "diez.",
+   "t0": 55.62
+  },
+  {
+   "i": 215,
+   "w": "17",
+   "t0": 81.18
+  },
+  {
+   "i": 228,
+   "w": "nueve",
+   "t0": 85.9
+  },
+  {
+   "i": 262,
+   "w": "una",
+   "t0": 99.86
+  },
+  {
+   "i": 270,
+   "w": "38.",
+   "t0": 103.1
+  },
+  {
+   "i": 281,
+   "w": "una",
+   "t0": 108.96
+  },
+  {
+   "i": 307,
+   "w": "Una",
+   "t0": 117.82
+  },
+  {
+   "i": 316,
+   "w": "cinco",
+   "t0": 120.56
+  },
+  {
+   "i": 322,
+   "w": "seis",
+   "t0": 122.44
+  },
+  {
+   "i": 329,
+   "w": "750",
+   "t0": 125.72
+  },
+  {
+   "i": 332,
+   "w": "una",
+   "t0": 127.72
+  },
+  {
+   "i": 335,
+   "w": "una",
+   "t0": 128.66
+  },
+  {
+   "i": 354,
+   "w": "38",
+   "t0": 137.1
+  },
+  {
+   "i": 356,
+   "w": "seis",
+   "t0": 138.82
+  }
+ ],
+ "words": 385
+}

@@ -1,0 +1,854 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D de misterio. Nueva Orleans 1918-1919: calle de noche con niebla, redacción, salón de jazz, mesa de investigación, tribunal. El asesino solo como silueta. Subtítulos palabra a palabra. Final con título y silencio.",
+ "music": {
+  "bpm": 84,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "q1",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "NUEVA ORLEANS · 1919",
+   "title": "¿Te amenazaría un desconocido?",
+   "highlight": "desconocido",
+   "visual": "calle 1919 de noche, familia en la ventana, la silueta aparece al fondo; cámara se acerca",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "desconocido",
+     "at": 4,
+     "sfx": "hit",
+     "t": 1.12
+    },
+    {
+     "id": "casa",
+     "at": 10,
+     "t": 3.22
+    }
+   ],
+   "t0": 0,
+   "t1": 3.93
+  },
+  {
+   "id": "q2",
+   "from": 11,
+   "type": "question",
+   "mood": "curious",
+   "title": "¿Salvarte poniendo música?",
+   "highlight": "música",
+   "visual": "gramófono en la sala, la aguja baja, el disco gira, por la ventana la calle oscura",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "poniendo",
+     "at": 18,
+     "sfx": "scratch",
+     "t": 6.36
+    },
+    {
+     "id": "musica",
+     "at": 19,
+     "t": 6.9
+    }
+   ],
+   "t0": 3.93,
+   "t1": 7.97
+  },
+  {
+   "id": "marzo",
+   "from": 20,
+   "type": "object",
+   "mood": "tense",
+   "label": "MARZO · 1919",
+   "visual": "grúa sobre la calle con niebla, fecha grande",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n1919",
+     "at": 23,
+     "sfx": "hit",
+     "t": 9.14
+    }
+   ],
+   "t0": 7.97,
+   "t1": 10.63
+  },
+  {
+   "id": "carta",
+   "from": 24,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA CARTA",
+   "title": "Una carta escalofriante",
+   "highlight": "carta",
+   "visual": "redacción: un sobre cae sobre el escritorio bajo la lámpara",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "carta",
+     "at": 28,
+     "sfx": "thump",
+     "t": 12.24
+    }
+   ],
+   "t0": 10.63,
+   "t1": 13.87
+  },
+  {
+   "id": "autor",
+   "from": 30,
+   "type": "object",
+   "mood": "dark",
+   "label": "LA CARTA",
+   "visual": "la carta se despliega, cámara a la firma The Axeman",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "hombre",
+     "at": 35,
+     "sfx": "hit",
+     "t": 15.68
+    }
+   ],
+   "t0": 13.87,
+   "t1": 16.63
+  },
+  {
+   "id": "miedo",
+   "from": 38,
+   "type": "process",
+   "mood": "dark",
+   "label": "EL MIEDO",
+   "visual": "calle con tiendas de comestibles italianas cerradas, la sombra pasa, vecinos en la puerta",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "miedo",
+     "at": 44,
+     "t": 18.48
+    },
+    {
+     "id": "italianos",
+     "at": 52,
+     "t": 21.76
+    }
+   ],
+   "t0": 16.63,
+   "t1": 22.89
+  },
+  {
+   "id": "mayo",
+   "from": 53,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL COMIENZO",
+   "visual": "mesa de investigación, calendario MAYO 1918, periódicos de 1918",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "mayo",
+     "at": 54,
+     "sfx": "tick",
+     "t": 23.36
+    }
+   ],
+   "t0": 22.89,
+   "t1": 25.39
+  },
+  {
+   "id": "seis",
+   "from": 57,
+   "type": "stat",
+   "mood": "dark",
+   "label": "EL COMIENZO",
+   "visual": "mapa de Nueva Orleans con 6 chinchetas rojas una a una",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "ataques",
+     "at": 60,
+     "t": 26.24
+    },
+    {
+     "id": "seis",
+     "at": 66,
+     "sfx": "hit",
+     "t": 28.2
+    }
+   ],
+   "t0": 25.39,
+   "t1": 29.79
+  },
+  {
+   "id": "entraba",
+   "from": 69,
+   "type": "process",
+   "mood": "tense",
+   "label": "SIN ROSTRO",
+   "visual": "la silueta camina por la calle y se desvanece en la niebla",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "entraba",
+     "at": 71,
+     "sfx": "thump",
+     "t": 31.04
+    },
+    {
+     "id": "desaparecia",
+     "at": 75,
+     "sfx": "whoosh",
+     "t": 32.22
+    }
+   ],
+   "t0": 29.79,
+   "t1": 35.13
+  },
+  {
+   "id": "detalle1",
+   "from": 81,
+   "type": "comparison",
+   "mood": "curious",
+   "label": "OTRO DETALLE",
+   "visual": "expedientes de ataques, algunos marcados SIN CONFIRMAR",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "certeza",
+     "at": 97,
+     "sfx": "scratch",
+     "t": 40.7
+    }
+   ],
+   "t0": 35.13,
+   "t1": 42.25
+  },
+  {
+   "id": "condicion",
+   "from": 101,
+   "type": "question",
+   "mood": "tense",
+   "title": "Una condición que nadie imaginó",
+   "highlight": "condición",
+   "visual": "redacción a oscuras, el reloj avanza, la carta brilla en el escritorio",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "condicion",
+     "at": 105,
+     "sfx": "riser",
+     "t": 44.04
+    }
+   ],
+   "t0": 42.25,
+   "t1": 46.75
+  },
+  {
+   "id": "picayune",
+   "from": 110,
+   "type": "object",
+   "mood": "tense",
+   "label": "16 · MARZO · 1919",
+   "visual": "rotativa imprimiendo, el periódico gira hacia la cámara",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n16",
+     "at": 111,
+     "sfx": "hit",
+     "t": 47.16
+    },
+    {
+     "id": "carta",
+     "at": 120,
+     "sfx": "whoosh",
+     "t": 50.76
+    }
+   ],
+   "t0": 46.75,
+   "t1": 53.75
+  },
+  {
+   "id": "hora",
+   "from": 129,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA AMENAZA",
+   "visual": "primer plano de la carta y reloj antiguo a las 12:15",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n12",
+     "at": 134,
+     "sfx": "tick",
+     "t": 55.44
+    },
+    {
+     "id": "n19",
+     "at": 141,
+     "sfx": "hit",
+     "t": 57.14
+    }
+   ],
+   "t0": 53.75,
+   "t1": 59.68
+  },
+  {
+   "id": "perdonar",
+   "from": 149,
+   "type": "object",
+   "mood": "epic",
+   "label": "LA CONDICIÓN",
+   "visual": "la carta, destello y transición al salón de jazz",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "perdonar",
+     "at": 151,
+     "t": 60.78
+    },
+    {
+     "id": "jazz",
+     "at": 156,
+     "sfx": "impact",
+     "t": 62.98
+    }
+   ],
+   "t0": 59.68,
+   "t1": 63.75
+  },
+  {
+   "id": "sijazz",
+   "from": 157,
+   "type": "process",
+   "mood": "playful",
+   "label": "JAZZ",
+   "visual": "la banda toca en el salón, grúa",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "banda",
+     "at": 160,
+     "sfx": "shimmer",
+     "t": 65.74
+    }
+   ],
+   "t0": 63.75,
+   "t1": 68.65
+  },
+  {
+   "id": "tu",
+   "from": 166,
+   "type": "question",
+   "mood": "curious",
+   "title": "¿Tú pondrías música?",
+   "highlight": "música",
+   "visual": "familia en la ventana mira a la calle; bajo un farol la silueta",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "asesino",
+     "at": 173,
+     "t": 70.84
+    },
+    {
+     "id": "escuchando",
+     "at": 176,
+     "sfx": "hit",
+     "t": 71.92
+    }
+   ],
+   "t0": 68.65,
+   "t1": 73.43
+  },
+  {
+   "id": "noticia",
+   "from": 180,
+   "type": "process",
+   "mood": "playful",
+   "label": "LA CIUDAD RESPONDE",
+   "visual": "periódicos volando por la calle, gente entrando a salones",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "extendio",
+     "at": 183,
+     "sfx": "whoosh",
+     "t": 74.5
+    },
+    {
+     "id": "salones",
+     "at": 186,
+     "t": 75.94
+    }
+   ],
+   "t0": 73.43,
+   "t1": 77.07
+  },
+  {
+   "id": "fiestas",
+   "from": 189,
+   "type": "process",
+   "mood": "playful",
+   "label": "LA CIUDAD RESPONDE",
+   "visual": "las ventanas de la calle se encienden una a una con notas musicales",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "fiestas",
+     "at": 192,
+     "sfx": "pop",
+     "t": 78.56
+    },
+    {
+     "id": "musica",
+     "at": 195,
+     "t": 79.52
+    }
+   ],
+   "t0": 77.07,
+   "t1": 80.93
+  },
+  {
+   "id": "ninguno",
+   "from": 199,
+   "type": "stat",
+   "mood": "wonder",
+   "label": "19 DE MARZO",
+   "visual": "salón lleno, el reloj pasa de las 12:15 sin ataque",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "ningun",
+     "at": 204,
+     "sfx": "hit",
+     "t": 82.68
+    }
+   ],
+   "t0": 80.93,
+   "t1": 85.17
+  },
+  {
+   "id": "giro",
+   "from": 211,
+   "type": "question",
+   "mood": "dark",
+   "title": "El detalle que lo cambia todo",
+   "highlight": "detalle",
+   "visual": "apagón: la música se corta, se enciende una lámpara sobre la mesa",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "detalle",
+     "at": 215,
+     "sfx": "impact",
+     "t": 86.44
+    }
+   ],
+   "t0": 85.17,
+   "t1": 88.71
+  },
+  {
+   "id": "nadie",
+   "from": 221,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA DUDA",
+   "visual": "la carta sobre la mesa, cámara a la firma, sello NO DEMOSTRADO",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "verdadero",
+     "at": 231,
+     "sfx": "scratch",
+     "t": 91.84
+    }
+   ],
+   "t0": 88.71,
+   "t1": 93.21
+  },
+  {
+   "id": "confesion",
+   "from": 233,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA DUDA",
+   "visual": "signos de pregunta sobre la carta: ¿CONFESIÓN? ¿BROMA?",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "confesion",
+     "at": 235,
+     "sfx": "pop",
+     "t": 93.82
+    },
+    {
+     "id": "broma",
+     "at": 237,
+     "sfx": "pop",
+     "t": 95.06
+    }
+   ],
+   "t0": 93.21,
+   "t1": 96.03
+  },
+  {
+   "id": "aprovechando",
+   "from": 239,
+   "type": "question",
+   "mood": "dark",
+   "label": "LA DUDA",
+   "visual": "una mano anónima con pluma sobre papel, sombras",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "terror",
+     "at": 244,
+     "t": 97.8
+    }
+   ],
+   "t0": 96.03,
+   "t1": 99.41
+  },
+  {
+   "id": "injusticia",
+   "from": 249,
+   "type": "object",
+   "mood": "sad",
+   "label": "OTRA INJUSTICIA",
+   "title": "Otra injusticia",
+   "highlight": "injusticia",
+   "visual": "el tribunal se revela, el mazo golpea",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "injusticia",
+     "at": 254,
+     "sfx": "thump",
+     "t": 101.62
+    }
+   ],
+   "t0": 99.41,
+   "t1": 102.69
+  },
+  {
+   "id": "cortimiglia",
+   "from": 255,
+   "type": "object",
+   "mood": "sad",
+   "label": "CASO CORTIMIGLIA",
+   "visual": "expediente del caso con una vela, sin violencia",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "familia",
+     "at": 261,
+     "t": 104.38
+    },
+    {
+     "id": "hija",
+     "at": 270,
+     "t": 107.1
+    }
+   ],
+   "t0": 102.69,
+   "t1": 107.93
+  },
+  {
+   "id": "acusados",
+   "from": 272,
+   "type": "object",
+   "mood": "sad",
+   "label": "CASO CORTIMIGLIA",
+   "visual": "dos vecinos sentados en el banquillo bajo la luz",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "acusados",
+     "at": 275,
+     "sfx": "thump",
+     "t": 109.08
+    }
+   ],
+   "t0": 107.93,
+   "t1": 109.99
+  },
+  {
+   "id": "rosie",
+   "from": 276,
+   "type": "object",
+   "mood": "sad",
+   "label": "LA TESTIGO",
+   "visual": "Rosie en el estrado",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "identificar",
+     "at": 283,
+     "t": 112.76
+    }
+   ],
+   "t0": 109.99,
+   "t1": 114.12
+  },
+  {
+   "id": "senalo",
+   "from": 286,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA TESTIGO",
+   "visual": "Rosie señala a los dos hombres",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "senalo",
+     "at": 287,
+     "sfx": "hit",
+     "t": 114.86
+    }
+   ],
+   "t0": 114.12,
+   "t1": 116.21
+  },
+  {
+   "id": "retracto",
+   "from": 291,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA TESTIGO",
+   "visual": "documento RETRACTACIÓN sellado",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "retracto",
+     "at": 295,
+     "sfx": "scratch",
+     "t": 117.24
+    }
+   ],
+   "t0": 116.21,
+   "t1": 119.85
+  },
+  {
+   "id": "libertad",
+   "from": 302,
+   "type": "object",
+   "mood": "calm",
+   "label": "DICIEMBRE · 1920",
+   "visual": "se abren las puertas del tribunal, luz, los dos hombres salen",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "libertad",
+     "at": 311,
+     "sfx": "shimmer",
+     "t": 123.66
+    }
+   ],
+   "t0": 119.85,
+   "t1": 124.57
+  },
+  {
+   "id": "quien",
+   "from": 312,
+   "type": "question",
+   "mood": "dark",
+   "title": "¿Quién era el Hombre del Hacha?",
+   "highlight": "Hacha",
+   "visual": "expediente sin fotografía",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "quien",
+     "at": 313,
+     "sfx": "hit",
+     "t": 125.9
+    }
+   ],
+   "t0": 124.57,
+   "t1": 127.43
+  },
+  {
+   "id": "escribio",
+   "from": 319,
+   "type": "question",
+   "mood": "tense",
+   "title": "¿Y quién escribió la carta?",
+   "highlight": "carta",
+   "visual": "la carta flota sobre la mesa, signos de pregunta",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "carta",
+     "at": 323,
+     "t": 128.56
+    }
+   ],
+   "t0": 127.43,
+   "t1": 132.47
+  },
+  {
+   "id": "identidad",
+   "from": 334,
+   "type": "object",
+   "mood": "tense",
+   "label": "SIN RESPUESTA",
+   "visual": "los documentos se extienden por la mesa",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "nunca",
+     "at": 338,
+     "sfx": "thump",
+     "t": 133.9
+    },
+    {
+     "id": "tampoco",
+     "at": 341,
+     "sfx": "thump",
+     "t": 135.74
+    }
+   ],
+   "t0": 132.47,
+   "t1": 137.99
+  },
+  {
+   "id": "cancion",
+   "from": 349,
+   "type": "object",
+   "mood": "playful",
+   "label": "1919",
+   "visual": "partitura The Mysterious Axman's Jazz sobre el piano",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "cancion",
+     "at": 354,
+     "sfx": "shimmer",
+     "t": 139.96
+    }
+   ],
+   "t0": 137.99,
+   "t1": 142.88
+  },
+  {
+   "id": "siglo",
+   "from": 359,
+   "type": "object",
+   "mood": "wonder",
+   "label": "+100 AÑOS",
+   "visual": "calle vacía con niebla, lenta",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "abierta",
+     "at": 367,
+     "t": 146.64
+    }
+   ],
+   "t0": 142.88,
+   "t1": 147.73
+  },
+  {
+   "id": "final",
+   "from": 368,
+   "type": "closing",
+   "mood": "dark",
+   "visual": "exterior del salón con la banda, cámara se aleja, la silueta se pierde en la niebla, título final",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "o",
+     "at": 373,
+     "sfx": "whoosh",
+     "t": 150.29
+    },
+    {
+     "id": "nadie",
+     "at": 385,
+     "t": 154.42
+    }
+   ],
+   "t0": 147.73,
+   "t1": 158.35
+  }
+ ],
+ "duration": 158.35
+}

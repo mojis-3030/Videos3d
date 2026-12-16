@@ -1,0 +1,842 @@
+{
+ "duration": 156.16,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 3.5,
+   "from": 0,
+   "to": 10,
+   "text": "¿Te imaginas que un desconocido te amenazara con atacar tu casa?",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 4.18,
+   "t1": 7.34,
+   "from": 11,
+   "to": 19,
+   "text": "¿Y después te dijera que podrías salvarte poniendo música?",
+   "question": true
+  },
+  {
+   "n": 3,
+   "t0": 8.22,
+   "t1": 9.88,
+   "from": 20,
+   "to": 23,
+   "text": "En marzo de 1919,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 10.88,
+   "t1": 13.5,
+   "from": 24,
+   "to": 29,
+   "text": "Nueva Orleans recibió una carta escalofriante.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 14.12,
+   "t1": 16.46,
+   "from": 30,
+   "to": 37,
+   "text": "Su autor aseguraba ser El Hombre del Hacha,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 16.88,
+   "t1": 20.02,
+   "from": 38,
+   "to": 49,
+   "text": "un atacante que había sembrado el miedo entre familias de la ciudad,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 20.36,
+   "t1": 22.5,
+   "from": 50,
+   "to": 52,
+   "text": "especialmente comerciantes italianos.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 23.14,
+   "t1": 24.88,
+   "from": 53,
+   "to": 56,
+   "text": "Desde mayo de 1918,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 25.64,
+   "t1": 29.6,
+   "from": 57,
+   "to": 68,
+   "text": "una serie de ataques nocturnos había dejado al menos seis personas muertas.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 30.04,
+   "t1": 34.92,
+   "from": 69,
+   "to": 80,
+   "text": "El responsable entraba en casas y desaparecía sin que nadie pudiera identificarlo.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 35.38,
+   "t1": 36.36,
+   "from": 81,
+   "to": 84,
+   "text": "Y hay otro detalle.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 36.88,
+   "t1": 42.04,
+   "from": 85,
+   "to": 100,
+   "text": "No todos los ataques que después se le atribuyeron pudieron vincularse con certeza al mismo hombre.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 42.5,
+   "t1": 46.3,
+   "from": 101,
+   "to": 109,
+   "text": "Pero entonces llegó una condición que nadie habría imaginado.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 47,
+   "t1": 48.16,
+   "from": 110,
+   "to": 113,
+   "text": "El 16 de marzo,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 48.52,
+   "t1": 53.52,
+   "from": 114,
+   "to": 128,
+   "text": "el periódico Times Picayune publicó una carta firmada por alguien que decía ser el asesino.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 54,
+   "t1": 63.32,
+   "from": 129,
+   "to": 156,
+   "text": "Anunciaba que atacaría a las 12 y 15 de la madrugada del 19 de marzo, la noche de San José, pero prometía perdonar cualquier casa donde sonara jazz.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 64,
+   "t1": 64.26,
+   "from": 157,
+   "to": 157,
+   "text": "Sí,",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 64.66,
+   "t1": 65.04,
+   "from": 158,
+   "to": 158,
+   "text": "jazz,",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 65.56,
+   "t1": 66.48,
+   "from": 159,
+   "to": 161,
+   "text": "una banda tocando,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 66.96,
+   "t1": 68.48,
+   "from": 162,
+   "to": 165,
+   "text": "música en pleno apogeo.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 68.9,
+   "t1": 73.12,
+   "from": 166,
+   "to": 179,
+   "text": "¿Tú pondrías música si creyeras que un asesino podría estar escuchando desde la calle?",
+   "question": true
+  },
+  {
+   "n": 22,
+   "t0": 73.68,
+   "t1": 75.02,
+   "from": 180,
+   "to": 183,
+   "text": "La noticia se extendió,",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 75.44,
+   "t1": 76.88,
+   "from": 184,
+   "to": 188,
+   "text": "cafés y salones se llenaron.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 77.32,
+   "t1": 80.74,
+   "from": 189,
+   "to": 198,
+   "text": "Muchas personas organizaron fiestas y pusieron música en sus casas.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 81.18,
+   "t1": 84.98,
+   "from": 199,
+   "to": 210,
+   "text": "Aquella noche no se registró ningún ataque atribuido al hombre del Hacha.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 85.42,
+   "t1": 88.38,
+   "from": 211,
+   "to": 220,
+   "text": "Pero aquí está el detalle que cambia toda la historia.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 88.96,
+   "t1": 92.88,
+   "from": 221,
+   "to": 232,
+   "text": "Nadie demostró que la carta hubiera sido escrita por el verdadero asesino.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 93.46,
+   "t1": 94.4,
+   "from": 233,
+   "to": 235,
+   "text": "¿Era una confesión?",
+   "question": true
+  },
+  {
+   "n": 29,
+   "t0": 94.82,
+   "t1": 95.86,
+   "from": 236,
+   "to": 238,
+   "text": "¿Una broma macabra?",
+   "question": true
+  },
+  {
+   "n": 30,
+   "t0": 96.28,
+   "t1": 99.26,
+   "from": 239,
+   "to": 248,
+   "text": "O alguien estaba aprovechando el terror de toda una ciudad",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 99.66,
+   "t1": 102.32,
+   "from": 249,
+   "to": 254,
+   "text": "y el miedo provocó otra injusticia.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 102.94,
+   "t1": 105.5,
+   "from": 255,
+   "to": 262,
+   "text": "Después de un ataque contra la familia Cortimiglia,",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 105.78,
+   "t1": 107.66,
+   "from": 263,
+   "to": 271,
+   "text": "que terminó con la muerte de su hija pequeña,",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 108.18,
+   "t1": 109.66,
+   "from": 272,
+   "to": 275,
+   "text": "dos vecinos fueron acusados.",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 110.24,
+   "t1": 114.08,
+   "from": 276,
+   "to": 285,
+   "text": "Rosie Cortimiglia primero dijo que no podía identificar al atacante.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 114.08,
+   "t1": 116.12,
+   "from": 286,
+   "to": 290,
+   "text": "Después señaló a sus vecinos,",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 116.46,
+   "t1": 119.64,
+   "from": 291,
+   "to": 301,
+   "text": "pero más tarde se retractó y declaró que la habían presionado.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 120.1,
+   "t1": 121.5,
+   "from": 302,
+   "to": 305,
+   "text": "En diciembre de 1920,",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 122.3,
+   "t1": 124.2,
+   "from": 306,
+   "to": 311,
+   "text": "los dos hombres quedaron en libertad.",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 124.82,
+   "t1": 125.34,
+   "from": 312,
+   "to": 312,
+   "text": "Entonces,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 125.9,
+   "t1": 127.24,
+   "from": 313,
+   "to": 318,
+   "text": "¿quién era el hombre del Hacha?",
+   "question": true
+  },
+  {
+   "n": 42,
+   "t0": 127.68,
+   "t1": 131.98,
+   "from": 319,
+   "to": 333,
+   "text": "¿Y quién escribió la carta que hizo que Nueva Orleans respondiera al miedo con música?",
+   "question": true
+  },
+  {
+   "n": 43,
+   "t0": 132.72,
+   "t1": 135.3,
+   "from": 334,
+   "to": 340,
+   "text": "La identidad del asesino nunca quedó establecida.",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 135.74,
+   "t1": 137.8,
+   "from": 341,
+   "to": 348,
+   "text": "Tampoco se probó que la carta fuera suya.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 138.24,
+   "t1": 140.36,
+   "from": 349,
+   "to": 354,
+   "text": "La amenaza inspiró incluso una canción,",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 140.96,
+   "t1": 142.84,
+   "from": 355,
+   "to": 358,
+   "text": "The Mysterious Axmans Jazz.",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 142.84,
+   "t1": 144.96,
+   "from": 359,
+   "to": 363,
+   "text": "Más de un siglo después,",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 145.62,
+   "t1": 147.22,
+   "from": 364,
+   "to": 367,
+   "text": "la pregunta sigue abierta.",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 147.98,
+   "t1": 149.9,
+   "from": 368,
+   "to": 372,
+   "text": "El asesino escribió aquella carta",
+   "question": false
+  },
+  {
+   "n": 50,
+   "t0": 150.29,
+   "t1": 155.72,
+   "from": 373,
+   "to": 387,
+   "text": "o alguien convirtió el miedo de una ciudad en un espectáculo que nadie pudo explicar.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 3.5,
+   "t1": 4.18,
+   "dur": 0.68,
+   "after": 10
+  },
+  {
+   "t0": 7.34,
+   "t1": 8.22,
+   "dur": 0.88,
+   "after": 19
+  },
+  {
+   "t0": 9.88,
+   "t1": 10.88,
+   "dur": 1,
+   "after": 23
+  },
+  {
+   "t0": 13.5,
+   "t1": 14.12,
+   "dur": 0.62,
+   "after": 29
+  },
+  {
+   "t0": 16.46,
+   "t1": 16.88,
+   "dur": 0.42,
+   "after": 37
+  },
+  {
+   "t0": 20.02,
+   "t1": 20.36,
+   "dur": 0.34,
+   "after": 49
+  },
+  {
+   "t0": 22.5,
+   "t1": 23.14,
+   "dur": 0.64,
+   "after": 52
+  },
+  {
+   "t0": 24.88,
+   "t1": 25.64,
+   "dur": 0.76,
+   "after": 56
+  },
+  {
+   "t0": 29.6,
+   "t1": 30.04,
+   "dur": 0.44,
+   "after": 68
+  },
+  {
+   "t0": 34.92,
+   "t1": 35.38,
+   "dur": 0.46,
+   "after": 80
+  },
+  {
+   "t0": 36.36,
+   "t1": 36.88,
+   "dur": 0.52,
+   "after": 84
+  },
+  {
+   "t0": 42.04,
+   "t1": 42.5,
+   "dur": 0.46,
+   "after": 100
+  },
+  {
+   "t0": 46.3,
+   "t1": 47,
+   "dur": 0.7,
+   "after": 109
+  },
+  {
+   "t0": 48.16,
+   "t1": 48.52,
+   "dur": 0.36,
+   "after": 113
+  },
+  {
+   "t0": 53.52,
+   "t1": 54,
+   "dur": 0.48,
+   "after": 128
+  },
+  {
+   "t0": 63.32,
+   "t1": 64,
+   "dur": 0.68,
+   "after": 156
+  },
+  {
+   "t0": 64.26,
+   "t1": 64.66,
+   "dur": 0.4,
+   "after": 157
+  },
+  {
+   "t0": 65.04,
+   "t1": 65.56,
+   "dur": 0.52,
+   "after": 158
+  },
+  {
+   "t0": 66.48,
+   "t1": 66.96,
+   "dur": 0.48,
+   "after": 161
+  },
+  {
+   "t0": 68.48,
+   "t1": 68.9,
+   "dur": 0.42,
+   "after": 165
+  },
+  {
+   "t0": 73.12,
+   "t1": 73.68,
+   "dur": 0.56,
+   "after": 179
+  },
+  {
+   "t0": 75.02,
+   "t1": 75.44,
+   "dur": 0.42,
+   "after": 183
+  },
+  {
+   "t0": 76.88,
+   "t1": 77.32,
+   "dur": 0.44,
+   "after": 188
+  },
+  {
+   "t0": 80.74,
+   "t1": 81.18,
+   "dur": 0.44,
+   "after": 198
+  },
+  {
+   "t0": 84.98,
+   "t1": 85.42,
+   "dur": 0.44,
+   "after": 210
+  },
+  {
+   "t0": 88.38,
+   "t1": 88.96,
+   "dur": 0.58,
+   "after": 220
+  },
+  {
+   "t0": 92.88,
+   "t1": 93.46,
+   "dur": 0.58,
+   "after": 232
+  },
+  {
+   "t0": 94.4,
+   "t1": 94.82,
+   "dur": 0.42,
+   "after": 235
+  },
+  {
+   "t0": 95.86,
+   "t1": 96.28,
+   "dur": 0.42,
+   "after": 238
+  },
+  {
+   "t0": 99.26,
+   "t1": 99.66,
+   "dur": 0.4,
+   "after": 248
+  },
+  {
+   "t0": 102.32,
+   "t1": 102.94,
+   "dur": 0.62,
+   "after": 254
+  },
+  {
+   "t0": 105.5,
+   "t1": 105.78,
+   "dur": 0.28,
+   "after": 262
+  },
+  {
+   "t0": 107.66,
+   "t1": 108.18,
+   "dur": 0.52,
+   "after": 271
+  },
+  {
+   "t0": 109.66,
+   "t1": 110.24,
+   "dur": 0.58,
+   "after": 275
+  },
+  {
+   "t0": 116.12,
+   "t1": 116.46,
+   "dur": 0.34,
+   "after": 290
+  },
+  {
+   "t0": 119.64,
+   "t1": 120.1,
+   "dur": 0.46,
+   "after": 301
+  },
+  {
+   "t0": 121.5,
+   "t1": 122.3,
+   "dur": 0.8,
+   "after": 305
+  },
+  {
+   "t0": 124.2,
+   "t1": 124.82,
+   "dur": 0.62,
+   "after": 311
+  },
+  {
+   "t0": 125.34,
+   "t1": 125.9,
+   "dur": 0.56,
+   "after": 312
+  },
+  {
+   "t0": 127.24,
+   "t1": 127.68,
+   "dur": 0.44,
+   "after": 318
+  },
+  {
+   "t0": 131.98,
+   "t1": 132.72,
+   "dur": 0.74,
+   "after": 333
+  },
+  {
+   "t0": 135.3,
+   "t1": 135.74,
+   "dur": 0.44,
+   "after": 340
+  },
+  {
+   "t0": 137.8,
+   "t1": 138.24,
+   "dur": 0.44,
+   "after": 348
+  },
+  {
+   "t0": 140.36,
+   "t1": 140.96,
+   "dur": 0.6,
+   "after": 354
+  },
+  {
+   "t0": 144.96,
+   "t1": 145.62,
+   "dur": 0.66,
+   "after": 363
+  },
+  {
+   "t0": 147.22,
+   "t1": 147.98,
+   "dur": 0.76,
+   "after": 367
+  },
+  {
+   "t0": 149.9,
+   "t1": 150.29,
+   "dur": 0.39,
+   "after": 372
+  }
+ ],
+ "numbers": [
+  {
+   "i": 23,
+   "w": "1919,",
+   "t0": 9.14
+  },
+  {
+   "i": 27,
+   "w": "una",
+   "t0": 12.06
+  },
+  {
+   "i": 56,
+   "w": "1918,",
+   "t0": 23.86
+  },
+  {
+   "i": 57,
+   "w": "una",
+   "t0": 25.64
+  },
+  {
+   "i": 66,
+   "w": "seis",
+   "t0": 28.2
+  },
+  {
+   "i": 104,
+   "w": "una",
+   "t0": 43.78
+  },
+  {
+   "i": 111,
+   "w": "16",
+   "t0": 47.16
+  },
+  {
+   "i": 119,
+   "w": "una",
+   "t0": 50.62
+  },
+  {
+   "i": 134,
+   "w": "12",
+   "t0": 55.44
+  },
+  {
+   "i": 136,
+   "w": "15",
+   "t0": 55.9
+  },
+  {
+   "i": 141,
+   "w": "19",
+   "t0": 57.14
+  },
+  {
+   "i": 159,
+   "w": "una",
+   "t0": 65.56
+  },
+  {
+   "i": 234,
+   "w": "una",
+   "t0": 93.64
+  },
+  {
+   "i": 236,
+   "w": "¿Una",
+   "t0": 94.82
+  },
+  {
+   "i": 247,
+   "w": "una",
+   "t0": 98.66
+  },
+  {
+   "i": 272,
+   "w": "dos",
+   "t0": 108.18
+  },
+  {
+   "i": 305,
+   "w": "1920,",
+   "t0": 120.84
+  },
+  {
+   "i": 307,
+   "w": "dos",
+   "t0": 122.42
+  },
+  {
+   "i": 353,
+   "w": "una",
+   "t0": 139.6
+  },
+  {
+   "i": 379,
+   "w": "una",
+   "t0": 152.34
+  }
+ ],
+ "words": 388
+}

@@ -1,0 +1,14 @@
+{ "style": "3d", "shots": [
+  { "id": "test-street", "title": "Calle 1919, familia en la ventana, silueta", "duration": 2, "snap": [1.2] },
+  { "id": "test-window", "title": "Familia en la ventana", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-parlor", "title": "Sala: gramófono, reloj", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-news", "title": "Redacción", "duration": 2, "snap": [1.5] },
+  { "id": "test-letter", "title": "La carta", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-paper", "title": "Periódico", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-jazz", "title": "Salón de jazz", "duration": 2, "snap": [1.2] },
+  { "id": "test-band", "title": "La banda", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-inv", "title": "Mesa de investigación", "duration": 2, "snap": [1.6] },
+  { "id": "test-map", "title": "Mapa con chinchetas", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-court", "title": "Tribunal", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-files", "title": "Expedientes", "duration": 1.5, "snap": [0.8] }
+] }

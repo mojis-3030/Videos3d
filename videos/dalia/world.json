@@ -1,0 +1,11 @@
+{ "style": "3d", "shots": [
+  { "id": "test-street", "title": "Calle de Los Ángeles 1947, noche", "duration": 2, "snap": [1.2] },
+  { "id": "test-dusk", "title": "Atardecer: Elizabeth frente al cine", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-office", "title": "Oficina: carpeta, persianas", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-folder", "title": "Carpeta abierta", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-fbi", "title": "Laboratorio del FBI", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-drawer", "title": "Cajón del archivo", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-lot", "title": "Terreno acordonado a lo lejos", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-board", "title": "Tablero de la investigación", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-table", "title": "Mesa forense", "duration": 1.5, "snap": [0.8] }
+] }

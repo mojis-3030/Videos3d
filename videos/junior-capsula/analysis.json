@@ -1,0 +1,967 @@
+{
+ "duration": 149.969,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 7.14,
+   "from": 0,
+   "to": 16,
+   "text": "Lo condenaron a 209 años de cárcel y salió por la puerta principal con un papel puertorrico",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 7.96,
+   "t1": 8.68,
+   "from": 17,
+   "to": 17,
+   "text": "1999.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 9.82,
+   "t1": 11.26,
+   "from": 18,
+   "to": 20,
+   "text": "José Figueroa Agosto,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 11.66,
+   "t1": 13.1,
+   "from": 21,
+   "to": 23,
+   "text": "alias Junior Cápsula,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 13.46,
+   "t1": 15.46,
+   "from": 24,
+   "to": 29,
+   "text": "está preso por secuestro y asesinato.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 16.04,
+   "t1": 17.98,
+   "from": 30,
+   "to": 34,
+   "text": "Su condena no terminaría nunca,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 18.5,
+   "t1": 19.96,
+   "from": 35,
+   "to": 40,
+   "text": "pero su gente tenía un plan.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 20.56,
+   "t1": 21.26,
+   "from": 41,
+   "to": 44,
+   "text": "No era un túnel,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 21.66,
+   "t1": 22.62,
+   "from": 45,
+   "to": 48,
+   "text": "no era una pelea,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 23.06,
+   "t1": 24.2,
+   "from": 49,
+   "to": 51,
+   "text": "era un documento.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 24.2,
+   "t1": 25.98,
+   "from": 52,
+   "to": 55,
+   "text": "Una orden de excarcelación,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 26.28,
+   "t1": 28.12,
+   "from": 56,
+   "to": 61,
+   "text": "con sellos, con números de caso,",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 28.5,
+   "t1": 30.3,
+   "from": 62,
+   "to": 69,
+   "text": "con todo lo que un guardia espera ver.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 30.74,
+   "t1": 31.66,
+   "from": 70,
+   "to": 72,
+   "text": "Según la investigación,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 32.04,
+   "t1": 35.22,
+   "from": 73,
+   "to": 83,
+   "text": "tuvo que preparar la alguien que conocía muy bien esos papeles.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 35.66,
+   "t1": 37.24,
+   "from": 84,
+   "to": 88,
+   "text": "Primero sale su lugar teniente,",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 37.68,
+   "t1": 38.44,
+   "from": 89,
+   "to": 90,
+   "text": "semanas después,",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 38.86,
+   "t1": 40,
+   "from": 91,
+   "to": 94,
+   "text": "el 5 de noviembre,",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 40.32,
+   "t1": 40.98,
+   "from": 95,
+   "to": 96,
+   "text": "sale Junior.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 41.58,
+   "t1": 44.48,
+   "from": 97,
+   "to": 106,
+   "text": "Los guardias leen la orden y le abren la reja.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 44.84,
+   "t1": 48.52,
+   "from": 107,
+   "to": 117,
+   "text": "Las autoridades no reportaron la fuga hasta junio del año 2000,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 48.88,
+   "t1": 50.48,
+   "from": 118,
+   "to": 122,
+   "text": "más de siete meses después.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 50.48,
+   "t1": 53.5,
+   "from": 123,
+   "to": 129,
+   "text": "Junior cruza el mar hasta República Dominicana,",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 53.9,
+   "t1": 55.76,
+   "from": 130,
+   "to": 135,
+   "text": "y allí se vuelve otra persona.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 56.28,
+   "t1": 57.7,
+   "from": 136,
+   "to": 139,
+   "text": "Pasaporte con datos falsos,",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 58.1,
+   "t1": 59.34,
+   "from": 140,
+   "to": 143,
+   "text": "una vida de empresario.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 59.76,
+   "t1": 60.68,
+   "from": 144,
+   "to": 147,
+   "text": "¿Cómo escondía el dinero?",
+   "question": true
+  },
+  {
+   "n": 28,
+   "t0": 61.18,
+   "t1": 63.5,
+   "from": 148,
+   "to": 152,
+   "text": "Según la Fiscalía, compraba apartamentos,",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 63.78,
+   "t1": 66.42,
+   "from": 153,
+   "to": 161,
+   "text": "casas y negocios a nombre de compañías de papel,",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 66.88,
+   "t1": 69.52,
+   "from": 162,
+   "to": 168,
+   "text": "empresas que sólo existían para firmar contratos.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 70,
+   "t1": 70.56,
+   "from": 169,
+   "to": 171,
+   "text": "¿Y la droga?",
+   "question": true
+  },
+  {
+   "n": 32,
+   "t0": 70.92,
+   "t1": 71.94,
+   "from": 172,
+   "to": 174,
+   "text": "Según las autoridades,",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 72.32,
+   "t1": 77.9,
+   "from": 175,
+   "to": 191,
+   "text": "desde Santo Domingo dirigía cargamentos de miles de kilos de cocaína hacia Puerto Rico y Estados Unidos.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 77.9,
+   "t1": 82.74,
+   "from": 192,
+   "to": 205,
+   "text": "Y la prensa dominicana publicó que llegó a infiltrar a la propia agencia antidrogas.",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 83.06,
+   "t1": 86.3,
+   "from": 206,
+   "to": 214,
+   "text": "Por eso lo llamaron el Pablo Escobar del Caribe.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 86.86,
+   "t1": 88.06,
+   "from": 215,
+   "to": 217,
+   "text": "Septiembre de 2009.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 88.48,
+   "t1": 90.14,
+   "from": 218,
+   "to": 223,
+   "text": "La policía por fin lo encuentra.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 90.5,
+   "t1": 92.06,
+   "from": 224,
+   "to": 227,
+   "text": "Persecución por Santo Domingo.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 92.24,
+   "t1": 94,
+   "from": 228,
+   "to": 235,
+   "text": "Le disparan a una goma de su gipeta,",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 94.34,
+   "t1": 95.34,
+   "from": 236,
+   "to": 239,
+   "text": "la gipeta se detiene,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 95.7,
+   "t1": 98.16,
+   "from": 240,
+   "to": 248,
+   "text": "y Junior se baja y escapa corriendo a pie.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 98.46,
+   "t1": 103.4,
+   "from": 249,
+   "to": 263,
+   "text": "En una gipeta blindada, encontraron más de 4 millones y medio de dólares en efectivo.",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 103.72,
+   "t1": 105.22,
+   "from": 264,
+   "to": 267,
+   "text": "Y desapareció otra vez.",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 105.22,
+   "t1": 106.6,
+   "from": 268,
+   "to": 270,
+   "text": "10 meses después,",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 106.92,
+   "t1": 107.98,
+   "from": 271,
+   "to": 273,
+   "text": "julio de 2010,",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 108.38,
+   "t1": 109.68,
+   "from": 274,
+   "to": 277,
+   "text": "San Juan, Puerto Rico.",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 109.98,
+   "t1": 112.42,
+   "from": 278,
+   "to": 286,
+   "text": "Agentes federales siguen a un hombre con una peluca.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 112.74,
+   "t1": 117.54,
+   "from": 287,
+   "to": 301,
+   "text": "Él se da cuenta y corre, lo atrapan, le quitan la peluca y era él.",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 117.92,
+   "t1": 119.58,
+   "from": 302,
+   "to": 307,
+   "text": "Pero la historia no termina ahí.",
+   "question": false
+  },
+  {
+   "n": 50,
+   "t0": 119.96,
+   "t1": 126.08,
+   "from": 308,
+   "to": 325,
+   "text": "En Puerto Rico, su abogado recibió más de 600 mil dólares para comprar influencias y tumbar su condena.",
+   "question": false
+  },
+  {
+   "n": 51,
+   "t0": 126.32,
+   "t1": 127.88,
+   "from": 326,
+   "to": 329,
+   "text": "El abogado terminó acusado.",
+   "question": false
+  },
+  {
+   "n": 52,
+   "t0": 128.28,
+   "t1": 129.96,
+   "from": 330,
+   "to": 336,
+   "text": "A Junior lo enviaron a Nueva York.",
+   "question": false
+  },
+  {
+   "n": 53,
+   "t0": 129.96,
+   "t1": 132.78,
+   "from": 337,
+   "to": 343,
+   "text": "Se declaró culpable, cooperó con las autoridades,",
+   "question": false
+  },
+  {
+   "n": 54,
+   "t0": 133.16,
+   "t1": 135.86,
+   "from": 344,
+   "to": 351,
+   "text": "y en 2017 lo condenaron a 30 años.",
+   "question": false
+  },
+  {
+   "n": 55,
+   "t0": 136.32,
+   "t1": 139.18,
+   "from": 352,
+   "to": 358,
+   "text": "Y en marzo de 2020 salió libre.",
+   "question": false
+  },
+  {
+   "n": 56,
+   "t0": 139.64,
+   "t1": 141.94,
+   "from": 359,
+   "to": 364,
+   "text": "De 209 años a unos 10.",
+   "question": false
+  },
+  {
+   "n": 57,
+   "t0": 142.6,
+   "t1": 145.52,
+   "from": 365,
+   "to": 373,
+   "text": "Justicia o el escape más largo de la historia?",
+   "question": true
+  },
+  {
+   "n": 58,
+   "t0": 146,
+   "t1": 147.06,
+   "from": 374,
+   "to": 377,
+   "text": "Dímelo en los comentarios.",
+   "question": false
+  },
+  {
+   "n": 59,
+   "t0": 147.62,
+   "t1": 149.76,
+   "from": 378,
+   "to": 383,
+   "text": "Y sígueme para más historias reales.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 7.14,
+   "t1": 7.96,
+   "dur": 0.82,
+   "after": 16
+  },
+  {
+   "t0": 8.68,
+   "t1": 9.82,
+   "dur": 1.14,
+   "after": 17
+  },
+  {
+   "t0": 11.26,
+   "t1": 11.66,
+   "dur": 0.4,
+   "after": 20
+  },
+  {
+   "t0": 13.1,
+   "t1": 13.46,
+   "dur": 0.36,
+   "after": 23
+  },
+  {
+   "t0": 15.46,
+   "t1": 16.04,
+   "dur": 0.58,
+   "after": 29
+  },
+  {
+   "t0": 17.98,
+   "t1": 18.5,
+   "dur": 0.52,
+   "after": 34
+  },
+  {
+   "t0": 19.96,
+   "t1": 20.56,
+   "dur": 0.6,
+   "after": 40
+  },
+  {
+   "t0": 21.26,
+   "t1": 21.66,
+   "dur": 0.4,
+   "after": 44
+  },
+  {
+   "t0": 22.62,
+   "t1": 23.06,
+   "dur": 0.44,
+   "after": 48
+  },
+  {
+   "t0": 25.98,
+   "t1": 26.28,
+   "dur": 0.3,
+   "after": 55
+  },
+  {
+   "t0": 28.12,
+   "t1": 28.5,
+   "dur": 0.38,
+   "after": 61
+  },
+  {
+   "t0": 30.3,
+   "t1": 30.74,
+   "dur": 0.44,
+   "after": 69
+  },
+  {
+   "t0": 31.66,
+   "t1": 32.04,
+   "dur": 0.38,
+   "after": 72
+  },
+  {
+   "t0": 35.22,
+   "t1": 35.66,
+   "dur": 0.44,
+   "after": 83
+  },
+  {
+   "t0": 37.24,
+   "t1": 37.68,
+   "dur": 0.44,
+   "after": 88
+  },
+  {
+   "t0": 38.44,
+   "t1": 38.86,
+   "dur": 0.42,
+   "after": 90
+  },
+  {
+   "t0": 40,
+   "t1": 40.32,
+   "dur": 0.32,
+   "after": 94
+  },
+  {
+   "t0": 40.98,
+   "t1": 41.58,
+   "dur": 0.6,
+   "after": 96
+  },
+  {
+   "t0": 44.48,
+   "t1": 44.84,
+   "dur": 0.36,
+   "after": 106
+  },
+  {
+   "t0": 48.52,
+   "t1": 48.88,
+   "dur": 0.36,
+   "after": 117
+  },
+  {
+   "t0": 53.5,
+   "t1": 53.9,
+   "dur": 0.4,
+   "after": 129
+  },
+  {
+   "t0": 55.76,
+   "t1": 56.28,
+   "dur": 0.52,
+   "after": 135
+  },
+  {
+   "t0": 57.7,
+   "t1": 58.1,
+   "dur": 0.4,
+   "after": 139
+  },
+  {
+   "t0": 59.34,
+   "t1": 59.76,
+   "dur": 0.42,
+   "after": 143
+  },
+  {
+   "t0": 60.68,
+   "t1": 61.18,
+   "dur": 0.5,
+   "after": 147
+  },
+  {
+   "t0": 63.5,
+   "t1": 63.78,
+   "dur": 0.28,
+   "after": 152
+  },
+  {
+   "t0": 66.42,
+   "t1": 66.88,
+   "dur": 0.46,
+   "after": 161
+  },
+  {
+   "t0": 69.52,
+   "t1": 70,
+   "dur": 0.48,
+   "after": 168
+  },
+  {
+   "t0": 70.56,
+   "t1": 70.92,
+   "dur": 0.36,
+   "after": 171
+  },
+  {
+   "t0": 71.94,
+   "t1": 72.32,
+   "dur": 0.38,
+   "after": 174
+  },
+  {
+   "t0": 82.74,
+   "t1": 83.06,
+   "dur": 0.32,
+   "after": 205
+  },
+  {
+   "t0": 86.3,
+   "t1": 86.86,
+   "dur": 0.56,
+   "after": 214
+  },
+  {
+   "t0": 88.06,
+   "t1": 88.48,
+   "dur": 0.42,
+   "after": 217
+  },
+  {
+   "t0": 90.14,
+   "t1": 90.5,
+   "dur": 0.36,
+   "after": 223
+  },
+  {
+   "t0": 94,
+   "t1": 94.34,
+   "dur": 0.34,
+   "after": 235
+  },
+  {
+   "t0": 95.34,
+   "t1": 95.7,
+   "dur": 0.36,
+   "after": 239
+  },
+  {
+   "t0": 98.16,
+   "t1": 98.46,
+   "dur": 0.3,
+   "after": 248
+  },
+  {
+   "t0": 103.4,
+   "t1": 103.72,
+   "dur": 0.32,
+   "after": 263
+  },
+  {
+   "t0": 106.6,
+   "t1": 106.92,
+   "dur": 0.32,
+   "after": 270
+  },
+  {
+   "t0": 107.98,
+   "t1": 108.38,
+   "dur": 0.4,
+   "after": 273
+  },
+  {
+   "t0": 109.68,
+   "t1": 109.98,
+   "dur": 0.3,
+   "after": 277
+  },
+  {
+   "t0": 112.42,
+   "t1": 112.74,
+   "dur": 0.32,
+   "after": 286
+  },
+  {
+   "t0": 117.54,
+   "t1": 117.92,
+   "dur": 0.38,
+   "after": 301
+  },
+  {
+   "t0": 119.58,
+   "t1": 119.96,
+   "dur": 0.38,
+   "after": 307
+  },
+  {
+   "t0": 127.88,
+   "t1": 128.28,
+   "dur": 0.4,
+   "after": 329
+  },
+  {
+   "t0": 132.78,
+   "t1": 133.16,
+   "dur": 0.38,
+   "after": 343
+  },
+  {
+   "t0": 135.86,
+   "t1": 136.32,
+   "dur": 0.46,
+   "after": 351
+  },
+  {
+   "t0": 139.18,
+   "t1": 139.64,
+   "dur": 0.46,
+   "after": 358
+  },
+  {
+   "t0": 141.94,
+   "t1": 142.6,
+   "dur": 0.66,
+   "after": 364
+  },
+  {
+   "t0": 145.52,
+   "t1": 146,
+   "dur": 0.48,
+   "after": 373
+  },
+  {
+   "t0": 147.06,
+   "t1": 147.62,
+   "dur": 0.56,
+   "after": 377
+  }
+ ],
+ "numbers": [
+  {
+   "i": 3,
+   "w": "209",
+   "t0": 0.88
+  },
+  {
+   "i": 17,
+   "w": "1999.",
+   "t0": 7.96
+  },
+  {
+   "i": 38,
+   "w": "tenía",
+   "t0": 19.22
+  },
+  {
+   "i": 47,
+   "w": "una",
+   "t0": 22.02
+  },
+  {
+   "i": 52,
+   "w": "Una",
+   "t0": 24.2
+  },
+  {
+   "i": 92,
+   "w": "5",
+   "t0": 39.02
+  },
+  {
+   "i": 117,
+   "w": "2000,",
+   "t0": 47.96
+  },
+  {
+   "i": 120,
+   "w": "siete",
+   "t0": 49.28
+  },
+  {
+   "i": 140,
+   "w": "una",
+   "t0": 58.1
+  },
+  {
+   "i": 217,
+   "w": "2009.",
+   "t0": 87.52
+  },
+  {
+   "i": 231,
+   "w": "una",
+   "t0": 92.88
+  },
+  {
+   "i": 250,
+   "w": "una",
+   "t0": 98.6
+  },
+  {
+   "i": 256,
+   "w": "4",
+   "t0": 100.72
+  },
+  {
+   "i": 257,
+   "w": "millones",
+   "t0": 101.12
+  },
+  {
+   "i": 268,
+   "w": "10",
+   "t0": 105.22
+  },
+  {
+   "i": 273,
+   "w": "2010,",
+   "t0": 107.48
+  },
+  {
+   "i": 285,
+   "w": "una",
+   "t0": 111.86
+  },
+  {
+   "i": 316,
+   "w": "600",
+   "t0": 122.16
+  },
+  {
+   "i": 317,
+   "w": "mil",
+   "t0": 122.46
+  },
+  {
+   "i": 346,
+   "w": "2017",
+   "t0": 133.28
+  },
+  {
+   "i": 350,
+   "w": "30",
+   "t0": 135.08
+  },
+  {
+   "i": 356,
+   "w": "2020",
+   "t0": 136.98
+  },
+  {
+   "i": 360,
+   "w": "209",
+   "t0": 139.78
+  },
+  {
+   "i": 364,
+   "w": "10.",
+   "t0": 141.68
+  }
+ ],
+ "words": 384
+}

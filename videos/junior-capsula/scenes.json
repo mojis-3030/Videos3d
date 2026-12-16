@@ -1,0 +1,1071 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "music": {
+  "bpm": 96,
+  "key": "D"
+ },
+ "notes": "True-crime 3D story. The man is always a faceless silhouette. Hook: a giant prison gate sliding open in the rain with a sweeping searchlight, sign 209 AÑOS from frame 0. Sets: prison, cell, noir studio, sea, Santo Domingo night streets, San Juan, map.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Caso real",
+   "title": "209 años de cárcel",
+   "highlight": "209",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "prison-low: the giant barred gate slides open in the rain, searchlight sweeps, a silhouette walks out; sign 209 AÑOS / CASO REAL from frame 0",
+   "keys": [
+    {
+     "id": "salio",
+     "at": 8,
+     "sfx": "impact",
+     "t": 3.34
+    }
+   ],
+   "t0": 0,
+   "t1": 5.52
+  },
+  {
+   "id": "papel",
+   "from": 14,
+   "type": "object",
+   "label": "Caso real",
+   "title": "Con un papel",
+   "highlight": "papel",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "hand-close: the glowing release order in his hand; PUERTO RICO 1999",
+   "keys": [
+    {
+     "id": "papel",
+     "at": 15,
+     "sfx": "whoosh",
+     "t": 5.62
+    },
+    {
+     "id": "y1999",
+     "at": 17,
+     "sfx": "hit",
+     "t": 7.96
+    }
+   ],
+   "t0": 5.52,
+   "t1": 9.57
+  },
+  {
+   "id": "junior",
+   "from": 18,
+   "type": "object",
+   "label": "El preso",
+   "title": "Alias Junior Cápsula",
+   "highlight": "Cápsula",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "mugshot: silhouette against a height chart, placard JUNIOR CÁPSULA, tags SECUESTRO / ASESINATO",
+   "keys": [
+    {
+     "id": "alias",
+     "at": 21,
+     "sfx": "pop",
+     "t": 11.66
+    },
+    {
+     "id": "secuestro",
+     "at": 27,
+     "sfx": "hit",
+     "t": 14.18
+    },
+    {
+     "id": "asesinato",
+     "at": 29,
+     "sfx": "hit",
+     "t": 14.88
+    }
+   ],
+   "t0": 9.57,
+   "t1": 15.79
+  },
+  {
+   "id": "condena",
+   "from": 30,
+   "type": "stat",
+   "label": "El preso",
+   "title": "Una condena que nunca termina",
+   "highlight": "nunca",
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "visual": "cell: calendar pages fly off forever, counter 209 AÑOS",
+   "keys": [
+    {
+     "id": "nunca",
+     "at": 33,
+     "sfx": "thump",
+     "t": 17.02
+    }
+   ],
+   "t0": 15.79,
+   "t1": 18.25
+  },
+  {
+   "id": "plan",
+   "from": 35,
+   "type": "process",
+   "label": "El plan",
+   "title": "No era un túnel: era un documento",
+   "highlight": "documento",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "blueprint-table: tunnel ✕, fight ✕, document ✓",
+   "keys": [
+    {
+     "id": "plan",
+     "at": 40,
+     "sfx": "tick",
+     "t": 19.74
+    },
+    {
+     "id": "tunel",
+     "at": 44,
+     "sfx": "fail",
+     "t": 20.94
+    },
+    {
+     "id": "pelea",
+     "at": 48,
+     "sfx": "fail",
+     "t": 22.16
+    },
+    {
+     "id": "documento",
+     "at": 51,
+     "sfx": "shimmer",
+     "t": 23.44
+    }
+   ],
+   "t0": 18.25,
+   "t1": 24.24
+  },
+  {
+   "id": "orden",
+   "from": 52,
+   "type": "object",
+   "label": "El plan",
+   "title": "Una orden de excarcelación",
+   "highlight": "orden",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "doc-close: the order; stamps slam down, case numbers type in, guard eye",
+   "keys": [
+    {
+     "id": "orden",
+     "at": 53,
+     "sfx": "whoosh",
+     "t": 24.68
+    },
+    {
+     "id": "sellos",
+     "at": 57,
+     "sfx": "thump",
+     "t": 26.58
+    },
+    {
+     "id": "numeros",
+     "at": 59,
+     "sfx": "tick",
+     "t": 27.36
+    },
+    {
+     "id": "guardia",
+     "at": 67,
+     "sfx": "pop",
+     "t": 29.4
+    }
+   ],
+   "t0": 24.24,
+   "t1": 30.49
+  },
+  {
+   "id": "experto",
+   "from": 70,
+   "type": "question",
+   "label": "El plan",
+   "title": "Alguien que conocía los papeles",
+   "highlight": "papeles",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "typewriter: shadow hands type the order under one lamp; ¿ALGUIEN DE ADENTRO?",
+   "keys": [
+    {
+     "id": "investigacion",
+     "at": 72,
+     "sfx": "tick",
+     "t": 31.14
+    },
+    {
+     "id": "conocia",
+     "at": 79,
+     "sfx": "hit",
+     "t": 33.42
+    }
+   ],
+   "t0": 30.49,
+   "t1": 35.41
+  },
+  {
+   "id": "salen",
+   "from": 84,
+   "type": "process",
+   "label": "La fuga",
+   "title": "Primero sale su lugarteniente",
+   "highlight": "lugarteniente",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "prison-gate: the lieutenant walks out; calendar 5 NOV; then Junior walks out",
+   "keys": [
+    {
+     "id": "teniente",
+     "at": 87,
+     "sfx": "whoosh",
+     "t": 36.54
+    },
+    {
+     "id": "nov",
+     "at": 92,
+     "sfx": "tick",
+     "t": 39.02
+    },
+    {
+     "id": "sale",
+     "at": 95,
+     "sfx": "impact",
+     "t": 40.32
+    }
+   ],
+   "t0": 35.41,
+   "t1": 41.33
+  },
+  {
+   "id": "reja",
+   "from": 97,
+   "type": "object",
+   "label": "La fuga",
+   "title": "Le abren la reja",
+   "highlight": "reja",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "guard reads the order under the lamp, the barred door slides open",
+   "keys": [
+    {
+     "id": "leen",
+     "at": 99,
+     "sfx": "tick",
+     "t": 42.16
+    },
+    {
+     "id": "reja",
+     "at": 104,
+     "sfx": "impact",
+     "t": 43.7
+    }
+   ],
+   "t0": 41.33,
+   "t1": 44.59
+  },
+  {
+   "id": "silencio",
+   "from": 107,
+   "type": "stat",
+   "label": "La fuga",
+   "title": "Siete meses en silencio",
+   "highlight": "meses",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "cell empty, calendar flips to JUNIO 2000; tag 7 MESES",
+   "keys": [
+    {
+     "id": "junio",
+     "at": 114,
+     "sfx": "tick",
+     "t": 47.14
+    },
+    {
+     "id": "siete",
+     "at": 120,
+     "sfx": "hit",
+     "t": 49.28
+    }
+   ],
+   "t0": 44.59,
+   "t1": 50.52
+  },
+  {
+   "id": "mar",
+   "from": 123,
+   "type": "object",
+   "label": "La huida",
+   "title": "Cruza el mar",
+   "highlight": "mar",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "speedboat roars across the night sea toward the island lights; map arrow PR -> RD",
+   "keys": [
+    {
+     "id": "cruza",
+     "at": 124,
+     "sfx": "whoosh",
+     "t": 51.3
+    },
+    {
+     "id": "rd",
+     "at": 128,
+     "sfx": "hit",
+     "t": 52.42
+    },
+    {
+     "id": "otra",
+     "at": 134,
+     "sfx": "shimmer",
+     "t": 55.02
+    }
+   ],
+   "t0": 50.52,
+   "t1": 56.03
+  },
+  {
+   "id": "pasaporte",
+   "from": 136,
+   "type": "object",
+   "label": "Otra vida",
+   "title": "Pasaporte falso",
+   "highlight": "Pasaporte",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "passport flips open, photo changes, stamp FALSO; suit EMPRESARIO",
+   "keys": [
+    {
+     "id": "pasaporte",
+     "at": 136,
+     "sfx": "whoosh",
+     "t": 56.28
+    },
+    {
+     "id": "falsos",
+     "at": 139,
+     "sfx": "thump",
+     "t": 57.18
+    },
+    {
+     "id": "empresario",
+     "at": 143,
+     "sfx": "pop",
+     "t": 58.7
+    }
+   ],
+   "t0": 56.03,
+   "t1": 59.51
+  },
+  {
+   "id": "dinero",
+   "from": 144,
+   "type": "process",
+   "label": "El dinero",
+   "title": "¿Cómo escondía el dinero?",
+   "highlight": "dinero",
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "visual": "table-city: money pours, apartments, houses and businesses rise on the table",
+   "keys": [
+    {
+     "id": "dinero",
+     "at": 147,
+     "sfx": "shimmer",
+     "t": 60.44
+    },
+    {
+     "id": "apartamentos",
+     "at": 152,
+     "sfx": "pop",
+     "t": 62.74
+    },
+    {
+     "id": "casas",
+     "at": 153,
+     "sfx": "pop",
+     "t": 63.78
+    },
+    {
+     "id": "negocios",
+     "at": 155,
+     "sfx": "pop",
+     "t": 64.32
+    }
+   ],
+   "t0": 59.51,
+   "t1": 65.46
+  },
+  {
+   "id": "papel2",
+   "from": 159,
+   "type": "process",
+   "label": "El dinero",
+   "title": "Compañías de papel",
+   "highlight": "papel",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "empty paper boxes S.A. fold up around the buildings; contracts get signed",
+   "keys": [
+    {
+     "id": "companias",
+     "at": 161,
+     "sfx": "whoosh",
+     "t": 66.12
+    },
+    {
+     "id": "existian",
+     "at": 165,
+     "sfx": "tick",
+     "t": 67.82
+    },
+    {
+     "id": "contratos",
+     "at": 168,
+     "sfx": "hit",
+     "t": 69.02
+    }
+   ],
+   "t0": 65.46,
+   "t1": 69.75
+  },
+  {
+   "id": "droga",
+   "from": 169,
+   "type": "map",
+   "label": "La droga",
+   "title": "Miles de kilos",
+   "highlight": "kilos",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "map: routes from Santo Domingo to Puerto Rico and the US light up, boats run",
+   "keys": [
+    {
+     "id": "droga",
+     "at": 171,
+     "sfx": "hit",
+     "t": 70.26
+    },
+    {
+     "id": "kilos",
+     "at": 183,
+     "sfx": "impact",
+     "t": 75.08
+    },
+    {
+     "id": "pr",
+     "at": 187,
+     "sfx": "pop",
+     "t": 76.32
+    },
+    {
+     "id": "eeuu",
+     "at": 190,
+     "sfx": "pop",
+     "t": 77.2
+    }
+   ],
+   "t0": 69.75,
+   "t1": 77.94
+  },
+  {
+   "id": "infiltra",
+   "from": 192,
+   "type": "object",
+   "label": "La droga",
+   "title": "Infiltró la agencia antidrogas",
+   "highlight": "agencia",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "newspaper spins in; a silhouette inside the agency office; SEGÚN LA PRENSA",
+   "keys": [
+    {
+     "id": "prensa",
+     "at": 194,
+     "sfx": "whoosh",
+     "t": 78.5
+    },
+    {
+     "id": "infiltrar",
+     "at": 200,
+     "sfx": "hit",
+     "t": 80.32
+    }
+   ],
+   "t0": 77.94,
+   "t1": 82.81
+  },
+  {
+   "id": "escobar",
+   "from": 206,
+   "type": "question",
+   "label": "El apodo",
+   "title": "El Pablo Escobar del Caribe",
+   "highlight": "Caribe",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "city-rise: huge neon sign over Santo Domingo at night",
+   "keys": [
+    {
+     "id": "pablo",
+     "at": 211,
+     "sfx": "impact",
+     "t": 84.8
+    }
+   ],
+   "t0": 82.81,
+   "t1": 86.61
+  },
+  {
+   "id": "sept",
+   "from": 215,
+   "type": "object",
+   "label": "La persecución",
+   "title": "Septiembre de 2009",
+   "highlight": "2009",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "tower: police cars arrive at the luxury tower; SEPT 2009",
+   "keys": [
+    {
+     "id": "sept",
+     "at": 217,
+     "sfx": "hit",
+     "t": 87.52
+    },
+    {
+     "id": "encuentra",
+     "at": 221,
+     "sfx": "impact",
+     "t": 89.3
+    }
+   ],
+   "t0": 86.61,
+   "t1": 90.25
+  },
+  {
+   "id": "chase",
+   "from": 224,
+   "type": "process",
+   "label": "La persecución",
+   "title": "Persecución por Santo Domingo",
+   "highlight": "Persecución",
+   "mood": "energetic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "chase: the armored SUV races through neon streets, police behind",
+   "keys": [
+    {
+     "id": "chase",
+     "at": 224,
+     "sfx": "riser",
+     "t": 90.5
+    }
+   ],
+   "t0": 90.25,
+   "t1": 92.1
+  },
+  {
+   "id": "goma",
+   "from": 228,
+   "type": "object",
+   "label": "La persecución",
+   "title": "Le disparan a una goma",
+   "highlight": "goma",
+   "mood": "energetic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "tire-close: shot, the tire bursts, sparks, the SUV spins and stops",
+   "keys": [
+    {
+     "id": "disparan",
+     "at": 229,
+     "sfx": "hit",
+     "t": 92.34
+    },
+    {
+     "id": "goma",
+     "at": 232,
+     "sfx": "impact",
+     "t": 93
+    },
+    {
+     "id": "detiene",
+     "at": 237,
+     "sfx": "thump",
+     "t": 94.42
+    }
+   ],
+   "t0": 92.1,
+   "t1": 95.45
+  },
+  {
+   "id": "huye",
+   "from": 240,
+   "type": "process",
+   "label": "La persecución",
+   "title": "Escapa corriendo a pie",
+   "highlight": "pie",
+   "mood": "energetic",
+   "ambience": [
+    "steps"
+   ],
+   "visual": "the door opens, the silhouette runs into the alley",
+   "keys": [
+    {
+     "id": "baja",
+     "at": 243,
+     "sfx": "whoosh",
+     "t": 96.34
+    },
+    {
+     "id": "escapa",
+     "at": 245,
+     "sfx": "zip",
+     "t": 96.92
+    }
+   ],
+   "t0": 95.45,
+   "t1": 98.21
+  },
+  {
+   "id": "millones",
+   "from": 249,
+   "type": "stat",
+   "label": "El hallazgo",
+   "title": "4,5 millones en efectivo",
+   "highlight": "millones",
+   "mood": "epic",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the armored SUV doors open, cash stacks pour out; $4.5 MILLONES",
+   "keys": [
+    {
+     "id": "blindada",
+     "at": 252,
+     "sfx": "thump",
+     "t": 99.14
+    },
+    {
+     "id": "millones",
+     "at": 257,
+     "sfx": "impact",
+     "t": 101.12
+    }
+   ],
+   "t0": 98.21,
+   "t1": 103.47
+  },
+  {
+   "id": "desaparece",
+   "from": 264,
+   "type": "question",
+   "label": "El hallazgo",
+   "title": "Desapareció otra vez",
+   "highlight": "otra",
+   "mood": "dark",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the silhouette fades into the rain",
+   "keys": [
+    {
+     "id": "desaparecio",
+     "at": 265,
+     "sfx": "whoosh",
+     "t": 103.92
+    }
+   ],
+   "t0": 103.47,
+   "t1": 105.26
+  },
+  {
+   "id": "sanjuan",
+   "from": 268,
+   "type": "object",
+   "label": "La captura",
+   "title": "San Juan, julio 2010",
+   "highlight": "2010",
+   "mood": "curious",
+   "ambience": [
+    "crowd"
+   ],
+   "visual": "old San Juan blue cobbles, pastel houses; JULIO 2010",
+   "keys": [
+    {
+     "id": "julio",
+     "at": 271,
+     "sfx": "tick",
+     "t": 106.92
+    },
+    {
+     "id": "sanjuan",
+     "at": 274,
+     "sfx": "hit",
+     "t": 108.38
+    }
+   ],
+   "t0": 105.26,
+   "t1": 109.73
+  },
+  {
+   "id": "peluca",
+   "from": 278,
+   "type": "process",
+   "label": "La captura",
+   "title": "Un hombre con peluca",
+   "highlight": "peluca",
+   "mood": "tense",
+   "ambience": [
+    "crowd"
+   ],
+   "visual": "agents follow a man with a wig; he notices and runs",
+   "keys": [
+    {
+     "id": "agentes",
+     "at": 278,
+     "sfx": "whoosh",
+     "t": 109.98
+    },
+    {
+     "id": "peluca",
+     "at": 286,
+     "sfx": "pop",
+     "t": 112.04
+    },
+    {
+     "id": "corre",
+     "at": 290,
+     "sfx": "zip",
+     "t": 113.08
+    }
+   ],
+   "t0": 109.73,
+   "t1": 114.22
+  },
+  {
+   "id": "atrapan",
+   "from": 293,
+   "type": "object",
+   "label": "La captura",
+   "title": "Le quitan la peluca",
+   "highlight": "peluca",
+   "mood": "epic",
+   "ambience": [
+    "crowd"
+   ],
+   "visual": "tackle; the wig flies off; ERA ÉL",
+   "keys": [
+    {
+     "id": "atrapan",
+     "at": 294,
+     "sfx": "impact",
+     "t": 114.6
+    },
+    {
+     "id": "quitan",
+     "at": 296,
+     "sfx": "whoosh",
+     "t": 115.4
+    },
+    {
+     "id": "el",
+     "at": 299,
+     "sfx": "hit",
+     "t": 116.2
+    }
+   ],
+   "t0": 114.22,
+   "t1": 117.67
+  },
+  {
+   "id": "abogado",
+   "from": 302,
+   "type": "stat",
+   "label": "El abogado",
+   "title": "600 mil para comprar influencias",
+   "highlight": "600",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "lawyer silhouette with a briefcase; money stacks; gavel in the shadow",
+   "keys": [
+    {
+     "id": "historia",
+     "at": 304,
+     "sfx": "riser",
+     "t": 118.18
+    },
+    {
+     "id": "mil600",
+     "at": 316,
+     "sfx": "impact",
+     "t": 122.16
+    },
+    {
+     "id": "influencias",
+     "at": 321,
+     "sfx": "shimmer",
+     "t": 124.1
+    }
+   ],
+   "t0": 117.67,
+   "t1": 126.12
+  },
+  {
+   "id": "acusado",
+   "from": 326,
+   "type": "object",
+   "label": "El abogado",
+   "title": "El abogado, acusado",
+   "highlight": "acusado",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "stamp ACUSADO slams on the lawyer",
+   "keys": [
+    {
+     "id": "acusado",
+     "at": 328,
+     "sfx": "hit",
+     "t": 126.86
+    }
+   ],
+   "t0": 126.12,
+   "t1": 128.03
+  },
+  {
+   "id": "ny",
+   "from": 330,
+   "type": "map",
+   "label": "Nueva York",
+   "title": "Lo enviaron a Nueva York",
+   "highlight": "Nueva",
+   "mood": "tense",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "map flight to New York, then the court: CULPABLE",
+   "keys": [
+    {
+     "id": "ny",
+     "at": 335,
+     "sfx": "whoosh",
+     "t": 129.4
+    },
+    {
+     "id": "culpable",
+     "at": 339,
+     "sfx": "hit",
+     "t": 130.76
+    },
+    {
+     "id": "coopero",
+     "at": 340,
+     "sfx": "tick",
+     "t": 131.54
+    }
+   ],
+   "t0": 128.03,
+   "t1": 132.91
+  },
+  {
+   "id": "treinta",
+   "from": 344,
+   "type": "stat",
+   "label": "Nueva York",
+   "title": "Condenado a 30 años",
+   "highlight": "30",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "gavel slams; 30 AÑOS",
+   "keys": [
+    {
+     "id": "y2017",
+     "at": 346,
+     "sfx": "tick",
+     "t": 133.28
+    },
+    {
+     "id": "anos30",
+     "at": 350,
+     "sfx": "impact",
+     "t": 135.08
+    }
+   ],
+   "t0": 132.91,
+   "t1": 136.07
+  },
+  {
+   "id": "libre",
+   "from": 352,
+   "type": "question",
+   "label": "El final",
+   "title": "Marzo de 2020: libre",
+   "highlight": "libre",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the prison gate opens again at dawn, he walks out; LIBRE",
+   "keys": [
+    {
+     "id": "marzo",
+     "at": 354,
+     "sfx": "tick",
+     "t": 136.48
+    },
+    {
+     "id": "libre",
+     "at": 357,
+     "sfx": "impact",
+     "t": 137.64
+    }
+   ],
+   "t0": 136.07,
+   "t1": 139.39
+  },
+  {
+   "id": "cuenta",
+   "from": 359,
+   "type": "stat",
+   "label": "El final",
+   "title": "De 209 años a unos 10",
+   "highlight": "10",
+   "mood": "dark",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the counter rolls 209 -> 10",
+   "keys": [
+    {
+     "id": "n209",
+     "at": 360,
+     "sfx": "hit",
+     "t": 139.78
+    },
+    {
+     "id": "n10",
+     "at": 363,
+     "sfx": "impact",
+     "t": 141.5
+    }
+   ],
+   "t0": 139.39,
+   "t1": 142.35
+  },
+  {
+   "id": "final",
+   "from": 365,
+   "type": "question",
+   "label": "Tu opinión",
+   "title": "¿Justicia o el escape más largo?",
+   "highlight": "escape",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "scale: justice vs escape tilts; question",
+   "keys": [
+    {
+     "id": "justicia",
+     "at": 365,
+     "sfx": "hit",
+     "t": 142.6
+    },
+    {
+     "id": "escape",
+     "at": 368,
+     "sfx": "hit",
+     "t": 143.84
+    },
+    {
+     "id": "comenta",
+     "at": 377,
+     "sfx": "pop",
+     "t": 146.6
+    }
+   ],
+   "t0": 142.35,
+   "t1": 147.37
+  },
+  {
+   "id": "cta",
+   "from": 378,
+   "type": "closing",
+   "label": "Sígueme",
+   "title": "Más historias reales",
+   "highlight": "reales",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the gate and the searchlight; SÍGUEME",
+   "keys": [
+    {
+     "id": "sigueme",
+     "at": 379,
+     "sfx": "pop",
+     "t": 147.72
+    }
+   ],
+   "t0": 147.37,
+   "t1": 149.969
+  }
+ ],
+ "duration": 149.969
+}

@@ -1,0 +1,917 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D de supervivencia: la familia Robertson y Robin, velero Lucette hundido por orcas en 1972, 38 días a la deriva, rescatados por el Toka Maru II. Recreación, no imágenes reales. Audio completo + 2 s de silencio final.",
+ "music": {
+  "bpm": 70,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "from": 0,
+   "type": "question",
+   "mood": "tense",
+   "label": "PACÍFICO · 1972",
+   "visual": "intro",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "fin",
+     "at": 5,
+     "sfx": "whoosh",
+     "t": 1.32
+    },
+    {
+     "id": "golpe",
+     "at": 15,
+     "sfx": "impact",
+     "t": 4.02
+    },
+    {
+     "id": "balsa",
+     "at": 19,
+     "sfx": "whoosh",
+     "t": 5.66
+    }
+   ],
+   "t0": 0,
+   "t1": 6.51
+  },
+  {
+   "id": "q2",
+   "from": 21,
+   "type": "question",
+   "mood": "tense",
+   "label": "¿Y SI FUERAS TÚ?",
+   "visual": "q2",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "balsa",
+     "at": 26,
+     "sfx": "pop",
+     "t": 7.8
+    },
+    {
+     "id": "lancha",
+     "at": 29,
+     "sfx": "pop",
+     "t": 8.92
+    },
+    {
+     "id": "diez",
+     "at": 34,
+     "sfx": "tick",
+     "t": 10.38
+    }
+   ],
+   "t0": 6.51,
+   "t1": 11.33
+  },
+  {
+   "id": "real",
+   "from": 36,
+   "type": "object",
+   "mood": "curious",
+   "label": "HISTORIA REAL",
+   "visual": "real",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "pelicula",
+     "at": 40,
+     "sfx": "scratch",
+     "t": 12.52
+    },
+    {
+     "id": "robertson",
+     "at": 46,
+     "sfx": "shimmer",
+     "t": 14.52
+    }
+   ],
+   "t0": 11.33,
+   "t1": 15.73
+  },
+  {
+   "id": "viaje",
+   "from": 47,
+   "type": "object",
+   "mood": "calm",
+   "label": "15 DE JUNIO · 1972",
+   "visual": "viaje",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "fecha",
+     "at": 48,
+     "sfx": "whoosh",
+     "t": 16.24
+    },
+    {
+     "id": "lucette",
+     "at": 55,
+     "sfx": "shimmer",
+     "t": 19.34
+    },
+    {
+     "id": "galapagos",
+     "at": 64,
+     "sfx": "pop",
+     "t": 22.12
+    }
+   ],
+   "t0": 15.73,
+   "t1": 23.25
+  },
+  {
+   "id": "abordo",
+   "from": 66,
+   "type": "object",
+   "mood": "calm",
+   "label": "A BORDO",
+   "visual": "abordo",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "dougal",
+     "at": 69,
+     "sfx": "pop",
+     "t": 24.28
+    },
+    {
+     "id": "lyn",
+     "at": 71,
+     "sfx": "pop",
+     "t": 24.96
+    },
+    {
+     "id": "douglas",
+     "at": 75,
+     "sfx": "pop",
+     "t": 26.46
+    },
+    {
+     "id": "neil",
+     "at": 76,
+     "sfx": "pop",
+     "t": 27.34
+    },
+    {
+     "id": "sandy",
+     "at": 78,
+     "sfx": "pop",
+     "t": 27.88
+    },
+    {
+     "id": "robin",
+     "at": 84,
+     "sfx": "pop",
+     "t": 29.84
+    }
+   ],
+   "t0": 23.25,
+   "t1": 30.65
+  },
+  {
+   "id": "orcas",
+   "from": 85,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL ATAQUE",
+   "visual": "orcas",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "orcas",
+     "at": 88,
+     "sfx": "riser",
+     "t": 31.92
+    },
+    {
+     "id": "golpe",
+     "at": 89,
+     "sfx": "impact",
+     "t": 32.3
+    }
+   ],
+   "t0": 30.65,
+   "t1": 33.65
+  },
+  {
+   "id": "agua",
+   "from": 92,
+   "type": "process",
+   "mood": "dark",
+   "label": "EL HUNDIMIENTO",
+   "visual": "agua",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "agua",
+     "at": 98,
+     "sfx": "whoosh",
+     "t": 35.38
+    },
+    {
+     "id": "minutos",
+     "at": 103,
+     "sfx": "tick",
+     "t": 36.6
+    },
+    {
+     "id": "hundio",
+     "at": 104,
+     "sfx": "impact",
+     "t": 36.92
+    }
+   ],
+   "t0": 33.65,
+   "t1": 38.09
+  },
+  {
+   "id": "abandonan",
+   "from": 106,
+   "type": "process",
+   "mood": "dark",
+   "label": "EL HUNDIMIENTO",
+   "visual": "abandonan",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "seis",
+     "at": 107,
+     "sfx": "hit",
+     "t": 38.54
+    },
+    {
+     "id": "balsa",
+     "at": 116,
+     "sfx": "pop",
+     "t": 41.4
+    },
+    {
+     "id": "lancha",
+     "at": 121,
+     "sfx": "pop",
+     "t": 43.38
+    }
+   ],
+   "t0": 38.09,
+   "t1": 45.11
+  },
+  {
+   "id": "hogar",
+   "from": 126,
+   "type": "object",
+   "mood": "sad",
+   "label": "BAJO EL MAR",
+   "visual": "hogar",
+   "ambience": [],
+   "keys": [
+    {
+     "id": "hogar",
+     "at": 129,
+     "sfx": "shimmer",
+     "t": 46.52
+    }
+   ],
+   "t0": 45.11,
+   "t1": 47.67
+  },
+  {
+   "id": "sinmapa",
+   "from": 133,
+   "type": "comparison",
+   "mood": "tense",
+   "label": "SIN NADA",
+   "visual": "sinmapa",
+   "ambience": [],
+   "keys": [
+    {
+     "id": "mapas",
+     "at": 135,
+     "sfx": "hit",
+     "t": 48.34
+    },
+    {
+     "id": "brujula",
+     "at": 136,
+     "sfx": "hit",
+     "t": 49.2
+    },
+    {
+     "id": "instrumentos",
+     "at": 138,
+     "sfx": "hit",
+     "t": 49.92
+    }
+   ],
+   "t0": 47.67,
+   "t1": 51.53
+  },
+  {
+   "id": "comida",
+   "from": 141,
+   "type": "stat",
+   "mood": "tense",
+   "label": "PROVISIONES",
+   "visual": "comida",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "tres",
+     "at": 147,
+     "sfx": "tick",
+     "t": 53.64
+    },
+    {
+     "id": "diez",
+     "at": 152,
+     "sfx": "tick",
+     "t": 55.44
+    }
+   ],
+   "t0": 51.53,
+   "t1": 56.31
+  },
+  {
+   "id": "nadie",
+   "from": 154,
+   "type": "object",
+   "mood": "dark",
+   "label": "A LA DERIVA",
+   "visual": "nadie",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 155,
+     "sfx": "whoosh",
+     "t": 56.74
+    },
+    {
+     "id": "peor",
+     "at": 162,
+     "sfx": "riser",
+     "t": 59.76
+    }
+   ],
+   "t0": 56.31,
+   "t1": 62.23
+  },
+  {
+   "id": "barco",
+   "from": 167,
+   "type": "object",
+   "mood": "curious",
+   "label": "DÍA 6",
+   "visual": "barco",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "sexto",
+     "at": 168,
+     "sfx": "tick",
+     "t": 62.66
+    },
+    {
+     "id": "barco",
+     "at": 172,
+     "sfx": "pop",
+     "t": 64.1
+    },
+    {
+     "id": "senales",
+     "at": 174,
+     "sfx": "whoosh",
+     "t": 65.4
+    }
+   ],
+   "t0": 62.23,
+   "t1": 66.63
+  },
+  {
+   "id": "delargo",
+   "from": 177,
+   "type": "object",
+   "mood": "sad",
+   "label": "DÍA 6",
+   "visual": "delargo",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "largo",
+     "at": 184,
+     "sfx": "thump",
+     "t": 69.4
+    },
+    {
+     "id": "visto",
+     "at": 188,
+     "sfx": "thump",
+     "t": 70.94
+    }
+   ],
+   "t0": 66.63,
+   "t1": 71.77
+  },
+  {
+   "id": "esperanza",
+   "from": 189,
+   "type": "question",
+   "mood": "sad",
+   "label": "DÍA 6",
+   "visual": "esperanza",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [],
+   "t0": 71.77,
+   "t1": 77.91
+  },
+  {
+   "id": "desinfla",
+   "from": 207,
+   "type": "process",
+   "mood": "tense",
+   "label": "LA BALSA",
+   "visual": "desinfla",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "desinfla",
+     "at": 211,
+     "sfx": "whoosh",
+     "t": 79.38
+    }
+   ],
+   "t0": 77.91,
+   "t1": 80.33
+  },
+  {
+   "id": "lancha",
+   "from": 212,
+   "type": "process",
+   "mood": "tense",
+   "label": "DÍA 17",
+   "visual": "lancha",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n17",
+     "at": 215,
+     "sfx": "tick",
+     "t": 81.18
+    },
+    {
+     "id": "ednamair",
+     "at": 225,
+     "sfx": "pop",
+     "t": 84.62
+    },
+    {
+     "id": "pies",
+     "at": 229,
+     "sfx": "tick",
+     "t": 86.36
+    }
+   ],
+   "t0": 80.33,
+   "t1": 87.31
+  },
+  {
+   "id": "sobrevivir",
+   "from": 232,
+   "type": "process",
+   "mood": "tense",
+   "label": "SOBREVIVIR",
+   "visual": "sobrevivir",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "lluvia",
+     "at": 238,
+     "sfx": "whoosh",
+     "t": 89.52
+    },
+    {
+     "id": "pescaron",
+     "at": 239,
+     "sfx": "pop",
+     "t": 90.18
+    },
+    {
+     "id": "oceano",
+     "at": 244,
+     "sfx": "shimmer",
+     "t": 92.2
+    }
+   ],
+   "t0": 87.31,
+   "t1": 92.99
+  },
+  {
+   "id": "olas",
+   "from": 245,
+   "type": "object",
+   "mood": "energetic",
+   "label": "EL OLEAJE",
+   "visual": "olas",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "olas",
+     "at": 246,
+     "sfx": "impact",
+     "t": 93.42
+    },
+    {
+     "id": "golpe",
+     "at": 247,
+     "sfx": "hit",
+     "t": 93.66
+    }
+   ],
+   "t0": 92.99,
+   "t1": 95.77
+  },
+  {
+   "id": "sed",
+   "from": 251,
+   "type": "object",
+   "mood": "sad",
+   "label": "SIN AGUA",
+   "visual": "sed",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "sed",
+     "at": 255,
+     "sfx": "thump",
+     "t": 96.96
+    }
+   ],
+   "t0": 95.77,
+   "t1": 98.61
+  },
+  {
+   "id": "lucha",
+   "from": 259,
+   "type": "process",
+   "mood": "sad",
+   "label": "A LA DERIVA",
+   "visual": "lucha",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "lucha",
+     "at": 264,
+     "sfx": "tick",
+     "t": 100.4
+    }
+   ],
+   "t0": 98.61,
+   "t1": 101.27
+  },
+  {
+   "id": "dia38",
+   "from": 265,
+   "type": "object",
+   "mood": "wonder",
+   "label": "DÍA 38",
+   "visual": "dia38",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n38",
+     "at": 270,
+     "sfx": "impact",
+     "t": 103.1
+    }
+   ],
+   "t0": 101.27,
+   "t1": 104.21
+  },
+  {
+   "id": "toka",
+   "from": 271,
+   "type": "object",
+   "mood": "wonder",
+   "label": "DÍA 38",
+   "visual": "toka",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "barco",
+     "at": 274,
+     "sfx": "riser",
+     "t": 105.18
+    },
+    {
+     "id": "toka",
+     "at": 278,
+     "sfx": "shimmer",
+     "t": 107
+    }
+   ],
+   "t0": 104.21,
+   "t1": 108.29
+  },
+  {
+   "id": "bengala",
+   "from": 280,
+   "type": "process",
+   "mood": "epic",
+   "label": "DÍA 38",
+   "visual": "bengala",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "bengala",
+     "at": 282,
+     "sfx": "zip",
+     "t": 109.1
+    },
+    {
+     "id": "quemo",
+     "at": 293,
+     "sfx": "hit",
+     "t": 112.18
+    }
+   ],
+   "t0": 108.29,
+   "t1": 112.97
+  },
+  {
+   "id": "vista",
+   "from": 296,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "DÍA 38",
+   "visual": "vista",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "vista",
+     "at": 301,
+     "sfx": "impact",
+     "t": 114.9
+    }
+   ],
+   "t0": 112.97,
+   "t1": 115.69
+  },
+  {
+   "id": "rumbo",
+   "from": 302,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "DÍA 38",
+   "visual": "rumbo",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "rumbo",
+     "at": 304,
+     "sfx": "whoosh",
+     "t": 116.44
+    }
+   ],
+   "t0": 115.69,
+   "t1": 117.57
+  },
+  {
+   "id": "cuerda",
+   "from": 307,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "DÍA 38",
+   "visual": "cuerda",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "cuerda",
+     "at": 308,
+     "sfx": "whoosh",
+     "t": 118
+    }
+   ],
+   "t0": 117.57,
+   "t1": 119.65
+  },
+  {
+   "id": "rescate",
+   "from": 312,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "RESCATADOS",
+   "visual": "rescate",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "rescatados",
+     "at": 324,
+     "sfx": "impact",
+     "t": 123.16
+    }
+   ],
+   "t0": 119.65,
+   "t1": 124.23
+  },
+  {
+   "id": "millas",
+   "from": 325,
+   "type": "stat",
+   "mood": "wonder",
+   "label": "EL RECORRIDO",
+   "visual": "millas",
+   "ambience": [],
+   "keys": [
+    {
+     "id": "n750",
+     "at": 329,
+     "sfx": "tick",
+     "t": 125.72
+    }
+   ],
+   "t0": 124.23,
+   "t1": 130.01
+  },
+  {
+   "id": "organizar",
+   "from": 338,
+   "type": "process",
+   "mood": "calm",
+   "label": "CÓMO SOBREVIVIERON",
+   "visual": "organizar",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "organizaron",
+     "at": 341,
+     "sfx": "pop",
+     "t": 131.38
+    },
+    {
+     "id": "tareas",
+     "at": 343,
+     "sfx": "pop",
+     "t": 132.82
+    },
+    {
+     "id": "primer",
+     "at": 349,
+     "sfx": "thump",
+     "t": 135.02
+    }
+   ],
+   "t0": 130.01,
+   "t1": 136.85
+  },
+  {
+   "id": "resumen",
+   "from": 354,
+   "type": "stat",
+   "mood": "epic",
+   "label": "38 DÍAS",
+   "visual": "resumen",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "d38",
+     "at": 354,
+     "sfx": "hit",
+     "t": 137.1
+    },
+    {
+     "id": "vidas",
+     "at": 357,
+     "sfx": "hit",
+     "t": 139.04
+    },
+    {
+     "id": "oceano",
+     "at": 360,
+     "sfx": "impact",
+     "t": 140.62
+    }
+   ],
+   "t0": 136.85,
+   "t1": 141.57
+  },
+  {
+   "id": "imagina",
+   "from": 361,
+   "type": "question",
+   "mood": "calm",
+   "label": "Y AHORA…",
+   "visual": "imagina",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [],
+   "t0": 141.57,
+   "t1": 143.65
+  },
+  {
+   "id": "q1end",
+   "from": 365,
+   "type": "question",
+   "mood": "sad",
+   "label": "Y AHORA…",
+   "visual": "q1end",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "barco",
+     "at": 369,
+     "sfx": "whoosh",
+     "t": 144.7
+    }
+   ],
+   "t0": 143.65,
+   "t1": 146.27
+  },
+  {
+   "id": "final",
+   "from": 374,
+   "type": "closing",
+   "mood": "calm",
+   "label": "38 DÍAS A LA DERIVA",
+   "visual": "final",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "senales",
+     "at": 380,
+     "sfx": "shimmer",
+     "t": 148.66
+    }
+   ],
+   "t0": 146.27,
+   "t1": 153.287
+  }
+ ],
+ "duration": 153.287
+}

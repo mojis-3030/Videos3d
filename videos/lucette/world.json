@@ -1,0 +1,12 @@
+{ "style": "3d", "shots": [
+  { "id": "test-sail", "duration": 2, "snap": [1.2], "title": "Lucette navegando" },
+  { "id": "test-storm", "duration": 2, "snap": [1.2], "title": "Tormenta y orcas" },
+  { "id": "test-cabin", "duration": 2, "snap": [1.2], "title": "Cabina inundándose" },
+  { "id": "test-sink", "duration": 2, "snap": [1.2], "title": "Hundimiento bajo el agua" },
+  { "id": "test-raft", "duration": 2, "snap": [1.2], "title": "Balsa al atardecer" },
+  { "id": "test-dinghy", "duration": 2, "snap": [1.2], "title": "Seis en la lancha" },
+  { "id": "test-ship", "duration": 2, "snap": [1.2], "title": "Toka Maru II" },
+  { "id": "test-flare", "duration": 2, "snap": [1.2], "title": "La bengala" },
+  { "id": "test-orca", "duration": 2, "snap": [1.2], "title": "Orca" },
+  { "id": "test-chart", "duration": 2, "snap": [1.2], "title": "Mapa" }
+] }
