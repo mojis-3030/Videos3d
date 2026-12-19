@@ -1,0 +1,10 @@
+{ "style": "2.5d_cartoon", "shots": [
+  { "id": "test-poses", "title": "Poon Lim: poses y desgaste", "duration": 3.0, "snap": [0.2, 0.7, 1.2, 1.7, 2.2, 2.8] },
+  { "id": "test-water", "title": "Nadando y agarrado", "duration": 1.6, "snap": [0.4, 1.4] },
+  { "id": "test-ship", "title": "El mercante de los 40", "duration": 1.2, "snap": [0.6] },
+  { "id": "test-deck", "title": "En cubierta", "duration": 1.2, "snap": [0.6] },
+  { "id": "test-sink", "title": "El barco se hunde", "duration": 1.2, "snap": [1.1] },
+  { "id": "test-storm", "title": "Tormenta y ola gigante", "duration": 1.2, "snap": [0.3, 1.0] },
+  { "id": "test-boat", "title": "Pescadores y costa", "duration": 1.2, "snap": [0.6] },
+  { "id": "test-props", "title": "Objetos", "duration": 1.2, "snap": [0.6] }
+] }

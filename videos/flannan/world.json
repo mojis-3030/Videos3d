@@ -1,0 +1,10 @@
+{ "style": "flat2d", "shots": [
+  { "id": "test-island", "title": "Isla en tormenta: faro encendido, rayo", "duration": 2, "snap": [0.5, 1.05] },
+  { "id": "test-dark", "title": "Noche: el faro apagado, un barco pasa", "duration": 2, "snap": [1.0] },
+  { "id": "test-ship", "title": "De día: barco de relevo, la bandera", "duration": 1.5, "snap": [0.3, 1.2] },
+  { "id": "test-keepers", "title": "Tres fareros: con y sin impermeable", "duration": 1.2, "snap": [0.6] },
+  { "id": "test-room", "title": "Cuarto: reloj, camas, 3 ganchos", "duration": 1.5, "snap": [0.2, 1.3] },
+  { "id": "test-landing", "title": "Embarcadero: barandas, caja, ola", "duration": 2, "snap": [0.3, 1.9] },
+  { "id": "test-legend", "title": "Leyenda: comida, silla, diario tachados", "duration": 2, "snap": [0.6, 1.9] },
+  { "id": "test-fx", "title": "Tarjeta de fecha, cartel, ficha", "duration": 1.2, "snap": [1.1] }
+] }

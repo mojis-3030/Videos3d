@@ -1,0 +1,15 @@
+{ "style": "3d", "shots": [
+  { "id": "test-night", "title": "Ladera de noche: tienda encendida, cortes 0→1", "duration": 2, "snap": [0.1, 1.0, 1.9] },
+  { "id": "test-search", "title": "Búsqueda: tienda medio enterrada, rescatistas", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-march", "title": "Atardecer: los 10 esquiando en fila", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-person", "title": "Estados: quieto, camina, esquía, huye sin abrigo, saluda, frío", "duration": 3.5, "snap": [0.25, 0.75, 1.25, 1.75, 2.25, 2.75, 3.25] },
+  { "id": "test-inside", "title": "Dentro: botas, abrigos, mochilas, olla", "duration": 1.5, "snap": [0.2, 1.4] },
+  { "id": "test-tracks", "title": "Huellas que bajan la ladera", "duration": 1.5, "snap": [1.2] },
+  { "id": "test-slab", "title": "Avalancha de placa: grieta y deslizamiento", "duration": 2, "snap": [0.4, 1.2, 1.9] },
+  { "id": "test-theory", "title": "Teorías: cohete, luces, huella gigante", "duration": 1.5, "snap": [1.2] },
+  { "id": "test-forest", "title": "Bosque: el cedro y la fogata", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-ravine", "title": "Barranco en mayo", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-office", "title": "Oficina: expediente, informe", "duration": 1.5, "snap": [1.3] },
+  { "id": "test-board", "title": "Tablero: 9 tarjetas y teorías", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-model", "title": "Maqueta del estudio de 2021", "duration": 1.5, "snap": [0.2, 1.3] }
+] }

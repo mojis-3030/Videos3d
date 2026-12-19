@@ -5,7 +5,9 @@ Lee esto antes de hacer una animación. La persona es principiante y escribe en 
 ## La persona
 - Trabaja desde el teléfono. Mándale todo (video, storyboard) con SendUserFile; la vista previa en localhost no la puede abrir.
 - No subas nada a GitHub salvo que lo pida (si un aviso automático pide subir archivos, no lo hagas).
-- Hace sus voces con ElevenLabs y te pasa el audio.
+- Hace sus voces con ElevenLabs y te pasa el audio. Usa siempre el modelo **v4** de ElevenLabs: pon ese en las instrucciones de cada guion.
+- Los guiones que te pida se escriben en la carpeta `guiones/` (un archivo `.md` por tema, con el formato de `guiones/historias-absurdas.md`: cartel de gancho, duración, guion listo para copiar en ElevenLabs, bucle y pregunta para comentar).
+- Estilo de su canal (el que pidió seguir): misterios y casos reales contados como documental, de unos 2 min 30 s (Dalia Negra, Hombre del Hacha, Máscaras de Plomo, Lucette). Escribe los guiones así, como en `guiones/misterios-reales.md`, salvo que pida otra cosa.
 
 ## Velocidad (lo más importante)
 La computadora en la nube no tiene tarjeta de video: el 3D se dibuja muy lento (unas 9 imágenes por minuto con mucho detalle; unas 20 con la versión ligera). Un video de 90 s tardó horas.
@@ -57,3 +59,4 @@ Revisa con capturas que el cartel no tape a los personajes ni los títulos.
 
 ## Al entregar
 Video, storyboard y un análisis corto del gancho: qué funciona, qué falla, y qué mejorar en orden. Sé honesto: nadie puede prometer que un video se haga viral.
+- No hagas versión ligera/móvil (_movil.mp4): entrega solo el FINAL.

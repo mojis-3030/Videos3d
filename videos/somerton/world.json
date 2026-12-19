@@ -1,0 +1,13 @@
+{ "style": "3d", "shots": [
+  { "id": "test-beach", "title": "Playa al amanecer: el muro, el hombre lejos, paseantes", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-night", "title": "Paseo de noche: farolas, casas, el coche", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-man", "title": "El hombre contra el muro, policía", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-station", "title": "Consigna: la maleta se abre", "duration": 1.5, "snap": [0.2, 1.3] },
+  { "id": "test-case", "title": "Ropa con etiquetas cortadas", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-desk", "title": "Comisaría: pantalón, papel, libro", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-scrap", "title": "El papel se desenrolla: Tamám Shud", "duration": 1.5, "snap": [0.2, 1.3] },
+  { "id": "test-book", "title": "El libro se abre: página arrancada", "duration": 1.5, "snap": [0.2, 1.3] },
+  { "id": "test-code", "title": "Contraportada: el código", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-board", "title": "Tablero: tarjetas y nombre", "duration": 1.5, "snap": [0.3, 1.2] },
+  { "id": "test-lab", "title": "Laboratorio: hélice de ADN", "duration": 1.5, "snap": [0.2, 1.2] }
+] }

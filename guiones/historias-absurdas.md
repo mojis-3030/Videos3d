@@ -3,7 +3,7 @@
 8 historias cortas sin sentido, pensadas para videos de 45–60 segundos.
 
 ## Cómo usarlos en ElevenLabs
-- **Modelo:** Eleven v3. Las palabras entre corchetes (`[susurra]`, `[se ríe]`…) le dicen a la voz **cómo** hablar; no se leen en voz alta. Si usas otro modelo, bórralas.
+- **Modelo:** Eleven v4. Las palabras entre corchetes (`[susurra]`, `[se ríe]`…) le dicen a la voz **cómo** hablar; no se leen en voz alta. Si usas otro modelo, bórralas.
 - **Voz:** una voz de narrador expresiva (tipo cuentacuentos o "amigo que te cuenta un chisme").
 - **Ajustes:** estabilidad en "Creative" o "Natural", velocidad 1.05–1.1 (rápido = más adictivo).
 - Copia **solo el texto del bloque "Guion"**. No copies el título, el cartel ni las notas: si se cuelan en el audio, hay que cortarlos.

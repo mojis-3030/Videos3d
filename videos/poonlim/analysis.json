@@ -1,0 +1,692 @@
+{
+ "duration": 136.464,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 7.66,
+   "from": 0,
+   "to": 17,
+   "text": "¿Cómo pudo un hombre sobrevivir 133 días completamente solo flotando en una pequeña balsa en medio del océano?",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 8.46,
+   "t1": 9.96,
+   "from": 18,
+   "to": 22,
+   "text": "Su nombre era Poon Lim,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 10.44,
+   "t1": 15.02,
+   "from": 23,
+   "to": 37,
+   "text": "un marinero chino que trabajaba en un barco mercante británico durante la Segunda Guerra Mundial.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 15.66,
+   "t1": 16.18,
+   "from": 38,
+   "to": 39,
+   "text": "Un día,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 16.58,
+   "t1": 18.52,
+   "from": 40,
+   "to": 47,
+   "text": "su barco se hundió en medio del Atlántico.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 19.14,
+   "t1": 20.02,
+   "from": 48,
+   "to": 51,
+   "text": "En cuestión de minutos,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 20.56,
+   "t1": 21.62,
+   "from": 52,
+   "to": 56,
+   "text": "Poon terminó en el agua,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 21.98,
+   "t1": 25.9,
+   "from": 57,
+   "to": 68,
+   "text": "lejos de cualquier costa y sin saber si alguien más había sobrevivido.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 26.3,
+   "t1": 30.9,
+   "from": 69,
+   "to": 82,
+   "text": "Después de luchar contra las olas durante horas, encontró una pequeña balsa de madera.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 31.44,
+   "t1": 34.96,
+   "from": 83,
+   "to": 92,
+   "text": "Subió a ella y descubrió que todavía tenía algunas provisiones,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 35.3,
+   "t1": 35.64,
+   "from": 93,
+   "to": 93,
+   "text": "agua,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 36,
+   "t1": 37.08,
+   "from": 94,
+   "to": 96,
+   "text": "galletas y chocolate.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 37.78,
+   "t1": 38.8,
+   "from": 97,
+   "to": 100,
+   "text": "Pero había un problema.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 39.46,
+   "t1": 41.72,
+   "from": 101,
+   "to": 106,
+   "text": "Aquellos alimentos no durarían para siempre.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 42.36,
+   "t1": 44.38,
+   "from": 107,
+   "to": 112,
+   "text": "Cuando las provisiones comenzaron a agotarse,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 44.84,
+   "t1": 47.44,
+   "from": 113,
+   "to": 122,
+   "text": "Poon comprendió que tenía que conseguir comida por su cuenta.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 47.88,
+   "t1": 50.12,
+   "from": 123,
+   "to": 126,
+   "text": "Entonces hizo algo increíble.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 50.6,
+   "t1": 54,
+   "from": 127,
+   "to": 138,
+   "text": "Arrancó un alambre de una linterna y lo convirtió en un anzuelo.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 54,
+   "t1": 59.1,
+   "from": 139,
+   "to": 150,
+   "text": "Después utilizó una cuerda como línea de pesca y consiguió atrapar peces,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 59.46,
+   "t1": 61.08,
+   "from": 151,
+   "to": 154,
+   "text": "pero todavía necesitaba agua.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 61.56,
+   "t1": 67.1,
+   "from": 155,
+   "to": 174,
+   "text": "Para no morir de sed, improvisó un sistema para recoger el agua de lluvia utilizando la cubierta de la balsa.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 67.6,
+   "t1": 70.6,
+   "from": 175,
+   "to": 182,
+   "text": "También consiguió capturar algunas aves marinas para alimentarse.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 71.12,
+   "t1": 73.14,
+   "from": 183,
+   "to": 188,
+   "text": "Cada día era una nueva batalla.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 73.6,
+   "t1": 74.9,
+   "from": 189,
+   "to": 193,
+   "text": "El sol quemaba su piel,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 75.36,
+   "t1": 79.98,
+   "from": 194,
+   "to": 206,
+   "text": "las tormentas sacudían su pequeña embarcación y el océano parecía no tener fin.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 80.54,
+   "t1": 83.28,
+   "from": 207,
+   "to": 215,
+   "text": "Y lo peor era que nadie sabía dónde estaba.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 83.7,
+   "t1": 87.78,
+   "from": 216,
+   "to": 230,
+   "text": "En una ocasión llegó a ver aviones en el cielo e intentó llamar su atención,",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 88.2,
+   "t1": 89.86,
+   "from": 231,
+   "to": 236,
+   "text": "pero no consiguió que lo rescataran.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 90.4,
+   "t1": 92.08,
+   "from": 237,
+   "to": 240,
+   "text": "Aun así siguió luchando.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 92.6,
+   "t1": 93.36,
+   "from": 241,
+   "to": 243,
+   "text": "Marcaba los días,",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 93.78,
+   "t1": 96.88,
+   "from": 244,
+   "to": 253,
+   "text": "buscaba comida y recogía cada gota de lluvia que podía.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 97.4,
+   "t1": 100.5,
+   "from": 254,
+   "to": 264,
+   "text": "Hasta que ocurrió algo que llevaba más de cuatro meses esperando.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 101.22,
+   "t1": 103.74,
+   "from": 265,
+   "to": 270,
+   "text": "Unos pescadores brasileños encontraron su balsa.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 104.26,
+   "t1": 106.48,
+   "from": 271,
+   "to": 277,
+   "text": "Era el 5 de abril de 1943.",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 107.42,
+   "t1": 111.82,
+   "from": 278,
+   "to": 288,
+   "text": "Poon Lim había pasado 133 días solo en el océano atlántico.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 111.82,
+   "t1": 114.34,
+   "from": 289,
+   "to": 294,
+   "text": "Había sobrevivido gracias a su ingenio,",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 114.64,
+   "t1": 118.14,
+   "from": 295,
+   "to": 303,
+   "text": "su paciencia y una voluntad extraordinaria de seguir viviendo.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 118.56,
+   "t1": 125.36,
+   "from": 304,
+   "to": 325,
+   "text": "Y su asaña quedó registrada como el mayor tiempo documentado de supervivencia en una balsa a la deriva por una sola persona.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 125.88,
+   "t1": 126.48,
+   "from": 326,
+   "to": 328,
+   "text": "Porque a veces,",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 126.9,
+   "t1": 129.04,
+   "from": 329,
+   "to": 335,
+   "text": "cuando parece que no queda ninguna esperanza,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 129.6,
+   "t1": 134.12,
+   "from": 336,
+   "to": 349,
+   "text": "la diferencia entre rendirse y sobrevivir está en encontrar una manera de seguir adelante.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 7.66,
+   "t1": 8.46,
+   "dur": 0.8,
+   "after": 17
+  },
+  {
+   "t0": 9.96,
+   "t1": 10.44,
+   "dur": 0.48,
+   "after": 22
+  },
+  {
+   "t0": 15.02,
+   "t1": 15.66,
+   "dur": 0.64,
+   "after": 37
+  },
+  {
+   "t0": 16.18,
+   "t1": 16.58,
+   "dur": 0.4,
+   "after": 39
+  },
+  {
+   "t0": 18.52,
+   "t1": 19.14,
+   "dur": 0.62,
+   "after": 47
+  },
+  {
+   "t0": 20.02,
+   "t1": 20.56,
+   "dur": 0.54,
+   "after": 51
+  },
+  {
+   "t0": 21.62,
+   "t1": 21.98,
+   "dur": 0.36,
+   "after": 56
+  },
+  {
+   "t0": 25.9,
+   "t1": 26.3,
+   "dur": 0.4,
+   "after": 68
+  },
+  {
+   "t0": 30.9,
+   "t1": 31.44,
+   "dur": 0.54,
+   "after": 82
+  },
+  {
+   "t0": 34.96,
+   "t1": 35.3,
+   "dur": 0.34,
+   "after": 92
+  },
+  {
+   "t0": 35.64,
+   "t1": 36,
+   "dur": 0.36,
+   "after": 93
+  },
+  {
+   "t0": 37.08,
+   "t1": 37.78,
+   "dur": 0.7,
+   "after": 96
+  },
+  {
+   "t0": 38.8,
+   "t1": 39.46,
+   "dur": 0.66,
+   "after": 100
+  },
+  {
+   "t0": 41.72,
+   "t1": 42.36,
+   "dur": 0.64,
+   "after": 106
+  },
+  {
+   "t0": 44.38,
+   "t1": 44.84,
+   "dur": 0.46,
+   "after": 112
+  },
+  {
+   "t0": 47.44,
+   "t1": 47.88,
+   "dur": 0.44,
+   "after": 122
+  },
+  {
+   "t0": 50.12,
+   "t1": 50.6,
+   "dur": 0.48,
+   "after": 126
+  },
+  {
+   "t0": 59.1,
+   "t1": 59.46,
+   "dur": 0.36,
+   "after": 150
+  },
+  {
+   "t0": 61.08,
+   "t1": 61.56,
+   "dur": 0.48,
+   "after": 154
+  },
+  {
+   "t0": 67.1,
+   "t1": 67.6,
+   "dur": 0.5,
+   "after": 174
+  },
+  {
+   "t0": 70.6,
+   "t1": 71.12,
+   "dur": 0.52,
+   "after": 182
+  },
+  {
+   "t0": 73.14,
+   "t1": 73.6,
+   "dur": 0.46,
+   "after": 188
+  },
+  {
+   "t0": 74.9,
+   "t1": 75.36,
+   "dur": 0.46,
+   "after": 193
+  },
+  {
+   "t0": 79.98,
+   "t1": 80.54,
+   "dur": 0.56,
+   "after": 206
+  },
+  {
+   "t0": 83.28,
+   "t1": 83.7,
+   "dur": 0.42,
+   "after": 215
+  },
+  {
+   "t0": 87.78,
+   "t1": 88.2,
+   "dur": 0.42,
+   "after": 230
+  },
+  {
+   "t0": 89.86,
+   "t1": 90.4,
+   "dur": 0.54,
+   "after": 236
+  },
+  {
+   "t0": 92.08,
+   "t1": 92.6,
+   "dur": 0.52,
+   "after": 240
+  },
+  {
+   "t0": 93.36,
+   "t1": 93.78,
+   "dur": 0.42,
+   "after": 243
+  },
+  {
+   "t0": 96.88,
+   "t1": 97.4,
+   "dur": 0.52,
+   "after": 253
+  },
+  {
+   "t0": 100.5,
+   "t1": 101.22,
+   "dur": 0.72,
+   "after": 264
+  },
+  {
+   "t0": 103.74,
+   "t1": 104.26,
+   "dur": 0.52,
+   "after": 270
+  },
+  {
+   "t0": 106.48,
+   "t1": 107.42,
+   "dur": 0.94,
+   "after": 277
+  },
+  {
+   "t0": 114.34,
+   "t1": 114.64,
+   "dur": 0.3,
+   "after": 294
+  },
+  {
+   "t0": 118.14,
+   "t1": 118.56,
+   "dur": 0.42,
+   "after": 303
+  },
+  {
+   "t0": 125.36,
+   "t1": 125.88,
+   "dur": 0.52,
+   "after": 325
+  },
+  {
+   "t0": 126.48,
+   "t1": 126.9,
+   "dur": 0.42,
+   "after": 328
+  },
+  {
+   "t0": 129.04,
+   "t1": 129.6,
+   "dur": 0.56,
+   "after": 335
+  }
+ ],
+ "numbers": [
+  {
+   "i": 5,
+   "w": "133",
+   "t0": 1.66
+  },
+  {
+   "i": 11,
+   "w": "una",
+   "t0": 5.46
+  },
+  {
+   "i": 78,
+   "w": "una",
+   "t0": 29.42
+  },
+  {
+   "i": 90,
+   "w": "tenía",
+   "t0": 33.52
+  },
+  {
+   "i": 116,
+   "w": "tenía",
+   "t0": 45.62
+  },
+  {
+   "i": 131,
+   "w": "una",
+   "t0": 51.66
+  },
+  {
+   "i": 141,
+   "w": "una",
+   "t0": 55.5
+  },
+  {
+   "i": 186,
+   "w": "una",
+   "t0": 72.1
+  },
+  {
+   "i": 217,
+   "w": "una",
+   "t0": 84.02
+  },
+  {
+   "i": 262,
+   "w": "cuatro",
+   "t0": 99.24
+  },
+  {
+   "i": 273,
+   "w": "5",
+   "t0": 104.58
+  },
+  {
+   "i": 277,
+   "w": "1943.",
+   "t0": 105.52
+  },
+  {
+   "i": 282,
+   "w": "133",
+   "t0": 108.76
+  },
+  {
+   "i": 298,
+   "w": "una",
+   "t0": 115.7
+  },
+  {
+   "i": 317,
+   "w": "una",
+   "t0": 122.94
+  },
+  {
+   "i": 323,
+   "w": "una",
+   "t0": 124.36
+  },
+  {
+   "i": 345,
+   "w": "una",
+   "t0": 132.64
+  }
+ ],
+ "words": 350
+}

@@ -1,0 +1,974 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D de misterio, Montes Urales, febrero de 1959. Sin cuerpos ni heridas: solo lugares, marcas y documentos. Las nueve personas de lejos y con respeto. Teorías marcadas como TEORÍA; la avalancha, CONCLUSIÓN OFICIAL 2020. Subtítulos palabra a palabra. Final abierto con pregunta.",
+ "music": {
+  "bpm": 72,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "PASO DYATLOV · 1959",
+   "visual": "ladera de noche, tienda encendida con cortes; cartel de gancho",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "paso",
+     "at": 1,
+     "sfx": "hit",
+     "t": 0.2
+    },
+    {
+     "id": "nueve",
+     "at": 3,
+     "t": 2.18
+    },
+    {
+     "id": "tienda",
+     "at": 6,
+     "sfx": "whoosh",
+     "t": 4.04
+    }
+   ],
+   "t0": 0,
+   "t1": 5.01
+  },
+  {
+   "id": "noche",
+   "from": 8,
+   "type": "object",
+   "mood": "dark",
+   "label": "PASO DYATLOV · 1959",
+   "visual": "la tienda rajada, la cámara se aleja y abre la ladera de noche",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 12,
+     "t": 6.42
+    }
+   ],
+   "t0": 5.01,
+   "t1": 8.31
+  },
+  {
+   "id": "pregunta",
+   "from": 15,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA PREGUNTA",
+   "visual": "dentro de la tienda encendida; alguien sale por el corte a la nieve; termómetro -30",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "salieras",
+     "at": 21,
+     "sfx": "whoosh",
+     "t": 9.98
+    },
+    {
+     "id": "n30",
+     "at": 29,
+     "sfx": "impact",
+     "t": 12.6
+    }
+   ],
+   "t0": 8.31,
+   "t1": 14.25
+  },
+  {
+   "id": "sin",
+   "from": 33,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA PREGUNTA",
+   "visual": "a ras de nieve: pies en calcetines, sin anorak",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "abrigo",
+     "at": 34,
+     "sfx": "pop",
+     "t": 14.86
+    },
+    {
+     "id": "zapatos",
+     "at": 37,
+     "sfx": "pop",
+     "t": 15.94
+    }
+   ],
+   "t0": 14.25,
+   "t1": 17.45
+  },
+  {
+   "id": "urales",
+   "from": 38,
+   "type": "map",
+   "mood": "curious",
+   "label": "FEBRERO · 1959",
+   "visual": "atardecer sobre las montañas; tarjeta de fecha",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "urales",
+     "at": 39,
+     "t": 18.46
+    },
+    {
+     "id": "n1959",
+     "at": 44,
+     "sfx": "whoosh",
+     "t": 21.26
+    }
+   ],
+   "t0": 17.45,
+   "t1": 23.29
+  },
+  {
+   "id": "grupo",
+   "from": 45,
+   "type": "process",
+   "mood": "curious",
+   "label": "EL GRUPO",
+   "visual": "la fila de esquiadores en la ladera al atardecer",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "estudiantes",
+     "at": 51,
+     "sfx": "pop",
+     "t": 25.48
+    },
+    {
+     "id": "dificil",
+     "at": 67,
+     "sfx": "pop",
+     "t": 30.9
+    }
+   ],
+   "t0": 23.29,
+   "t1": 31.71
+  },
+  {
+   "id": "igor",
+   "from": 68,
+   "type": "object",
+   "mood": "curious",
+   "label": "EL LÍDER",
+   "visual": "primer plano de Igor al frente de la fila",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "igor",
+     "at": 70,
+     "sfx": "hit",
+     "t": 32.52
+    },
+    {
+     "id": "n23",
+     "at": 73,
+     "t": 33.88
+    }
+   ],
+   "t0": 31.71,
+   "t1": 35.05
+  },
+  {
+   "id": "expertos",
+   "from": 75,
+   "type": "object",
+   "mood": "calm",
+   "label": "EL GRUPO",
+   "visual": "los esquiadores avanzan seguros",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "expertos",
+     "at": 76,
+     "sfx": "pop",
+     "t": 35.52
+    }
+   ],
+   "t0": 35.05,
+   "t1": 38.01
+  },
+  {
+   "id": "diez",
+   "from": 81,
+   "type": "stat",
+   "mood": "curious",
+   "label": "AL PRINCIPIO",
+   "visual": "los 10 de frente; Yuri Yudin se separa y da la vuelta",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n10",
+     "at": 84,
+     "sfx": "hit",
+     "t": 39.3
+    },
+    {
+     "id": "yudin",
+     "at": 89,
+     "sfx": "pop",
+     "t": 41.46
+    },
+    {
+     "id": "regresar",
+     "at": 96,
+     "t": 43.68
+    }
+   ],
+   "t0": 38.01,
+   "t1": 44.85
+  },
+  {
+   "id": "despedida",
+   "from": 97,
+   "type": "object",
+   "mood": "sad",
+   "label": "YURI YUDIN",
+   "visual": "Yudin se aleja solo; los demás lo despiden",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "salvo",
+     "at": 100,
+     "sfx": "shimmer",
+     "t": 46.26
+    }
+   ],
+   "t0": 44.85,
+   "t1": 47.51
+  },
+  {
+   "id": "nueve",
+   "from": 103,
+   "type": "stat",
+   "mood": "dark",
+   "label": "LOS OTROS 9",
+   "visual": "los nueve suben hacia la niebla",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n9",
+     "at": 105,
+     "sfx": "thump",
+     "t": 48.14
+    },
+    {
+     "id": "volvieron",
+     "at": 107,
+     "t": 49.12
+    }
+   ],
+   "t0": 47.51,
+   "t1": 50.35
+  },
+  {
+   "id": "busqueda",
+   "from": 108,
+   "type": "process",
+   "mood": "tense",
+   "label": "LA BÚSQUEDA",
+   "visual": "de día: rescatistas con pértigas llegan a la tienda medio enterrada",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "equipos",
+     "at": 110,
+     "t": 51.02
+    },
+    {
+     "id": "tienda",
+     "at": 119,
+     "sfx": "thump",
+     "t": 54.1
+    }
+   ],
+   "t0": 50.35,
+   "t1": 56.16
+  },
+  {
+   "id": "detalle",
+   "from": 125,
+   "type": "question",
+   "mood": "tense",
+   "label": "UN DETALLE",
+   "visual": "la cámara se acerca a la tienda",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "detalle",
+     "at": 130,
+     "sfx": "riser",
+     "t": 57.86
+    }
+   ],
+   "t0": 56.16,
+   "t1": 59.27
+  },
+  {
+   "id": "cortada",
+   "from": 132,
+   "type": "object",
+   "mood": "dark",
+   "label": "LA TIENDA",
+   "visual": "primer plano del lado de abajo: aparecen los cortes",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "cortada",
+     "at": 135,
+     "sfx": "impact",
+     "t": 60.6
+    },
+    {
+     "id": "dentro",
+     "at": 137,
+     "t": 61.92
+    }
+   ],
+   "t0": 59.27,
+   "t1": 63.05
+  },
+  {
+   "id": "botas",
+   "from": 138,
+   "type": "object",
+   "mood": "tense",
+   "label": "DENTRO DE LA TIENDA",
+   "visual": "dentro: botas, comida, abrigos aparecen",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "botas",
+     "at": 139,
+     "sfx": "tick",
+     "t": 63.6
+    },
+    {
+     "id": "comida",
+     "at": 141,
+     "sfx": "tick",
+     "t": 64.38
+    },
+    {
+     "id": "abrigos",
+     "at": 144,
+     "sfx": "tick",
+     "t": 65.08
+    }
+   ],
+   "t0": 63.05,
+   "t1": 67.01
+  },
+  {
+   "id": "huellas",
+   "from": 149,
+   "type": "process",
+   "mood": "tense",
+   "label": "LAS HUELLAS",
+   "visual": "huellas que bajan la ladera, la cámara las sigue",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "huellas",
+     "at": 150,
+     "t": 67.44
+    },
+    {
+     "id": "bajado",
+     "at": 156,
+     "sfx": "whoosh",
+     "t": 69.12
+    }
+   ],
+   "t0": 67.01,
+   "t1": 70.87
+  },
+  {
+   "id": "descalzos",
+   "from": 160,
+   "type": "object",
+   "mood": "dark",
+   "label": "LAS HUELLAS",
+   "visual": "a ras de nieve: huellas de calcetín",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "descalzos",
+     "at": 161,
+     "sfx": "thump",
+     "t": 71.4
+    },
+    {
+     "id": "calcetines",
+     "at": 165,
+     "t": 72.88
+    }
+   ],
+   "t0": 70.87,
+   "t1": 73.95
+  },
+  {
+   "id": "peor",
+   "from": 166,
+   "type": "question",
+   "mood": "dark",
+   "label": "LO PEOR",
+   "visual": "noche, la cámara baja hacia el bosque",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "peor",
+     "at": 168,
+     "sfx": "riser",
+     "t": 74.68
+    }
+   ],
+   "t0": 73.95,
+   "t1": 77.05
+  },
+  {
+   "id": "cedro",
+   "from": 173,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL CEDRO",
+   "visual": "bosque de noche: el cedro y la fogata apagada",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "cedro",
+     "at": 180,
+     "sfx": "hit",
+     "t": 79.58
+    },
+    {
+     "id": "fogata",
+     "at": 188,
+     "t": 81.74
+    }
+   ],
+   "t0": 77.05,
+   "t1": 82.59
+  },
+  {
+   "id": "otros",
+   "from": 189,
+   "type": "process",
+   "mood": "sad",
+   "label": "ENTRE EL ÁRBOL Y LA TIENDA",
+   "visual": "banderitas rojas en la ladera, flecha de vuelta a la tienda",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "otros",
+     "at": 189,
+     "t": 82.84
+    },
+    {
+     "id": "volver",
+     "at": 200,
+     "sfx": "thump",
+     "t": 86.4
+    }
+   ],
+   "t0": 82.59,
+   "t1": 87.21
+  },
+  {
+   "id": "mayo",
+   "from": 201,
+   "type": "object",
+   "mood": "sad",
+   "label": "MAYO · 1959",
+   "visual": "el barranco en mayo, nieve que se derrite, rescatistas",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "cuatro",
+     "at": 203,
+     "sfx": "hit",
+     "t": 87.92
+    },
+    {
+     "id": "mayo",
+     "at": 208,
+     "t": 89.66
+    },
+    {
+     "id": "barranco",
+     "at": 211,
+     "t": 90.58
+    }
+   ],
+   "t0": 87.21,
+   "t1": 92.03
+  },
+  {
+   "id": "heridas",
+   "from": 215,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL INFORME",
+   "visual": "oficina: informe forense con lesiones graves",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "heridas",
+     "at": 217,
+     "sfx": "thump",
+     "t": 93.1
+    },
+    {
+     "id": "golpe",
+     "at": 225,
+     "t": 95.5
+    }
+   ],
+   "t0": 92.03,
+   "t1": 96.61
+  },
+  {
+   "id": "marcas",
+   "from": 227,
+   "type": "comparison",
+   "mood": "dark",
+   "label": "EL INFORME",
+   "visual": "el informe: sin heridas externas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "marcas",
+     "at": 229,
+     "sfx": "hit",
+     "t": 97.42
+    }
+   ],
+   "t0": 96.61,
+   "t1": 98.99
+  },
+  {
+   "id": "cierre",
+   "from": 232,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA INVESTIGACIÓN",
+   "visual": "oficina: el expediente se cierra",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "sovietica",
+     "at": 234,
+     "t": 99.92
+    },
+    {
+     "id": "cerro",
+     "at": 235,
+     "sfx": "thump",
+     "t": 100.56
+    },
+    {
+     "id": "misterio",
+     "at": 245,
+     "t": 103.26
+    }
+   ],
+   "t0": 98.99,
+   "t1": 104.09
+  },
+  {
+   "id": "fuerza",
+   "from": 246,
+   "type": "question",
+   "mood": "dark",
+   "label": "LA CONCLUSIÓN",
+   "visual": "el expediente abierto: fuerza natural irresistible; ¿qué significaba?",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "fuerza",
+     "at": 249,
+     "sfx": "hit",
+     "t": 105.56
+    },
+    {
+     "id": "irresistible",
+     "at": 251,
+     "t": 106.56
+    },
+    {
+     "id": "que",
+     "at": 252,
+     "sfx": "riser",
+     "t": 108.18
+    }
+   ],
+   "t0": 104.09,
+   "t1": 109.67
+  },
+  {
+   "id": "teorias",
+   "from": 255,
+   "type": "process",
+   "mood": "curious",
+   "label": "TEORÍAS",
+   "visual": "el tablero con las tarjetas de teoría",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "anos",
+     "at": 257,
+     "t": 110.22
+    },
+    {
+     "id": "teorias",
+     "at": 259,
+     "sfx": "pop",
+     "t": 111.16
+    }
+   ],
+   "t0": 109.67,
+   "t1": 112.44
+  },
+  {
+   "id": "militares",
+   "from": 263,
+   "type": "object",
+   "mood": "curious",
+   "label": "TEORÍA",
+   "visual": "noche: una estela de cohete sobre la cresta",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "pruebas",
+     "at": 264,
+     "sfx": "whoosh",
+     "t": 113.84
+    }
+   ],
+   "t0": 112.44,
+   "t1": 114.81
+  },
+  {
+   "id": "luces",
+   "from": 266,
+   "type": "object",
+   "mood": "curious",
+   "label": "TEORÍA",
+   "visual": "luces sobre la cresta; huella gigante",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "luces",
+     "at": 266,
+     "sfx": "shimmer",
+     "t": 115.06
+    },
+    {
+     "id": "criaturas",
+     "at": 271,
+     "sfx": "thump",
+     "t": 116.84
+    }
+   ],
+   "t0": 114.81,
+   "t1": 118.69
+  },
+  {
+   "id": "prueba",
+   "from": 275,
+   "type": "comparison",
+   "mood": "tense",
+   "label": "TEORÍA ≠ PRUEBA",
+   "visual": "tablero: las teorías se tachan",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "teoria",
+     "at": 280,
+     "t": 120.1
+    },
+    {
+     "id": "prueba",
+     "at": 285,
+     "sfx": "hit",
+     "t": 122.2
+    }
+   ],
+   "t0": 118.69,
+   "t1": 123.51
+  },
+  {
+   "id": "fiscalia",
+   "from": 288,
+   "type": "object",
+   "mood": "calm",
+   "label": "2020",
+   "visual": "oficina: la carpeta de la fiscalía de 2020",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n2020",
+     "at": 289,
+     "sfx": "whoosh",
+     "t": 124
+    },
+    {
+     "id": "reviso",
+     "at": 293,
+     "t": 125.78
+    },
+    {
+     "id": "probable",
+     "at": 302,
+     "t": 128.4
+    }
+   ],
+   "t0": 123.51,
+   "t1": 129.38
+  },
+  {
+   "id": "avalancha",
+   "from": 304,
+   "type": "process",
+   "mood": "tense",
+   "label": "CONCLUSIÓN OFICIAL",
+   "visual": "la placa de nieve se desliza sobre la tienda",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "avalancha",
+     "at": 305,
+     "sfx": "riser",
+     "t": 129.56
+    },
+    {
+     "id": "bloque",
+     "at": 309,
+     "t": 131.28
+    },
+    {
+     "id": "golpe",
+     "at": 316,
+     "sfx": "impact",
+     "t": 132.86
+    }
+   ],
+   "t0": 129.38,
+   "t1": 134.25
+  },
+  {
+   "id": "estudio",
+   "from": 320,
+   "type": "process",
+   "mood": "calm",
+   "label": "2021",
+   "visual": "maqueta de la ladera en capas; la placa se desliza",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n2021",
+     "at": 321,
+     "sfx": "whoosh",
+     "t": 134.68
+    },
+    {
+     "id": "estudio",
+     "at": 323,
+     "t": 135.88
+    },
+    {
+     "id": "pendiente",
+     "at": 331,
+     "sfx": "pop",
+     "t": 138.78
+    }
+   ],
+   "t0": 134.25,
+   "t1": 139.67
+  },
+  {
+   "id": "aunasi",
+   "from": 332,
+   "type": "question",
+   "mood": "curious",
+   "label": "LA DUDA",
+   "visual": "el tablero con signos de interrogación",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "muchos",
+     "at": 334,
+     "t": 140.98
+    },
+    {
+     "id": "respuesta",
+     "at": 339,
+     "sfx": "thump",
+     "t": 142.68
+    }
+   ],
+   "t0": 139.67,
+   "t1": 143.83
+  },
+  {
+   "id": "nueve2",
+   "from": 340,
+   "type": "object",
+   "mood": "dark",
+   "label": "PASO DYATLOV",
+   "visual": "de noche: nueve figuras se alejan de la tienda cortada",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "nueve",
+     "at": 340,
+     "sfx": "hit",
+     "t": 144.08
+    },
+    {
+     "id": "cortaron",
+     "at": 342,
+     "t": 145.04
+    },
+    {
+     "id": "noche",
+     "at": 354,
+     "t": 148.8
+    }
+   ],
+   "t0": 143.83,
+   "t1": 149.53
+  },
+  {
+   "id": "nieve",
+   "from": 355,
+   "type": "comparison",
+   "mood": "dark",
+   "label": "LA PREGUNTA",
+   "visual": "¿la nieve? ¿otra cosa?",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "nieve",
+     "at": 357,
+     "sfx": "hit",
+     "t": 150.14
+    },
+    {
+     "id": "cosa",
+     "at": 361,
+     "sfx": "hit",
+     "t": 151.58
+    }
+   ],
+   "t0": 149.53,
+   "t1": 152.55
+  },
+  {
+   "id": "final",
+   "from": 362,
+   "type": "closing",
+   "mood": "dark",
+   "visual": "la tienda sola en la noche, la cámara se aleja; título final",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "avalancha",
+     "at": 366,
+     "t": 153.52
+    },
+    {
+     "id": "nadie",
+     "at": 369,
+     "sfx": "thump",
+     "t": 155.12
+    }
+   ],
+   "t0": 152.55,
+   "t1": 159.112
+  }
+ ],
+ "duration": 159.112
+}

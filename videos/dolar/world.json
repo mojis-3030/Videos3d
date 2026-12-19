@@ -1,0 +1,18 @@
+{ "style": "flat2d", "shots": [
+  { "id": "test-earth", "title": "Billete gigante sobre la Tierra", "duration": 1.4, "snap": [1.2] },
+  { "id": "test-market", "title": "Mercado: viajero y vendedor", "duration": 1.2, "snap": [0.8] },
+  { "id": "test-ruins", "title": "Ruinas de la guerra y grúa", "duration": 1.2, "snap": [0.6] },
+  { "id": "test-hotel", "title": "Hotel de Bretton Woods", "duration": 1.2, "snap": [1.0] },
+  { "id": "test-table", "title": "Conferencia: delegados", "duration": 1.2, "snap": [1.1] },
+  { "id": "test-gold", "title": "Bóveda de oro se abre", "duration": 1.4, "snap": [0.3, 1.3] },
+  { "id": "test-scale", "title": "Balanza y cadena", "duration": 1.6, "snap": [0.5, 1.5] },
+  { "id": "test-tv", "title": "Televisor 1971: el presidente", "duration": 1.2, "snap": [1.1] },
+  { "id": "test-city", "title": "Ciudad que crece y gráfico", "duration": 1.4, "snap": [1.3] },
+  { "id": "test-exchange", "title": "Bolsa y bono", "duration": 1.2, "snap": [0.8] },
+  { "id": "test-trade", "title": "Barco y avión de carga", "duration": 1.2, "snap": [0.8] },
+  { "id": "test-map", "title": "Mapa con rutas", "duration": 1.4, "snap": [1.3] },
+  { "id": "test-reserves", "title": "Reservas 56,7 %", "duration": 1.4, "snap": [1.3] },
+  { "id": "test-iceberg", "title": "Iceberg del petróleo", "duration": 1.2, "snap": [0.1, 1.1] },
+  { "id": "test-end", "title": "Podio y monedas rivales", "duration": 1.2, "snap": [0.8] },
+  { "id": "test-icons", "title": "Red, iconos y gancho", "duration": 1.4, "snap": [1.3] }
+] }

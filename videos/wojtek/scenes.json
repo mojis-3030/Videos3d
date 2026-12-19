@@ -1,0 +1,540 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D: Wojtek, el oso pardo adoptado por soldados polacos en Irán en 1942, alistado como soldado y que cargó munición en Montecassino en 1944; símbolo de su unidad; terminó en un zoológico de Escocia.",
+ "music": {
+  "bpm": 96,
+  "key": "E"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "tense",
+   "label": "1944",
+   "title": "Un soldado bajo el fuego enemigo",
+   "highlight": "soldado",
+   "keys": [
+    {
+     "id": "n1944",
+     "at": 1,
+     "sfx": "impact",
+     "t": 0.24
+    },
+    {
+     "id": "cajas",
+     "at": 5,
+     "sfx": "whoosh",
+     "t": 3.1
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 0,
+   "t1": 5.39
+  },
+  {
+   "id": "guerra",
+   "from": 12,
+   "type": "object",
+   "mood": "epic",
+   "label": "1944",
+   "title": "Una de las batallas más duras",
+   "highlight": "batallas",
+   "keys": [
+    {
+     "id": "bat",
+     "at": 16,
+     "sfx": "hit",
+     "t": 6.2
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 5.39,
+   "t1": 8.33
+  },
+  {
+   "id": "medida",
+   "from": 22,
+   "type": "stat",
+   "mood": "tense",
+   "label": "1944",
+   "title": "Casi dos metros, más de 200 kilos",
+   "highlight": "metros",
+   "keys": [
+    {
+     "id": "m2",
+     "at": 24,
+     "sfx": "thump",
+     "t": 9.38
+    },
+    {
+     "id": "kg",
+     "at": 29,
+     "sfx": "thump",
+     "t": 11.64
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 8.33,
+   "t1": 12.91
+  },
+  {
+   "id": "oso",
+   "from": 31,
+   "type": "object",
+   "mood": "epic",
+   "label": "1944",
+   "title": "Y era un oso",
+   "highlight": "oso",
+   "keys": [
+    {
+     "id": "oso",
+     "at": 32,
+     "sfx": "impact",
+     "t": 13.56
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 12.91,
+   "t1": 14.45
+  },
+  {
+   "id": "n1942",
+   "from": 35,
+   "type": "stat",
+   "mood": "wonder",
+   "label": "1942",
+   "title": "Todo empezó en 1942",
+   "highlight": "1942",
+   "keys": [
+    {
+     "id": "n1942",
+     "at": 38,
+     "sfx": "whoosh",
+     "t": 15.56
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 14.45,
+   "t1": 17.31
+  },
+  {
+   "id": "iran",
+   "from": 39,
+   "type": "map",
+   "mood": "calm",
+   "label": "IRÁN",
+   "title": "Soldados polacos en Irán",
+   "highlight": "Irán",
+   "keys": [
+    {
+     "id": "ir",
+     "at": 45,
+     "t": 19.48
+    },
+    {
+     "id": "nino",
+     "at": 50,
+     "t": 20.98
+    },
+    {
+     "id": "osezno",
+     "at": 52,
+     "sfx": "pop",
+     "t": 21.42
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 17.31,
+   "t1": 22.45
+  },
+  {
+   "id": "wojtek",
+   "from": 54,
+   "type": "object",
+   "mood": "wonder",
+   "label": "WOJTEK",
+   "title": "Le pusieron Wojtek",
+   "highlight": "Wojtek",
+   "keys": [
+    {
+     "id": "name",
+     "at": 56,
+     "sfx": "shimmer",
+     "t": 23.26
+    },
+    {
+     "id": "leche",
+     "at": 60,
+     "t": 24.92
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 22.45,
+   "t1": 26.02
+  },
+  {
+   "id": "grupo",
+   "from": 64,
+   "type": "object",
+   "mood": "playful",
+   "label": "WOJTEK",
+   "title": "Uno más del grupo",
+   "highlight": "grupo",
+   "keys": [
+    {
+     "id": "grupo",
+     "at": 70,
+     "sfx": "pop",
+     "t": 27.62
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 26.02,
+   "t1": 28.43
+  },
+  {
+   "id": "lucha",
+   "from": 71,
+   "type": "process",
+   "mood": "playful",
+   "label": "WOJTEK",
+   "title": "Luchaba por diversión",
+   "highlight": "diversión",
+   "keys": [
+    {
+     "id": "lucha",
+     "at": 71,
+     "sfx": "hit",
+     "t": 28.68
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 28.43,
+   "t1": 30.49
+  },
+  {
+   "id": "comida",
+   "from": 76,
+   "type": "object",
+   "mood": "playful",
+   "label": "WOJTEK",
+   "title": "Se robaba la comida",
+   "highlight": "comida",
+   "keys": [
+    {
+     "id": "roba",
+     "at": 77,
+     "sfx": "whoosh",
+     "t": 30.86
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 30.49,
+   "t1": 31.93
+  },
+  {
+   "id": "cerveza",
+   "from": 80,
+   "type": "object",
+   "mood": "playful",
+   "label": "WOJTEK",
+   "title": "Le encantaba la cerveza",
+   "highlight": "cerveza",
+   "keys": [
+    {
+     "id": "beer",
+     "at": 83,
+     "sfx": "pop",
+     "t": 32.56
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 31.93,
+   "t1": 33.89
+  },
+  {
+   "id": "problema",
+   "from": 86,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL BARCO",
+   "title": "Había un problema",
+   "highlight": "problema",
+   "keys": [
+    {
+     "id": "prob",
+     "at": 87,
+     "sfx": "scratch",
+     "t": 34.32
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 33.89,
+   "t1": 35.57
+  },
+  {
+   "id": "barco",
+   "from": 90,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL BARCO",
+   "title": "No dejaban subir animales al barco",
+   "highlight": "barco",
+   "keys": [
+    {
+     "id": "no",
+     "at": 92,
+     "sfx": "fail",
+     "t": 36.42
+    },
+    {
+     "id": "italia",
+     "at": 100,
+     "t": 38.6
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 35.57,
+   "t1": 39.59
+  },
+  {
+   "id": "alistaron",
+   "from": 103,
+   "type": "process",
+   "mood": "triumphant",
+   "label": "SOLDADO",
+   "title": "¿La solución? Alistarlo como soldado",
+   "highlight": "soldado",
+   "keys": [
+    {
+     "id": "sol",
+     "at": 104,
+     "sfx": "shimmer",
+     "t": 40
+    },
+    {
+     "id": "alista",
+     "at": 106,
+     "sfx": "hit",
+     "t": 40.96
+    },
+    {
+     "id": "nombre",
+     "at": 110,
+     "sfx": "tick",
+     "t": 42.76
+    },
+    {
+     "id": "numero",
+     "at": 111,
+     "sfx": "tick",
+     "t": 43.48
+    },
+    {
+     "id": "rango",
+     "at": 113,
+     "sfx": "impact",
+     "t": 44.26
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 39.59,
+   "t1": 45.27
+  },
+  {
+   "id": "cassino",
+   "from": 115,
+   "type": "object",
+   "mood": "epic",
+   "label": "MONTECASSINO",
+   "title": "La batalla de Montecassino",
+   "highlight": "batalla",
+   "keys": [
+    {
+     "id": "mc",
+     "at": 119,
+     "sfx": "impact",
+     "t": 46.24
+    },
+    {
+     "id": "vio",
+     "at": 121,
+     "t": 47.62
+    },
+    {
+     "id": "cargar",
+     "at": 125,
+     "t": 48.7
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 45.27,
+   "t1": 49.73
+  },
+  {
+   "id": "ayudar",
+   "from": 127,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "MONTECASSINO",
+   "title": "Y empezó a ayudar",
+   "highlight": "ayudar",
+   "keys": [
+    {
+     "id": "ayuda",
+     "at": 128,
+     "sfx": "hit",
+     "t": 50.28
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 49.73,
+   "t1": 51.35
+  },
+  {
+   "id": "caja",
+   "from": 131,
+   "type": "process",
+   "mood": "energetic",
+   "label": "MONTECASSINO",
+   "title": "Caja tras caja",
+   "highlight": "caja",
+   "keys": [
+    {
+     "id": "c1",
+     "at": 131,
+     "sfx": "thump",
+     "t": 51.6
+    },
+    {
+     "id": "c2",
+     "at": 133,
+     "sfx": "thump",
+     "t": 52.2
+    },
+    {
+     "id": "miedo",
+     "at": 135,
+     "sfx": "impact",
+     "t": 53.14
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 51.35,
+   "t1": 54.61
+  },
+  {
+   "id": "simbolo",
+   "from": 139,
+   "type": "object",
+   "mood": "epic",
+   "label": "EL SÍMBOLO",
+   "title": "El símbolo de su unidad",
+   "highlight": "símbolo",
+   "keys": [
+    {
+     "id": "sim",
+     "at": 142,
+     "sfx": "shimmer",
+     "t": 56
+    },
+    {
+     "id": "oso",
+     "at": 148,
+     "t": 57.48
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 54.61,
+   "t1": 58.96
+  },
+  {
+   "id": "escocia",
+   "from": 152,
+   "type": "object",
+   "mood": "calm",
+   "label": "ESCOCIA",
+   "title": "Sus días en un zoológico de Escocia",
+   "highlight": "Escocia",
+   "keys": [
+    {
+     "id": "zoo",
+     "at": 159,
+     "t": 61.32
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 58.96,
+   "t1": 62.53
+  },
+  {
+   "id": "final",
+   "from": 162,
+   "type": "closing",
+   "mood": "triumphant",
+   "label": "HISTORIA REAL",
+   "title": "¿Conocías esta historia?",
+   "highlight": "historia",
+   "keys": [
+    {
+     "id": "q",
+     "at": 163,
+     "sfx": "pop",
+     "t": 63.2
+    },
+    {
+     "id": "sigue",
+     "at": 165,
+     "t": 64.24
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 62.53,
+   "t1": 68.624
+  }
+ ],
+ "duration": 68.624
+}

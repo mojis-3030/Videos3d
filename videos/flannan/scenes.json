@@ -1,0 +1,764 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 2D de misterio: Islas Flannan, diciembre de 1900. Noche y tormenta, faro con haz de luz, impermeables amarillos. Los detalles de la leyenda se marcan como inventados. Final abierto.",
+ "music": {
+  "bpm": 72,
+  "key": "E"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "ISLAS FLANNAN · 1900",
+   "title": "Tres fareros desaparecidos",
+   "highlight": "fareros",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "faro",
+     "at": 1,
+     "sfx": "hit",
+     "t": 0.26
+    },
+    {
+     "id": "tres",
+     "at": 6,
+     "t": 2.36
+    },
+    {
+     "id": "luz",
+     "at": 13,
+     "t": 5.66
+    },
+    {
+     "id": "apago",
+     "at": 14,
+     "sfx": "thump",
+     "t": 5.94
+    }
+   ],
+   "t0": 0,
+   "t1": 6.91
+  },
+  {
+   "id": "pregunta",
+   "from": 17,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA PREGUNTA",
+   "title": "¿Y si no hubiera nadie?",
+   "highlight": "nadie",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "llegaras",
+     "at": 20,
+     "sfx": "whoosh",
+     "t": 8.08
+    },
+    {
+     "id": "nadie",
+     "at": 31,
+     "sfx": "thump",
+     "t": 11.4
+    }
+   ],
+   "t0": 6.91,
+   "t1": 13.83
+  },
+  {
+   "id": "escocia",
+   "from": 33,
+   "type": "map",
+   "mood": "curious",
+   "label": "ESCOCIA",
+   "title": "Escocia, diciembre de 1900",
+   "highlight": "Escocia",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n1900",
+     "at": 36,
+     "sfx": "whoosh",
+     "t": 15.94
+    }
+   ],
+   "t0": 13.83,
+   "t1": 17.09
+  },
+  {
+   "id": "roca",
+   "from": 37,
+   "type": "object",
+   "mood": "curious",
+   "label": "EILEAN MÒR",
+   "title": "Una roca en el Atlántico",
+   "highlight": "roca",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "roca",
+     "at": 39,
+     "sfx": "pop",
+     "t": 17.64
+    }
+   ],
+   "t0": 17.09,
+   "t1": 20.87
+  },
+  {
+   "id": "hombres",
+   "from": 45,
+   "type": "object",
+   "mood": "curious",
+   "label": "LOS FAREROS",
+   "title": "Tres hombres en la isla",
+   "highlight": "hombres",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "james",
+     "at": 48,
+     "sfx": "pop",
+     "t": 22.82
+    },
+    {
+     "id": "thomas",
+     "at": 50,
+     "sfx": "pop",
+     "t": 23.98
+    },
+    {
+     "id": "donald",
+     "at": 53,
+     "sfx": "pop",
+     "t": 25.06
+    }
+   ],
+   "t0": 20.87,
+   "t1": 26.23
+  },
+  {
+   "id": "luz",
+   "from": 55,
+   "type": "object",
+   "mood": "calm",
+   "label": "SU TRABAJO",
+   "title": "Que la luz nunca se apague",
+   "highlight": "luz",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "luz",
+     "at": 62,
+     "sfx": "shimmer",
+     "t": 28.62
+    }
+   ],
+   "t0": 26.23,
+   "t1": 30.57
+  },
+  {
+   "id": "noche",
+   "from": 66,
+   "type": "process",
+   "mood": "tense",
+   "label": "15 DE DICIEMBRE",
+   "title": "Un barco vio algo raro",
+   "highlight": "raro",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "barco",
+     "at": 73,
+     "sfx": "whoosh",
+     "t": 33.18
+    },
+    {
+     "id": "raro",
+     "at": 79,
+     "sfx": "riser",
+     "t": 35.12
+    }
+   ],
+   "t0": 30.57,
+   "t1": 35.97
+  },
+  {
+   "id": "oscuro",
+   "from": 80,
+   "type": "object",
+   "mood": "dark",
+   "label": "15 DE DICIEMBRE",
+   "title": "El faro estaba oscuro",
+   "highlight": "oscuro",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "oscuro",
+     "at": 83,
+     "sfx": "impact",
+     "t": 37.04
+    },
+    {
+     "id": "tormentas",
+     "at": 86,
+     "t": 38.5
+    },
+    {
+     "id": "n26",
+     "at": 95,
+     "sfx": "whoosh",
+     "t": 41.22
+    }
+   ],
+   "t0": 35.97,
+   "t1": 42.73
+  },
+  {
+   "id": "relevo",
+   "from": 98,
+   "type": "process",
+   "mood": "tense",
+   "label": "26 DE DICIEMBRE",
+   "title": "Nadie salió a recibirlo",
+   "highlight": "Nadie",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "atraco",
+     "at": 103,
+     "t": 44.12
+    },
+    {
+     "id": "nadie",
+     "at": 104,
+     "sfx": "thump",
+     "t": 45.04
+    },
+    {
+     "id": "bandera",
+     "at": 110,
+     "sfx": "pop",
+     "t": 47.26
+    },
+    {
+     "id": "senales",
+     "at": 113,
+     "t": 48.6
+    }
+   ],
+   "t0": 42.73,
+   "t1": 49.51
+  },
+  {
+   "id": "moore",
+   "from": 114,
+   "type": "process",
+   "mood": "tense",
+   "label": "EL RELEVO",
+   "title": "Joseph Moore sube solo",
+   "highlight": "solo",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "moore",
+     "at": 119,
+     "t": 51.34
+    },
+    {
+     "id": "escalera",
+     "at": 124,
+     "t": 53.22
+    }
+   ],
+   "t0": 49.51,
+   "t1": 54.37
+  },
+  {
+   "id": "dentro",
+   "from": 127,
+   "type": "object",
+   "mood": "dark",
+   "label": "DENTRO",
+   "title": "Reloj parado, camas vacías",
+   "highlight": "camas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "puerta",
+     "at": 128,
+     "sfx": "tick",
+     "t": 54.76
+    },
+    {
+     "id": "reloj",
+     "at": 133,
+     "sfx": "tick",
+     "t": 57.46
+    },
+    {
+     "id": "camas",
+     "at": 137,
+     "sfx": "thump",
+     "t": 59.3
+    }
+   ],
+   "t0": 54.37,
+   "t1": 60.85
+  },
+  {
+   "id": "impermeables",
+   "from": 139,
+   "type": "stat",
+   "mood": "tense",
+   "label": "LOS IMPERMEABLES",
+   "title": "Faltaban dos impermeables",
+   "highlight": "impermeables",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "dos",
+     "at": 141,
+     "sfx": "hit",
+     "t": 61.76
+    }
+   ],
+   "t0": 60.85,
+   "t1": 63.81
+  },
+  {
+   "id": "detalle",
+   "from": 146,
+   "type": "question",
+   "mood": "tense",
+   "label": "UN DETALLE",
+   "title": "El detalle sin explicación",
+   "highlight": "detalle",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "detalle",
+     "at": 150,
+     "sfx": "riser",
+     "t": 64.94
+    }
+   ],
+   "t0": 63.81,
+   "t1": 67.23
+  },
+  {
+   "id": "tercer",
+   "from": 155,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL TERCERO",
+   "title": "El tercer impermeable",
+   "highlight": "tercer",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "tercer",
+     "at": 156,
+     "sfx": "shimmer",
+     "t": 67.62
+    }
+   ],
+   "t0": 67.23,
+   "t1": 70.19
+  },
+  {
+   "id": "porque",
+   "from": 160,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA PREGUNTA",
+   "title": "¿Sin protección en la tormenta?",
+   "highlight": "protección",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "saldria",
+     "at": 163,
+     "t": 71.04
+    },
+    {
+     "id": "tormenta",
+     "at": 173,
+     "sfx": "thump",
+     "t": 74.36
+    }
+   ],
+   "t0": 70.19,
+   "t1": 75.15
+  },
+  {
+   "id": "inspectores",
+   "from": 174,
+   "type": "process",
+   "mood": "tense",
+   "label": "LA INSPECCIÓN",
+   "title": "Daños en el embarcadero",
+   "highlight": "embarcadero",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "inspectores",
+     "at": 175,
+     "t": 75.58
+    },
+    {
+     "id": "danos",
+     "at": 185,
+     "sfx": "hit",
+     "t": 79.84
+    }
+   ],
+   "t0": 75.15,
+   "t1": 81.05
+  },
+  {
+   "id": "barandillas",
+   "from": 187,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL EMBARCADERO",
+   "title": "Barandillas dobladas",
+   "highlight": "dobladas",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "dobladas",
+     "at": 188,
+     "sfx": "impact",
+     "t": 81.76
+    },
+    {
+     "id": "piedras",
+     "at": 189,
+     "sfx": "thump",
+     "t": 82.76
+    }
+   ],
+   "t0": 81.05,
+   "t1": 84.4
+  },
+  {
+   "id": "caja",
+   "from": 192,
+   "type": "stat",
+   "mood": "dark",
+   "label": "EL EMBARCADERO",
+   "title": "Una caja desaparecida",
+   "highlight": "caja",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "caja",
+     "at": 193,
+     "sfx": "pop",
+     "t": 84.54
+    },
+    {
+     "id": "desaparecida",
+     "at": 196,
+     "sfx": "whoosh",
+     "t": 85.34
+    },
+    {
+     "id": "n30",
+     "at": 205,
+     "sfx": "hit",
+     "t": 87.92
+    }
+   ],
+   "t0": 84.4,
+   "t1": 89.67
+  },
+  {
+   "id": "ola",
+   "from": 210,
+   "type": "object",
+   "mood": "dark",
+   "label": "CONCLUSIÓN OFICIAL",
+   "title": "Una ola gigante",
+   "highlight": "ola",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "conclusion",
+     "at": 211,
+     "t": 90.08
+    },
+    {
+     "id": "ola",
+     "at": 216,
+     "sfx": "impact",
+     "t": 91.66
+    }
+   ],
+   "t0": 89.67,
+   "t1": 95.43
+  },
+  {
+   "id": "historia",
+   "from": 226,
+   "type": "question",
+   "mood": "curious",
+   "label": "PERO…",
+   "title": "La historia no terminó ahí",
+   "highlight": "historia",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "historia",
+     "at": 228,
+     "sfx": "riser",
+     "t": 96.02
+    }
+   ],
+   "t0": 95.43,
+   "t1": 98.93
+  },
+  {
+   "id": "poema",
+   "from": 234,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA LEYENDA",
+   "title": "Un poema y muchos relatos",
+   "highlight": "poema",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "poema",
+     "at": 235,
+     "sfx": "shimmer",
+     "t": 99.36
+    },
+    {
+     "id": "detalles",
+     "at": 240,
+     "t": 101.58
+    }
+   ],
+   "t0": 98.93,
+   "t1": 103.27
+  },
+  {
+   "id": "detalles",
+   "from": 242,
+   "type": "process",
+   "mood": "dark",
+   "label": "LA LEYENDA",
+   "title": "Comida, silla, diario",
+   "highlight": "diario",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "comida",
+     "at": 243,
+     "sfx": "pop",
+     "t": 103.68
+    },
+    {
+     "id": "silla",
+     "at": 247,
+     "sfx": "pop",
+     "t": 105.34
+    },
+    {
+     "id": "diario",
+     "at": 250,
+     "sfx": "pop",
+     "t": 106.76
+    }
+   ],
+   "t0": 103.27,
+   "t1": 108.73
+  },
+  {
+   "id": "giro",
+   "from": 255,
+   "type": "comparison",
+   "mood": "tense",
+   "label": "EL GIRO",
+   "title": "Nunca aparecieron en los informes",
+   "highlight": "informes",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "giro",
+     "at": 259,
+     "sfx": "hit",
+     "t": 109.86
+    },
+    {
+     "id": "informes",
+     "at": 266,
+     "t": 112.9
+    }
+   ],
+   "t0": 108.73,
+   "t1": 114.23
+  },
+  {
+   "id": "invento",
+   "from": 268,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL GIRO",
+   "title": "Alguien los inventó",
+   "highlight": "inventó",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "invento",
+     "at": 270,
+     "sfx": "hit",
+     "t": 115.22
+    },
+    {
+     "id": "real",
+     "at": 275,
+     "t": 117.08
+    }
+   ],
+   "t0": 114.23,
+   "t1": 118.21
+  },
+  {
+   "id": "real",
+   "from": 278,
+   "type": "process",
+   "mood": "sad",
+   "label": "LO REAL",
+   "title": "Nunca regresaron",
+   "highlight": "regresaron",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "tormenta",
+     "at": 283,
+     "t": 119.66
+    },
+    {
+     "id": "regresaron",
+     "at": 286,
+     "sfx": "thump",
+     "t": 120.9
+    },
+    {
+     "id": "cuerpos",
+     "at": 288,
+     "t": 122.3
+    }
+   ],
+   "t0": 118.21,
+   "t1": 124.69
+  },
+  {
+   "id": "tres",
+   "from": 292,
+   "type": "question",
+   "mood": "dark",
+   "label": "LA PREGUNTA",
+   "title": "¿Por qué salieron los tres?",
+   "highlight": "tres",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "tres",
+     "at": 296,
+     "sfx": "hit",
+     "t": 125.96
+    }
+   ],
+   "t0": 124.69,
+   "t1": 128.49
+  },
+  {
+   "id": "final",
+   "from": 304,
+   "type": "closing",
+   "mood": "dark",
+   "title": "¿Y por qué sin abrigo?",
+   "highlight": "abrigo",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "uno",
+     "at": 307,
+     "t": 129.26
+    },
+    {
+     "id": "abrigo",
+     "at": 313,
+     "sfx": "hit",
+     "t": 131.38
+    }
+   ],
+   "t0": 128.49,
+   "t1": 134.087
+  }
+ ],
+ "duration": 134.087
+}

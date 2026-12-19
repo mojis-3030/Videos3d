@@ -1,0 +1,13 @@
+{ "style": "3d", "shots": [
+  { "id": "test-battle", "title": "Batalla de Montecassino", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-carry", "title": "Wojtek carga una caja", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-bear", "title": "Wojtek camina", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-face", "title": "Cara de Wojtek", "duration": 1.5, "snap": [0.3, 1.2] },
+  { "id": "test-cub", "title": "El osezno y el niño", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-iran", "title": "Irán", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-camp", "title": "Campamento", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-port", "title": "Puerto y barco", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-office", "title": "Alistamiento", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-zoo", "title": "Zoológico de Escocia", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-badge", "title": "Emblema", "duration": 1.5, "snap": [0.8] }
+] }

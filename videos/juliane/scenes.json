@@ -1,0 +1,852 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Historia real de supervivencia en 2D: Juliane Koepcke, Perú 1971. Con respeto: no se dibujan heridas (solo una venda) ni víctimas. Tono emotivo: tormenta, caída, selva, esperanza. Final con pregunta.",
+ "music": {
+  "bpm": 76,
+  "key": "G"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "HISTORIA REAL · 1971",
+   "title": "3 km de caída, 11 días sola",
+   "highlight": "sola",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "rayo",
+     "at": 3,
+     "sfx": "impact",
+     "t": 2.02
+    },
+    {
+     "id": "caida",
+     "at": 5,
+     "t": 3.06
+    },
+    {
+     "id": "n11",
+     "at": 10,
+     "sfx": "hit",
+     "t": 5.36
+    }
+   ],
+   "t0": 0,
+   "t1": 7.29
+  },
+  {
+   "id": "pregunta",
+   "from": 16,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA PREGUNTA",
+   "title": "¿Sola en medio de la selva?",
+   "highlight": "selva",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "despertaras",
+     "at": 19,
+     "t": 8.34
+    },
+    {
+     "id": "asiento",
+     "at": 28,
+     "sfx": "pop",
+     "t": 10.86
+    },
+    {
+     "id": "nadie",
+     "at": 33,
+     "sfx": "thump",
+     "t": 12.56
+    }
+   ],
+   "t0": 7.29,
+   "t1": 14.25
+  },
+  {
+   "id": "pelicula",
+   "from": 38,
+   "type": "object",
+   "mood": "curious",
+   "label": "ESTO NO ES UNA PELÍCULA",
+   "title": "Esto no es una película",
+   "highlight": "película",
+   "keys": [
+    {
+     "id": "pelicula",
+     "at": 42,
+     "sfx": "hit",
+     "t": 15.94
+    }
+   ],
+   "t0": 14.25,
+   "t1": 17.33
+  },
+  {
+   "id": "peru",
+   "from": 43,
+   "type": "map",
+   "mood": "curious",
+   "label": "PERÚ",
+   "title": "Perú, 24 de diciembre de 1971",
+   "highlight": "Perú",
+   "keys": [
+    {
+     "id": "n24",
+     "at": 44,
+     "t": 18.78
+    },
+    {
+     "id": "n1971",
+     "at": 48,
+     "sfx": "whoosh",
+     "t": 20.3
+    }
+   ],
+   "t0": 17.33,
+   "t1": 22.15
+  },
+  {
+   "id": "juliane",
+   "from": 49,
+   "type": "object",
+   "mood": "calm",
+   "label": "JULIANE KOEPCKE",
+   "title": "Juliane, 17 años",
+   "highlight": "años",
+   "keys": [
+    {
+     "id": "n17",
+     "at": 51,
+     "sfx": "pop",
+     "t": 23.46
+    }
+   ],
+   "t0": 22.15,
+   "t1": 25.09
+  },
+  {
+   "id": "viaje",
+   "from": 53,
+   "type": "map",
+   "mood": "calm",
+   "label": "EL VIAJE",
+   "title": "De Lima a Pucallpa",
+   "highlight": "Pucallpa",
+   "keys": [
+    {
+     "id": "madre",
+     "at": 56,
+     "t": 26.04
+    },
+    {
+     "id": "lima",
+     "at": 59,
+     "t": 27.46
+    },
+    {
+     "id": "pucallpa",
+     "at": 61,
+     "sfx": "whoosh",
+     "t": 28.1
+    },
+    {
+     "id": "navidad",
+     "at": 65,
+     "sfx": "shimmer",
+     "t": 29.52
+    }
+   ],
+   "t0": 25.09,
+   "t1": 30.89
+  },
+  {
+   "id": "bordo",
+   "from": 69,
+   "type": "stat",
+   "mood": "curious",
+   "label": "EL VUELO",
+   "title": "92 personas a bordo",
+   "highlight": "personas",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n92",
+     "at": 72,
+     "sfx": "hit",
+     "t": 32.04
+    }
+   ],
+   "t0": 30.89,
+   "t1": 33.77
+  },
+  {
+   "id": "tormenta",
+   "from": 74,
+   "type": "object",
+   "mood": "tense",
+   "label": "EN PLENO VUELO",
+   "title": "Una tormenta",
+   "highlight": "tormenta",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "tormenta",
+     "at": 82,
+     "sfx": "thump",
+     "t": 36.32
+    }
+   ],
+   "t0": 33.77,
+   "t1": 37.07
+  },
+  {
+   "id": "rayo",
+   "from": 83,
+   "type": "object",
+   "mood": "dark",
+   "label": "EN PLENO VUELO",
+   "title": "Un rayo",
+   "highlight": "rayo",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "rayo",
+     "at": 84,
+     "sfx": "impact",
+     "t": 37.5
+    },
+    {
+     "id": "partio",
+     "at": 89,
+     "sfx": "impact",
+     "t": 39.26
+    }
+   ],
+   "t0": 37.07,
+   "t1": 40.47
+  },
+  {
+   "id": "cayo",
+   "from": 93,
+   "type": "stat",
+   "mood": "dark",
+   "label": "LA CAÍDA",
+   "title": "Cayó 3.000 metros",
+   "highlight": "metros",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "cayo",
+     "at": 94,
+     "sfx": "whoosh",
+     "t": 41.2
+    },
+    {
+     "id": "n3000",
+     "at": 97,
+     "t": 42.04
+    },
+    {
+     "id": "asientos",
+     "at": 105,
+     "t": 45.04
+    }
+   ],
+   "t0": 40.47,
+   "t1": 45.83
+  },
+  {
+   "id": "desperto",
+   "from": 106,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA SELVA",
+   "title": "Despertó en la selva",
+   "highlight": "selva",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "desperto",
+     "at": 107,
+     "sfx": "thump",
+     "t": 46.32
+    },
+    {
+     "id": "selva",
+     "at": 114,
+     "t": 48.52
+    }
+   ],
+   "t0": 45.83,
+   "t1": 49.62
+  },
+  {
+   "id": "heridas",
+   "from": 116,
+   "type": "process",
+   "mood": "tense",
+   "label": "SUS HERIDAS",
+   "title": "Clavícula rota, una herida",
+   "highlight": "herida",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "clavicula",
+     "at": 118,
+     "sfx": "pop",
+     "t": 50.4
+    },
+    {
+     "id": "herida",
+     "at": 121,
+     "sfx": "pop",
+     "t": 51.8
+    },
+    {
+     "id": "gafas",
+     "at": 129,
+     "sfx": "pop",
+     "t": 53.92
+    },
+    {
+     "id": "zapato",
+     "at": 132,
+     "t": 54.76
+    }
+   ],
+   "t0": 49.62,
+   "t1": 55.51
+  },
+  {
+   "id": "madre",
+   "from": 133,
+   "type": "object",
+   "mood": "sad",
+   "label": "SOLA",
+   "title": "Nadie respondió",
+   "highlight": "Nadie",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "madre",
+     "at": 136,
+     "t": 56.44
+    },
+    {
+     "id": "nadie",
+     "at": 137,
+     "sfx": "thump",
+     "t": 57.34
+    }
+   ],
+   "t0": 55.51,
+   "t1": 58.57
+  },
+  {
+   "id": "dificil",
+   "from": 139,
+   "type": "question",
+   "mood": "dark",
+   "label": "PERO…",
+   "title": "Lo más difícil",
+   "highlight": "difícil",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "dificil",
+     "at": 142,
+     "sfx": "riser",
+     "t": 59.44
+    }
+   ],
+   "t0": 58.57,
+   "t1": 62.07
+  },
+  {
+   "id": "estacion",
+   "from": 147,
+   "type": "object",
+   "mood": "calm",
+   "label": "SU INFANCIA",
+   "title": "Creció en la selva",
+   "highlight": "selva",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "estacion",
+     "at": 155,
+     "sfx": "pop",
+     "t": 64.68
+    },
+    {
+     "id": "selva",
+     "at": 158,
+     "t": 65.8
+    }
+   ],
+   "t0": 62.07,
+   "t1": 66.68
+  },
+  {
+   "id": "consejo",
+   "from": 161,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL CONSEJO DE SU PADRE",
+   "title": "Lo que su padre le enseñó",
+   "highlight": "padre",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "recordo",
+     "at": 162,
+     "sfx": "shimmer",
+     "t": 67.22
+    },
+    {
+     "id": "padre",
+     "at": 166,
+     "t": 68.24
+    }
+   ],
+   "t0": 66.68,
+   "t1": 69.81
+  },
+  {
+   "id": "agua",
+   "from": 170,
+   "type": "process",
+   "mood": "wonder",
+   "label": "EL CONSEJO",
+   "title": "Busca agua, sigue la corriente",
+   "highlight": "agua",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "agua",
+     "at": 174,
+     "sfx": "pop",
+     "t": 71.42
+    },
+    {
+     "id": "corriente",
+     "at": 178,
+     "sfx": "whoosh",
+     "t": 72.66
+    }
+   ],
+   "t0": 69.81,
+   "t1": 73.43
+  },
+  {
+   "id": "rios",
+   "from": 179,
+   "type": "process",
+   "mood": "calm",
+   "label": "EL CONSEJO",
+   "title": "En los ríos vive gente",
+   "highlight": "gente",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "arroyos",
+     "at": 180,
+     "t": 73.8
+    },
+    {
+     "id": "rios",
+     "at": 184,
+     "sfx": "pop",
+     "t": 74.84
+    },
+    {
+     "id": "gente",
+     "at": 188,
+     "sfx": "pop",
+     "t": 75.88
+    }
+   ],
+   "t0": 73.43,
+   "t1": 77.16
+  },
+  {
+   "id": "caminar",
+   "from": 191,
+   "type": "process",
+   "mood": "tense",
+   "label": "DÍA 1",
+   "title": "Empezó a caminar",
+   "highlight": "caminar",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "caminar",
+     "at": 193,
+     "sfx": "thump",
+     "t": 78.2
+    }
+   ],
+   "t0": 77.16,
+   "t1": 79.65
+  },
+  {
+   "id": "dias",
+   "from": 196,
+   "type": "process",
+   "mood": "tense",
+   "label": "DÍAS EN EL AGUA",
+   "title": "Insectos, lluvia y calor",
+   "highlight": "lluvia",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "insectos",
+     "at": 203,
+     "sfx": "pop",
+     "t": 82.22
+    },
+    {
+     "id": "lluvia",
+     "at": 204,
+     "t": 83.28
+    },
+    {
+     "id": "calor",
+     "at": 205,
+     "t": 83.68
+    }
+   ],
+   "t0": 79.65,
+   "t1": 84.53
+  },
+  {
+   "id": "aviones",
+   "from": 207,
+   "type": "process",
+   "mood": "sad",
+   "label": "LA BÚSQUEDA",
+   "title": "Nadie podía verla",
+   "highlight": "verla",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "aviones",
+     "at": 208,
+     "sfx": "whoosh",
+     "t": 85.26
+    },
+    {
+     "id": "nadie",
+     "at": 216,
+     "sfx": "thump",
+     "t": 88.12
+    }
+   ],
+   "t0": 84.53,
+   "t1": 89.63
+  },
+  {
+   "id": "fuerzas",
+   "from": 219,
+   "type": "stat",
+   "mood": "sad",
+   "label": "SIN COMIDA",
+   "title": "Cada día, menos fuerzas",
+   "highlight": "fuerzas",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "herida",
+     "at": 220,
+     "t": 90.02
+    },
+    {
+     "id": "comida",
+     "at": 226,
+     "t": 92.22
+    },
+    {
+     "id": "fuerzas",
+     "at": 231,
+     "sfx": "thump",
+     "t": 94.34
+    }
+   ],
+   "t0": 89.63,
+   "t1": 95.19
+  },
+  {
+   "id": "decimo",
+   "from": 232,
+   "type": "object",
+   "mood": "wonder",
+   "label": "DÍA 10",
+   "title": "Una cabaña y una lancha",
+   "highlight": "cabaña",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "decimo",
+     "at": 236,
+     "sfx": "hit",
+     "t": 96.72
+    },
+    {
+     "id": "cabana",
+     "at": 241,
+     "sfx": "shimmer",
+     "t": 98.68
+    },
+    {
+     "id": "lancha",
+     "at": 243,
+     "sfx": "pop",
+     "t": 99.54
+    }
+   ],
+   "t0": 95.19,
+   "t1": 100.31
+  },
+  {
+   "id": "gasolina",
+   "from": 245,
+   "type": "process",
+   "mood": "tense",
+   "label": "DÍA 10",
+   "title": "Limpió su herida y esperó",
+   "highlight": "esperó",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "gasolina",
+     "at": 246,
+     "sfx": "pop",
+     "t": 100.84
+    },
+    {
+     "id": "espero",
+     "at": 252,
+     "t": 102.98
+    }
+   ],
+   "t0": 100.31,
+   "t1": 103.73
+  },
+  {
+   "id": "trabajadores",
+   "from": 253,
+   "type": "process",
+   "mood": "triumphant",
+   "label": "DÍA 11",
+   "title": "La encontraron",
+   "highlight": "encontraron",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "trabajadores",
+     "at": 258,
+     "sfx": "pop",
+     "t": 105.42
+    },
+    {
+     "id": "encontraron",
+     "at": 263,
+     "sfx": "impact",
+     "t": 107.12
+    },
+    {
+     "id": "ayuda",
+     "at": 269,
+     "t": 108.9
+    }
+   ],
+   "t0": 103.73,
+   "t1": 109.73
+  },
+  {
+   "id": "unica",
+   "from": 270,
+   "type": "stat",
+   "mood": "sad",
+   "label": "LA ÚNICA",
+   "title": "La única sobreviviente",
+   "highlight": "única",
+   "keys": [
+    {
+     "id": "unica",
+     "at": 273,
+     "sfx": "hit",
+     "t": 110.8
+    },
+    {
+     "id": "madre",
+     "at": 281,
+     "t": 114.02
+    },
+    {
+     "id": "volvio",
+     "at": 283,
+     "t": 114.84
+    }
+   ],
+   "t0": 109.73,
+   "t1": 115.59
+  },
+  {
+   "id": "biologa",
+   "from": 284,
+   "type": "object",
+   "mood": "wonder",
+   "label": "AÑOS DESPUÉS",
+   "title": "Bióloga en la misma selva",
+   "highlight": "bióloga",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "biologa",
+     "at": 289,
+     "sfx": "shimmer",
+     "t": 117.5
+    },
+    {
+     "id": "protegerla",
+     "at": 297,
+     "t": 120.2
+    }
+   ],
+   "t0": 115.59,
+   "t1": 121.53
+  },
+  {
+   "id": "caida",
+   "from": 298,
+   "type": "stat",
+   "mood": "calm",
+   "label": "3 KM · 11 DÍAS",
+   "title": "3 kilómetros de caída",
+   "highlight": "kilómetros",
+   "keys": [
+    {
+     "id": "tres",
+     "at": 301,
+     "sfx": "hit",
+     "t": 122.66
+    }
+   ],
+   "t0": 121.53,
+   "t1": 124.15
+  },
+  {
+   "id": "vida",
+   "from": 303,
+   "type": "object",
+   "mood": "wonder",
+   "label": "3 KM · 11 DÍAS",
+   "title": "Un consejo que le salvó la vida",
+   "highlight": "consejo",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "once",
+     "at": 303,
+     "sfx": "hit",
+     "t": 124.4
+    },
+    {
+     "id": "consejo",
+     "at": 308,
+     "sfx": "shimmer",
+     "t": 126.26
+    },
+    {
+     "id": "vida",
+     "at": 312,
+     "t": 127.28
+    }
+   ],
+   "t0": 124.15,
+   "t1": 128.73
+  },
+  {
+   "id": "final",
+   "from": 317,
+   "type": "closing",
+   "mood": "calm",
+   "title": "¿Tú sabrías qué hacer?",
+   "highlight": "hacer",
+   "ambience": [
+    "forest"
+   ],
+   "keys": [
+    {
+     "id": "selva",
+     "at": 326,
+     "t": 130.98
+    },
+    {
+     "id": "caminando",
+     "at": 333,
+     "sfx": "hit",
+     "t": 133.7
+    }
+   ],
+   "t0": 128.73,
+   "t1": 136.647
+  }
+ ],
+ "duration": 136.647
+}

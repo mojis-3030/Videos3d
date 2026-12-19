@@ -1,0 +1,687 @@
+{
+ "duration": 135.027,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 5.1,
+   "from": 0,
+   "to": 11,
+   "text": "¿Cómo puede alguien comprar una casa de 200.000 dólares teniendo solamente 40.000?",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 5.68,
+   "t1": 6.74,
+   "from": 12,
+   "to": 13,
+   "text": "Parece imposible,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 7.04,
+   "t1": 12.66,
+   "from": 14,
+   "to": 28,
+   "text": "pero existe una estrategia financiera que permite hacerlo y los bancos tienen mucho que ver.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 13.34,
+   "t1": 19.6,
+   "from": 29,
+   "to": 42,
+   "text": "Imagina que tienes 40.000 dólares ahorrados y encuentras una casa que cuesta exactamente 200.000.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 20.14,
+   "t1": 21.5,
+   "from": 43,
+   "to": 48,
+   "text": "En lugar de pagar la completa,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 21.98,
+   "t1": 28.06,
+   "from": 49,
+   "to": 63,
+   "text": "utilizas esos 40.000 como entrada y solicitas una hipoteca al banco por los 160.000 restantes.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 28.06,
+   "t1": 36.64,
+   "from": 64,
+   "to": 84,
+   "text": "Eso significa que tú aportas el 20% del precio y el banco financia el otro 80%, siempre que apruebe tu solicitud.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 37.18,
+   "t1": 37.66,
+   "from": 85,
+   "to": 86,
+   "text": "Pero cuidado,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 38.26,
+   "t1": 40.32,
+   "from": 87,
+   "to": 94,
+   "text": "el banco no le presta dinero a cualquiera.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 40.84,
+   "t1": 42.08,
+   "from": 95,
+   "to": 97,
+   "text": "Analiza tus ingresos,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 42.36,
+   "t1": 43.54,
+   "from": 98,
+   "to": 100,
+   "text": "tu historial crediticio,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 43.84,
+   "t1": 46.64,
+   "from": 101,
+   "to": 109,
+   "text": "tus deudas y tu capacidad para pagar las cuotas.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 47.26,
+   "t1": 48.92,
+   "from": 110,
+   "to": 114,
+   "text": "Ahora viene la parte interesante.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 49.64,
+   "t1": 53.48,
+   "from": 115,
+   "to": 125,
+   "text": "Supongamos que consigues comprar la propiedad y decides ponerla en alquiler.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 53.48,
+   "t1": 54.56,
+   "from": 126,
+   "to": 127,
+   "text": "Cada mes,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 54.86,
+   "t1": 60.56,
+   "from": 128,
+   "to": 147,
+   "text": "un inquilino paga por vivir en esa casa y ese dinero puede ayudarte a cubrir la cuota de la hipoteca.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 60.96,
+   "t1": 63.78,
+   "from": 148,
+   "to": 155,
+   "text": "Pero hay un secreto que muchas personas olvidan.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 64.28,
+   "t1": 66.34,
+   "from": 156,
+   "to": 161,
+   "text": "El alquiler no es ganancia automática,",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 66.74,
+   "t1": 68.44,
+   "from": 162,
+   "to": 166,
+   "text": "también tienes que pagar impuestos,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 68.78,
+   "t1": 69.18,
+   "from": 167,
+   "to": 167,
+   "text": "seguros,",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 69.5,
+   "t1": 72.7,
+   "from": 168,
+   "to": 173,
+   "text": "mantenimiento, posibles reparaciones y otros gastos.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 73.12,
+   "t1": 73.48,
+   "from": 174,
+   "to": 174,
+   "text": "Además,",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 73.88,
+   "t1": 77.46,
+   "from": 175,
+   "to": 188,
+   "text": "puede haber meses en los que la casa esté vacía y nadie pague alquiler.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 78.02,
+   "t1": 78.56,
+   "from": 189,
+   "to": 189,
+   "text": "Entonces,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 79.14,
+   "t1": 80.9,
+   "from": 190,
+   "to": 194,
+   "text": "¿dónde está el verdadero negocio?",
+   "question": true
+  },
+  {
+   "n": 26,
+   "t0": 81.44,
+   "t1": 82.16,
+   "from": 195,
+   "to": 197,
+   "text": "Está en que,",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 82.46,
+   "t1": 83.74,
+   "from": 198,
+   "to": 201,
+   "text": "mientras pagas la hipoteca,",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 84.12,
+   "t1": 88.22,
+   "from": 202,
+   "to": 212,
+   "text": "vas reduciendo tu deuda y construyendo participación propia en la propiedad.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 88.66,
+   "t1": 90.98,
+   "from": 213,
+   "to": 222,
+   "text": "Si además la casa aumenta de valor con los años,",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 91.3,
+   "t1": 93.7,
+   "from": 223,
+   "to": 228,
+   "text": "tu patrimonio podría crecer todavía más.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 94.38,
+   "t1": 96.08,
+   "from": 229,
+   "to": 233,
+   "text": "Pero también existe un riesgo.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 96.56,
+   "t1": 97.96,
+   "from": 234,
+   "to": 238,
+   "text": "Si la propiedad pierde valor,",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 98.36,
+   "t1": 105.26,
+   "from": 239,
+   "to": 257,
+   "text": "los intereses aumentan tus gastos o no puedes pagar las cuotas, podrías terminar perdiendo dinero e incluso la casa.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 105.76,
+   "t1": 106.38,
+   "from": 258,
+   "to": 259,
+   "text": "Por eso,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 106.76,
+   "t1": 113.38,
+   "from": 260,
+   "to": 276,
+   "text": "algunas personas utilizan el dinero prestado para adquirir propiedades que no podrían comprar pagando todo en efectivo.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 113.94,
+   "t1": 116.52,
+   "from": 277,
+   "to": 286,
+   "text": "No se trata de comprar una casa con dinero gratis,",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 116.86,
+   "t1": 120.98,
+   "from": 287,
+   "to": 298,
+   "text": "se trata de utilizar financiación para controlar un activo de mayor valor,",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 121.42,
+   "t1": 123.94,
+   "from": 299,
+   "to": 305,
+   "text": "asumiendo una deuda y todos sus riesgos.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 124.9,
+   "t1": 126.02,
+   "from": 306,
+   "to": 309,
+   "text": "Y ahora te pregunto,",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 126.52,
+   "t1": 128.2,
+   "from": 310,
+   "to": 313,
+   "text": "si tuvieras 40.000 dólares,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 128.66,
+   "t1": 132.62,
+   "from": 314,
+   "to": 323,
+   "text": "comprarías una propiedad para alquilarla o preferirías guardar tu dinero?",
+   "question": true
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 5.1,
+   "t1": 5.68,
+   "dur": 0.58,
+   "after": 11
+  },
+  {
+   "t0": 6.74,
+   "t1": 7.04,
+   "dur": 0.3,
+   "after": 13
+  },
+  {
+   "t0": 12.66,
+   "t1": 13.34,
+   "dur": 0.68,
+   "after": 28
+  },
+  {
+   "t0": 19.6,
+   "t1": 20.14,
+   "dur": 0.54,
+   "after": 42
+  },
+  {
+   "t0": 21.5,
+   "t1": 21.98,
+   "dur": 0.48,
+   "after": 48
+  },
+  {
+   "t0": 36.64,
+   "t1": 37.18,
+   "dur": 0.54,
+   "after": 84
+  },
+  {
+   "t0": 37.66,
+   "t1": 38.26,
+   "dur": 0.6,
+   "after": 86
+  },
+  {
+   "t0": 40.32,
+   "t1": 40.84,
+   "dur": 0.52,
+   "after": 94
+  },
+  {
+   "t0": 42.08,
+   "t1": 42.36,
+   "dur": 0.28,
+   "after": 97
+  },
+  {
+   "t0": 43.54,
+   "t1": 43.84,
+   "dur": 0.3,
+   "after": 100
+  },
+  {
+   "t0": 46.64,
+   "t1": 47.26,
+   "dur": 0.62,
+   "after": 109
+  },
+  {
+   "t0": 48.92,
+   "t1": 49.64,
+   "dur": 0.72,
+   "after": 114
+  },
+  {
+   "t0": 54.56,
+   "t1": 54.86,
+   "dur": 0.3,
+   "after": 127
+  },
+  {
+   "t0": 60.56,
+   "t1": 60.96,
+   "dur": 0.4,
+   "after": 147
+  },
+  {
+   "t0": 63.78,
+   "t1": 64.28,
+   "dur": 0.5,
+   "after": 155
+  },
+  {
+   "t0": 66.34,
+   "t1": 66.74,
+   "dur": 0.4,
+   "after": 161
+  },
+  {
+   "t0": 68.44,
+   "t1": 68.78,
+   "dur": 0.34,
+   "after": 166
+  },
+  {
+   "t0": 69.18,
+   "t1": 69.5,
+   "dur": 0.32,
+   "after": 167
+  },
+  {
+   "t0": 72.7,
+   "t1": 73.12,
+   "dur": 0.42,
+   "after": 173
+  },
+  {
+   "t0": 73.48,
+   "t1": 73.88,
+   "dur": 0.4,
+   "after": 174
+  },
+  {
+   "t0": 77.46,
+   "t1": 78.02,
+   "dur": 0.56,
+   "after": 188
+  },
+  {
+   "t0": 78.56,
+   "t1": 79.14,
+   "dur": 0.58,
+   "after": 189
+  },
+  {
+   "t0": 80.9,
+   "t1": 81.44,
+   "dur": 0.54,
+   "after": 194
+  },
+  {
+   "t0": 82.16,
+   "t1": 82.46,
+   "dur": 0.3,
+   "after": 197
+  },
+  {
+   "t0": 83.74,
+   "t1": 84.12,
+   "dur": 0.38,
+   "after": 201
+  },
+  {
+   "t0": 88.22,
+   "t1": 88.66,
+   "dur": 0.44,
+   "after": 212
+  },
+  {
+   "t0": 90.98,
+   "t1": 91.3,
+   "dur": 0.32,
+   "after": 222
+  },
+  {
+   "t0": 93.7,
+   "t1": 94.38,
+   "dur": 0.68,
+   "after": 228
+  },
+  {
+   "t0": 96.08,
+   "t1": 96.56,
+   "dur": 0.48,
+   "after": 233
+  },
+  {
+   "t0": 97.96,
+   "t1": 98.36,
+   "dur": 0.4,
+   "after": 238
+  },
+  {
+   "t0": 105.26,
+   "t1": 105.76,
+   "dur": 0.5,
+   "after": 257
+  },
+  {
+   "t0": 106.38,
+   "t1": 106.76,
+   "dur": 0.38,
+   "after": 259
+  },
+  {
+   "t0": 113.38,
+   "t1": 113.94,
+   "dur": 0.56,
+   "after": 276
+  },
+  {
+   "t0": 116.52,
+   "t1": 116.86,
+   "dur": 0.34,
+   "after": 286
+  },
+  {
+   "t0": 120.98,
+   "t1": 121.42,
+   "dur": 0.44,
+   "after": 298
+  },
+  {
+   "t0": 123.94,
+   "t1": 124.9,
+   "dur": 0.96,
+   "after": 305
+  },
+  {
+   "t0": 126.02,
+   "t1": 126.52,
+   "dur": 0.5,
+   "after": 309
+  },
+  {
+   "t0": 128.2,
+   "t1": 128.66,
+   "dur": 0.46,
+   "after": 313
+  }
+ ],
+ "numbers": [
+  {
+   "i": 4,
+   "w": "una",
+   "t0": 1.34
+  },
+  {
+   "i": 7,
+   "w": "200.000",
+   "t0": 2
+  },
+  {
+   "i": 11,
+   "w": "40.000?",
+   "t0": 4.2
+  },
+  {
+   "i": 16,
+   "w": "una",
+   "t0": 7.64
+  },
+  {
+   "i": 32,
+   "w": "40.000",
+   "t0": 14.26
+  },
+  {
+   "i": 37,
+   "w": "una",
+   "t0": 16.7
+  },
+  {
+   "i": 42,
+   "w": "200.000.",
+   "t0": 18.56
+  },
+  {
+   "i": 51,
+   "w": "40.000",
+   "t0": 22.68
+  },
+  {
+   "i": 56,
+   "w": "una",
+   "t0": 24.92
+  },
+  {
+   "i": 62,
+   "w": "160.000",
+   "t0": 26.42
+  },
+  {
+   "i": 70,
+   "w": "20%",
+   "t0": 30.64
+  },
+  {
+   "i": 79,
+   "w": "80%,",
+   "t0": 33.64
+  },
+  {
+   "i": 282,
+   "w": "una",
+   "t0": 114.92
+  },
+  {
+   "i": 300,
+   "w": "una",
+   "t0": 121.96
+  },
+  {
+   "i": 312,
+   "w": "40.000",
+   "t0": 127.12
+  },
+  {
+   "i": 315,
+   "w": "una",
+   "t0": 129.2
+  }
+ ],
+ "words": 324
+}

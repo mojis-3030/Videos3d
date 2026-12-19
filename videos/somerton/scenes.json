@@ -1,0 +1,1003 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D noir, Adelaida 1948. El hombre siempre de lejos, de espaldas o en penumbra; nunca su cara. La enfermera sin cara ni nombre. Código del libro ilustrativo. Carl Webb según investigadores (2022). Subtítulos palabra a palabra. Final abierto.",
+ "music": {
+  "bpm": 70,
+  "key": "A"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "SOMERTON · 1948",
+   "visual": "playa al amanecer, el hombre lejos contra el muro; cartel de gancho",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "hombre",
+     "at": 1,
+     "sfx": "hit",
+     "t": 0.2
+    },
+    {
+     "id": "desconocido",
+     "at": 5,
+     "t": 2.12
+    }
+   ],
+   "t0": 0,
+   "t1": 3.07
+  },
+  {
+   "id": "papel",
+   "from": 6,
+   "type": "object",
+   "mood": "tense",
+   "label": "SOMERTON · 1948",
+   "visual": "el papel enrollado se desenrolla: Tamám Shud",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "papel",
+     "at": 7,
+     "sfx": "pop",
+     "t": 3.42
+    },
+    {
+     "id": "dos",
+     "at": 10,
+     "t": 4.98
+    },
+    {
+     "id": "tamam",
+     "at": 12,
+     "sfx": "shimmer",
+     "t": 6.36
+    }
+   ],
+   "t0": 3.07,
+   "t1": 7.71
+  },
+  {
+   "id": "sinnombre",
+   "from": 14,
+   "type": "question",
+   "mood": "curious",
+   "label": "LA PREGUNTA",
+   "visual": "playa: el hombre de espaldas desde lo alto del muro",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "nombre",
+     "at": 22,
+     "sfx": "pop",
+     "t": 10.1
+    },
+    {
+     "id": "documentos",
+     "at": 24,
+     "sfx": "pop",
+     "t": 11
+    }
+   ],
+   "t0": 7.71,
+   "t1": 11.78
+  },
+  {
+   "id": "etiquetas",
+   "from": 25,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA PREGUNTA",
+   "visual": "ropa con las etiquetas arrancadas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "etiquetas",
+     "at": 29,
+     "sfx": "tick",
+     "t": 12.96
+    },
+    {
+     "id": "arrancadas",
+     "at": 33,
+     "sfx": "thump",
+     "t": 14.04
+    }
+   ],
+   "t0": 11.78,
+   "t1": 15.95
+  },
+  {
+   "id": "adelaida",
+   "from": 34,
+   "type": "map",
+   "mood": "curious",
+   "label": "ADELAIDA · AUSTRALIA",
+   "visual": "la playa de Somerton al amanecer, gran plano",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "adelaida",
+     "at": 34,
+     "t": 16.2
+    },
+    {
+     "id": "n1948",
+     "at": 40,
+     "sfx": "whoosh",
+     "t": 19.34
+    }
+   ],
+   "t0": 15.95,
+   "t1": 21.29
+  },
+  {
+   "id": "playa",
+   "from": 41,
+   "type": "process",
+   "mood": "curious",
+   "label": "PLAYA DE SOMERTON",
+   "visual": "una pareja pasea y ve al hombre recostado contra el muro",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "paseantes",
+     "at": 47,
+     "t": 23.36
+    },
+    {
+     "id": "muro",
+     "at": 53,
+     "t": 25.48
+    }
+   ],
+   "t0": 21.29,
+   "t1": 26.39
+  },
+  {
+   "id": "vestido",
+   "from": 56,
+   "type": "object",
+   "mood": "curious",
+   "label": "PLAYA DE SOMERTON",
+   "visual": "el hombre de lejos: traje y corbata",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "traje",
+     "at": 59,
+     "sfx": "pop",
+     "t": 27.72
+    },
+    {
+     "id": "corbata",
+     "at": 61,
+     "sfx": "pop",
+     "t": 28.3
+    }
+   ],
+   "t0": 26.39,
+   "t1": 29.05
+  },
+  {
+   "id": "dormido",
+   "from": 62,
+   "type": "object",
+   "mood": "dark",
+   "label": "PLAYA DE SOMERTON",
+   "visual": "la cámara se acerca despacio; el color se apaga",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "dormido",
+     "at": 63,
+     "t": 29.8
+    },
+    {
+     "id": "no",
+     "at": 64,
+     "sfx": "thump",
+     "t": 31.02
+    }
+   ],
+   "t0": 29.05,
+   "t1": 32.07
+  },
+  {
+   "id": "cartera",
+   "from": 67,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA POLICÍA",
+   "visual": "policía junto al hombre",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "cartera",
+     "at": 69,
+     "sfx": "pop",
+     "t": 32.82
+    },
+    {
+     "id": "pasaporte",
+     "at": 71,
+     "sfx": "pop",
+     "t": 33.64
+    }
+   ],
+   "t0": 32.07,
+   "t1": 34.53
+  },
+  {
+   "id": "detalle",
+   "from": 72,
+   "type": "question",
+   "mood": "tense",
+   "label": "UN DETALLE",
+   "visual": "comisaría: la ropa bajo la lámpara",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "detalle",
+     "at": 77,
+     "sfx": "riser",
+     "t": 36.18
+    }
+   ],
+   "t0": 34.53,
+   "t1": 37.51
+  },
+  {
+   "id": "cortado",
+   "from": 79,
+   "type": "object",
+   "mood": "dark",
+   "label": "UN DETALLE",
+   "visual": "las etiquetas cortadas",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "cortado",
+     "at": 81,
+     "sfx": "tick",
+     "t": 38.54
+    },
+    {
+     "id": "ropa",
+     "at": 86,
+     "t": 40.08
+    }
+   ],
+   "t0": 37.51,
+   "t1": 40.81
+  },
+  {
+   "id": "nadie",
+   "from": 87,
+   "type": "comparison",
+   "mood": "dark",
+   "label": "DESCONOCIDO",
+   "visual": "tablero: la ficha DESCONOCIDO",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 87,
+     "sfx": "thump",
+     "t": 41.06
+    },
+    {
+     "id": "pais",
+     "at": 91,
+     "sfx": "thump",
+     "t": 42.82
+    }
+   ],
+   "t0": 40.81,
+   "t1": 44.23
+  },
+  {
+   "id": "medicos",
+   "from": 94,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL INFORME",
+   "visual": "informe médico: causa de la muerte ?",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "medicos",
+     "at": 95,
+     "t": 44.62
+    },
+    {
+     "id": "certeza",
+     "at": 100,
+     "sfx": "tick",
+     "t": 46.44
+    }
+   ],
+   "t0": 44.23,
+   "t1": 48.41
+  },
+  {
+   "id": "veneno",
+   "from": 105,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL INFORME",
+   "visual": "¿veneno? nunca lo encontraron",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "veneno",
+     "at": 107,
+     "sfx": "hit",
+     "t": 49.42
+    },
+    {
+     "id": "nunca",
+     "at": 109,
+     "sfx": "thump",
+     "t": 50.42
+    }
+   ],
+   "t0": 48.41,
+   "t1": 51.91
+  },
+  {
+   "id": "maleta",
+   "from": 112,
+   "type": "process",
+   "mood": "curious",
+   "label": "LA ESTACIÓN",
+   "visual": "consigna de la estación; la maleta en el mostrador",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "estacion",
+     "at": 116,
+     "sfx": "whoosh",
+     "t": 53.58
+    },
+    {
+     "id": "maleta",
+     "at": 121,
+     "sfx": "pop",
+     "t": 55.44
+    },
+    {
+     "id": "mismo",
+     "at": 126,
+     "t": 57
+    }
+   ],
+   "t0": 51.91,
+   "t1": 57.84
+  },
+  {
+   "id": "dentro",
+   "from": 128,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA MALETA",
+   "visual": "la maleta se abre: ropa sin etiquetas",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "sin",
+     "at": 132,
+     "sfx": "hit",
+     "t": 60.76
+    }
+   ],
+   "t0": 57.84,
+   "t1": 62.07
+  },
+  {
+   "id": "policia",
+   "from": 134,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA POLICÍA",
+   "visual": "el pantalón bajo la lámpara, la lupa",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "policia",
+     "at": 137,
+     "t": 63.48
+    },
+    {
+     "id": "diminuto",
+     "at": 140,
+     "sfx": "riser",
+     "t": 64.7
+    }
+   ],
+   "t0": 62.07,
+   "t1": 65.75
+  },
+  {
+   "id": "bolsillo",
+   "from": 141,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL BOLSILLO SECRETO",
+   "visual": "el bolsillo brilla; un papel enrollado",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "bolsillo",
+     "at": 143,
+     "sfx": "pop",
+     "t": 66.26
+    },
+    {
+     "id": "papel",
+     "at": 150,
+     "t": 68.46
+    },
+    {
+     "id": "impresas",
+     "at": 155,
+     "t": 70.58
+    }
+   ],
+   "t0": 65.75,
+   "t1": 71.61
+  },
+  {
+   "id": "tamam",
+   "from": 156,
+   "type": "object",
+   "mood": "dark",
+   "label": "TAMÁM SHUD",
+   "visual": "el papel se desenrolla del todo: EL FIN",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "tamam",
+     "at": 156,
+     "sfx": "shimmer",
+     "t": 71.86
+    },
+    {
+     "id": "terminado",
+     "at": 159,
+     "t": 74
+    },
+    {
+     "id": "fin",
+     "at": 160,
+     "sfx": "hit",
+     "t": 75.36
+    }
+   ],
+   "t0": 71.61,
+   "t1": 76.13
+  },
+  {
+   "id": "rubaiyat",
+   "from": 162,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL LIBRO",
+   "visual": "el libro del Rubaiyat se abre",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "pagina",
+     "at": 165,
+     "t": 77.04
+    },
+    {
+     "id": "persa",
+     "at": 171,
+     "t": 78.66
+    },
+    {
+     "id": "rubaiyat",
+     "at": 173,
+     "sfx": "shimmer",
+     "t": 79.64
+    }
+   ],
+   "t0": 76.13,
+   "t1": 81.65
+  },
+  {
+   "id": "leyenda",
+   "from": 177,
+   "type": "question",
+   "mood": "tense",
+   "label": "LA LEYENDA",
+   "visual": "el paseo de noche, farolas, el coche",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "leyenda",
+     "at": 188,
+     "sfx": "riser",
+     "t": 84.52
+    }
+   ],
+   "t0": 81.65,
+   "t1": 85.29
+  },
+  {
+   "id": "coche",
+   "from": 189,
+   "type": "process",
+   "mood": "curious",
+   "label": "MESES DESPUÉS",
+   "visual": "de noche: el coche aparcado junto a la playa",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "policia",
+     "at": 195,
+     "t": 87.7
+    },
+    {
+     "id": "libro",
+     "at": 200,
+     "sfx": "pop",
+     "t": 89.12
+    },
+    {
+     "id": "coche",
+     "at": 202,
+     "sfx": "thump",
+     "t": 90.2
+    }
+   ],
+   "t0": 85.29,
+   "t1": 91.03
+  },
+  {
+   "id": "pagina",
+   "from": 205,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL LIBRO",
+   "visual": "el libro abierto: la página arrancada",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "pagina",
+     "at": 209,
+     "sfx": "hit",
+     "t": 92.78
+    }
+   ],
+   "t0": 91.03,
+   "t1": 93.49
+  },
+  {
+   "id": "codigo",
+   "from": 210,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA CONTRAPORTADA",
+   "visual": "la contraportada: cinco líneas y un teléfono",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "cinco",
+     "at": 215,
+     "sfx": "tick",
+     "t": 95.26
+    },
+    {
+     "id": "letras",
+     "at": 218,
+     "t": 96.28
+    },
+    {
+     "id": "telefono",
+     "at": 225,
+     "sfx": "tick",
+     "t": 98.74
+    }
+   ],
+   "t0": 93.49,
+   "t1": 99.53
+  },
+  {
+   "id": "espias",
+   "from": 226,
+   "type": "question",
+   "mood": "curious",
+   "label": "EL CÓDIGO",
+   "visual": "tablero: ficha CÓDIGO",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "codigo",
+     "at": 228,
+     "sfx": "pop",
+     "t": 100.08
+    },
+    {
+     "id": "espias",
+     "at": 232,
+     "sfx": "pop",
+     "t": 101.54
+    }
+   ],
+   "t0": 99.53,
+   "t1": 102.33
+  },
+  {
+   "id": "cripto",
+   "from": 233,
+   "type": "process",
+   "mood": "dark",
+   "label": "EL CÓDIGO",
+   "visual": "el código bajo la lupa; sin descifrar",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "mundo",
+     "at": 237,
+     "t": 103.86
+    },
+    {
+     "id": "decadas",
+     "at": 241,
+     "t": 105.08
+    },
+    {
+     "id": "nadie",
+     "at": 242,
+     "sfx": "thump",
+     "t": 106.26
+    }
+   ],
+   "t0": 102.33,
+   "t1": 107.71
+  },
+  {
+   "id": "enfermera",
+   "from": 245,
+   "type": "object",
+   "mood": "curious",
+   "label": "EL TELÉFONO",
+   "visual": "de noche: una casa cerca de la playa con la ventana encendida",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "enfermera",
+     "at": 250,
+     "sfx": "pop",
+     "t": 109.12
+    },
+    {
+     "id": "playa",
+     "at": 253,
+     "t": 110.1
+    }
+   ],
+   "t0": 107.71,
+   "t1": 111.27
+  },
+  {
+   "id": "dijo",
+   "from": 257,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA ENFERMERA",
+   "visual": "la ventana encendida",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "conocer",
+     "at": 260,
+     "sfx": "thump",
+     "t": 112.32
+    },
+    {
+     "id": "reaccion",
+     "at": 264,
+     "t": 113.86
+    }
+   ],
+   "t0": 111.27,
+   "t1": 114.62
+  },
+  {
+   "id": "reaccion",
+   "from": 266,
+   "type": "comparison",
+   "mood": "dark",
+   "label": "LA ENFERMERA",
+   "visual": "tablero: ficha ENFERMERA",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "investigadores",
+     "at": 268,
+     "t": 115.28
+    },
+    {
+     "id": "nadie",
+     "at": 272,
+     "sfx": "hit",
+     "t": 117.36
+    }
+   ],
+   "t0": 114.62,
+   "t1": 118.29
+  },
+  {
+   "id": "setenta",
+   "from": 273,
+   "type": "stat",
+   "mood": "sad",
+   "label": "EL TIEMPO",
+   "visual": "la playa al amanecer",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n70",
+     "at": 276,
+     "sfx": "whoosh",
+     "t": 119.5
+    }
+   ],
+   "t0": 118.29,
+   "t1": 120.79
+  },
+  {
+   "id": "adn",
+   "from": 278,
+   "type": "process",
+   "mood": "calm",
+   "label": "2021",
+   "visual": "laboratorio: la hélice de ADN se forma",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n2021",
+     "at": 279,
+     "sfx": "whoosh",
+     "t": 121.18
+    },
+    {
+     "id": "adn",
+     "at": 285,
+     "sfx": "shimmer",
+     "t": 123.64
+    }
+   ],
+   "t0": 120.79,
+   "t1": 125.01
+  },
+  {
+   "id": "anuncio",
+   "from": 288,
+   "type": "process",
+   "mood": "wonder",
+   "label": "2022",
+   "visual": "laboratorio: la pantalla",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "n2022",
+     "at": 290,
+     "sfx": "whoosh",
+     "t": 125.52
+    },
+    {
+     "id": "nombre",
+     "at": 298,
+     "sfx": "riser",
+     "t": 128.8
+    }
+   ],
+   "t0": 125.01,
+   "t1": 130.41
+  },
+  {
+   "id": "webb",
+   "from": 302,
+   "type": "object",
+   "mood": "wonder",
+   "label": "UN NOMBRE",
+   "visual": "tablero: aparece la ficha CARL WEBB",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "carl",
+     "at": 302,
+     "sfx": "impact",
+     "t": 130.66
+    },
+    {
+     "id": "melbourne",
+     "at": 306,
+     "t": 132.26
+    }
+   ],
+   "t0": 130.41,
+   "t1": 133.57
+  },
+  {
+   "id": "misterio",
+   "from": 309,
+   "type": "question",
+   "mood": "dark",
+   "label": "PERO…",
+   "visual": "la playa al amanecer, el hombre lejos",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "nombre",
+     "at": 313,
+     "t": 135.06
+    },
+    {
+     "id": "misterio",
+     "at": 316,
+     "sfx": "thump",
+     "t": 136.34
+    }
+   ],
+   "t0": 133.57,
+   "t1": 137.91
+  },
+  {
+   "id": "preguntas",
+   "from": 319,
+   "type": "question",
+   "mood": "tense",
+   "label": "LAS PREGUNTAS",
+   "visual": "tablero: etiquetas y código",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "etiquetas",
+     "at": 323,
+     "sfx": "pop",
+     "t": 139.2
+    },
+    {
+     "id": "letras",
+     "at": 330,
+     "sfx": "pop",
+     "t": 141.7
+    }
+   ],
+   "t0": 137.91,
+   "t1": 142.56
+  },
+  {
+   "id": "guardaria",
+   "from": 333,
+   "type": "question",
+   "mood": "dark",
+   "label": "LA ÚLTIMA PREGUNTA",
+   "visual": "el papel enrollado en la mano de la luz",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "alguien",
+     "at": 336,
+     "t": 143.72
+    },
+    {
+     "id": "escondido",
+     "at": 338,
+     "sfx": "thump",
+     "t": 144.92
+    }
+   ],
+   "t0": 142.56,
+   "t1": 145.69
+  },
+  {
+   "id": "final",
+   "from": 339,
+   "type": "closing",
+   "mood": "dark",
+   "visual": "el papel se abre: el fin; la cámara se aleja; título",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "papel",
+     "at": 340,
+     "t": 146.1
+    },
+    {
+     "id": "fin",
+     "at": 345,
+     "sfx": "hit",
+     "t": 148.1
+    }
+   ],
+   "t0": 145.69,
+   "t1": 150.883
+  }
+ ],
+ "duration": 150.883
+}

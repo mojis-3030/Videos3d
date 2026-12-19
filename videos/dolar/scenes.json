@@ -1,0 +1,922 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental animado 2D cinematográfico: por qué el dólar sirve en casi todo el mundo (Bretton Woods 1944, oro a 35 $/onza, Nixon 1971, mercados, bonos, comercio, reservas 56,7 % según el FMI, 2T 2026). Destacar 1944 — BRETTON WOODS, 1971 — EL FIN DE LA CONVERTIBILIDAD EN ORO y 56,7 % — RESERVAS MUNDIALES EN DÓLARES.",
+ "music": {
+  "bpm": 84,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "curious",
+   "label": "EL PODER DEL DÓLAR",
+   "title": "¿Por qué sirve en todo el mundo?",
+   "highlight": "mundo",
+   "keys": [
+    {
+     "id": "dolar",
+     "at": 3,
+     "sfx": "whoosh",
+     "t": 0.52
+    },
+    {
+     "id": "pais",
+     "at": 11,
+     "t": 2.46
+    },
+    {
+     "id": "mundo",
+     "at": 17,
+     "sfx": "hit",
+     "t": 4.68
+    }
+   ],
+   "t0": 0,
+   "t1": 5.55
+  },
+  {
+   "id": "pregunta",
+   "from": 18,
+   "type": "question",
+   "mood": "curious",
+   "label": "LA PREGUNTA",
+   "title": "Un billete estadounidense",
+   "highlight": "billete",
+   "keys": [
+    {
+     "id": "billete",
+     "at": 26,
+     "sfx": "pop",
+     "t": 7.78
+    },
+    {
+     "id": "utilizarse",
+     "at": 29,
+     "t": 9.24
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 5.55,
+   "t1": 9.96
+  },
+  {
+   "id": "paises",
+   "from": 30,
+   "type": "object",
+   "mood": "curious",
+   "label": "CADA PAÍS, SU MONEDA",
+   "title": "Países con su propia moneda",
+   "highlight": "moneda",
+   "keys": [
+    {
+     "id": "comprar",
+     "at": 31,
+     "t": 10.1
+    },
+    {
+     "id": "paises",
+     "at": 34,
+     "sfx": "pop",
+     "t": 11.02
+    },
+    {
+     "id": "moneda",
+     "at": 39,
+     "t": 12.56
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 9.96,
+   "t1": 13.27
+  },
+  {
+   "id": "historia",
+   "from": 40,
+   "type": "object",
+   "mood": "wonder",
+   "label": "LA RESPUESTA",
+   "title": "Una de las grandes historias",
+   "highlight": "historias",
+   "keys": [
+    {
+     "id": "respuesta",
+     "at": 41,
+     "t": 13.7
+    },
+    {
+     "id": "historias",
+     "at": 46,
+     "sfx": "shimmer",
+     "t": 15.24
+    },
+    {
+     "id": "economia",
+     "at": 51,
+     "t": 17.32
+    }
+   ],
+   "t0": 13.27,
+   "t1": 18.61
+  },
+  {
+   "id": "guerra",
+   "from": 53,
+   "type": "object",
+   "mood": "dark",
+   "label": "1945",
+   "title": "Después de la Segunda Guerra Mundial",
+   "highlight": "Guerra",
+   "keys": [
+    {
+     "id": "guerra",
+     "at": 59,
+     "sfx": "impact",
+     "t": 20.64
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 18.61,
+   "t1": 21.59
+  },
+  {
+   "id": "n1944",
+   "from": 61,
+   "type": "stat",
+   "mood": "epic",
+   "label": "EL AÑO CLAVE",
+   "title": "1944",
+   "highlight": "1944",
+   "keys": [
+    {
+     "id": "n1944",
+     "at": 62,
+     "sfx": "hit",
+     "t": 22.02
+    }
+   ],
+   "t0": 21.59,
+   "t1": 23.59
+  },
+  {
+   "id": "bretton",
+   "from": 63,
+   "type": "map",
+   "mood": "calm",
+   "label": "BRETTON WOODS · EE. UU.",
+   "title": "44 países en Bretton Woods",
+   "highlight": "Bretton",
+   "keys": [
+    {
+     "id": "n44",
+     "at": 65,
+     "sfx": "pop",
+     "t": 24.54
+    },
+    {
+     "id": "bretton",
+     "at": 73,
+     "sfx": "impact",
+     "t": 27.42
+    }
+   ],
+   "t0": 23.59,
+   "t1": 29.32
+  },
+  {
+   "id": "reconstruir",
+   "from": 78,
+   "type": "process",
+   "mood": "calm",
+   "label": "UN MUNDO EN RUINAS",
+   "title": "Reconstruir la economía",
+   "highlight": "reconstruir",
+   "keys": [
+    {
+     "id": "reconstruir",
+     "at": 81,
+     "sfx": "thump",
+     "t": 31
+    }
+   ],
+   "t0": 29.32,
+   "t1": 32.42
+  },
+  {
+   "id": "sistema",
+   "from": 84,
+   "type": "process",
+   "mood": "calm",
+   "label": "LA CONFERENCIA",
+   "title": "Un nuevo sistema monetario",
+   "highlight": "sistema",
+   "keys": [
+    {
+     "id": "sistema",
+     "at": 87,
+     "sfx": "pop",
+     "t": 33.32
+    },
+    {
+     "id": "desastre",
+     "at": 92,
+     "sfx": "thump",
+     "t": 35.34
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 32.42,
+   "t1": 36.65
+  },
+  {
+   "id": "fundamental",
+   "from": 94,
+   "type": "object",
+   "mood": "curious",
+   "label": "EL ACUERDO",
+   "title": "Algo fundamental",
+   "highlight": "fundamental",
+   "keys": [
+    {
+     "id": "fundamental",
+     "at": 98,
+     "sfx": "shimmer",
+     "t": 38.32
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 36.65,
+   "t1": 39.47
+  },
+  {
+   "id": "vincular",
+   "from": 99,
+   "type": "process",
+   "mood": "calm",
+   "label": "EL ACUERDO",
+   "title": "Vincular sus monedas al dólar",
+   "highlight": "monedas",
+   "keys": [
+    {
+     "id": "vincular",
+     "at": 102,
+     "sfx": "whoosh",
+     "t": 40.9
+    },
+    {
+     "id": "monedas",
+     "at": 104,
+     "sfx": "pop",
+     "t": 41.62
+    }
+   ],
+   "t0": 39.47,
+   "t1": 42.65
+  },
+  {
+   "id": "oro",
+   "from": 107,
+   "type": "process",
+   "mood": "wonder",
+   "label": "EL ORO",
+   "title": "Dólares convertibles en oro",
+   "highlight": "oro",
+   "keys": [
+    {
+     "id": "convertir",
+     "at": 114,
+     "sfx": "shimmer",
+     "t": 45.14
+    }
+   ],
+   "t0": 42.65,
+   "t1": 46.56
+  },
+  {
+   "id": "precio",
+   "from": 118,
+   "type": "stat",
+   "mood": "epic",
+   "label": "PRECIO FIJO",
+   "title": "35 dólares por onza",
+   "highlight": "onza",
+   "keys": [
+    {
+     "id": "n35",
+     "at": 123,
+     "sfx": "hit",
+     "t": 47.8
+    },
+    {
+     "id": "dolares",
+     "at": 124,
+     "sfx": "pop",
+     "t": 48.5
+    }
+   ],
+   "t0": 46.56,
+   "t1": 49.81
+  },
+  {
+   "id": "centro",
+   "from": 127,
+   "type": "object",
+   "mood": "epic",
+   "label": "EL CENTRO",
+   "title": "El centro del sistema mundial",
+   "highlight": "centro",
+   "keys": [
+    {
+     "id": "repente",
+     "at": 128,
+     "sfx": "whoosh",
+     "t": 50.24
+    },
+    {
+     "id": "centro",
+     "at": 135,
+     "sfx": "impact",
+     "t": 52.4
+    }
+   ],
+   "t0": 49.81,
+   "t1": 54.71
+  },
+  {
+   "id": "giro",
+   "from": 140,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL GIRO",
+   "title": "Aquí viene lo sorprendente",
+   "highlight": "sorprendente",
+   "keys": [
+    {
+     "id": "sorprendente",
+     "at": 144,
+     "sfx": "scratch",
+     "t": 55.96
+    },
+    {
+     "id": "n1971",
+     "at": 146,
+     "sfx": "hit",
+     "t": 57.32
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 54.71,
+   "t1": 58.83
+  },
+  {
+   "id": "nixon",
+   "from": 147,
+   "type": "object",
+   "mood": "tense",
+   "label": "1971 · CASA BLANCA",
+   "title": "Una decisión histórica",
+   "highlight": "decisión",
+   "keys": [
+    {
+     "id": "nixon",
+     "at": 150,
+     "sfx": "tick",
+     "t": 60.06
+    },
+    {
+     "id": "decision",
+     "at": 153,
+     "sfx": "thump",
+     "t": 61.06
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 58.83,
+   "t1": 62.65
+  },
+  {
+   "id": "fin",
+   "from": 155,
+   "type": "object",
+   "mood": "tense",
+   "label": "15 DE AGOSTO DE 1971",
+   "title": "Adiós al cambio por oro",
+   "highlight": "oro",
+   "keys": [
+    {
+     "id": "termino",
+     "at": 155,
+     "sfx": "impact",
+     "t": 62.9
+    },
+    {
+     "id": "cambiar",
+     "at": 159,
+     "sfx": "scratch",
+     "t": 64.42
+    }
+   ],
+   "t0": 62.65,
+   "t1": 65.89
+  },
+  {
+   "id": "respaldo",
+   "from": 163,
+   "type": "object",
+   "mood": "curious",
+   "label": "SIN ORO",
+   "title": "Ya no respaldado por oro",
+   "highlight": "respaldado",
+   "keys": [
+    {
+     "id": "respaldado",
+     "at": 169,
+     "sfx": "whoosh",
+     "t": 67.76
+    }
+   ],
+   "t0": 65.89,
+   "t1": 69.65
+  },
+  {
+   "id": "aunasi",
+   "from": 175,
+   "type": "map",
+   "mood": "curious",
+   "label": "Y AUN ASÍ…",
+   "title": "Y el mundo siguió usándolo",
+   "highlight": "mundo",
+   "keys": [
+    {
+     "id": "mundo",
+     "at": 179,
+     "sfx": "pop",
+     "t": 71.06
+    },
+    {
+     "id": "utilizandolo",
+     "at": 181,
+     "t": 72.08
+    }
+   ],
+   "t0": 69.65,
+   "t1": 73.07
+  },
+  {
+   "id": "porque",
+   "from": 182,
+   "type": "question",
+   "mood": "energetic",
+   "label": "¿POR QUÉ?",
+   "title": "Una economía gigantesca",
+   "highlight": "economía",
+   "keys": [
+    {
+     "id": "porque",
+     "at": 182,
+     "sfx": "hit",
+     "t": 73.32
+    },
+    {
+     "id": "economia",
+     "at": 189,
+     "sfx": "pop",
+     "t": 75.62
+    },
+    {
+     "id": "gigantesca",
+     "at": 190,
+     "t": 76.12
+    }
+   ],
+   "t0": 73.07,
+   "t1": 77.12
+  },
+  {
+   "id": "mercados",
+   "from": 191,
+   "type": "object",
+   "mood": "energetic",
+   "label": "WALL STREET",
+   "title": "Mercados enormes y bonos",
+   "highlight": "bonos",
+   "keys": [
+    {
+     "id": "mercados",
+     "at": 191,
+     "t": 77.36
+    },
+    {
+     "id": "bonos",
+     "at": 195,
+     "sfx": "pop",
+     "t": 79.4
+    },
+    {
+     "id": "venderse",
+     "at": 202,
+     "sfx": "whoosh",
+     "t": 81.52
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 77.12,
+   "t1": 82.86
+  },
+  {
+   "id": "empresas",
+   "from": 204,
+   "type": "process",
+   "mood": "energetic",
+   "label": "EL COMERCIO MUNDIAL",
+   "title": "Empresas, bancos y gobiernos",
+   "highlight": "bancos",
+   "keys": [
+    {
+     "id": "empresas",
+     "at": 207,
+     "sfx": "pop",
+     "t": 84.68
+    },
+    {
+     "id": "bancos",
+     "at": 208,
+     "sfx": "pop",
+     "t": 85.48
+    },
+    {
+     "id": "gobiernos",
+     "at": 210,
+     "sfx": "pop",
+     "t": 86.02
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 82.86,
+   "t1": 87.92
+  },
+  {
+   "id": "poderoso",
+   "from": 214,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL EFECTO",
+   "title": "Algo muy poderoso",
+   "highlight": "poderoso",
+   "keys": [
+    {
+     "id": "poderoso",
+     "at": 218,
+     "sfx": "shimmer",
+     "t": 89.48
+    }
+   ],
+   "t0": 87.92,
+   "t1": 90.27
+  },
+  {
+   "id": "cuanto",
+   "from": 219,
+   "type": "process",
+   "mood": "wonder",
+   "label": "EL EFECTO RED",
+   "title": "Más uso, más útil para todos",
+   "highlight": "útil",
+   "keys": [
+    {
+     "id": "utilizaba",
+     "at": 222,
+     "t": 91.24
+    },
+    {
+     "id": "util",
+     "at": 224,
+     "sfx": "pop",
+     "t": 92.32
+    },
+    {
+     "id": "todos",
+     "at": 227,
+     "t": 93.5
+    }
+   ],
+   "t0": 90.27,
+   "t1": 94.59
+  },
+  {
+   "id": "circulo",
+   "from": 230,
+   "type": "process",
+   "mood": "wonder",
+   "label": "EL CÍRCULO",
+   "title": "Un círculo que se alimenta",
+   "highlight": "círculo",
+   "keys": [
+    {
+     "id": "circulo",
+     "at": 232,
+     "sfx": "whoosh",
+     "t": 95.24
+    }
+   ],
+   "t0": 94.59,
+   "t1": 97.43
+  },
+  {
+   "id": "hoy",
+   "from": 239,
+   "type": "question",
+   "mood": "curious",
+   "label": "HOY",
+   "title": "¿Qué tan importante es hoy?",
+   "highlight": "importante",
+   "keys": [
+    {
+     "id": "importante",
+     "at": 243,
+     "sfx": "tick",
+     "t": 98.48
+    }
+   ],
+   "t0": 97.43,
+   "t1": 100.01
+  },
+  {
+   "id": "fmi",
+   "from": 247,
+   "type": "object",
+   "mood": "calm",
+   "label": "2.º TRIMESTRE DE 2026",
+   "title": "Fondo Monetario Internacional",
+   "highlight": "Monetario",
+   "keys": [
+    {
+     "id": "fondo",
+     "at": 249,
+     "sfx": "pop",
+     "t": 100.72
+    },
+    {
+     "id": "n2026",
+     "at": 257,
+     "sfx": "hit",
+     "t": 103.64
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 100.01,
+   "t1": 104.65
+  },
+  {
+   "id": "reservas",
+   "from": 258,
+   "type": "stat",
+   "mood": "epic",
+   "label": "RESERVAS MUNDIALES",
+   "title": "56,7 % de las reservas",
+   "highlight": "reservas",
+   "keys": [
+    {
+     "id": "n567",
+     "at": 260,
+     "sfx": "impact",
+     "t": 105.88
+    },
+    {
+     "id": "reservas",
+     "at": 264,
+     "t": 108.18
+    },
+    {
+     "id": "dolares",
+     "at": 270,
+     "sfx": "pop",
+     "t": 110.46
+    }
+   ],
+   "t0": 104.65,
+   "t1": 111.78
+  },
+  {
+   "id": "mitad",
+   "from": 272,
+   "type": "stat",
+   "mood": "epic",
+   "label": "EN DÓLARES",
+   "title": "Más de la mitad",
+   "highlight": "mitad",
+   "keys": [
+    {
+     "id": "mitad",
+     "at": 275,
+     "sfx": "hit",
+     "t": 112.7
+    }
+   ],
+   "t0": 111.78,
+   "t1": 114.01
+  },
+  {
+   "id": "petroleo",
+   "from": 278,
+   "type": "object",
+   "mood": "curious",
+   "label": "EL PETRÓLEO",
+   "title": "¿Solo por el petróleo?",
+   "highlight": "petróleo",
+   "keys": [
+    {
+     "id": "petroleo",
+     "at": 283,
+     "sfx": "thump",
+     "t": 115.42
+    }
+   ],
+   "t0": 114.01,
+   "t1": 116.89
+  },
+  {
+   "id": "profundas",
+   "from": 288,
+   "type": "object",
+   "mood": "tense",
+   "label": "BAJO LA SUPERFICIE",
+   "title": "Razones mucho más profundas",
+   "highlight": "profundas",
+   "keys": [
+    {
+     "id": "reforzar",
+     "at": 291,
+     "t": 117.78
+    },
+    {
+     "id": "pero",
+     "at": 294,
+     "sfx": "whoosh",
+     "t": 118.88
+    },
+    {
+     "id": "profundas",
+     "at": 300,
+     "sfx": "thump",
+     "t": 121.04
+    }
+   ],
+   "t0": 116.89,
+   "t1": 121.89
+  },
+  {
+   "id": "secreto",
+   "from": 301,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL SECRETO",
+   "title": "El verdadero secreto",
+   "highlight": "secreto",
+   "keys": [
+    {
+     "id": "secreto",
+     "at": 306,
+     "sfx": "shimmer",
+     "t": 123.6
+    }
+   ],
+   "t0": 121.89,
+   "t1": 124.43
+  },
+  {
+   "id": "billete",
+   "from": 307,
+   "type": "object",
+   "mood": "calm",
+   "label": "NO ES EL PAPEL",
+   "title": "No es solo un billete",
+   "highlight": "billete",
+   "keys": [
+    {
+     "id": "poderoso",
+     "at": 311,
+     "t": 125.52
+    },
+    {
+     "id": "billete",
+     "at": 315,
+     "sfx": "tick",
+     "t": 126.62
+    }
+   ],
+   "t0": 124.43,
+   "t1": 128.01
+  },
+  {
+   "id": "aprendio",
+   "from": 319,
+   "type": "map",
+   "mood": "triumphant",
+   "label": "EL MUNDO LO USA",
+   "title": "El mundo aprendió a usarlo",
+   "highlight": "aprendió",
+   "keys": [
+    {
+     "id": "mundo",
+     "at": 325,
+     "sfx": "whoosh",
+     "t": 130.18
+    },
+    {
+     "id": "comerciar",
+     "at": 330,
+     "sfx": "pop",
+     "t": 131.82
+    }
+   ],
+   "t0": 128.01,
+   "t1": 132.61
+  },
+  {
+   "id": "usos",
+   "from": 331,
+   "type": "process",
+   "mood": "triumphant",
+   "label": "PARA TODO",
+   "title": "Ahorrar, invertir, negociar",
+   "highlight": "invertir",
+   "keys": [
+    {
+     "id": "ahorrar",
+     "at": 331,
+     "sfx": "pop",
+     "t": 132.86
+    },
+    {
+     "id": "invertir",
+     "at": 332,
+     "sfx": "pop",
+     "t": 133.64
+    },
+    {
+     "id": "negocios",
+     "at": 335,
+     "sfx": "pop",
+     "t": 134.78
+    }
+   ],
+   "t0": 132.61,
+   "t1": 135.63
+  },
+  {
+   "id": "final",
+   "from": 336,
+   "type": "closing",
+   "mood": "triumphant",
+   "label": "¿Y EL FUTURO?",
+   "title": "¿Otra moneda ocupará su lugar?",
+   "highlight": "moneda",
+   "keys": [
+    {
+     "id": "sabes",
+     "at": 340,
+     "t": 136.54
+    },
+    {
+     "id": "moneda",
+     "at": 346,
+     "sfx": "pop",
+     "t": 138.62
+    },
+    {
+     "id": "lugar",
+     "at": 350,
+     "sfx": "hit",
+     "t": 140.12
+    }
+   ],
+   "t0": 135.63,
+   "t1": 142.707
+  }
+ ],
+ "duration": 142.707
+}

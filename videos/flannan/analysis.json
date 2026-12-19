@@ -1,0 +1,827 @@
+{
+ "duration": 134.087,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 1.96,
+   "from": 0,
+   "to": 5,
+   "text": "El faro de las Islas Flannan,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 2.36,
+   "t1": 3.16,
+   "from": 6,
+   "to": 7,
+   "text": "tres fareros,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 3.74,
+   "t1": 6.64,
+   "from": 8,
+   "to": 16,
+   "text": "una isla diminuta y una luz que se apagó.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 7.16,
+   "t1": 12.6,
+   "from": 17,
+   "to": 32,
+   "text": "¿Qué pensarías si llegaras a un faro en medio del océano y no hubiera nadie esperándote?",
+   "question": true
+  },
+  {
+   "n": 5,
+   "t0": 14.08,
+   "t1": 14.78,
+   "from": 33,
+   "to": 33,
+   "text": "Escocia,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 15.34,
+   "t1": 16.44,
+   "from": 34,
+   "to": 36,
+   "text": "diciembre de 1900.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 17.34,
+   "t1": 19.32,
+   "from": 37,
+   "to": 42,
+   "text": "En una roca solitaria del Atlántico,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 19.66,
+   "t1": 20.7,
+   "from": 43,
+   "to": 44,
+   "text": "llamada Eilean Mòr,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 21.12,
+   "t1": 22.14,
+   "from": 45,
+   "to": 47,
+   "text": "vivían tres hombres,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 22.82,
+   "t1": 23.54,
+   "from": 48,
+   "to": 49,
+   "text": "James Ducat,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 23.98,
+   "t1": 25.86,
+   "from": 50,
+   "to": 54,
+   "text": "Thomas Marshall y Donald MacArthur.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 26.48,
+   "t1": 30.24,
+   "from": 55,
+   "to": 65,
+   "text": "Su trabajo era uno solo, que la luz nunca se apagara.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 30.82,
+   "t1": 32.62,
+   "from": 66,
+   "to": 71,
+   "text": "La noche del 15 de diciembre,",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 32.96,
+   "t1": 35.56,
+   "from": 72,
+   "to": 79,
+   "text": "un barco que pasaba cerca vio algo raro.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 36.22,
+   "t1": 37.56,
+   "from": 80,
+   "to": 83,
+   "text": "El faro estaba oscuro.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 38.18,
+   "t1": 42.5,
+   "from": 84,
+   "to": 97,
+   "text": "Por las tormentas, nadie pudo llegar a la isla hasta el 26 de diciembre.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 42.98,
+   "t1": 44.64,
+   "from": 98,
+   "to": 103,
+   "text": "Cuando el barco de relevo atracó,",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 45.04,
+   "t1": 46.46,
+   "from": 104,
+   "to": 107,
+   "text": "nadie salió a recibirlo.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 46.9,
+   "t1": 47.72,
+   "from": 108,
+   "to": 110,
+   "text": "No había bandera,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 48.22,
+   "t1": 49.14,
+   "from": 111,
+   "to": 113,
+   "text": "no había señales.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 49.76,
+   "t1": 51.76,
+   "from": 114,
+   "to": 119,
+   "text": "El farero de relevo, Joseph Moore,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 52.16,
+   "t1": 54.16,
+   "from": 120,
+   "to": 126,
+   "text": "subió solo por la escalera de piedra.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 54.62,
+   "t1": 55.96,
+   "from": 127,
+   "to": 130,
+   "text": "La puerta estaba cerrada.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 55.96,
+   "t1": 56.98,
+   "from": 131,
+   "to": 131,
+   "text": "Dentro,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 57.38,
+   "t1": 58.66,
+   "from": 132,
+   "to": 135,
+   "text": "el reloj estaba parado.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 59.14,
+   "t1": 60.54,
+   "from": 136,
+   "to": 138,
+   "text": "Las camas vacías.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 61.1,
+   "t1": 63.44,
+   "from": 139,
+   "to": 145,
+   "text": "Y faltaban dos de los tres impermeables.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 64.06,
+   "t1": 66.86,
+   "from": 146,
+   "to": 154,
+   "text": "Pero aquí está el detalle que nadie supo explicar.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 67.48,
+   "t1": 69.84,
+   "from": 155,
+   "to": 159,
+   "text": "El tercer impermeable seguía colgado.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 70.44,
+   "t1": 74.92,
+   "from": 160,
+   "to": 173,
+   "text": "¿Por qué alguien saldría sin protección en pleno invierno con el mar en tormenta?",
+   "question": true
+  },
+  {
+   "n": 31,
+   "t0": 75.4,
+   "t1": 77.24,
+   "from": 174,
+   "to": 178,
+   "text": "Los inspectores revisaron la isla.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 77.66,
+   "t1": 80.94,
+   "from": 179,
+   "to": 186,
+   "text": "En el embarcadero del oeste encontraron daños enormes.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 81.3,
+   "t1": 82.36,
+   "from": 187,
+   "to": 188,
+   "text": "Barandillas dobladas,",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 82.76,
+   "t1": 89.42,
+   "from": 189,
+   "to": 209,
+   "text": "piedras arrancadas y una caja de cuerdas desaparecida de una grieta que estaba a más de 30 metros sobre el mar.",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 89.92,
+   "t1": 95.08,
+   "from": 210,
+   "to": 225,
+   "text": "La conclusión oficial fue que una ola gigante se los llevó mientras intentaban asegurar el equipo.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 95.68,
+   "t1": 97.64,
+   "from": 226,
+   "to": 231,
+   "text": "Pero la historia no terminó ahí.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 98.1,
+   "t1": 98.74,
+   "from": 232,
+   "to": 233,
+   "text": "Años después,",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 99.18,
+   "t1": 103.16,
+   "from": 234,
+   "to": 241,
+   "text": "un poema y muchos relatos añadieron detalles terroríficos.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 103.52,
+   "t1": 104.68,
+   "from": 242,
+   "to": 245,
+   "text": "Una comida sin terminar,",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 105.22,
+   "t1": 106.08,
+   "from": 246,
+   "to": 248,
+   "text": "una silla caída,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 106.64,
+   "t1": 108.42,
+   "from": 249,
+   "to": 254,
+   "text": "un diario con frases de miedo.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 108.98,
+   "t1": 110.08,
+   "from": 255,
+   "to": 259,
+   "text": "Y aquí está el giro.",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 110.08,
+   "t1": 114.02,
+   "from": 260,
+   "to": 267,
+   "text": "Esos detalles nunca aparecieron en los informes reales.",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 114.48,
+   "t1": 115.86,
+   "from": 268,
+   "to": 270,
+   "text": "Alguien los inventó.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 116.38,
+   "t1": 117.98,
+   "from": 271,
+   "to": 277,
+   "text": "Lo que sí es real es esto.",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 118.46,
+   "t1": 121.6,
+   "from": 278,
+   "to": 286,
+   "text": "Tres hombres salieron a la tormenta y nunca regresaron.",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 122.18,
+   "t1": 124.22,
+   "from": 287,
+   "to": 291,
+   "text": "Sus cuerpos jamás se encontraron.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 124.94,
+   "t1": 128.18,
+   "from": 292,
+   "to": 303,
+   "text": "¿Por qué salieron los tres a la vez dejando el faro solo?",
+   "question": true
+  },
+  {
+   "n": 49,
+   "t0": 128.74,
+   "t1": 131.86,
+   "from": 304,
+   "to": 313,
+   "text": "¿Y por qué uno de ellos salió sin su abrigo?",
+   "question": true
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 1.96,
+   "t1": 2.36,
+   "dur": 0.4,
+   "after": 5
+  },
+  {
+   "t0": 3.16,
+   "t1": 3.74,
+   "dur": 0.58,
+   "after": 7
+  },
+  {
+   "t0": 6.64,
+   "t1": 7.16,
+   "dur": 0.52,
+   "after": 16
+  },
+  {
+   "t0": 12.6,
+   "t1": 14.08,
+   "dur": 1.48,
+   "after": 32
+  },
+  {
+   "t0": 14.78,
+   "t1": 15.34,
+   "dur": 0.56,
+   "after": 33
+  },
+  {
+   "t0": 16.44,
+   "t1": 17.34,
+   "dur": 0.9,
+   "after": 36
+  },
+  {
+   "t0": 19.32,
+   "t1": 19.66,
+   "dur": 0.34,
+   "after": 42
+  },
+  {
+   "t0": 20.7,
+   "t1": 21.12,
+   "dur": 0.42,
+   "after": 44
+  },
+  {
+   "t0": 22.14,
+   "t1": 22.82,
+   "dur": 0.68,
+   "after": 47
+  },
+  {
+   "t0": 23.54,
+   "t1": 23.98,
+   "dur": 0.44,
+   "after": 49
+  },
+  {
+   "t0": 25.86,
+   "t1": 26.48,
+   "dur": 0.62,
+   "after": 54
+  },
+  {
+   "t0": 30.24,
+   "t1": 30.82,
+   "dur": 0.58,
+   "after": 65
+  },
+  {
+   "t0": 32.62,
+   "t1": 32.96,
+   "dur": 0.34,
+   "after": 71
+  },
+  {
+   "t0": 35.56,
+   "t1": 36.22,
+   "dur": 0.66,
+   "after": 79
+  },
+  {
+   "t0": 37.56,
+   "t1": 38.18,
+   "dur": 0.62,
+   "after": 83
+  },
+  {
+   "t0": 42.5,
+   "t1": 42.98,
+   "dur": 0.48,
+   "after": 97
+  },
+  {
+   "t0": 44.64,
+   "t1": 45.04,
+   "dur": 0.4,
+   "after": 103
+  },
+  {
+   "t0": 46.46,
+   "t1": 46.9,
+   "dur": 0.44,
+   "after": 107
+  },
+  {
+   "t0": 47.72,
+   "t1": 48.22,
+   "dur": 0.5,
+   "after": 110
+  },
+  {
+   "t0": 49.14,
+   "t1": 49.76,
+   "dur": 0.62,
+   "after": 113
+  },
+  {
+   "t0": 51.76,
+   "t1": 52.16,
+   "dur": 0.4,
+   "after": 119
+  },
+  {
+   "t0": 54.16,
+   "t1": 54.62,
+   "dur": 0.46,
+   "after": 126
+  },
+  {
+   "t0": 56.98,
+   "t1": 57.38,
+   "dur": 0.4,
+   "after": 131
+  },
+  {
+   "t0": 58.66,
+   "t1": 59.14,
+   "dur": 0.48,
+   "after": 135
+  },
+  {
+   "t0": 60.54,
+   "t1": 61.1,
+   "dur": 0.56,
+   "after": 138
+  },
+  {
+   "t0": 63.44,
+   "t1": 64.06,
+   "dur": 0.62,
+   "after": 145
+  },
+  {
+   "t0": 66.86,
+   "t1": 67.48,
+   "dur": 0.62,
+   "after": 154
+  },
+  {
+   "t0": 69.84,
+   "t1": 70.44,
+   "dur": 0.6,
+   "after": 159
+  },
+  {
+   "t0": 74.92,
+   "t1": 75.4,
+   "dur": 0.48,
+   "after": 173
+  },
+  {
+   "t0": 77.24,
+   "t1": 77.66,
+   "dur": 0.42,
+   "after": 178
+  },
+  {
+   "t0": 80.94,
+   "t1": 81.3,
+   "dur": 0.36,
+   "after": 186
+  },
+  {
+   "t0": 82.36,
+   "t1": 82.76,
+   "dur": 0.4,
+   "after": 188
+  },
+  {
+   "t0": 89.42,
+   "t1": 89.92,
+   "dur": 0.5,
+   "after": 209
+  },
+  {
+   "t0": 95.08,
+   "t1": 95.68,
+   "dur": 0.6,
+   "after": 225
+  },
+  {
+   "t0": 97.64,
+   "t1": 98.1,
+   "dur": 0.46,
+   "after": 231
+  },
+  {
+   "t0": 98.74,
+   "t1": 99.18,
+   "dur": 0.44,
+   "after": 233
+  },
+  {
+   "t0": 103.16,
+   "t1": 103.52,
+   "dur": 0.36,
+   "after": 241
+  },
+  {
+   "t0": 104.68,
+   "t1": 105.22,
+   "dur": 0.54,
+   "after": 245
+  },
+  {
+   "t0": 106.08,
+   "t1": 106.64,
+   "dur": 0.56,
+   "after": 248
+  },
+  {
+   "t0": 108.42,
+   "t1": 108.98,
+   "dur": 0.56,
+   "after": 254
+  },
+  {
+   "t0": 114.02,
+   "t1": 114.48,
+   "dur": 0.46,
+   "after": 267
+  },
+  {
+   "t0": 115.86,
+   "t1": 116.38,
+   "dur": 0.52,
+   "after": 270
+  },
+  {
+   "t0": 117.98,
+   "t1": 118.46,
+   "dur": 0.48,
+   "after": 277
+  },
+  {
+   "t0": 121.6,
+   "t1": 122.18,
+   "dur": 0.58,
+   "after": 286
+  },
+  {
+   "t0": 124.22,
+   "t1": 124.94,
+   "dur": 0.72,
+   "after": 291
+  },
+  {
+   "t0": 128.18,
+   "t1": 128.74,
+   "dur": 0.56,
+   "after": 303
+  }
+ ],
+ "numbers": [
+  {
+   "i": 6,
+   "w": "tres",
+   "t0": 2.36
+  },
+  {
+   "i": 8,
+   "w": "una",
+   "t0": 3.74
+  },
+  {
+   "i": 12,
+   "w": "una",
+   "t0": 5.46
+  },
+  {
+   "i": 36,
+   "w": "1900.",
+   "t0": 15.94
+  },
+  {
+   "i": 38,
+   "w": "una",
+   "t0": 17.48
+  },
+  {
+   "i": 46,
+   "w": "tres",
+   "t0": 21.46
+  },
+  {
+   "i": 58,
+   "w": "uno",
+   "t0": 27.34
+  },
+  {
+   "i": 69,
+   "w": "15",
+   "t0": 31.48
+  },
+  {
+   "i": 95,
+   "w": "26",
+   "t0": 41.22
+  },
+  {
+   "i": 141,
+   "w": "dos",
+   "t0": 61.76
+  },
+  {
+   "i": 144,
+   "w": "tres",
+   "t0": 62.48
+  },
+  {
+   "i": 192,
+   "w": "una",
+   "t0": 84.36
+  },
+  {
+   "i": 198,
+   "w": "una",
+   "t0": 86.3
+  },
+  {
+   "i": 205,
+   "w": "30",
+   "t0": 87.92
+  },
+  {
+   "i": 215,
+   "w": "una",
+   "t0": 91.44
+  },
+  {
+   "i": 242,
+   "w": "Una",
+   "t0": 103.52
+  },
+  {
+   "i": 246,
+   "w": "una",
+   "t0": 105.22
+  },
+  {
+   "i": 278,
+   "w": "Tres",
+   "t0": 118.46
+  },
+  {
+   "i": 296,
+   "w": "tres",
+   "t0": 125.96
+  },
+  {
+   "i": 307,
+   "w": "uno",
+   "t0": 129.26
+  }
+ ],
+ "words": 314
+}

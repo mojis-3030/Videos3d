@@ -1,0 +1,952 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental financiero 3D: cómo comprar una casa de 200.000 $ con 40.000 $ de entrada (20 %) y una hipoteca de 160.000 $ (80 %); alquiler, gastos ocultos, patrimonio (la revalorización no está garantizada) y riesgos. Destacar 200.000, 40.000 y 160.000.",
+ "music": {
+  "bpm": 82,
+  "key": "A"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "curious",
+   "label": "LA PREGUNTA",
+   "title": "Una casa de 200.000 $",
+   "highlight": "casa",
+   "keys": [
+    {
+     "id": "casa",
+     "at": 5,
+     "sfx": "whoosh",
+     "t": 1.58
+    },
+    {
+     "id": "n200",
+     "at": 7,
+     "sfx": "hit",
+     "t": 2
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 0,
+   "t1": 3.36
+  },
+  {
+   "id": "solo40",
+   "from": 9,
+   "type": "comparison",
+   "mood": "tense",
+   "label": "EL CONTRASTE",
+   "title": "Solo 40.000 en la mano",
+   "highlight": "40.000",
+   "keys": [
+    {
+     "id": "n40",
+     "at": 11,
+     "sfx": "impact",
+     "t": 4.2
+    },
+    {
+     "id": "imposible",
+     "at": 13,
+     "sfx": "thump",
+     "t": 6.04
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 3.36,
+   "t1": 6.79
+  },
+  {
+   "id": "estrategia",
+   "from": 14,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA ESTRATEGIA",
+   "title": "Una estrategia financiera",
+   "highlight": "estrategia",
+   "keys": [
+    {
+     "id": "estrategia",
+     "at": 17,
+     "sfx": "whoosh",
+     "t": 7.88
+    },
+    {
+     "id": "permite",
+     "at": 20,
+     "t": 9.16
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 6.79,
+   "t1": 10.14
+  },
+  {
+   "id": "bancos",
+   "from": 22,
+   "type": "object",
+   "mood": "curious",
+   "label": "EL BANCO",
+   "title": "Los bancos tienen mucho que ver",
+   "highlight": "bancos",
+   "keys": [
+    {
+     "id": "bancos",
+     "at": 24,
+     "sfx": "pop",
+     "t": 10.9
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 10.14,
+   "t1": 13.09
+  },
+  {
+   "id": "imagina",
+   "from": 29,
+   "type": "object",
+   "mood": "calm",
+   "label": "TUS AHORROS",
+   "title": "Imagina 40.000 ahorrados",
+   "highlight": "ahorrados",
+   "keys": [
+    {
+     "id": "n40",
+     "at": 32,
+     "sfx": "thump",
+     "t": 14.26
+    },
+    {
+     "id": "ahorrados",
+     "at": 34,
+     "sfx": "pop",
+     "t": 15.32
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 13.09,
+   "t1": 16.32
+  },
+  {
+   "id": "encuentras",
+   "from": 36,
+   "type": "object",
+   "mood": "wonder",
+   "label": "LA CASA",
+   "title": "Cuesta exactamente 200.000",
+   "highlight": "exactamente",
+   "keys": [
+    {
+     "id": "casa",
+     "at": 38,
+     "sfx": "whoosh",
+     "t": 16.9
+    },
+    {
+     "id": "n200",
+     "at": 42,
+     "sfx": "hit",
+     "t": 18.56
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 16.32,
+   "t1": 19.89
+  },
+  {
+   "id": "entrada",
+   "from": 43,
+   "type": "stat",
+   "mood": "calm",
+   "label": "LA ENTRADA",
+   "title": "40.000 como entrada",
+   "highlight": "entrada",
+   "keys": [
+    {
+     "id": "pagar",
+     "at": 46,
+     "sfx": "pop",
+     "t": 20.7
+    },
+    {
+     "id": "n40",
+     "at": 51,
+     "sfx": "hit",
+     "t": 22.68
+    },
+    {
+     "id": "entrada",
+     "at": 53,
+     "sfx": "pop",
+     "t": 23.64
+    }
+   ],
+   "t0": 19.89,
+   "t1": 24.5
+  },
+  {
+   "id": "hipoteca",
+   "from": 55,
+   "type": "stat",
+   "mood": "epic",
+   "label": "LA HIPOTECA",
+   "title": "Hipoteca de 160.000",
+   "highlight": "Hipoteca",
+   "keys": [
+    {
+     "id": "hipoteca",
+     "at": 57,
+     "sfx": "whoosh",
+     "t": 25.14
+    },
+    {
+     "id": "n160",
+     "at": 62,
+     "sfx": "impact",
+     "t": 26.42
+    }
+   ],
+   "t0": 24.5,
+   "t1": 28.1
+  },
+  {
+   "id": "significa",
+   "from": 64,
+   "type": "stat",
+   "mood": "calm",
+   "label": "TU PARTE",
+   "title": "Tú aportas el 20 %",
+   "highlight": "aportas",
+   "keys": [
+    {
+     "id": "aportas",
+     "at": 68,
+     "t": 29.98
+    },
+    {
+     "id": "n20",
+     "at": 70,
+     "sfx": "hit",
+     "t": 30.64
+    }
+   ],
+   "t0": 28.1,
+   "t1": 31.98
+  },
+  {
+   "id": "financia",
+   "from": 73,
+   "type": "stat",
+   "mood": "epic",
+   "label": "EL BANCO",
+   "title": "El banco financia el 80 %",
+   "highlight": "financia",
+   "keys": [
+    {
+     "id": "banco",
+     "at": 75,
+     "t": 32.52
+    },
+    {
+     "id": "n80",
+     "at": 79,
+     "sfx": "hit",
+     "t": 33.64
+    },
+    {
+     "id": "apruebe",
+     "at": 82,
+     "sfx": "tick",
+     "t": 35.56
+    }
+   ],
+   "t0": 31.98,
+   "t1": 36.93
+  },
+  {
+   "id": "cuidado",
+   "from": 85,
+   "type": "object",
+   "mood": "tense",
+   "label": "CUIDADO",
+   "title": "No presta a cualquiera",
+   "highlight": "presta",
+   "keys": [
+    {
+     "id": "cuidado",
+     "at": 86,
+     "sfx": "scratch",
+     "t": 37.36
+    },
+    {
+     "id": "cualquiera",
+     "at": 94,
+     "sfx": "thump",
+     "t": 39.86
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 36.93,
+   "t1": 40.59
+  },
+  {
+   "id": "analiza",
+   "from": 95,
+   "type": "process",
+   "mood": "tense",
+   "label": "EL ANÁLISIS",
+   "title": "Ingresos, historial, deudas",
+   "highlight": "deudas",
+   "keys": [
+    {
+     "id": "ingresos",
+     "at": 97,
+     "sfx": "tick",
+     "t": 41.46
+    },
+    {
+     "id": "historial",
+     "at": 99,
+     "sfx": "tick",
+     "t": 42.42
+    },
+    {
+     "id": "deudas",
+     "at": 102,
+     "sfx": "tick",
+     "t": 43.94
+    },
+    {
+     "id": "capacidad",
+     "at": 105,
+     "sfx": "tick",
+     "t": 44.84
+    },
+    {
+     "id": "cuotas",
+     "at": 109,
+     "sfx": "impact",
+     "t": 46.14
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 40.59,
+   "t1": 47.01
+  },
+  {
+   "id": "interesante",
+   "from": 110,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA FIRMA",
+   "title": "La parte interesante",
+   "highlight": "interesante",
+   "keys": [
+    {
+     "id": "ahora",
+     "at": 110,
+     "t": 47.26
+    },
+    {
+     "id": "interesante",
+     "at": 114,
+     "sfx": "pop",
+     "t": 48.4
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 47.01,
+   "t1": 49.39
+  },
+  {
+   "id": "compra",
+   "from": 115,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "LA COMPRA",
+   "title": "Comprar la propiedad",
+   "highlight": "propiedad",
+   "keys": [
+    {
+     "id": "consigues",
+     "at": 117,
+     "sfx": "whoosh",
+     "t": 50.34
+    },
+    {
+     "id": "propiedad",
+     "at": 120,
+     "sfx": "impact",
+     "t": 51.32
+    },
+    {
+     "id": "decides",
+     "at": 122,
+     "t": 52.12
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 49.39,
+   "t1": 53.52
+  },
+  {
+   "id": "inquilino",
+   "from": 126,
+   "type": "object",
+   "mood": "calm",
+   "label": "EL INQUILINO",
+   "title": "Un inquilino paga cada mes",
+   "highlight": "inquilino",
+   "keys": [
+    {
+     "id": "mes",
+     "at": 127,
+     "t": 54.2
+    },
+    {
+     "id": "inquilino",
+     "at": 129,
+     "sfx": "pop",
+     "t": 54.98
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 53.52,
+   "t1": 56.9
+  },
+  {
+   "id": "cuota",
+   "from": 136,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL ALQUILER",
+   "title": "Ayuda a cubrir la cuota",
+   "highlight": "cuota",
+   "keys": [
+    {
+     "id": "dinero",
+     "at": 138,
+     "sfx": "pop",
+     "t": 57.7
+    },
+    {
+     "id": "cuota",
+     "at": 144,
+     "sfx": "tick",
+     "t": 59.5
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 56.9,
+   "t1": 60.71
+  },
+  {
+   "id": "secreto",
+   "from": 148,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL SECRETO",
+   "title": "Un secreto que muchos olvidan",
+   "highlight": "secreto",
+   "keys": [
+    {
+     "id": "secreto",
+     "at": 151,
+     "sfx": "scratch",
+     "t": 61.68
+    }
+   ],
+   "t0": 60.71,
+   "t1": 64.03
+  },
+  {
+   "id": "ganancia",
+   "from": 156,
+   "type": "object",
+   "mood": "tense",
+   "label": "OJO",
+   "title": "No es ganancia automática",
+   "highlight": "ganancia",
+   "keys": [
+    {
+     "id": "alquiler",
+     "at": 157,
+     "t": 64.4
+    },
+    {
+     "id": "ganancia",
+     "at": 160,
+     "sfx": "hit",
+     "t": 65.34
+    }
+   ],
+   "t0": 64.03,
+   "t1": 66.49
+  },
+  {
+   "id": "gastos",
+   "from": 162,
+   "type": "process",
+   "mood": "tense",
+   "label": "LOS GASTOS",
+   "title": "Impuestos, seguros, reparaciones",
+   "highlight": "seguros",
+   "keys": [
+    {
+     "id": "impuestos",
+     "at": 166,
+     "sfx": "thump",
+     "t": 67.76
+    },
+    {
+     "id": "seguros",
+     "at": 167,
+     "sfx": "thump",
+     "t": 68.78
+    },
+    {
+     "id": "mantenimiento",
+     "at": 168,
+     "sfx": "thump",
+     "t": 69.5
+    },
+    {
+     "id": "reparaciones",
+     "at": 170,
+     "sfx": "thump",
+     "t": 70.9
+    },
+    {
+     "id": "gastos",
+     "at": 173,
+     "sfx": "thump",
+     "t": 72.14
+    }
+   ],
+   "t0": 66.49,
+   "t1": 72.87
+  },
+  {
+   "id": "vacia",
+   "from": 174,
+   "type": "object",
+   "mood": "sad",
+   "label": "MESES SIN INQUILINO",
+   "title": "Meses con la casa vacía",
+   "highlight": "vacía",
+   "keys": [
+    {
+     "id": "meses",
+     "at": 177,
+     "t": 74.28
+    },
+    {
+     "id": "vacia",
+     "at": 184,
+     "sfx": "thump",
+     "t": 75.64
+    },
+    {
+     "id": "nadie",
+     "at": 186,
+     "t": 76.36
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 72.87,
+   "t1": 77.77
+  },
+  {
+   "id": "negocio",
+   "from": 189,
+   "type": "question",
+   "mood": "curious",
+   "label": "LA CLAVE",
+   "title": "¿Dónde está el verdadero negocio?",
+   "highlight": "negocio",
+   "keys": [
+    {
+     "id": "negocio",
+     "at": 194,
+     "sfx": "whoosh",
+     "t": 80.44
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 77.77,
+   "t1": 82.21
+  },
+  {
+   "id": "deuda",
+   "from": 198,
+   "type": "process",
+   "mood": "energetic",
+   "label": "EL PATRIMONIO",
+   "title": "Tu deuda baja, tu parte crece",
+   "highlight": "deuda",
+   "keys": [
+    {
+     "id": "hipoteca",
+     "at": 201,
+     "t": 83.26
+    },
+    {
+     "id": "deuda",
+     "at": 205,
+     "sfx": "pop",
+     "t": 84.98
+    },
+    {
+     "id": "participacion",
+     "at": 208,
+     "sfx": "pop",
+     "t": 86.22
+    }
+   ],
+   "t0": 82.21,
+   "t1": 88.41
+  },
+  {
+   "id": "valor",
+   "from": 213,
+   "type": "object",
+   "mood": "epic",
+   "label": "SI SUBE DE VALOR",
+   "title": "Tu patrimonio podría crecer",
+   "highlight": "patrimonio",
+   "keys": [
+    {
+     "id": "aumenta",
+     "at": 217,
+     "sfx": "whoosh",
+     "t": 89.56
+    },
+    {
+     "id": "patrimonio",
+     "at": 224,
+     "sfx": "pop",
+     "t": 91.4
+    },
+    {
+     "id": "podria",
+     "at": 225,
+     "sfx": "tick",
+     "t": 91.92
+    }
+   ],
+   "t0": 88.41,
+   "t1": 94.13
+  },
+  {
+   "id": "riesgo",
+   "from": 229,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL RIESGO",
+   "title": "Pero también existe un riesgo",
+   "highlight": "riesgo",
+   "keys": [
+    {
+     "id": "riesgo",
+     "at": 233,
+     "sfx": "impact",
+     "t": 95.66
+    },
+    {
+     "id": "pierde",
+     "at": 237,
+     "sfx": "thump",
+     "t": 97.28
+    }
+   ],
+   "t0": 94.13,
+   "t1": 98.11
+  },
+  {
+   "id": "cuotas",
+   "from": 239,
+   "type": "object",
+   "mood": "dark",
+   "label": "LAS DEUDAS",
+   "title": "Si no puedes pagar las cuotas",
+   "highlight": "cuotas",
+   "keys": [
+    {
+     "id": "intereses",
+     "at": 240,
+     "sfx": "thump",
+     "t": 98.46
+    },
+    {
+     "id": "gastos",
+     "at": 243,
+     "sfx": "thump",
+     "t": 99.68
+    },
+    {
+     "id": "pagar",
+     "at": 247,
+     "sfx": "hit",
+     "t": 100.92
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 98.11,
+   "t1": 101.94
+  },
+  {
+   "id": "perder",
+   "from": 250,
+   "type": "object",
+   "mood": "dark",
+   "label": "LO PEOR",
+   "title": "Perder dinero… e incluso la casa",
+   "highlight": "casa",
+   "keys": [
+    {
+     "id": "perdiendo",
+     "at": 252,
+     "sfx": "thump",
+     "t": 102.86
+    },
+    {
+     "id": "casa",
+     "at": 257,
+     "sfx": "impact",
+     "t": 104.94
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 101.94,
+   "t1": 106.51
+  },
+  {
+   "id": "prestado",
+   "from": 260,
+   "type": "process",
+   "mood": "calm",
+   "label": "EL APALANCAMIENTO",
+   "title": "Dinero prestado para comprar",
+   "highlight": "prestado",
+   "keys": [
+    {
+     "id": "prestado",
+     "at": 265,
+     "sfx": "whoosh",
+     "t": 108.56
+    },
+    {
+     "id": "adquirir",
+     "at": 267,
+     "sfx": "pop",
+     "t": 109.38
+    }
+   ],
+   "t0": 106.51,
+   "t1": 110.42
+  },
+  {
+   "id": "efectivo",
+   "from": 269,
+   "type": "comparison",
+   "mood": "curious",
+   "label": "SIN FINANCIACIÓN",
+   "title": "Sin pagarlo todo en efectivo",
+   "highlight": "efectivo",
+   "keys": [
+    {
+     "id": "comprar",
+     "at": 272,
+     "t": 111.32
+    },
+    {
+     "id": "efectivo",
+     "at": 276,
+     "sfx": "thump",
+     "t": 112.86
+    }
+   ],
+   "t0": 110.42,
+   "t1": 113.69
+  },
+  {
+   "id": "gratis",
+   "from": 277,
+   "type": "object",
+   "mood": "tense",
+   "label": "OJO",
+   "title": "No es dinero gratis",
+   "highlight": "gratis",
+   "keys": [
+    {
+     "id": "comprar",
+     "at": 281,
+     "t": 114.66
+    },
+    {
+     "id": "dinero",
+     "at": 285,
+     "sfx": "scratch",
+     "t": 115.68
+    }
+   ],
+   "t0": 113.69,
+   "t1": 116.61
+  },
+  {
+   "id": "activo",
+   "from": 287,
+   "type": "object",
+   "mood": "calm",
+   "label": "LA IDEA",
+   "title": "Controlar un activo de más valor",
+   "highlight": "activo",
+   "keys": [
+    {
+     "id": "financiacion",
+     "at": 291,
+     "sfx": "whoosh",
+     "t": 117.9
+    },
+    {
+     "id": "controlar",
+     "at": 293,
+     "t": 118.96
+    },
+    {
+     "id": "activo",
+     "at": 295,
+     "sfx": "pop",
+     "t": 119.64
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 116.61,
+   "t1": 121.17
+  },
+  {
+   "id": "riesgos",
+   "from": 299,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL PRECIO",
+   "title": "Una deuda y todos sus riesgos",
+   "highlight": "riesgos",
+   "keys": [
+    {
+     "id": "deuda",
+     "at": 301,
+     "sfx": "thump",
+     "t": 122.16
+    },
+    {
+     "id": "riesgos",
+     "at": 305,
+     "sfx": "hit",
+     "t": 123.52
+    }
+   ],
+   "t0": 121.17,
+   "t1": 124.65
+  },
+  {
+   "id": "tuvieras",
+   "from": 306,
+   "type": "closing",
+   "mood": "triumphant",
+   "label": "Y TÚ…",
+   "title": "Si tuvieras 40.000 dólares",
+   "highlight": "40.000",
+   "keys": [
+    {
+     "id": "pregunto",
+     "at": 309,
+     "t": 125.48
+    },
+    {
+     "id": "n40",
+     "at": 312,
+     "sfx": "pop",
+     "t": 127.12
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 124.65,
+   "t1": 128.41
+  },
+  {
+   "id": "final",
+   "from": 314,
+   "type": "closing",
+   "mood": "triumphant",
+   "label": "LA PREGUNTA",
+   "title": "¿Comprarías para alquilar?",
+   "highlight": "Comprarías",
+   "keys": [
+    {
+     "id": "comprarias",
+     "at": 314,
+     "t": 128.66
+    },
+    {
+     "id": "alquilarla",
+     "at": 318,
+     "sfx": "pop",
+     "t": 130.1
+    },
+    {
+     "id": "guardar",
+     "at": 321,
+     "sfx": "whoosh",
+     "t": 131.74
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 128.41,
+   "t1": 135.027
+  }
+ ],
+ "duration": 135.027
+}

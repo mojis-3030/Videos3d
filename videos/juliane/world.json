@@ -1,0 +1,10 @@
+{ "style": "flat2d", "shots": [
+  { "id": "test-plane", "title": "Avión entre nubes", "duration": 1.2, "snap": [0.6] },
+  { "id": "test-split", "title": "Rayo: el avión se parte", "duration": 1.6, "snap": [0.35, 1.5] },
+  { "id": "test-fall", "title": "Caída: la fila de asientos, contador", "duration": 1.6, "snap": [0.2, 1.4] },
+  { "id": "test-jungle", "title": "Selva: asiento vacío, Juliane camina", "duration": 1.2, "snap": [0.3, 0.6] },
+  { "id": "test-stream", "title": "Arroyo, avioneta de búsqueda", "duration": 1.6, "snap": [0.8] },
+  { "id": "test-hut", "title": "Cabaña, lancha, trabajador", "duration": 1.2, "snap": [0.6] },
+  { "id": "test-map", "title": "Mapa de Perú y fecha", "duration": 1.2, "snap": [1.1] },
+  { "id": "test-fx", "title": "Cartel de gancho y ficha", "duration": 1.2, "snap": [1.0] }
+] }

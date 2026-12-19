@@ -1,0 +1,700 @@
+{
+ "duration": 142.707,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 2.82,
+   "from": 0,
+   "to": 11,
+   "text": "¿Por qué el dólar, que es el billete de un solo país,",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 3.22,
+   "t1": 4.92,
+   "from": 12,
+   "to": 17,
+   "text": "sirve en casi todo el mundo?",
+   "question": true
+  },
+  {
+   "n": 3,
+   "t0": 5.8,
+   "t1": 12.94,
+   "from": 18,
+   "to": 39,
+   "text": "¿Alguna vez te has preguntado por qué un billete estadounidense puede utilizarse para comprar cosas en países que tienen su propia moneda?",
+   "question": true
+  },
+  {
+   "n": 4,
+   "t0": 13.52,
+   "t1": 18.12,
+   "from": 40,
+   "to": 52,
+   "text": "La respuesta esconde una de las historias más impresionantes de la economía mundial.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 18.86,
+   "t1": 21.34,
+   "from": 53,
+   "to": 60,
+   "text": "Todo comenzó después de la Segunda Guerra Mundial.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 21.84,
+   "t1": 22.84,
+   "from": 61,
+   "to": 62,
+   "text": "En 1944,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 23.84,
+   "t1": 29.28,
+   "from": 63,
+   "to": 77,
+   "text": "representantes de 44 países se reunieron en un lugar llamado Bretton Woods en Estados Unidos.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 29.28,
+   "t1": 36.46,
+   "from": 78,
+   "to": 93,
+   "text": "El mundo necesitaba reconstruir su economía y establecer un sistema monetario que evitara otro desastre financiero.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 36.9,
+   "t1": 38.88,
+   "from": 94,
+   "to": 98,
+   "text": "Y allí ocurrió algo fundamental.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 39.72,
+   "t1": 42.6,
+   "from": 99,
+   "to": 106,
+   "text": "Los países acordaron vincular sus monedas al dólar,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 42.9,
+   "t1": 49.54,
+   "from": 107,
+   "to": 126,
+   "text": "mientras que Estados Unidos se comprometía a convertir dólares en oro a un precio fijo de 35 dólares por onza.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 50.06,
+   "t1": 50.64,
+   "from": 127,
+   "to": 128,
+   "text": "De repente,",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 51.18,
+   "t1": 54.34,
+   "from": 129,
+   "to": 139,
+   "text": "el dólar se convirtió en el centro del sistema financiero mundial.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 54.96,
+   "t1": 56.62,
+   "from": 140,
+   "to": 144,
+   "text": "Pero aquí viene lo sorprendente.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 56.62,
+   "t1": 58.38,
+   "from": 145,
+   "to": 146,
+   "text": "En 1971,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 59.08,
+   "t1": 62.44,
+   "from": 147,
+   "to": 154,
+   "text": "el presidente Richard Nixon tomó una decisión histórica.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 62.9,
+   "t1": 65.64,
+   "from": 155,
+   "to": 162,
+   "text": "Terminó la posibilidad de cambiar dólares por oro.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 66.14,
+   "t1": 69.42,
+   "from": 163,
+   "to": 174,
+   "text": "El dólar ya no necesitaba estar respaldado por oro de esa manera.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 69.9,
+   "t1": 70.52,
+   "from": 175,
+   "to": 177,
+   "text": "Y aún así,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 70.94,
+   "t1": 72.86,
+   "from": 178,
+   "to": 181,
+   "text": "el mundo continuó utilizándolo.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 73.32,
+   "t1": 73.66,
+   "from": 182,
+   "to": 183,
+   "text": "¿Por qué?",
+   "question": true
+  },
+  {
+   "n": 22,
+   "t0": 74.12,
+   "t1": 77.08,
+   "from": 184,
+   "to": 190,
+   "text": "Porque Estados Unidos tenía una economía gigantesca,",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 77.36,
+   "t1": 82.82,
+   "from": 191,
+   "to": 203,
+   "text": "mercados financieros enormes y bonos del gobierno que podían comprarse y venderse fácilmente.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 82.82,
+   "t1": 83.54,
+   "from": 204,
+   "to": 204,
+   "text": "Además,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 83.96,
+   "t1": 85.1,
+   "from": 205,
+   "to": 207,
+   "text": "millones de empresas,",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 85.48,
+   "t1": 90.06,
+   "from": 208,
+   "to": 218,
+   "text": "bancos y gobiernos ya utilizaban dólares y ocurrió algo muy poderoso.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 90.52,
+   "t1": 91.78,
+   "from": 219,
+   "to": 222,
+   "text": "Cuanto más se utilizaba,",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 92.18,
+   "t1": 94.34,
+   "from": 223,
+   "to": 229,
+   "text": "más útil resultaba para todos los demás.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 94.84,
+   "t1": 97.14,
+   "from": 230,
+   "to": 238,
+   "text": "Era un círculo que se alimentaba a sí mismo.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 97.68,
+   "t1": 99.86,
+   "from": 239,
+   "to": 246,
+   "text": "¿Y sabes qué tan importante sigue siendo hoy?",
+   "question": true
+  },
+  {
+   "n": 31,
+   "t0": 100.26,
+   "t1": 102.08,
+   "from": 247,
+   "to": 251,
+   "text": "Según el Fondo Monetario Internacional,",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 102.44,
+   "t1": 104.52,
+   "from": 252,
+   "to": 257,
+   "text": "en el segundo trimestre de 2026,",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 104.9,
+   "t1": 111.74,
+   "from": 258,
+   "to": 271,
+   "text": "aproximadamente el 56,7 % de las reservas mundiales de divisas estaba en dólares estadounidenses.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 111.74,
+   "t1": 112.94,
+   "from": 272,
+   "to": 275,
+   "text": "Más de la mitad.",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 113.52,
+   "t1": 113.92,
+   "from": 276,
+   "to": 277,
+   "text": "Y no,",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 114.26,
+   "t1": 116.62,
+   "from": 278,
+   "to": 287,
+   "text": "no es simplemente porque el petróleo se venda en dólares.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 117.14,
+   "t1": 121.74,
+   "from": 288,
+   "to": 300,
+   "text": "Eso ayudó a reforzar su uso, pero hay razones financieras mucho más profundas.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 122.14,
+   "t1": 124.12,
+   "from": 301,
+   "to": 306,
+   "text": "Y aquí está el verdadero secreto.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 124.68,
+   "t1": 127.8,
+   "from": 307,
+   "to": 318,
+   "text": "El dólar no es poderoso porque sea el billete de Estados Unidos.",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 128.26,
+   "t1": 132.54,
+   "from": 319,
+   "to": 330,
+   "text": "Es poderoso porque gran parte del mundo aprendió a utilizarlo para comerciar,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 132.86,
+   "t1": 133.28,
+   "from": 331,
+   "to": 331,
+   "text": "ahorrar,",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 133.64,
+   "t1": 135.28,
+   "from": 332,
+   "to": 335,
+   "text": "invertir y hacer negocios.",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 135.88,
+   "t1": 136.84,
+   "from": 336,
+   "to": 340,
+   "text": "Y ahora que lo sabes,",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 137.5,
+   "t1": 140.4,
+   "from": 341,
+   "to": 350,
+   "text": "¿crees que algún día otra moneda conseguirá ocupar su lugar?",
+   "question": true
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 2.82,
+   "t1": 3.22,
+   "dur": 0.4,
+   "after": 11
+  },
+  {
+   "t0": 4.92,
+   "t1": 5.8,
+   "dur": 0.88,
+   "after": 17
+  },
+  {
+   "t0": 12.94,
+   "t1": 13.52,
+   "dur": 0.58,
+   "after": 39
+  },
+  {
+   "t0": 18.12,
+   "t1": 18.86,
+   "dur": 0.74,
+   "after": 52
+  },
+  {
+   "t0": 21.34,
+   "t1": 21.84,
+   "dur": 0.5,
+   "after": 60
+  },
+  {
+   "t0": 22.84,
+   "t1": 23.84,
+   "dur": 1,
+   "after": 62
+  },
+  {
+   "t0": 36.46,
+   "t1": 36.9,
+   "dur": 0.44,
+   "after": 93
+  },
+  {
+   "t0": 38.88,
+   "t1": 39.72,
+   "dur": 0.84,
+   "after": 98
+  },
+  {
+   "t0": 42.6,
+   "t1": 42.9,
+   "dur": 0.3,
+   "after": 106
+  },
+  {
+   "t0": 49.54,
+   "t1": 50.06,
+   "dur": 0.52,
+   "after": 126
+  },
+  {
+   "t0": 50.64,
+   "t1": 51.18,
+   "dur": 0.54,
+   "after": 128
+  },
+  {
+   "t0": 54.34,
+   "t1": 54.96,
+   "dur": 0.62,
+   "after": 139
+  },
+  {
+   "t0": 58.38,
+   "t1": 59.08,
+   "dur": 0.7,
+   "after": 146
+  },
+  {
+   "t0": 62.44,
+   "t1": 62.9,
+   "dur": 0.46,
+   "after": 154
+  },
+  {
+   "t0": 65.64,
+   "t1": 66.14,
+   "dur": 0.5,
+   "after": 162
+  },
+  {
+   "t0": 69.42,
+   "t1": 69.9,
+   "dur": 0.48,
+   "after": 174
+  },
+  {
+   "t0": 70.52,
+   "t1": 70.94,
+   "dur": 0.42,
+   "after": 177
+  },
+  {
+   "t0": 72.86,
+   "t1": 73.32,
+   "dur": 0.46,
+   "after": 181
+  },
+  {
+   "t0": 73.66,
+   "t1": 74.12,
+   "dur": 0.46,
+   "after": 183
+  },
+  {
+   "t0": 77.08,
+   "t1": 77.36,
+   "dur": 0.28,
+   "after": 190
+  },
+  {
+   "t0": 83.54,
+   "t1": 83.96,
+   "dur": 0.42,
+   "after": 204
+  },
+  {
+   "t0": 85.1,
+   "t1": 85.48,
+   "dur": 0.38,
+   "after": 207
+  },
+  {
+   "t0": 90.06,
+   "t1": 90.52,
+   "dur": 0.46,
+   "after": 218
+  },
+  {
+   "t0": 91.78,
+   "t1": 92.18,
+   "dur": 0.4,
+   "after": 222
+  },
+  {
+   "t0": 94.34,
+   "t1": 94.84,
+   "dur": 0.5,
+   "after": 229
+  },
+  {
+   "t0": 97.14,
+   "t1": 97.68,
+   "dur": 0.54,
+   "after": 238
+  },
+  {
+   "t0": 99.86,
+   "t1": 100.26,
+   "dur": 0.4,
+   "after": 246
+  },
+  {
+   "t0": 102.08,
+   "t1": 102.44,
+   "dur": 0.36,
+   "after": 251
+  },
+  {
+   "t0": 104.52,
+   "t1": 104.9,
+   "dur": 0.38,
+   "after": 257
+  },
+  {
+   "t0": 112.94,
+   "t1": 113.52,
+   "dur": 0.58,
+   "after": 275
+  },
+  {
+   "t0": 113.92,
+   "t1": 114.26,
+   "dur": 0.34,
+   "after": 277
+  },
+  {
+   "t0": 116.62,
+   "t1": 117.14,
+   "dur": 0.52,
+   "after": 287
+  },
+  {
+   "t0": 121.74,
+   "t1": 122.14,
+   "dur": 0.4,
+   "after": 300
+  },
+  {
+   "t0": 124.12,
+   "t1": 124.68,
+   "dur": 0.56,
+   "after": 306
+  },
+  {
+   "t0": 127.8,
+   "t1": 128.26,
+   "dur": 0.46,
+   "after": 318
+  },
+  {
+   "t0": 132.54,
+   "t1": 132.86,
+   "dur": 0.32,
+   "after": 330
+  },
+  {
+   "t0": 133.28,
+   "t1": 133.64,
+   "dur": 0.36,
+   "after": 331
+  },
+  {
+   "t0": 135.28,
+   "t1": 135.88,
+   "dur": 0.6,
+   "after": 335
+  },
+  {
+   "t0": 136.84,
+   "t1": 137.5,
+   "dur": 0.66,
+   "after": 340
+  }
+ ],
+ "numbers": [
+  {
+   "i": 43,
+   "w": "una",
+   "t0": 14.76
+  },
+  {
+   "i": 62,
+   "w": "1944,",
+   "t0": 22.02
+  },
+  {
+   "i": 65,
+   "w": "44",
+   "t0": 24.54
+  },
+  {
+   "i": 123,
+   "w": "35",
+   "t0": 47.8
+  },
+  {
+   "i": 146,
+   "w": "1971,",
+   "t0": 57.32
+  },
+  {
+   "i": 152,
+   "w": "una",
+   "t0": 60.92
+  },
+  {
+   "i": 187,
+   "w": "tenía",
+   "t0": 75.08
+  },
+  {
+   "i": 188,
+   "w": "una",
+   "t0": 75.4
+  },
+  {
+   "i": 205,
+   "w": "millones",
+   "t0": 83.96
+  },
+  {
+   "i": 257,
+   "w": "2026,",
+   "t0": 103.64
+  },
+  {
+   "i": 260,
+   "w": "56,7",
+   "t0": 105.88
+  },
+  {
+   "i": 275,
+   "w": "mitad.",
+   "t0": 112.7
+  }
+ ],
+ "words": 351
+}

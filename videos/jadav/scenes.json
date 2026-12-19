@@ -1,0 +1,635 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D: Jadav Payeng (1979, 16 años) planta bambú en un arenal junto al río Brahmaputra tras ver serpientes muertas por falta de sombra; décadas después, el bosque Molai: unas 550 hectáreas con elefantes, ciervos y rinocerontes.",
+ "music": {
+  "bpm": 76,
+  "key": "G"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "wonder",
+   "label": "HISTORIA REAL",
+   "title": "¿Un bosque donde solo había arena?",
+   "highlight": "bosque",
+   "keys": [
+    {
+     "id": "brote",
+     "at": 5,
+     "sfx": "pop",
+     "t": 1.54
+    },
+    {
+     "id": "bosque",
+     "at": 7,
+     "sfx": "whoosh",
+     "t": 2.06
+    },
+    {
+     "id": "arena",
+     "at": 12,
+     "sfx": "impact",
+     "t": 4.02
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 0,
+   "t1": 5.11
+  },
+  {
+   "id": "imposible",
+   "from": 14,
+   "type": "question",
+   "mood": "curious",
+   "label": "HISTORIA REAL",
+   "title": "Parece imposible, pero ocurrió",
+   "highlight": "imposible",
+   "keys": [
+    {
+     "id": "imp",
+     "at": 17,
+     "t": 6.24
+    },
+    {
+     "id": "ocurrio",
+     "at": 19,
+     "sfx": "hit",
+     "t": 7.48
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 5.11,
+   "t1": 8.65
+  },
+  {
+   "id": "n1979",
+   "from": 22,
+   "type": "stat",
+   "mood": "curious",
+   "label": "1979",
+   "title": "Un adolescente de 16 años",
+   "highlight": "años",
+   "keys": [
+    {
+     "id": "n1979",
+     "at": 23,
+     "sfx": "impact",
+     "t": 9.1
+    },
+    {
+     "id": "n16",
+     "at": 28,
+     "sfx": "pop",
+     "t": 12.14
+    },
+    {
+     "id": "jadav",
+     "at": 31,
+     "sfx": "shimmer",
+     "t": 13.56
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 8.65,
+   "t1": 14.6
+  },
+  {
+   "id": "rio",
+   "from": 33,
+   "type": "map",
+   "mood": "calm",
+   "label": "1979",
+   "title": "Junto al río Brahmaputra",
+   "highlight": "río",
+   "keys": [
+    {
+     "id": "arena",
+     "at": 37,
+     "t": 16.1
+    },
+    {
+     "id": "rio",
+     "at": 41,
+     "sfx": "whoosh",
+     "t": 17.3
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 14.6,
+   "t1": 19.01
+  },
+  {
+   "id": "impactado",
+   "from": 45,
+   "type": "object",
+   "mood": "tense",
+   "label": "1979",
+   "title": "Algo que lo dejó impactado",
+   "highlight": "impactado",
+   "keys": [
+    {
+     "id": "encontro",
+     "at": 46,
+     "sfx": "thump",
+     "t": 19.72
+    },
+    {
+     "id": "imp",
+     "at": 52,
+     "sfx": "hit",
+     "t": 21.84
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 19.01,
+   "t1": 22.87
+  },
+  {
+   "id": "serpientes",
+   "from": 53,
+   "type": "object",
+   "mood": "dark",
+   "label": "1979",
+   "title": "Serpientes muertas sobre la arena",
+   "highlight": "serpientes",
+   "keys": [
+    {
+     "id": "serp",
+     "at": 55,
+     "sfx": "thump",
+     "t": 24.02
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 22.87,
+   "t1": 25.74
+  },
+  {
+   "id": "inundaciones",
+   "from": 60,
+   "type": "process",
+   "mood": "sad",
+   "label": "1979",
+   "title": "Las inundaciones las arrastraron",
+   "highlight": "inundaciones",
+   "keys": [
+    {
+     "id": "inund",
+     "at": 61,
+     "sfx": "whoosh",
+     "t": 26.44
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 25.74,
+   "t1": 29.28
+  },
+  {
+   "id": "calor",
+   "from": 68,
+   "type": "process",
+   "mood": "sad",
+   "label": "1979",
+   "title": "Murieron por el calor",
+   "highlight": "calor",
+   "keys": [
+    {
+     "id": "arboles",
+     "at": 71,
+     "t": 29.9
+    },
+    {
+     "id": "calor",
+     "at": 76,
+     "sfx": "thump",
+     "t": 32.24
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 29.28,
+   "t1": 32.99
+  },
+  {
+   "id": "decidio",
+   "from": 78,
+   "type": "object",
+   "mood": "epic",
+   "label": "LA DECISIÓN",
+   "title": "Tenía que hacer algo",
+   "highlight": "algo",
+   "keys": [
+    {
+     "id": "dec",
+     "at": 79,
+     "sfx": "hit",
+     "t": 33.58
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 32.99,
+   "t1": 35.27
+  },
+  {
+   "id": "brotes",
+   "from": 85,
+   "type": "process",
+   "mood": "wonder",
+   "label": "LA DECISIÓN",
+   "title": "20 pequeños brotes de bambú",
+   "highlight": "brotes",
+   "keys": [
+    {
+     "id": "n20",
+     "at": 89,
+     "sfx": "pop",
+     "t": 37.16
+    },
+    {
+     "id": "brotes",
+     "at": 91,
+     "sfx": "shimmer",
+     "t": 37.98
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 35.27,
+   "t1": 38.93
+  },
+  {
+   "id": "increible",
+   "from": 94,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA DECISIÓN",
+   "title": "Lo más increíble vino después",
+   "highlight": "increíble",
+   "keys": [
+    {
+     "id": "inc",
+     "at": 97,
+     "sfx": "whoosh",
+     "t": 39.88
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 38.93,
+   "t1": 41.39
+  },
+  {
+   "id": "proyecto",
+   "from": 100,
+   "type": "process",
+   "mood": "calm",
+   "label": "DÉCADAS",
+   "title": "Un proyecto de reforestación",
+   "highlight": "reforestación",
+   "keys": [
+    {
+     "id": "ref",
+     "at": 105,
+     "t": 42.98
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 41.39,
+   "t1": 44.71
+  },
+  {
+   "id": "marcharon",
+   "from": 109,
+   "type": "object",
+   "mood": "sad",
+   "label": "DÉCADAS",
+   "title": "Los demás se marcharon",
+   "highlight": "marcharon",
+   "keys": [
+    {
+     "id": "marcha",
+     "at": 112,
+     "t": 45.9
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 44.71,
+   "t1": 46.79
+  },
+  {
+   "id": "quedarse",
+   "from": 114,
+   "type": "object",
+   "mood": "epic",
+   "label": "DÉCADAS",
+   "title": "Jadav decidió quedarse",
+   "highlight": "quedarse",
+   "keys": [
+    {
+     "id": "queda",
+     "at": 116,
+     "sfx": "impact",
+     "t": 47.86
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 46.79,
+   "t1": 48.67
+  },
+  {
+   "id": "dia",
+   "from": 117,
+   "type": "process",
+   "mood": "calm",
+   "label": "DÉCADAS",
+   "title": "Día tras día",
+   "highlight": "Día",
+   "keys": [
+    {
+     "id": "dia",
+     "at": 117,
+     "t": 48.92
+    },
+    {
+     "id": "planta",
+     "at": 121,
+     "sfx": "pop",
+     "t": 50.32
+    },
+    {
+     "id": "riega",
+     "at": 127,
+     "t": 53.04
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 48.67,
+   "t1": 54.61
+  },
+  {
+   "id": "anos",
+   "from": 131,
+   "type": "process",
+   "mood": "wonder",
+   "label": "DÉCADAS",
+   "title": "Pasaron los años",
+   "highlight": "años",
+   "keys": [
+    {
+     "id": "anos",
+     "at": 133,
+     "sfx": "riser",
+     "t": 55.44
+    },
+    {
+     "id": "trans",
+     "at": 143,
+     "sfx": "shimmer",
+     "t": 59
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 54.61,
+   "t1": 60.75
+  },
+  {
+   "id": "vida",
+   "from": 146,
+   "type": "process",
+   "mood": "triumphant",
+   "label": "EL REGRESO",
+   "title": "Llegaron las aves y los animales",
+   "highlight": "aves",
+   "keys": [
+    {
+     "id": "crecen",
+     "at": 148,
+     "t": 61.58
+    },
+    {
+     "id": "aves",
+     "at": 151,
+     "sfx": "pop",
+     "t": 63.18
+    },
+    {
+     "id": "animales",
+     "at": 155,
+     "t": 64.5
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 60.75,
+   "t1": 65.27
+  },
+  {
+   "id": "molai",
+   "from": 156,
+   "type": "object",
+   "mood": "epic",
+   "label": "EL BOSQUE",
+   "title": "Un enorme bosque: Molai",
+   "highlight": "bosque",
+   "keys": [
+    {
+     "id": "conv",
+     "at": 162,
+     "sfx": "whoosh",
+     "t": 67.32
+    },
+    {
+     "id": "bosque",
+     "at": 166,
+     "sfx": "impact",
+     "t": 68.44
+    },
+    {
+     "id": "molai",
+     "at": 169,
+     "t": 69.64
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 65.27,
+   "t1": 70.79
+  },
+  {
+   "id": "hectareas",
+   "from": 171,
+   "type": "stat",
+   "mood": "epic",
+   "label": "EL BOSQUE",
+   "title": "550 hectáreas de bosque",
+   "highlight": "hectáreas",
+   "keys": [
+    {
+     "id": "n550",
+     "at": 172,
+     "sfx": "impact",
+     "t": 71.8
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 70.79,
+   "t1": 74.72
+  },
+  {
+   "id": "animales",
+   "from": 177,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL BOSQUE",
+   "title": "Elefantes, ciervos y rinocerontes",
+   "highlight": "elefantes",
+   "keys": [
+    {
+     "id": "ele",
+     "at": 183,
+     "sfx": "thump",
+     "t": 76.82
+    },
+    {
+     "id": "ciervos",
+     "at": 184,
+     "t": 77.86
+    },
+    {
+     "id": "rino",
+     "at": 185,
+     "t": 78.72
+    },
+    {
+     "id": "otros",
+     "at": 188,
+     "t": 80.12
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 74.72,
+   "t1": 81.39
+  },
+  {
+   "id": "sombra",
+   "from": 190,
+   "type": "object",
+   "mood": "sad",
+   "label": "EL HOMBRE",
+   "title": "Solo quería dar sombra",
+   "highlight": "sombra",
+   "keys": [
+    {
+     "id": "adol",
+     "at": 191,
+     "t": 82.04
+    },
+    {
+     "id": "murieran",
+     "at": 199,
+     "t": 84.68
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 81.39,
+   "t1": 86.37
+  },
+  {
+   "id": "reforestadores",
+   "from": 204,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "EL HOMBRE",
+   "title": "Uno de los más conocidos de la India",
+   "highlight": "India",
+   "keys": [
+    {
+     "id": "ref",
+     "at": 210,
+     "sfx": "shimmer",
+     "t": 88.6
+    },
+    {
+     "id": "india",
+     "at": 215,
+     "t": 90.58
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 86.37,
+   "t1": 91.33
+  },
+  {
+   "id": "final",
+   "from": 216,
+   "type": "closing",
+   "mood": "triumphant",
+   "label": "EL HOMBRE",
+   "title": "La decisión de no rendirse",
+   "highlight": "rendirse",
+   "keys": [
+    {
+     "id": "arboles",
+     "at": 222,
+     "sfx": "pop",
+     "t": 93.34
+    },
+    {
+     "id": "rendirse",
+     "at": 228,
+     "sfx": "impact",
+     "t": 95.34
+    }
+   ],
+   "ambience": [
+    "forest"
+   ],
+   "t0": 91.33,
+   "t1": 98.168
+  }
+ ],
+ "duration": 98.168
+}

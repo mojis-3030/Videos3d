@@ -1,0 +1,943 @@
+{
+ "duration": 159.112,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 1.36,
+   "from": 0,
+   "to": 2,
+   "text": "El Paso Dyatlov.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 2.18,
+   "t1": 3.28,
+   "from": 3,
+   "to": 4,
+   "text": "Nueve excursionistas,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 3.9,
+   "t1": 4.88,
+   "from": 5,
+   "to": 7,
+   "text": "una tienda rajada",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 5.26,
+   "t1": 7.74,
+   "from": 8,
+   "to": 14,
+   "text": "y una noche que nadie pudo explicar.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 8.56,
+   "t1": 14.1,
+   "from": 15,
+   "to": 32,
+   "text": "¿Qué tendría que pasar para que salieras de tu tienda en plena nieve a 30 grados bajo cero,",
+   "question": true
+  },
+  {
+   "n": 6,
+   "t0": 14.5,
+   "t1": 16.38,
+   "from": 33,
+   "to": 37,
+   "text": "sin abrigo y sin zapatos?",
+   "question": true
+  },
+  {
+   "n": 7,
+   "t0": 17.7,
+   "t1": 18.82,
+   "from": 38,
+   "to": 39,
+   "text": "Montes Urales,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 19.3,
+   "t1": 20.14,
+   "from": 40,
+   "to": 41,
+   "text": "Unión Soviética,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 20.58,
+   "t1": 22.28,
+   "from": 42,
+   "to": 44,
+   "text": "febrero de 1959.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 23.54,
+   "t1": 24.58,
+   "from": 45,
+   "to": 48,
+   "text": "Un grupo de jóvenes,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 25.02,
+   "t1": 31.32,
+   "from": 49,
+   "to": 67,
+   "text": "casi todos estudiantes del Instituto Politécnico de los Urales, salió a una ruta de esquí de montaña muy difícil.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 31.96,
+   "t1": 34.68,
+   "from": 68,
+   "to": 74,
+   "text": "Los guiaba Igor Dyatlov, de 23 años.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 35.3,
+   "t1": 37.6,
+   "from": 75,
+   "to": 80,
+   "text": "Eran expertos, sabían lo que hacían.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 38.26,
+   "t1": 39.56,
+   "from": 81,
+   "to": 84,
+   "text": "Al principio eran 10,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 40.14,
+   "t1": 41.12,
+   "from": 85,
+   "to": 88,
+   "text": "pero uno de ellos,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 41.46,
+   "t1": 42.02,
+   "from": 89,
+   "to": 90,
+   "text": "Yuri Yudin,",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 42.44,
+   "t1": 44.22,
+   "from": 91,
+   "to": 96,
+   "text": "se enfermó y tuvo que regresar.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 45.1,
+   "t1": 46.96,
+   "from": 97,
+   "to": 102,
+   "text": "Esa despedida le salvó la vida.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 47.76,
+   "t1": 49.72,
+   "from": 103,
+   "to": 107,
+   "text": "Los otros 9 nunca volvieron.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 50.6,
+   "t1": 52.96,
+   "from": 108,
+   "to": 116,
+   "text": "Cuando los equipos de búsqueda llegaron a la ladera,",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 53.36,
+   "t1": 55.98,
+   "from": 117,
+   "to": 124,
+   "text": "encontraron la tienda medio enterrada en la nieve.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 56.41,
+   "t1": 58.94,
+   "from": 125,
+   "to": 131,
+   "text": "Y aquí aparece el primer detalle inquietante.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 59.52,
+   "t1": 62.44,
+   "from": 132,
+   "to": 137,
+   "text": "La lona estaba cortada desde dentro.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 63.3,
+   "t1": 66.64,
+   "from": 138,
+   "to": 148,
+   "text": "Las botas, la comida y los abrigos seguían en su sitio.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 67.26,
+   "t1": 70.72,
+   "from": 149,
+   "to": 159,
+   "text": "Las huellas mostraban que el grupo había bajado la montaña caminando,",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 71.12,
+   "t1": 73.4,
+   "from": 160,
+   "to": 165,
+   "text": "muchos descalzos o solo con calcetines.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 74.2,
+   "t1": 76.7,
+   "from": 166,
+   "to": 172,
+   "text": "Pero lo peor todavía no había ocurrido.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 77.3,
+   "t1": 82.26,
+   "from": 173,
+   "to": 188,
+   "text": "Los primeros cuerpos aparecieron cerca de un cedro, junto a los restos de una pequeña fogata.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 82.84,
+   "t1": 83.18,
+   "from": 189,
+   "to": 189,
+   "text": "Otros,",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 83.5,
+   "t1": 86.74,
+   "from": 190,
+   "to": 200,
+   "text": "entre el árbol y la tienda, como si hubieran intentado volver.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 87.46,
+   "t1": 90.02,
+   "from": 201,
+   "to": 208,
+   "text": "Los últimos cuatro no se encontraron hasta mayo,",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 90.32,
+   "t1": 91.74,
+   "from": 209,
+   "to": 214,
+   "text": "en un barranco bajo la nieve.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 92.28,
+   "t1": 94.16,
+   "from": 215,
+   "to": 219,
+   "text": "Algunos tenían heridas muy graves,",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 94.54,
+   "t1": 96.28,
+   "from": 220,
+   "to": 226,
+   "text": "como las que deja un golpe enorme,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 96.86,
+   "t1": 98.46,
+   "from": 227,
+   "to": 231,
+   "text": "pero sin marcas por fuera.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 99.24,
+   "t1": 103.82,
+   "from": 232,
+   "to": 245,
+   "text": "La investigación soviética cerró el caso con una frase que solo aumentó el misterio.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 104.34,
+   "t1": 107.5,
+   "from": 246,
+   "to": 251,
+   "text": "Murieron por una fuerza natural irresistible.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 108.18,
+   "t1": 109.28,
+   "from": 252,
+   "to": 254,
+   "text": "¿Qué significaba eso?",
+   "question": true
+  },
+  {
+   "n": 39,
+   "t0": 109.92,
+   "t1": 112.4,
+   "from": 255,
+   "to": 262,
+   "text": "Con los años aparecieron teorías de todo tipo.",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 112.4,
+   "t1": 113.56,
+   "from": 263,
+   "to": 263,
+   "text": "Militares,",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 113.84,
+   "t1": 114.7,
+   "from": 264,
+   "to": 265,
+   "text": "pruebas secretas,",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 115.06,
+   "t1": 115.94,
+   "from": 266,
+   "to": 269,
+   "text": "luces en el cielo,",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 116.42,
+   "t1": 118.42,
+   "from": 270,
+   "to": 274,
+   "text": "incluso criaturas de la montaña.",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 118.94,
+   "t1": 123.12,
+   "from": 275,
+   "to": 287,
+   "text": "Pero una cosa es una teoría, y otra muy distinta es una prueba.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 123.76,
+   "t1": 124.48,
+   "from": 288,
+   "to": 289,
+   "text": "En 2020,",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 124.94,
+   "t1": 130.62,
+   "from": 290,
+   "to": 307,
+   "text": "la Fiscalía rusa revisó el caso y concluyó que la causa más probable fue una avalancha de placa,",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 131.12,
+   "t1": 133.9,
+   "from": 308,
+   "to": 319,
+   "text": "un bloque de nieve que se desliza de golpe sobre la tienda.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 134.5,
+   "t1": 135.32,
+   "from": 320,
+   "to": 321,
+   "text": "En 2021,",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 135.78,
+   "t1": 139.34,
+   "from": 322,
+   "to": 331,
+   "text": "un estudio científico mostró cómo podía ocurrir en esa pendiente.",
+   "question": false
+  },
+  {
+   "n": 50,
+   "t0": 139.92,
+   "t1": 140.56,
+   "from": 332,
+   "to": 333,
+   "text": "Aun así,",
+   "question": false
+  },
+  {
+   "n": 51,
+   "t0": 140.98,
+   "t1": 143.1,
+   "from": 334,
+   "to": 339,
+   "text": "muchos todavía no aceptan esa respuesta.",
+   "question": false
+  },
+  {
+   "n": 52,
+   "t0": 144.08,
+   "t1": 149.08,
+   "from": 340,
+   "to": 354,
+   "text": "Nueve jóvenes cortaron su propia tienda para escapar de algo en medio de la noche.",
+   "question": false
+  },
+  {
+   "n": 53,
+   "t0": 149.78,
+   "t1": 151.9,
+   "from": 355,
+   "to": 361,
+   "text": "¿Fue la nieve o fue otra cosa?",
+   "question": true
+  },
+  {
+   "n": 54,
+   "t0": 152.8,
+   "t1": 154.14,
+   "from": 362,
+   "to": 366,
+   "text": "Y si fue una avalancha,",
+   "question": false
+  },
+  {
+   "n": 55,
+   "t0": 154.68,
+   "t1": 156.74,
+   "from": 367,
+   "to": 372,
+   "text": "¿por qué casi nadie se convenció?",
+   "question": true
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 1.36,
+   "t1": 2.18,
+   "dur": 0.82,
+   "after": 2
+  },
+  {
+   "t0": 3.28,
+   "t1": 3.9,
+   "dur": 0.62,
+   "after": 4
+  },
+  {
+   "t0": 4.88,
+   "t1": 5.26,
+   "dur": 0.38,
+   "after": 7
+  },
+  {
+   "t0": 7.74,
+   "t1": 8.56,
+   "dur": 0.82,
+   "after": 14
+  },
+  {
+   "t0": 14.1,
+   "t1": 14.5,
+   "dur": 0.4,
+   "after": 32
+  },
+  {
+   "t0": 16.38,
+   "t1": 17.7,
+   "dur": 1.32,
+   "after": 37
+  },
+  {
+   "t0": 18.82,
+   "t1": 19.3,
+   "dur": 0.48,
+   "after": 39
+  },
+  {
+   "t0": 20.14,
+   "t1": 20.58,
+   "dur": 0.44,
+   "after": 41
+  },
+  {
+   "t0": 22.28,
+   "t1": 23.54,
+   "dur": 1.26,
+   "after": 44
+  },
+  {
+   "t0": 24.58,
+   "t1": 25.02,
+   "dur": 0.44,
+   "after": 48
+  },
+  {
+   "t0": 31.32,
+   "t1": 31.96,
+   "dur": 0.64,
+   "after": 67
+  },
+  {
+   "t0": 34.68,
+   "t1": 35.3,
+   "dur": 0.62,
+   "after": 74
+  },
+  {
+   "t0": 37.6,
+   "t1": 38.26,
+   "dur": 0.66,
+   "after": 80
+  },
+  {
+   "t0": 39.56,
+   "t1": 40.14,
+   "dur": 0.58,
+   "after": 84
+  },
+  {
+   "t0": 41.12,
+   "t1": 41.46,
+   "dur": 0.34,
+   "after": 88
+  },
+  {
+   "t0": 42.02,
+   "t1": 42.44,
+   "dur": 0.42,
+   "after": 90
+  },
+  {
+   "t0": 44.22,
+   "t1": 45.1,
+   "dur": 0.88,
+   "after": 96
+  },
+  {
+   "t0": 46.96,
+   "t1": 47.76,
+   "dur": 0.8,
+   "after": 102
+  },
+  {
+   "t0": 49.72,
+   "t1": 50.6,
+   "dur": 0.88,
+   "after": 107
+  },
+  {
+   "t0": 52.96,
+   "t1": 53.36,
+   "dur": 0.4,
+   "after": 116
+  },
+  {
+   "t0": 55.98,
+   "t1": 56.41,
+   "dur": 0.43,
+   "after": 124
+  },
+  {
+   "t0": 58.94,
+   "t1": 59.52,
+   "dur": 0.58,
+   "after": 131
+  },
+  {
+   "t0": 62.44,
+   "t1": 63.3,
+   "dur": 0.86,
+   "after": 137
+  },
+  {
+   "t0": 66.64,
+   "t1": 67.26,
+   "dur": 0.62,
+   "after": 148
+  },
+  {
+   "t0": 70.72,
+   "t1": 71.12,
+   "dur": 0.4,
+   "after": 159
+  },
+  {
+   "t0": 73.4,
+   "t1": 74.2,
+   "dur": 0.8,
+   "after": 165
+  },
+  {
+   "t0": 76.7,
+   "t1": 77.3,
+   "dur": 0.6,
+   "after": 172
+  },
+  {
+   "t0": 82.26,
+   "t1": 82.84,
+   "dur": 0.58,
+   "after": 188
+  },
+  {
+   "t0": 83.18,
+   "t1": 83.5,
+   "dur": 0.32,
+   "after": 189
+  },
+  {
+   "t0": 86.74,
+   "t1": 87.46,
+   "dur": 0.72,
+   "after": 200
+  },
+  {
+   "t0": 90.02,
+   "t1": 90.32,
+   "dur": 0.3,
+   "after": 208
+  },
+  {
+   "t0": 91.74,
+   "t1": 92.28,
+   "dur": 0.54,
+   "after": 214
+  },
+  {
+   "t0": 94.16,
+   "t1": 94.54,
+   "dur": 0.38,
+   "after": 219
+  },
+  {
+   "t0": 96.28,
+   "t1": 96.86,
+   "dur": 0.58,
+   "after": 226
+  },
+  {
+   "t0": 98.46,
+   "t1": 99.24,
+   "dur": 0.78,
+   "after": 231
+  },
+  {
+   "t0": 103.82,
+   "t1": 104.34,
+   "dur": 0.52,
+   "after": 245
+  },
+  {
+   "t0": 107.5,
+   "t1": 108.18,
+   "dur": 0.68,
+   "after": 251
+  },
+  {
+   "t0": 109.28,
+   "t1": 109.92,
+   "dur": 0.64,
+   "after": 254
+  },
+  {
+   "t0": 113.56,
+   "t1": 113.84,
+   "dur": 0.28,
+   "after": 263
+  },
+  {
+   "t0": 114.7,
+   "t1": 115.06,
+   "dur": 0.36,
+   "after": 265
+  },
+  {
+   "t0": 115.94,
+   "t1": 116.42,
+   "dur": 0.48,
+   "after": 269
+  },
+  {
+   "t0": 118.42,
+   "t1": 118.94,
+   "dur": 0.52,
+   "after": 274
+  },
+  {
+   "t0": 123.12,
+   "t1": 123.76,
+   "dur": 0.64,
+   "after": 287
+  },
+  {
+   "t0": 124.48,
+   "t1": 124.94,
+   "dur": 0.46,
+   "after": 289
+  },
+  {
+   "t0": 130.62,
+   "t1": 131.12,
+   "dur": 0.5,
+   "after": 307
+  },
+  {
+   "t0": 133.9,
+   "t1": 134.5,
+   "dur": 0.6,
+   "after": 319
+  },
+  {
+   "t0": 135.32,
+   "t1": 135.78,
+   "dur": 0.46,
+   "after": 321
+  },
+  {
+   "t0": 139.34,
+   "t1": 139.92,
+   "dur": 0.58,
+   "after": 331
+  },
+  {
+   "t0": 140.56,
+   "t1": 140.98,
+   "dur": 0.42,
+   "after": 333
+  },
+  {
+   "t0": 143.1,
+   "t1": 144.08,
+   "dur": 0.98,
+   "after": 339
+  },
+  {
+   "t0": 149.08,
+   "t1": 149.78,
+   "dur": 0.7,
+   "after": 354
+  },
+  {
+   "t0": 151.9,
+   "t1": 152.8,
+   "dur": 0.9,
+   "after": 361
+  },
+  {
+   "t0": 154.14,
+   "t1": 154.68,
+   "dur": 0.54,
+   "after": 366
+  }
+ ],
+ "numbers": [
+  {
+   "i": 3,
+   "w": "Nueve",
+   "t0": 2.18
+  },
+  {
+   "i": 5,
+   "w": "una",
+   "t0": 3.9
+  },
+  {
+   "i": 9,
+   "w": "una",
+   "t0": 5.64
+  },
+  {
+   "i": 29,
+   "w": "30",
+   "t0": 12.6
+  },
+  {
+   "i": 32,
+   "w": "cero,",
+   "t0": 13.62
+  },
+  {
+   "i": 44,
+   "w": "1959.",
+   "t0": 21.26
+  },
+  {
+   "i": 60,
+   "w": "una",
+   "t0": 29.12
+  },
+  {
+   "i": 73,
+   "w": "23",
+   "t0": 33.88
+  },
+  {
+   "i": 84,
+   "w": "10,",
+   "t0": 39.3
+  },
+  {
+   "i": 86,
+   "w": "uno",
+   "t0": 40.4
+  },
+  {
+   "i": 105,
+   "w": "9",
+   "t0": 48.14
+  },
+  {
+   "i": 186,
+   "w": "una",
+   "t0": 81.24
+  },
+  {
+   "i": 203,
+   "w": "cuatro",
+   "t0": 87.92
+  },
+  {
+   "i": 216,
+   "w": "tenían",
+   "t0": 92.78
+  },
+  {
+   "i": 239,
+   "w": "una",
+   "t0": 101.56
+  },
+  {
+   "i": 248,
+   "w": "una",
+   "t0": 105.1
+  },
+  {
+   "i": 276,
+   "w": "una",
+   "t0": 119.2
+  },
+  {
+   "i": 279,
+   "w": "una",
+   "t0": 119.94
+  },
+  {
+   "i": 286,
+   "w": "una",
+   "t0": 122.64
+  },
+  {
+   "i": 289,
+   "w": "2020,",
+   "t0": 124
+  },
+  {
+   "i": 304,
+   "w": "una",
+   "t0": 129.34
+  },
+  {
+   "i": 321,
+   "w": "2021,",
+   "t0": 134.68
+  },
+  {
+   "i": 340,
+   "w": "Nueve",
+   "t0": 144.08
+  },
+  {
+   "i": 365,
+   "w": "una",
+   "t0": 153.3
+  }
+ ],
+ "words": 373
+}

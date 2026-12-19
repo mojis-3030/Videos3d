@@ -1,0 +1,5 @@
+# Trabajo en cola (pedido 18-dic)
+Documental 3D "¿Cómo comprar una casa de 200.000 $ con 40.000 $?" — empezar EN CUANTO termine el video del dólar (videos/dolar → DOLAR_DOCUMENTAL_2D_FINAL.mp4).
+Audio: original/audio-completo.mp3 (ElevenLabs v4, Nathaniel). Estilo 3d, prefijo `ca`.
+10 escenas pedidas: 1 gancho casa moderna exterior→interior + persona con 40.000; 2 billetes en la mesa + 20 % 3D; 3 banco, asesor revisa ingresos/historial/deudas/capacidad → aprobación; 4 barras 200.000 = 40.000 + 160.000; 5 firma, llaves, abre la puerta; 6 alquiler: casa amueblada, inquilino visita y recibe llaves, pago mensual entra en la cuenta; 7 gastos: cuota, impuestos, seguro, mantenimiento, reparaciones, meses sin inquilino; 8 deuda baja y patrimonio sube (subida de precio "no garantizada"); 9 riesgos: luz seria, casa vacía, facturas, propietario preocupado, perder la casa; 10 vuelve a la casa, cámara se aleja, pregunta final.
+Destacar 200.000 / 40.000 / 160.000. Máx 2:59. Guardar como BIENES_RAICES_DOCUMENTAL_3D_FINAL.mp4.

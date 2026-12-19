@@ -1,0 +1,11 @@
+{ "style": "3d", "shots": [
+  { "id": "test-sand", "title": "Isla de arena (1979)", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-mid", "title": "Bosque a medias", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-forest", "title": "Bosque Molai", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-aerial", "title": "Vista aérea", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-grow", "title": "El árbol crece", "duration": 1.5, "snap": [0.3, 1.2] },
+  { "id": "test-animals", "title": "Elefantes y ciervos", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-snakes", "title": "Serpientes", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-face", "title": "Jadav en 3 edades", "duration": 1.5, "snap": [0.8] },
+  { "id": "test-water", "title": "Riego y río", "duration": 1.5, "snap": [0.8] }
+] }

@@ -1,0 +1,972 @@
+{
+ "style": "2.5d_cartoon",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental animado 2.5D (stickman en escenarios 3D por capas): Poon Lim, 133 días solo en una balsa en el Atlántico (1942-1943). Sin violencia gráfica.",
+ "music": {
+  "bpm": 74,
+  "key": "E"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "dark",
+   "label": "HISTORIA REAL",
+   "title": "¿133 días solo en el océano?",
+   "highlight": "días",
+   "keys": [
+    {
+     "id": "hombre",
+     "at": 3,
+     "sfx": "whoosh",
+     "t": 0.78
+    },
+    {
+     "id": "n133",
+     "at": 5,
+     "sfx": "impact",
+     "t": 1.66
+    },
+    {
+     "id": "solo",
+     "at": 8,
+     "sfx": "hit",
+     "t": 3.82
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 0,
+   "t1": 4.56
+  },
+  {
+   "id": "solo",
+   "from": 9,
+   "type": "question",
+   "mood": "tense",
+   "label": "ATLÁNTICO · 1942",
+   "title": "Solo, en una pequeña balsa",
+   "highlight": "balsa",
+   "keys": [
+    {
+     "id": "balsa",
+     "at": 13,
+     "sfx": "thump",
+     "t": 6.08
+    },
+    {
+     "id": "oceano",
+     "at": 17,
+     "sfx": "whoosh",
+     "t": 7.26
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 4.56,
+   "t1": 8.21
+  },
+  {
+   "id": "nombre",
+   "from": 18,
+   "type": "object",
+   "mood": "calm",
+   "label": "EL MARINERO",
+   "title": "Su nombre: Poon Lim",
+   "highlight": "Poon",
+   "keys": [
+    {
+     "id": "poon",
+     "at": 21,
+     "sfx": "pop",
+     "t": 9.32
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 8.21,
+   "t1": 10.19
+  },
+  {
+   "id": "marinero",
+   "from": 23,
+   "type": "object",
+   "mood": "calm",
+   "label": "SEGUNDA GUERRA MUNDIAL",
+   "title": "Un mercante británico",
+   "highlight": "británico",
+   "keys": [
+    {
+     "id": "marinero",
+     "at": 24,
+     "t": 10.72
+    },
+    {
+     "id": "britanico",
+     "at": 32,
+     "sfx": "pop",
+     "t": 12.92
+    },
+    {
+     "id": "guerra",
+     "at": 36,
+     "sfx": "thump",
+     "t": 14.34
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 10.19,
+   "t1": 15.41
+  },
+  {
+   "id": "hundio",
+   "from": 38,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL ATAQUE",
+   "title": "Su barco se hundió",
+   "highlight": "hundió",
+   "keys": [
+    {
+     "id": "hundio",
+     "at": 43,
+     "sfx": "impact",
+     "t": 17.06
+    },
+    {
+     "id": "atlantico",
+     "at": 47,
+     "sfx": "thump",
+     "t": 18.02
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 15.41,
+   "t1": 18.89
+  },
+  {
+   "id": "minutos",
+   "from": 48,
+   "type": "object",
+   "mood": "tense",
+   "label": "EN MINUTOS",
+   "title": "Al agua en minutos",
+   "highlight": "minutos",
+   "keys": [
+    {
+     "id": "minutos",
+     "at": 51,
+     "sfx": "hit",
+     "t": 19.7
+    },
+    {
+     "id": "termino",
+     "at": 53,
+     "sfx": "whoosh",
+     "t": 20.68
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 18.89,
+   "t1": 21.73
+  },
+  {
+   "id": "lejos",
+   "from": 57,
+   "type": "object",
+   "mood": "dark",
+   "label": "SOLO",
+   "title": "Lejos de cualquier costa",
+   "highlight": "costa",
+   "keys": [
+    {
+     "id": "costa",
+     "at": 60,
+     "sfx": "thump",
+     "t": 22.78
+    },
+    {
+     "id": "sobrevivido",
+     "at": 68,
+     "t": 25.16
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 21.73,
+   "t1": 26.05
+  },
+  {
+   "id": "luchar",
+   "from": 69,
+   "type": "process",
+   "mood": "tense",
+   "label": "LA BALSA",
+   "title": "Horas contra las olas",
+   "highlight": "olas",
+   "keys": [
+    {
+     "id": "olas",
+     "at": 74,
+     "sfx": "whoosh",
+     "t": 27.64
+    },
+    {
+     "id": "encontro",
+     "at": 77,
+     "t": 28.9
+    },
+    {
+     "id": "balsa",
+     "at": 80,
+     "sfx": "impact",
+     "t": 30
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 26.05,
+   "t1": 31.19
+  },
+  {
+   "id": "subio",
+   "from": 83,
+   "type": "object",
+   "mood": "calm",
+   "label": "LAS PROVISIONES",
+   "title": "Agua, galletas y chocolate",
+   "highlight": "galletas",
+   "keys": [
+    {
+     "id": "subio",
+     "at": 83,
+     "sfx": "thump",
+     "t": 31.44
+    },
+    {
+     "id": "provisiones",
+     "at": 92,
+     "sfx": "pop",
+     "t": 34.22
+    },
+    {
+     "id": "agua",
+     "at": 93,
+     "sfx": "pop",
+     "t": 35.3
+    },
+    {
+     "id": "galletas",
+     "at": 94,
+     "sfx": "pop",
+     "t": 36
+    },
+    {
+     "id": "chocolate",
+     "at": 96,
+     "sfx": "pop",
+     "t": 36.78
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 31.19,
+   "t1": 37.53
+  },
+  {
+   "id": "problema",
+   "from": 97,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL PROBLEMA",
+   "title": "No durarían para siempre",
+   "highlight": "siempre",
+   "keys": [
+    {
+     "id": "problema",
+     "at": 100,
+     "sfx": "hit",
+     "t": 38.48
+    },
+    {
+     "id": "siempre",
+     "at": 106,
+     "sfx": "thump",
+     "t": 41.38
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 37.53,
+   "t1": 42.11
+  },
+  {
+   "id": "agotarse",
+   "from": 107,
+   "type": "process",
+   "mood": "sad",
+   "label": "SE AGOTAN",
+   "title": "Conseguir comida por su cuenta",
+   "highlight": "comida",
+   "keys": [
+    {
+     "id": "agotarse",
+     "at": 112,
+     "sfx": "thump",
+     "t": 43.88
+    },
+    {
+     "id": "comida",
+     "at": 119,
+     "sfx": "tick",
+     "t": 46.46
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 42.11,
+   "t1": 47.63
+  },
+  {
+   "id": "increible",
+   "from": 123,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA IDEA",
+   "title": "Algo increíble",
+   "highlight": "increíble",
+   "keys": [
+    {
+     "id": "increible",
+     "at": 126,
+     "sfx": "shimmer",
+     "t": 49.22
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 47.63,
+   "t1": 50.35
+  },
+  {
+   "id": "anzuelo",
+   "from": 127,
+   "type": "process",
+   "mood": "curious",
+   "label": "EL INGENIO",
+   "title": "Un anzuelo con un alambre",
+   "highlight": "anzuelo",
+   "keys": [
+    {
+     "id": "alambre",
+     "at": 129,
+     "sfx": "tick",
+     "t": 51.22
+    },
+    {
+     "id": "linterna",
+     "at": 132,
+     "sfx": "pop",
+     "t": 51.8
+    },
+    {
+     "id": "convirtio",
+     "at": 135,
+     "sfx": "shimmer",
+     "t": 52.74
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 50.35,
+   "t1": 54.04
+  },
+  {
+   "id": "pesca",
+   "from": 139,
+   "type": "process",
+   "mood": "wonder",
+   "label": "LA PESCA",
+   "title": "Una cuerda y a pescar",
+   "highlight": "pesca",
+   "keys": [
+    {
+     "id": "cuerda",
+     "at": 142,
+     "sfx": "whoosh",
+     "t": 55.64
+    },
+    {
+     "id": "pesca",
+     "at": 146,
+     "t": 56.66
+    },
+    {
+     "id": "atrapar",
+     "at": 149,
+     "sfx": "hit",
+     "t": 58.14
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 54.04,
+   "t1": 59.21
+  },
+  {
+   "id": "agua",
+   "from": 151,
+   "type": "object",
+   "mood": "tense",
+   "label": "LA SED",
+   "title": "Todavía necesitaba agua",
+   "highlight": "agua",
+   "keys": [
+    {
+     "id": "necesitaba",
+     "at": 153,
+     "sfx": "thump",
+     "t": 60.16
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 59.21,
+   "t1": 61.31
+  },
+  {
+   "id": "lluvia",
+   "from": 155,
+   "type": "process",
+   "mood": "wonder",
+   "label": "LA LLUVIA",
+   "title": "Recoger agua de lluvia",
+   "highlight": "lluvia",
+   "keys": [
+    {
+     "id": "sed",
+     "at": 159,
+     "t": 62.34
+    },
+    {
+     "id": "lluvia",
+     "at": 168,
+     "sfx": "shimmer",
+     "t": 64.98
+    },
+    {
+     "id": "cubierta",
+     "at": 171,
+     "sfx": "pop",
+     "t": 66.1
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 61.31,
+   "t1": 67.35
+  },
+  {
+   "id": "aves",
+   "from": 175,
+   "type": "object",
+   "mood": "calm",
+   "label": "SOBREVIVIR",
+   "title": "Aves marinas para comer",
+   "highlight": "aves",
+   "keys": [
+    {
+     "id": "aves",
+     "at": 179,
+     "sfx": "whoosh",
+     "t": 69.06
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 67.35,
+   "t1": 70.87
+  },
+  {
+   "id": "batalla",
+   "from": 183,
+   "type": "object",
+   "mood": "tense",
+   "label": "CADA DÍA",
+   "title": "Cada día, una batalla",
+   "highlight": "batalla",
+   "keys": [
+    {
+     "id": "batalla",
+     "at": 188,
+     "sfx": "hit",
+     "t": 72.64
+    },
+    {
+     "id": "quemaba",
+     "at": 191,
+     "sfx": "thump",
+     "t": 74.04
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 70.87,
+   "t1": 75.11
+  },
+  {
+   "id": "tormentas",
+   "from": 194,
+   "type": "object",
+   "mood": "dark",
+   "label": "LAS TORMENTAS",
+   "title": "Un océano sin fin",
+   "highlight": "fin",
+   "keys": [
+    {
+     "id": "tormentas",
+     "at": 195,
+     "sfx": "impact",
+     "t": 75.46
+    },
+    {
+     "id": "sacudian",
+     "at": 196,
+     "sfx": "thump",
+     "t": 75.96
+    },
+    {
+     "id": "oceano",
+     "at": 202,
+     "sfx": "whoosh",
+     "t": 78.22
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 75.11,
+   "t1": 80.29
+  },
+  {
+   "id": "nadie",
+   "from": 207,
+   "type": "object",
+   "mood": "sad",
+   "label": "LO PEOR",
+   "title": "Nadie sabía dónde estaba",
+   "highlight": "Nadie",
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 212,
+     "sfx": "thump",
+     "t": 81.7
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 80.29,
+   "t1": 83.45
+  },
+  {
+   "id": "aviones",
+   "from": 216,
+   "type": "object",
+   "mood": "tense",
+   "label": "UNA ESPERANZA",
+   "title": "Aviones en el cielo",
+   "highlight": "Aviones",
+   "keys": [
+    {
+     "id": "aviones",
+     "at": 222,
+     "sfx": "whoosh",
+     "t": 85.34
+    },
+    {
+     "id": "llamar",
+     "at": 228,
+     "sfx": "hit",
+     "t": 86.98
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 83.45,
+   "t1": 87.95
+  },
+  {
+   "id": "rescataran",
+   "from": 231,
+   "type": "object",
+   "mood": "sad",
+   "label": "NO LO VIERON",
+   "title": "No lo rescataron",
+   "highlight": "rescataron",
+   "keys": [
+    {
+     "id": "no",
+     "at": 232,
+     "sfx": "thump",
+     "t": 88.4
+    },
+    {
+     "id": "rescataran",
+     "at": 236,
+     "t": 89.34
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 87.95,
+   "t1": 90.15
+  },
+  {
+   "id": "luchando",
+   "from": 237,
+   "type": "object",
+   "mood": "epic",
+   "label": "NO SE RINDE",
+   "title": "Siguió luchando",
+   "highlight": "luchando",
+   "keys": [
+    {
+     "id": "siguio",
+     "at": 239,
+     "sfx": "impact",
+     "t": 90.94
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 90.15,
+   "t1": 92.35
+  },
+  {
+   "id": "dias",
+   "from": 241,
+   "type": "process",
+   "mood": "epic",
+   "label": "LOS DÍAS",
+   "title": "Marcaba los días",
+   "highlight": "días",
+   "keys": [
+    {
+     "id": "dias",
+     "at": 243,
+     "sfx": "tick",
+     "t": 93.12
+    },
+    {
+     "id": "comida",
+     "at": 245,
+     "sfx": "pop",
+     "t": 94.1
+    },
+    {
+     "id": "lluvia",
+     "at": 251,
+     "sfx": "pop",
+     "t": 96.22
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 92.35,
+   "t1": 97.15
+  },
+  {
+   "id": "esperando",
+   "from": 254,
+   "type": "object",
+   "mood": "wonder",
+   "label": "HASTA QUE…",
+   "title": "Más de cuatro meses esperando",
+   "highlight": "meses",
+   "keys": [
+    {
+     "id": "algo",
+     "at": 257,
+     "sfx": "shimmer",
+     "t": 98.1
+    },
+    {
+     "id": "meses",
+     "at": 263,
+     "sfx": "pop",
+     "t": 99.68
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 97.15,
+   "t1": 100.97
+  },
+  {
+   "id": "pescadores",
+   "from": 265,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "EL RESCATE",
+   "title": "Pescadores brasileños",
+   "highlight": "brasileños",
+   "keys": [
+    {
+     "id": "pescadores",
+     "at": 266,
+     "sfx": "whoosh",
+     "t": 101.5
+    },
+    {
+     "id": "encontraron",
+     "at": 268,
+     "sfx": "hit",
+     "t": 102.56
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 100.97,
+   "t1": 104.01
+  },
+  {
+   "id": "fecha",
+   "from": 271,
+   "type": "stat",
+   "mood": "triumphant",
+   "label": "BRASIL",
+   "title": "5 de abril de 1943",
+   "highlight": "1943",
+   "keys": [
+    {
+     "id": "n5",
+     "at": 273,
+     "sfx": "pop",
+     "t": 104.58
+    },
+    {
+     "id": "n1943",
+     "at": 277,
+     "sfx": "hit",
+     "t": 105.52
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 104.01,
+   "t1": 107.17
+  },
+  {
+   "id": "n133",
+   "from": 278,
+   "type": "stat",
+   "mood": "epic",
+   "label": "EL RÉCORD",
+   "title": "133 días en el Atlántico",
+   "highlight": "133",
+   "keys": [
+    {
+     "id": "n133",
+     "at": 282,
+     "sfx": "impact",
+     "t": 108.76
+    },
+    {
+     "id": "oceano",
+     "at": 287,
+     "sfx": "whoosh",
+     "t": 110.92
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 107.17,
+   "t1": 111.86
+  },
+  {
+   "id": "ingenio",
+   "from": 289,
+   "type": "process",
+   "mood": "epic",
+   "label": "CÓMO LO LOGRÓ",
+   "title": "Ingenio, paciencia y voluntad",
+   "highlight": "voluntad",
+   "keys": [
+    {
+     "id": "ingenio",
+     "at": 294,
+     "sfx": "pop",
+     "t": 113.8
+    },
+    {
+     "id": "paciencia",
+     "at": 296,
+     "sfx": "pop",
+     "t": 114.72
+    },
+    {
+     "id": "voluntad",
+     "at": 299,
+     "sfx": "pop",
+     "t": 115.84
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 111.86,
+   "t1": 118.31
+  },
+  {
+   "id": "record",
+   "from": 304,
+   "type": "stat",
+   "mood": "triumphant",
+   "label": "GUINNESS",
+   "title": "Una hazaña registrada",
+   "highlight": "hazaña",
+   "keys": [
+    {
+     "id": "hazana",
+     "at": 306,
+     "sfx": "shimmer",
+     "t": 118.88
+    },
+    {
+     "id": "mayor",
+     "at": 311,
+     "sfx": "hit",
+     "t": 120.62
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 118.31,
+   "t1": 122.2
+  },
+  {
+   "id": "deriva",
+   "from": 315,
+   "type": "stat",
+   "mood": "triumphant",
+   "label": "EL MAYOR TIEMPO",
+   "title": "Solo, a la deriva",
+   "highlight": "deriva",
+   "keys": [
+    {
+     "id": "deriva",
+     "at": 321,
+     "sfx": "whoosh",
+     "t": 123.56
+    },
+    {
+     "id": "sola",
+     "at": 324,
+     "sfx": "hit",
+     "t": 124.54
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 122.2,
+   "t1": 125.63
+  },
+  {
+   "id": "esperanza",
+   "from": 326,
+   "type": "closing",
+   "mood": "sad",
+   "label": "LA LECCIÓN",
+   "title": "Cuando no queda esperanza",
+   "highlight": "esperanza",
+   "keys": [
+    {
+     "id": "veces",
+     "at": 328,
+     "t": 126.22
+    },
+    {
+     "id": "esperanza",
+     "at": 335,
+     "sfx": "shimmer",
+     "t": 128.46
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 125.63,
+   "t1": 129.35
+  },
+  {
+   "id": "final",
+   "from": 336,
+   "type": "closing",
+   "mood": "triumphant",
+   "label": "SEGUIR ADELANTE",
+   "title": "Seguir adelante",
+   "highlight": "adelante",
+   "keys": [
+    {
+     "id": "rendirse",
+     "at": 339,
+     "sfx": "thump",
+     "t": 130.38
+    },
+    {
+     "id": "sobrevivir",
+     "at": 341,
+     "sfx": "hit",
+     "t": 131.08
+    },
+    {
+     "id": "adelante",
+     "at": 349,
+     "sfx": "shimmer",
+     "t": 133.74
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 129.35,
+   "t1": 136.464
+  }
+ ],
+ "duration": 136.464
+}

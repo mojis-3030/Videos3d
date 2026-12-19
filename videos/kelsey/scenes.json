@@ -1,0 +1,1046 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Documental 3D emocional: Bob se cae en la nieve la noche del 31 de diciembre de 2016 en Michigan y su golden retriever Kelsey se queda casi 20 horas a su lado, ladrando y dándole calor, hasta que un vecino la oye. Hospital, operación y reencuentro.",
+ "music": {
+  "bpm": 72,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "tense",
+   "label": "HISTORIA REAL",
+   "title": "¿Tu perro, la razón de seguir vivo?",
+   "highlight": "perro",
+   "keys": [
+    {
+     "id": "corre",
+     "at": 4,
+     "sfx": "whoosh",
+     "t": 1.02
+    },
+    {
+     "id": "ojos",
+     "at": 8,
+     "sfx": "thump",
+     "t": 2.22
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 0,
+   "t1": 4.47
+  },
+  {
+   "id": "historia",
+   "from": 14,
+   "type": "question",
+   "mood": "curious",
+   "label": "HISTORIA REAL",
+   "title": "La increíble historia de Kelsey",
+   "highlight": "Kelsey",
+   "keys": [
+    {
+     "id": "kel",
+     "at": 20,
+     "sfx": "pop",
+     "t": 6.68
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 4.47,
+   "t1": 7.39
+  },
+  {
+   "id": "nego",
+   "from": 21,
+   "type": "object",
+   "mood": "wonder",
+   "label": "HISTORIA REAL",
+   "title": "Se negó a abandonarlo",
+   "highlight": "negó",
+   "keys": [
+    {
+     "id": "nego",
+     "at": 25,
+     "sfx": "hit",
+     "t": 8.6
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 7.39,
+   "t1": 10.32
+  },
+  {
+   "id": "perdido",
+   "from": 31,
+   "type": "object",
+   "mood": "dark",
+   "label": "HISTORIA REAL",
+   "title": "Cuando todo parecía perdido",
+   "highlight": "perdido",
+   "keys": [
+    {
+     "id": "todo",
+     "at": 33,
+     "sfx": "whoosh",
+     "t": 11.48
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 10.32,
+   "t1": 13.45
+  },
+  {
+   "id": "fecha",
+   "from": 36,
+   "type": "stat",
+   "mood": "curious",
+   "label": "LA NOCHE",
+   "title": "31 de diciembre de 2016",
+   "highlight": "diciembre",
+   "keys": [
+    {
+     "id": "n31",
+     "at": 39,
+     "sfx": "hit",
+     "t": 14.36
+    },
+    {
+     "id": "n2016",
+     "at": 43,
+     "sfx": "pop",
+     "t": 15.8
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 13.45,
+   "t1": 16.79
+  },
+  {
+   "id": "michigan",
+   "from": 44,
+   "type": "map",
+   "mood": "calm",
+   "label": "LA NOCHE",
+   "title": "Michigan, Estados Unidos",
+   "highlight": "Michigan",
+   "keys": [
+    {
+     "id": "mi",
+     "at": 45,
+     "sfx": "whoosh",
+     "t": 17.22
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 16.79,
+   "t1": 19.03
+  },
+  {
+   "id": "sala",
+   "from": 48,
+   "type": "object",
+   "mood": "calm",
+   "label": "LA NOCHE",
+   "title": "Salió por un tronco de madera",
+   "highlight": "tronco",
+   "keys": [
+    {
+     "id": "sale",
+     "at": 49,
+     "t": 19.4
+    },
+    {
+     "id": "tronco",
+     "at": 56,
+     "sfx": "pop",
+     "t": 21.18
+    },
+    {
+     "id": "chim",
+     "at": 61,
+     "t": 22.36
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 19.03,
+   "t1": 23.25
+  },
+  {
+   "id": "ropa",
+   "from": 62,
+   "type": "object",
+   "mood": "curious",
+   "label": "LA NOCHE",
+   "title": "Solo con ropa ligera",
+   "highlight": "ropa",
+   "keys": [
+    {
+     "id": "ropa",
+     "at": 64,
+     "sfx": "tick",
+     "t": 24.3
+    },
+    {
+     "id": "pant",
+     "at": 66,
+     "sfx": "tick",
+     "t": 25.52
+    },
+    {
+     "id": "zap",
+     "at": 68,
+     "t": 26.58
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 23.25,
+   "t1": 27.46
+  },
+  {
+   "id": "salio",
+   "from": 71,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL ACCIDENTE",
+   "title": "Ocurrió algo terrible",
+   "highlight": "terrible",
+   "keys": [
+    {
+     "id": "puerta",
+     "at": 73,
+     "t": 28.42
+    },
+    {
+     "id": "terrible",
+     "at": 76,
+     "sfx": "thump",
+     "t": 30.08
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 27.46,
+   "t1": 31.09
+  },
+  {
+   "id": "resbalo",
+   "from": 77,
+   "type": "process",
+   "mood": "tense",
+   "label": "EL ACCIDENTE",
+   "title": "Resbaló sobre el hielo",
+   "highlight": "hielo",
+   "keys": [
+    {
+     "id": "slip",
+     "at": 77,
+     "sfx": "whoosh",
+     "t": 31.34
+    },
+    {
+     "id": "cae",
+     "at": 82,
+     "sfx": "impact",
+     "t": 32.96
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 31.09,
+   "t1": 34.17
+  },
+  {
+   "id": "golpe",
+   "from": 85,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL ACCIDENTE",
+   "title": "Una grave lesión en el cuello",
+   "highlight": "cuello",
+   "keys": [
+    {
+     "id": "golpe",
+     "at": 86,
+     "sfx": "hit",
+     "t": 34.56
+    },
+    {
+     "id": "lesion",
+     "at": 91,
+     "t": 35.9
+    },
+    {
+     "id": "par",
+     "at": 98,
+     "sfx": "thump",
+     "t": 38.34
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 34.17,
+   "t1": 39.33
+  },
+  {
+   "id": "levantarse",
+   "from": 99,
+   "type": "object",
+   "mood": "dark",
+   "label": "EL ACCIDENTE",
+   "title": "No podía mover su cuerpo",
+   "highlight": "cuerpo",
+   "keys": [
+    {
+     "id": "intenta",
+     "at": 100,
+     "t": 40.06
+    },
+    {
+     "id": "mover",
+     "at": 104,
+     "t": 41.72
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 39.33,
+   "t1": 42.77
+  },
+  {
+   "id": "nadie",
+   "from": 107,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL ACCIDENTE",
+   "title": "Nadie podía escucharlo",
+   "highlight": "escucharlo",
+   "keys": [
+    {
+     "id": "grito",
+     "at": 107,
+     "sfx": "hit",
+     "t": 43.02
+    },
+    {
+     "id": "vecinos",
+     "at": 112,
+     "sfx": "whoosh",
+     "t": 45
+    },
+    {
+     "id": "lejos",
+     "at": 115,
+     "t": 46.28
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 42.77,
+   "t1": 47.99
+  },
+  {
+   "id": "aparecio",
+   "from": 118,
+   "type": "object",
+   "mood": "wonder",
+   "label": "KELSEY",
+   "title": "Entonces apareció Kelsey",
+   "highlight": "Kelsey",
+   "keys": [
+    {
+     "id": "aparece",
+     "at": 119,
+     "sfx": "whoosh",
+     "t": 48.82
+    },
+    {
+     "id": "kel",
+     "at": 120,
+     "t": 49.68
+    },
+    {
+     "id": "golden",
+     "at": 123,
+     "sfx": "pop",
+     "t": 51.26
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 47.99,
+   "t1": 52.55
+  },
+  {
+   "id": "verlo",
+   "from": 125,
+   "type": "object",
+   "mood": "sad",
+   "label": "KELSEY",
+   "title": "No se marchó",
+   "highlight": "marchó",
+   "keys": [
+    {
+     "id": "ve",
+     "at": 126,
+     "t": 52.98
+    },
+    {
+     "id": "no",
+     "at": 131,
+     "t": 54.58
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 52.55,
+   "t1": 55.4
+  },
+  {
+   "id": "ladrar",
+   "from": 134,
+   "type": "process",
+   "mood": "tense",
+   "label": "KELSEY",
+   "title": "Comenzó a ladrar",
+   "highlight": "ladrar",
+   "keys": [
+    {
+     "id": "queda",
+     "at": 135,
+     "t": 55.98
+    },
+    {
+     "id": "ladra",
+     "at": 141,
+     "t": 57.58
+    },
+    {
+     "id": "pedir",
+     "at": 144,
+     "t": 59.26
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 55.4,
+   "t1": 59.99
+  },
+  {
+   "id": "calor",
+   "from": 146,
+   "type": "process",
+   "mood": "sad",
+   "label": "KELSEY",
+   "title": "Se acostó encima para darle calor",
+   "highlight": "calor",
+   "keys": [
+    {
+     "id": "acosto",
+     "at": 148,
+     "t": 60.5
+    },
+    {
+     "id": "calor",
+     "at": 154,
+     "sfx": "shimmer",
+     "t": 62.2
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 59.99,
+   "t1": 62.91
+  },
+  {
+   "id": "lamia",
+   "from": 155,
+   "type": "process",
+   "mood": "sad",
+   "label": "KELSEY",
+   "title": "Para mantenerlo despierto",
+   "highlight": "despierto",
+   "keys": [
+    {
+     "id": "lame",
+     "at": 157,
+     "t": 63.58
+    },
+    {
+     "id": "manos",
+     "at": 162,
+     "t": 64.68
+    },
+    {
+     "id": "despierto",
+     "at": 165,
+     "t": 65.84
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 62.91,
+   "t1": 66.71
+  },
+  {
+   "id": "horas",
+   "from": 166,
+   "type": "process",
+   "mood": "dark",
+   "label": "20 HORAS",
+   "title": "Las horas seguían pasando",
+   "highlight": "horas",
+   "keys": [
+    {
+     "id": "horas",
+     "at": 168,
+     "sfx": "tick",
+     "t": 67.42
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 66.71,
+   "t1": 69.03
+  },
+  {
+   "id": "temperatura",
+   "from": 171,
+   "type": "process",
+   "mood": "dark",
+   "label": "20 HORAS",
+   "title": "La temperatura descendía",
+   "highlight": "temperatura",
+   "keys": [
+    {
+     "id": "temp",
+     "at": 172,
+     "t": 69.38
+    },
+    {
+     "id": "perder",
+     "at": 178,
+     "t": 72.12
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 69.03,
+   "t1": 73.35
+  },
+  {
+   "id": "gritar",
+   "from": 181,
+   "type": "object",
+   "mood": "dark",
+   "label": "20 HORAS",
+   "title": "Ya ni siquiera podía gritar",
+   "highlight": "gritar",
+   "keys": [
+    {
+     "id": "ya",
+     "at": 186,
+     "t": 74.64
+    },
+    {
+     "id": "gritar",
+     "at": 190,
+     "t": 75.82
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 73.35,
+   "t1": 76.73
+  },
+  {
+   "id": "alli",
+   "from": 191,
+   "type": "object",
+   "mood": "wonder",
+   "label": "20 HORAS",
+   "title": "Pero Kelsey seguía allí",
+   "highlight": "Kelsey",
+   "keys": [
+    {
+     "id": "kel",
+     "at": 192,
+     "sfx": "shimmer",
+     "t": 77.2
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 76.73,
+   "t1": 78.95
+  },
+  {
+   "id": "abandono",
+   "from": 195,
+   "type": "object",
+   "mood": "epic",
+   "label": "20 HORAS",
+   "title": "No abandonó a su dueño",
+   "highlight": "abandonó",
+   "keys": [
+    {
+     "id": "ladra",
+     "at": 198,
+     "t": 79.96
+    },
+    {
+     "id": "abandono",
+     "at": 200,
+     "sfx": "impact",
+     "t": 80.92
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 78.95,
+   "t1": 82.22
+  },
+  {
+   "id": "conocimiento",
+   "from": 204,
+   "type": "object",
+   "mood": "dark",
+   "label": "20 HORAS",
+   "title": "Bob perdió el conocimiento",
+   "highlight": "conocimiento",
+   "keys": [
+    {
+     "id": "pierde",
+     "at": 207,
+     "sfx": "thump",
+     "t": 83.2
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 82.22,
+   "t1": 84.49
+  },
+  {
+   "id": "atencion",
+   "from": 210,
+   "type": "process",
+   "mood": "tense",
+   "label": "20 HORAS",
+   "title": "Intentando llamar la atención",
+   "highlight": "atención",
+   "keys": [
+    {
+     "id": "llamar",
+     "at": 213,
+     "t": 86.1
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 84.49,
+   "t1": 87.85
+  },
+  {
+   "id": "veinte",
+   "from": 218,
+   "type": "stat",
+   "mood": "epic",
+   "label": "20 HORAS",
+   "title": "Casi 20 horas en la nieve",
+   "highlight": "20",
+   "keys": [
+    {
+     "id": "n20",
+     "at": 221,
+     "sfx": "impact",
+     "t": 88.8
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 87.85,
+   "t1": 90.63
+  },
+  {
+   "id": "vecino",
+   "from": 226,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL RESCATE",
+   "title": "Un vecino escuchó los ladridos",
+   "highlight": "ladridos",
+   "keys": [
+    {
+     "id": "vecino",
+     "at": 227,
+     "t": 91
+    },
+    {
+     "id": "escucha",
+     "at": 229,
+     "t": 91.9
+    },
+    {
+     "id": "sale",
+     "at": 233,
+     "t": 93.4
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 90.63,
+   "t1": 94.67
+  },
+  {
+   "id": "encontro",
+   "from": 236,
+   "type": "object",
+   "mood": "tense",
+   "label": "EL RESCATE",
+   "title": "Encontró a Bob en el suelo",
+   "highlight": "suelo",
+   "keys": [
+    {
+     "id": "encuentra",
+     "at": 238,
+     "sfx": "hit",
+     "t": 95.86
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 94.67,
+   "t1": 97.93
+  },
+  {
+   "id": "protegiendo",
+   "from": 245,
+   "type": "object",
+   "mood": "sad",
+   "label": "EL RESCATE",
+   "title": "Todavía protegiéndolo",
+   "highlight": "protegiéndolo",
+   "keys": [
+    {
+     "id": "kel",
+     "at": 246,
+     "t": 98.3
+    },
+    {
+     "id": "prot",
+     "at": 248,
+     "t": 99.22
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 97.93,
+   "t1": 100.73
+  },
+  {
+   "id": "llamada",
+   "from": 249,
+   "type": "process",
+   "mood": "energetic",
+   "label": "EL RESCATE",
+   "title": "Llamaron a emergencias",
+   "highlight": "emergencias",
+   "keys": [
+    {
+     "id": "llama",
+     "at": 250,
+     "sfx": "tick",
+     "t": 101.62
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 100.73,
+   "t1": 102.9
+  },
+  {
+   "id": "hospital",
+   "from": 253,
+   "type": "process",
+   "mood": "energetic",
+   "label": "EL HOSPITAL",
+   "title": "Trasladado al hospital",
+   "highlight": "hospital",
+   "keys": [
+    {
+     "id": "bob",
+     "at": 254,
+     "sfx": "whoosh",
+     "t": 103.28
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 102.9,
+   "t1": 105.15
+  },
+  {
+   "id": "operar",
+   "from": 259,
+   "type": "process",
+   "mood": "tense",
+   "label": "EL HOSPITAL",
+   "title": "Tuvieron que operarlo",
+   "highlight": "operarlo",
+   "keys": [
+    {
+     "id": "opera",
+     "at": 263,
+     "t": 106.3
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 105.15,
+   "t1": 108.92
+  },
+  {
+   "id": "bien",
+   "from": 272,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL HOSPITAL",
+   "title": "La operación salió bien",
+   "highlight": "bien",
+   "keys": [
+    {
+     "id": "op",
+     "at": 274,
+     "sfx": "shimmer",
+     "t": 110.7
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 108.92,
+   "t1": 111.8
+  },
+  {
+   "id": "recuperar",
+   "from": 277,
+   "type": "process",
+   "mood": "calm",
+   "label": "EL HOSPITAL",
+   "title": "Comenzó a recuperar el movimiento",
+   "highlight": "movimiento",
+   "keys": [
+    {
+     "id": "mov",
+     "at": 282,
+     "t": 113.24
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 111.8,
+   "t1": 114.83
+  },
+  {
+   "id": "reunirse",
+   "from": 286,
+   "type": "object",
+   "mood": "wonder",
+   "label": "EL REENCUENTRO",
+   "title": "Pudo reunirse con Kelsey",
+   "highlight": "Kelsey",
+   "keys": [
+    {
+     "id": "reunirse",
+     "at": 290,
+     "t": 116.98
+    },
+    {
+     "id": "kel",
+     "at": 292,
+     "sfx": "shimmer",
+     "t": 117.74
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 114.83,
+   "t1": 118.45
+  },
+  {
+   "id": "queria",
+   "from": 293,
+   "type": "object",
+   "mood": "triumphant",
+   "label": "EL REENCUENTRO",
+   "title": "Cuánto lo quería",
+   "highlight": "quería",
+   "keys": [
+    {
+     "id": "demostrar",
+     "at": 297,
+     "t": 119.82
+    },
+    {
+     "id": "queria",
+     "at": 300,
+     "t": 121.12
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 118.45,
+   "t1": 121.91
+  },
+  {
+   "id": "sobrevivio",
+   "from": 301,
+   "type": "object",
+   "mood": "calm",
+   "label": "EL REENCUENTRO",
+   "title": "Bob había sobrevivido",
+   "highlight": "sobrevivido",
+   "keys": [
+    {
+     "id": "sobre",
+     "at": 303,
+     "t": 122.74
+    },
+    {
+     "id": "medicos",
+     "at": 309,
+     "t": 124.94
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 121.91,
+   "t1": 126.17
+  },
+  {
+   "id": "extraordinario",
+   "from": 313,
+   "type": "object",
+   "mood": "epic",
+   "label": "EL REENCUENTRO",
+   "title": "Algo extraordinario",
+   "highlight": "extraordinario",
+   "keys": [
+    {
+     "id": "kel",
+     "at": 314,
+     "t": 126.66
+    },
+    {
+     "id": "extra",
+     "at": 318,
+     "sfx": "shimmer",
+     "t": 128.34
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 126.17,
+   "t1": 129.67
+  },
+  {
+   "id": "solo",
+   "from": 319,
+   "type": "object",
+   "mood": "sad",
+   "label": "FAMILIA",
+   "title": "No permitió que estuviera solo",
+   "highlight": "solo",
+   "keys": [
+    {
+     "id": "solo",
+     "at": 325,
+     "t": 131.74
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 129.67,
+   "t1": 133.8
+  },
+  {
+   "id": "familia",
+   "from": 330,
+   "type": "closing",
+   "mood": "triumphant",
+   "label": "FAMILIA",
+   "title": "Era su familia",
+   "highlight": "familia",
+   "keys": [
+    {
+     "id": "dueno",
+     "at": 337,
+     "t": 136.64
+    },
+    {
+     "id": "familia",
+     "at": 340,
+     "sfx": "impact",
+     "t": 137.9
+    }
+   ],
+   "ambience": [
+    "wind"
+   ],
+   "t0": 133.8,
+   "t1": 140.878
+  }
+ ],
+ "duration": 140.878
+}
