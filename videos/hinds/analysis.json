@@ -1,0 +1,507 @@
+{
+ "duration": 87.014,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 2.96,
+   "from": 0,
+   "to": 8,
+   "text": "Escapó de la cárcel tres veces y, al final,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 3.54,
+   "t1": 6.08,
+   "from": 9,
+   "to": 18,
+   "text": "le ganó un juicio al policía que lo metió preso.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 6.56,
+   "t1": 7.16,
+   "from": 19,
+   "to": 19,
+   "text": "Londres,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 7.54,
+   "t1": 8.82,
+   "from": 20,
+   "to": 20,
+   "text": "1953,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 9.96,
+   "t1": 12.24,
+   "from": 21,
+   "to": 28,
+   "text": "roban la caja fuerte de una gran tienda,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 12.86,
+   "t1": 14.16,
+   "from": 29,
+   "to": 32,
+   "text": "arrestan a Alfred Hinds,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 14.78,
+   "t1": 16.18,
+   "from": 33,
+   "to": 37,
+   "text": "lo condenan a 12 años.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 16.82,
+   "t1": 17.74,
+   "from": 38,
+   "to": 40,
+   "text": "La prueba principal.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 18.44,
+   "t1": 22.74,
+   "from": 41,
+   "to": 54,
+   "text": "Un detective dijo que encontró polvo del robo en el dobladillo de su pantalón.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 23.26,
+   "t1": 25.22,
+   "from": 55,
+   "to": 61,
+   "text": "Hinds juró que se lo habían puesto.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 26,
+   "t1": 27,
+   "from": 62,
+   "to": 64,
+   "text": "Nadie le creyó,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 27.5,
+   "t1": 29.46,
+   "from": 65,
+   "to": 71,
+   "text": "así que decidió salir por su cuenta.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 29.46,
+   "t1": 30.66,
+   "from": 72,
+   "to": 73,
+   "text": "Primera fuga.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 30.88,
+   "t1": 33.94,
+   "from": 74,
+   "to": 83,
+   "text": "Abrió puertas cerradas y saltó un muro de seis metros.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 34.44,
+   "t1": 35.7,
+   "from": 84,
+   "to": 87,
+   "text": "Lo atraparon meses después.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 36.3,
+   "t1": 37.08,
+   "from": 88,
+   "to": 89,
+   "text": "Segunda fuga.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 37.42,
+   "t1": 38.2,
+   "from": 90,
+   "to": 92,
+   "text": "La más loca.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 38.72,
+   "t1": 42.32,
+   "from": 93,
+   "to": 105,
+   "text": "Hinds demandó a la cárcel y, en pleno tribunal, pidió ir al baño.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 42.8,
+   "t1": 44.42,
+   "from": 106,
+   "to": 111,
+   "text": "Alguien le había escondido un candado.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 44.84,
+   "t1": 48.38,
+   "from": 112,
+   "to": 123,
+   "text": "Encerró a sus dos guardias en el baño y se fue caminando.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 48.92,
+   "t1": 51.38,
+   "from": 124,
+   "to": 131,
+   "text": "Cinco horas después lo atraparon en el aeropuerto.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 51.88,
+   "t1": 52.62,
+   "from": 132,
+   "to": 133,
+   "text": "Tercera fuga.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 53.02,
+   "t1": 54.14,
+   "from": 134,
+   "to": 137,
+   "text": "Esta vez lo logró.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 54.52,
+   "t1": 58.52,
+   "from": 138,
+   "to": 149,
+   "text": "Según la prensa, vivió en Irlanda con otro nombre vendiendo carros usados,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 58.98,
+   "t1": 61.04,
+   "from": 150,
+   "to": 158,
+   "text": "hasta que lo pararon en un carro sin placas.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 61.44,
+   "t1": 68.22,
+   "from": 159,
+   "to": 180,
+   "text": "De vuelta en la cárcel estudió leyes él solo y defendió su caso durante horas ante los jueces más altos del país.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 68.94,
+   "t1": 69.4,
+   "from": 181,
+   "to": 181,
+   "text": "Perdió.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 69.92,
+   "t1": 70.98,
+   "from": 182,
+   "to": 185,
+   "text": "Pero cuando salió libre,",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 71.42,
+   "t1": 77.06,
+   "from": 186,
+   "to": 200,
+   "text": "el detective publicó en un periódico que Hinds sí era culpable y Hinds lo demandó.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 77.48,
+   "t1": 81.02,
+   "from": 201,
+   "to": 212,
+   "text": "El jurado lo escuchó todo y le dio la razón a Hinds.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 81.52,
+   "t1": 82.84,
+   "from": 213,
+   "to": 217,
+   "text": "Un jurado no le creyó.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 83.36,
+   "t1": 85.08,
+   "from": 218,
+   "to": 222,
+   "text": "El otro sí lo creyó.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 2.96,
+   "t1": 3.54,
+   "dur": 0.58,
+   "after": 8
+  },
+  {
+   "t0": 6.08,
+   "t1": 6.56,
+   "dur": 0.48,
+   "after": 18
+  },
+  {
+   "t0": 7.16,
+   "t1": 7.54,
+   "dur": 0.38,
+   "after": 19
+  },
+  {
+   "t0": 8.82,
+   "t1": 9.96,
+   "dur": 1.14,
+   "after": 20
+  },
+  {
+   "t0": 12.24,
+   "t1": 12.86,
+   "dur": 0.62,
+   "after": 28
+  },
+  {
+   "t0": 14.16,
+   "t1": 14.78,
+   "dur": 0.62,
+   "after": 32
+  },
+  {
+   "t0": 16.18,
+   "t1": 16.82,
+   "dur": 0.64,
+   "after": 37
+  },
+  {
+   "t0": 17.74,
+   "t1": 18.44,
+   "dur": 0.7,
+   "after": 40
+  },
+  {
+   "t0": 22.74,
+   "t1": 23.26,
+   "dur": 0.52,
+   "after": 54
+  },
+  {
+   "t0": 25.22,
+   "t1": 26,
+   "dur": 0.78,
+   "after": 61
+  },
+  {
+   "t0": 27,
+   "t1": 27.5,
+   "dur": 0.5,
+   "after": 64
+  },
+  {
+   "t0": 33.94,
+   "t1": 34.44,
+   "dur": 0.5,
+   "after": 83
+  },
+  {
+   "t0": 35.7,
+   "t1": 36.3,
+   "dur": 0.6,
+   "after": 87
+  },
+  {
+   "t0": 37.08,
+   "t1": 37.42,
+   "dur": 0.34,
+   "after": 89
+  },
+  {
+   "t0": 38.2,
+   "t1": 38.72,
+   "dur": 0.52,
+   "after": 92
+  },
+  {
+   "t0": 42.32,
+   "t1": 42.8,
+   "dur": 0.48,
+   "after": 105
+  },
+  {
+   "t0": 44.42,
+   "t1": 44.84,
+   "dur": 0.42,
+   "after": 111
+  },
+  {
+   "t0": 48.38,
+   "t1": 48.92,
+   "dur": 0.54,
+   "after": 123
+  },
+  {
+   "t0": 51.38,
+   "t1": 51.88,
+   "dur": 0.5,
+   "after": 131
+  },
+  {
+   "t0": 52.62,
+   "t1": 53.02,
+   "dur": 0.4,
+   "after": 133
+  },
+  {
+   "t0": 54.14,
+   "t1": 54.52,
+   "dur": 0.38,
+   "after": 137
+  },
+  {
+   "t0": 58.52,
+   "t1": 58.98,
+   "dur": 0.46,
+   "after": 149
+  },
+  {
+   "t0": 61.04,
+   "t1": 61.44,
+   "dur": 0.4,
+   "after": 158
+  },
+  {
+   "t0": 68.22,
+   "t1": 68.94,
+   "dur": 0.72,
+   "after": 180
+  },
+  {
+   "t0": 69.4,
+   "t1": 69.92,
+   "dur": 0.52,
+   "after": 181
+  },
+  {
+   "t0": 70.98,
+   "t1": 71.42,
+   "dur": 0.44,
+   "after": 185
+  },
+  {
+   "t0": 77.06,
+   "t1": 77.48,
+   "dur": 0.42,
+   "after": 200
+  },
+  {
+   "t0": 81.02,
+   "t1": 81.52,
+   "dur": 0.5,
+   "after": 212
+  },
+  {
+   "t0": 82.84,
+   "t1": 83.36,
+   "dur": 0.52,
+   "after": 217
+  }
+ ],
+ "numbers": [
+  {
+   "i": 4,
+   "w": "tres",
+   "t0": 1.04
+  },
+  {
+   "i": 20,
+   "w": "1953,",
+   "t0": 7.54
+  },
+  {
+   "i": 26,
+   "w": "una",
+   "t0": 11.32
+  },
+  {
+   "i": 36,
+   "w": "12",
+   "t0": 15.5
+  },
+  {
+   "i": 82,
+   "w": "seis",
+   "t0": 33.2
+  },
+  {
+   "i": 115,
+   "w": "dos",
+   "t0": 45.52
+  },
+  {
+   "i": 124,
+   "w": "Cinco",
+   "t0": 48.92
+  }
+ ],
+ "words": 223
+}

@@ -1,0 +1,101 @@
+{
+ "style": "3d",
+ "shots": [
+  {
+   "id": "test-wall",
+   "title": "Prison wall at night, rain, silhouette climbing",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-gate",
+   "title": "Gatehouse",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-cell",
+   "title": "Cell",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-office",
+   "title": "Office",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-cor",
+   "title": "Corridor: barred doors opening",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-desk",
+   "title": "Desk: safe with jewels, padlock, magnifier",
+   "duration": 2,
+   "snap": [
+    1.5
+   ]
+  },
+  {
+   "id": "test-leg",
+   "title": "Trouser cuff with glowing dust",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-london",
+   "title": "London street: fog, gas lamps, bus, store",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-court",
+   "title": "Courtroom: judges in wigs, jury, dock",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-ireland",
+   "title": "Ireland car lot at dusk",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-airport",
+   "title": "Airport: propeller plane, police",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "test-map",
+   "title": "Map Britain and Ireland",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  }
+ ]
+}

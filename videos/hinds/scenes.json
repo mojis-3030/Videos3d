@@ -1,0 +1,475 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Caso real Houdini Hinds (Inglaterra, años 50). Siluetas sin rostro como Junior Cápsula. Cámara: cambio cada 2-3 s, todo lo que dice la voz se ve. Subtítulo central blanco con palabra amarilla, letreros amarillos con borde azul marino. Música de misterio.",
+ "music": {
+  "bpm": 92,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "type": "question",
+   "mood": "tense",
+   "title": "3 fugas",
+   "highlight": "fugas",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "muro de la cárcel de noche con lluvia: la silueta trepa y salta; corte al martillo del juez",
+   "keys": [
+    {
+     "id": "juicio",
+     "at": 10,
+     "sfx": "impact",
+     "t": 3.7
+    }
+   ],
+   "t0": 0,
+   "t1": 6.31
+  },
+  {
+   "id": "londres",
+   "from": 19,
+   "type": "object",
+   "mood": "curious",
+   "title": "Londres 1953",
+   "highlight": "1953",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "calle de Londres con niebla, faroles de gas y autobús rojo; la gran tienda; la caja fuerte se abre y caen joyas",
+   "keys": [
+    {
+     "id": "roban",
+     "at": 21,
+     "sfx": "whoosh",
+     "t": 9.96
+    }
+   ],
+   "t0": 6.31,
+   "t1": 12.61
+  },
+  {
+   "id": "arresto",
+   "from": 29,
+   "type": "object",
+   "mood": "tense",
+   "title": "Lo arrestan",
+   "highlight": "arrestan",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "patrulla con sirena; ficha policial con regla de estatura, placa ALFRED HINDS y flash; contador 12 AÑOS",
+   "keys": [
+    {
+     "id": "hinds",
+     "at": 31,
+     "sfx": "pop",
+     "t": 13.48
+    },
+    {
+     "id": "doce",
+     "at": 36,
+     "sfx": "hit",
+     "t": 15.5
+    }
+   ],
+   "t0": 12.61,
+   "t1": 16.57
+  },
+  {
+   "id": "prueba",
+   "from": 38,
+   "type": "object",
+   "mood": "curious",
+   "title": "La prueba",
+   "highlight": "prueba",
+   "ambience": [
+    "room"
+   ],
+   "visual": "el detective de sombrero con lupa; acercamiento al dobladillo del pantalón con polvo brillante",
+   "keys": [
+    {
+     "id": "det",
+     "at": 41,
+     "sfx": "whoosh",
+     "t": 18.44
+    },
+    {
+     "id": "polvo",
+     "at": 46,
+     "sfx": "shimmer",
+     "t": 20
+    },
+    {
+     "id": "pant",
+     "at": 51,
+     "sfx": "tick",
+     "t": 21.42
+    }
+   ],
+   "t0": 16.57,
+   "t1": 23.01
+  },
+  {
+   "id": "juro",
+   "from": 55,
+   "type": "object",
+   "mood": "tense",
+   "title": "¿Se lo pusieron?",
+   "highlight": "pusieron",
+   "ambience": [
+    "room"
+   ],
+   "visual": "Hinds levanta la mano y jura; una mano de guante echa el polvo en el dobladillo",
+   "keys": [
+    {
+     "id": "puesto",
+     "at": 58,
+     "sfx": "scratch",
+     "t": 24.4
+    }
+   ],
+   "t0": 23.01,
+   "t1": 25.75
+  },
+  {
+   "id": "nadie",
+   "from": 62,
+   "type": "object",
+   "mood": "sad",
+   "title": "Nadie le creyó",
+   "highlight": "creyó",
+   "ambience": [
+    "room"
+   ],
+   "visual": "celda: la cámara se aleja hasta dejarlo solo; él mira la ventana con barrotes",
+   "keys": [
+    {
+     "id": "decidio",
+     "at": 67,
+     "sfx": "thump",
+     "t": 27.94
+    }
+   ],
+   "t0": 25.75,
+   "t1": 29.5
+  },
+  {
+   "id": "fuga1",
+   "from": 72,
+   "type": "process",
+   "mood": "energetic",
+   "title": "Fuga 1",
+   "highlight": "1",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "pasillo de rejas que se abren una tras otra; el muro de 6 metros, trepa y salta; sirenas",
+   "keys": [
+    {
+     "id": "puertas",
+     "at": 74,
+     "sfx": "whoosh",
+     "t": 30.88
+    },
+    {
+     "id": "muro",
+     "at": 80,
+     "sfx": "riser",
+     "t": 32.86
+    },
+    {
+     "id": "atrap",
+     "at": 85,
+     "sfx": "hit",
+     "t": 34.54
+    }
+   ],
+   "t0": 29.5,
+   "t1": 36.05
+  },
+  {
+   "id": "fuga2",
+   "from": 88,
+   "type": "process",
+   "mood": "curious",
+   "title": "Fuga 2",
+   "highlight": "2",
+   "ambience": [
+    "room"
+   ],
+   "visual": "el tribunal: Hinds en el banquillo con su demanda; los guardias lo llevan al baño",
+   "keys": [
+    {
+     "id": "loca",
+     "at": 91,
+     "sfx": "pop",
+     "t": 37.66
+    },
+    {
+     "id": "demando",
+     "at": 94,
+     "sfx": "tick",
+     "t": 38.98
+    },
+    {
+     "id": "bano",
+     "at": 102,
+     "sfx": "whoosh",
+     "t": 41.42
+    }
+   ],
+   "t0": 36.05,
+   "t1": 42.55
+  },
+  {
+   "id": "candado",
+   "from": 106,
+   "type": "process",
+   "mood": "energetic",
+   "title": "El candado",
+   "highlight": "candado",
+   "ambience": [
+    "room"
+   ],
+   "visual": "el candado brilla escondido; cierra la puerta del baño con los guardias dentro y se va caminando",
+   "keys": [
+    {
+     "id": "candado",
+     "at": 111,
+     "sfx": "pop",
+     "t": 43.98
+    },
+    {
+     "id": "encerro",
+     "at": 112,
+     "sfx": "impact",
+     "t": 44.84
+    },
+    {
+     "id": "camina",
+     "at": 121,
+     "sfx": "whoosh",
+     "t": 47.34
+    }
+   ],
+   "t0": 42.55,
+   "t1": 48.67
+  },
+  {
+   "id": "aeropuerto",
+   "from": 124,
+   "type": "object",
+   "mood": "tense",
+   "title": "5 horas",
+   "highlight": "5",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "reloj que gira 5 horas; aeropuerto: avión de hélice, patrullas; lo atrapan en la escalera",
+   "keys": [
+    {
+     "id": "atrap",
+     "at": 128,
+     "sfx": "hit",
+     "t": 50.06
+    }
+   ],
+   "t0": 48.67,
+   "t1": 51.63
+  },
+  {
+   "id": "fuga3",
+   "from": 132,
+   "type": "process",
+   "mood": "energetic",
+   "title": "Fuga 3",
+   "highlight": "3",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "salta el muro y corre; mapa a Irlanda; lote de coches usados al atardecer con otro nombre; la policía lo para en un carro sin placas",
+   "keys": [
+    {
+     "id": "logro",
+     "at": 137,
+     "sfx": "whoosh",
+     "t": 53.78
+    },
+    {
+     "id": "irlanda",
+     "at": 143,
+     "sfx": "whoosh",
+     "t": 55.88
+    },
+    {
+     "id": "nombre",
+     "at": 145,
+     "sfx": "pop",
+     "t": 56.52
+    },
+    {
+     "id": "carros",
+     "at": 148,
+     "sfx": "tick",
+     "t": 57.72
+    },
+    {
+     "id": "pararon",
+     "at": 153,
+     "sfx": "hit",
+     "t": 59.44
+    },
+    {
+     "id": "placas",
+     "at": 157,
+     "sfx": "pop",
+     "t": 60.36
+    }
+   ],
+   "t0": 51.63,
+   "t1": 61.19
+  },
+  {
+   "id": "leyes",
+   "from": 159,
+   "type": "process",
+   "mood": "epic",
+   "title": "Estudió leyes",
+   "highlight": "leyes",
+   "ambience": [
+    "room"
+   ],
+   "visual": "pilas de libros que crecen en la celda; ante los jueces de peluca blanca; sello PERDIÓ",
+   "keys": [
+    {
+     "id": "leyes",
+     "at": 165,
+     "sfx": "pop",
+     "t": 63.08
+    },
+    {
+     "id": "defendio",
+     "at": 169,
+     "sfx": "whoosh",
+     "t": 64.66
+    },
+    {
+     "id": "jueces",
+     "at": 176,
+     "sfx": "hit",
+     "t": 66.68
+    },
+    {
+     "id": "perdio",
+     "at": 181,
+     "sfx": "impact",
+     "t": 68.94
+    }
+   ],
+   "t0": 61.19,
+   "t1": 69.67
+  },
+  {
+   "id": "periodico",
+   "from": 182,
+   "type": "object",
+   "mood": "tense",
+   "title": "¡Culpable!",
+   "highlight": "culpable",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "sale por el portón; el periódico gira: HINDS ES CULPABLE; él firma la demanda",
+   "keys": [
+    {
+     "id": "libre",
+     "at": 184,
+     "sfx": "shimmer",
+     "t": 70.2
+    },
+    {
+     "id": "publico",
+     "at": 188,
+     "sfx": "whoosh",
+     "t": 71.74
+    },
+    {
+     "id": "culpable",
+     "at": 196,
+     "sfx": "hit",
+     "t": 74.18
+    },
+    {
+     "id": "demando",
+     "at": 200,
+     "sfx": "impact",
+     "t": 76.5
+    }
+   ],
+   "t0": 69.67,
+   "t1": 77.23
+  },
+  {
+   "id": "jurado",
+   "from": 201,
+   "type": "object",
+   "mood": "epic",
+   "title": "El jurado",
+   "highlight": "jurado",
+   "ambience": [
+    "room"
+   ],
+   "visual": "el jurado de siluetas escucha; el martillo cae; sello A FAVOR DE HINDS",
+   "keys": [
+    {
+     "id": "razon",
+     "at": 210,
+     "sfx": "impact",
+     "t": 80.16
+    }
+   ],
+   "t0": 77.23,
+   "t1": 81.27
+  },
+  {
+   "id": "final",
+   "from": 213,
+   "type": "closing",
+   "mood": "wonder",
+   "title": "Un jurado no, el otro sí",
+   "highlight": "sí",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "la balanza: un plato NO, el otro SÍ; la silueta sale al sol por el portón abierto",
+   "keys": [
+    {
+     "id": "no",
+     "at": 215,
+     "sfx": "hit",
+     "t": 82.04
+    },
+    {
+     "id": "otro",
+     "at": 219,
+     "sfx": "whoosh",
+     "t": 83.46
+    },
+    {
+     "id": "si",
+     "at": 220,
+     "sfx": "shimmer",
+     "t": 83.7
+    }
+   ],
+   "t0": 81.27,
+   "t1": 87.014
+  }
+ ],
+ "duration": 87.014
+}
