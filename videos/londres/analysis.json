@@ -1,0 +1,789 @@
+{
+ "duration": 115.226,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 1.26,
+   "from": 0,
+   "to": 4,
+   "text": "Este banco cuidó la puerta,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 1.72,
+   "t1": 2.96,
+   "from": 5,
+   "to": 10,
+   "text": "pero le entraron por el piso.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 3.58,
+   "t1": 8.32,
+   "from": 11,
+   "to": 25,
+   "text": "Y según varios relatos, la policía llegó con los ladrones todavía adentro y se fue.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 8.86,
+   "t1": 10.4,
+   "from": 26,
+   "to": 27,
+   "text": "Londres, 1971.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 11.6,
+   "t1": 13.7,
+   "from": 28,
+   "to": 36,
+   "text": "La policía sabe que hay un robo en marcha.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 14.02,
+   "t1": 15.8,
+   "from": 37,
+   "to": 43,
+   "text": "Hasta existe una grabación de los ladrones.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 16.34,
+   "t1": 18.16,
+   "from": 44,
+   "to": 51,
+   "text": "Lo que no sabe es en qué banco.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 18.66,
+   "t1": 21.54,
+   "from": 52,
+   "to": 61,
+   "text": "Al final caerán cuatro hombres y no por sus voces.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 21.96,
+   "t1": 24.62,
+   "from": 62,
+   "to": 71,
+   "text": "Los delata algo que uno de ellos hizo meses antes,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 24.92,
+   "t1": 26.12,
+   "from": 72,
+   "to": 77,
+   "text": "con una pluma en la mano.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 26.12,
+   "t1": 29.74,
+   "from": 78,
+   "to": 89,
+   "text": "La banda consigue una tienda de bolsos a dos puertas del banco.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 30.18,
+   "t1": 31.86,
+   "from": 90,
+   "to": 96,
+   "text": "En medio hay un restaurante de pollo,",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 32.16,
+   "t1": 33.58,
+   "from": 97,
+   "to": 101,
+   "text": "así que caban por debajo.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 34,
+   "t1": 35.8,
+   "from": 102,
+   "to": 107,
+   "text": "Son unos 12 metros de túnel,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 36.1,
+   "t1": 37.56,
+   "from": 108,
+   "to": 114,
+   "text": "más o menos un autobús de largo.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 37.98,
+   "t1": 40.44,
+   "from": 115,
+   "to": 124,
+   "text": "Caban los fines de semana para que nadie los oiga.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 40.88,
+   "t1": 42.7,
+   "from": 125,
+   "to": 131,
+   "text": "La bóveda tiene alarma en el piso.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 42.98,
+   "t1": 47.12,
+   "from": 132,
+   "to": 148,
+   "text": "Pero cuentan que unas obras en la calle la hacían sonar a cada rato y la apagaron.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 47.58,
+   "t1": 50.46,
+   "from": 149,
+   "to": 157,
+   "text": "Una noche de septiembre rompen el suelo y entran.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 50.86,
+   "t1": 53.78,
+   "from": 158,
+   "to": 167,
+   "text": "Afuera, en una azotea, dejan un vigía con un radio.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 53.78,
+   "t1": 56.1,
+   "from": 168,
+   "to": 174,
+   "text": "Y ese radio lo oye alguien más.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 56.54,
+   "t1": 57.18,
+   "from": 175,
+   "to": 177,
+   "text": "Cerca de ahí,",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 57.52,
+   "t1": 59.18,
+   "from": 178,
+   "to": 181,
+   "text": "Robert Rowlands, un aficionado,",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 59.54,
+   "t1": 60.98,
+   "from": 182,
+   "to": 187,
+   "text": "mueve la perilla de su receptor.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 61.56,
+   "t1": 62.62,
+   "from": 188,
+   "to": 192,
+   "text": "Son las 11 y cuarto.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 63.1,
+   "t1": 65.4,
+   "from": 193,
+   "to": 200,
+   "text": "Y de pronto escucha un robo en vivo.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 65.84,
+   "t1": 66.8,
+   "from": 201,
+   "to": 204,
+   "text": "Llama a la policía,",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 67.12,
+   "t1": 68.28,
+   "from": 205,
+   "to": 210,
+   "text": "no lo toman muy en serio.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 68.68,
+   "t1": 70.78,
+   "from": 211,
+   "to": 217,
+   "text": "Le sugieren que grave y él graba.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 71.26,
+   "t1": 74.22,
+   "from": 218,
+   "to": 226,
+   "text": "De madrugada insiste y ahora sí empiezan a buscar.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 74.7,
+   "t1": 78.38,
+   "from": 227,
+   "to": 237,
+   "text": "El problema es que en la zona hay unos 750 bancos.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 78.78,
+   "t1": 80.84,
+   "from": 238,
+   "to": 245,
+   "text": "El domingo por la tarde llegan al correcto.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 80.84,
+   "t1": 81.86,
+   "from": 246,
+   "to": 248,
+   "text": "Miran la bóveda.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 82.24,
+   "t1": 83.02,
+   "from": 249,
+   "to": 250,
+   "text": "Está cerrada,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 83.36,
+   "t1": 86.06,
+   "from": 251,
+   "to": 259,
+   "text": "intacta y un reloj la bloquea hasta el lunes.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 86.58,
+   "t1": 87.58,
+   "from": 260,
+   "to": 263,
+   "text": "Así que se van.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 88.06,
+   "t1": 88.5,
+   "from": 264,
+   "to": 265,
+   "text": "El lunes,",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 88.8,
+   "t1": 89.46,
+   "from": 266,
+   "to": 268,
+   "text": "el banco abre.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 89.88,
+   "t1": 93.44,
+   "from": 269,
+   "to": 279,
+   "text": "Hay un hoyo en el piso y unas 260 cajas forzadas.",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 93.94,
+   "t1": 94.48,
+   "from": 280,
+   "to": 282,
+   "text": "¿Y la pluma?",
+   "question": true
+  },
+  {
+   "n": 41,
+   "t0": 94.9,
+   "t1": 97.44,
+   "from": 283,
+   "to": 291,
+   "text": "La policía busca quién alquiló la tienda del túnel.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 97.9,
+   "t1": 99.66,
+   "from": 292,
+   "to": 297,
+   "text": "Benjamin Wolfe, uno de la banda,",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 99.94,
+   "t1": 101.86,
+   "from": 298,
+   "to": 303,
+   "text": "había firmado con su nombre verdadero.",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 102.24,
+   "t1": 102.78,
+   "from": 304,
+   "to": 305,
+   "text": "¿Y Rowlands?",
+   "question": true
+  },
+  {
+   "n": 45,
+   "t0": 103.16,
+   "t1": 106.8,
+   "from": 306,
+   "to": 318,
+   "text": "Cuentan que lo amenazaron con un juicio por escuchar una señal sin permiso.",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 107.14,
+   "t1": 109.74,
+   "from": 319,
+   "to": 326,
+   "text": "Luego el banco le dio 2 .500 libras.",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 109.74,
+   "t1": 112.26,
+   "from": 327,
+   "to": 331,
+   "text": "¿Tú llamarías o seguirías escuchando?",
+   "question": true
+  },
+  {
+   "n": 48,
+   "t0": 112.66,
+   "t1": 113.1,
+   "from": 332,
+   "to": 332,
+   "text": "Piénsalo,",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 113.48,
+   "t1": 114.78,
+   "from": 333,
+   "to": 336,
+   "text": "porque todo empezó así.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 1.26,
+   "t1": 1.72,
+   "dur": 0.46,
+   "after": 4
+  },
+  {
+   "t0": 2.96,
+   "t1": 3.58,
+   "dur": 0.62,
+   "after": 10
+  },
+  {
+   "t0": 8.32,
+   "t1": 8.86,
+   "dur": 0.54,
+   "after": 25
+  },
+  {
+   "t0": 10.4,
+   "t1": 11.6,
+   "dur": 1.2,
+   "after": 27
+  },
+  {
+   "t0": 13.7,
+   "t1": 14.02,
+   "dur": 0.32,
+   "after": 36
+  },
+  {
+   "t0": 15.8,
+   "t1": 16.34,
+   "dur": 0.54,
+   "after": 43
+  },
+  {
+   "t0": 18.16,
+   "t1": 18.66,
+   "dur": 0.5,
+   "after": 51
+  },
+  {
+   "t0": 21.54,
+   "t1": 21.96,
+   "dur": 0.42,
+   "after": 61
+  },
+  {
+   "t0": 24.62,
+   "t1": 24.92,
+   "dur": 0.3,
+   "after": 71
+  },
+  {
+   "t0": 29.74,
+   "t1": 30.18,
+   "dur": 0.44,
+   "after": 89
+  },
+  {
+   "t0": 31.86,
+   "t1": 32.16,
+   "dur": 0.3,
+   "after": 96
+  },
+  {
+   "t0": 33.58,
+   "t1": 34,
+   "dur": 0.42,
+   "after": 101
+  },
+  {
+   "t0": 35.8,
+   "t1": 36.1,
+   "dur": 0.3,
+   "after": 107
+  },
+  {
+   "t0": 37.56,
+   "t1": 37.98,
+   "dur": 0.42,
+   "after": 114
+  },
+  {
+   "t0": 40.44,
+   "t1": 40.88,
+   "dur": 0.44,
+   "after": 124
+  },
+  {
+   "t0": 47.12,
+   "t1": 47.58,
+   "dur": 0.46,
+   "after": 148
+  },
+  {
+   "t0": 50.46,
+   "t1": 50.86,
+   "dur": 0.4,
+   "after": 157
+  },
+  {
+   "t0": 56.1,
+   "t1": 56.54,
+   "dur": 0.44,
+   "after": 174
+  },
+  {
+   "t0": 57.18,
+   "t1": 57.52,
+   "dur": 0.34,
+   "after": 177
+  },
+  {
+   "t0": 59.18,
+   "t1": 59.54,
+   "dur": 0.36,
+   "after": 181
+  },
+  {
+   "t0": 60.98,
+   "t1": 61.56,
+   "dur": 0.58,
+   "after": 187
+  },
+  {
+   "t0": 62.62,
+   "t1": 63.1,
+   "dur": 0.48,
+   "after": 192
+  },
+  {
+   "t0": 65.4,
+   "t1": 65.84,
+   "dur": 0.44,
+   "after": 200
+  },
+  {
+   "t0": 66.8,
+   "t1": 67.12,
+   "dur": 0.32,
+   "after": 204
+  },
+  {
+   "t0": 68.28,
+   "t1": 68.68,
+   "dur": 0.4,
+   "after": 210
+  },
+  {
+   "t0": 70.78,
+   "t1": 71.26,
+   "dur": 0.48,
+   "after": 217
+  },
+  {
+   "t0": 74.22,
+   "t1": 74.7,
+   "dur": 0.48,
+   "after": 226
+  },
+  {
+   "t0": 78.38,
+   "t1": 78.78,
+   "dur": 0.4,
+   "after": 237
+  },
+  {
+   "t0": 81.86,
+   "t1": 82.24,
+   "dur": 0.38,
+   "after": 248
+  },
+  {
+   "t0": 83.02,
+   "t1": 83.36,
+   "dur": 0.34,
+   "after": 250
+  },
+  {
+   "t0": 86.06,
+   "t1": 86.58,
+   "dur": 0.52,
+   "after": 259
+  },
+  {
+   "t0": 87.58,
+   "t1": 88.06,
+   "dur": 0.48,
+   "after": 263
+  },
+  {
+   "t0": 88.5,
+   "t1": 88.8,
+   "dur": 0.3,
+   "after": 265
+  },
+  {
+   "t0": 89.46,
+   "t1": 89.88,
+   "dur": 0.42,
+   "after": 268
+  },
+  {
+   "t0": 93.44,
+   "t1": 93.94,
+   "dur": 0.5,
+   "after": 279
+  },
+  {
+   "t0": 94.48,
+   "t1": 94.9,
+   "dur": 0.42,
+   "after": 282
+  },
+  {
+   "t0": 97.44,
+   "t1": 97.9,
+   "dur": 0.46,
+   "after": 291
+  },
+  {
+   "t0": 99.66,
+   "t1": 99.94,
+   "dur": 0.28,
+   "after": 297
+  },
+  {
+   "t0": 101.86,
+   "t1": 102.24,
+   "dur": 0.38,
+   "after": 303
+  },
+  {
+   "t0": 102.78,
+   "t1": 103.16,
+   "dur": 0.38,
+   "after": 305
+  },
+  {
+   "t0": 106.8,
+   "t1": 107.14,
+   "dur": 0.34,
+   "after": 318
+  },
+  {
+   "t0": 112.26,
+   "t1": 112.66,
+   "dur": 0.4,
+   "after": 331
+  },
+  {
+   "t0": 113.1,
+   "t1": 113.48,
+   "dur": 0.38,
+   "after": 332
+  }
+ ],
+ "numbers": [
+  {
+   "i": 27,
+   "w": "1971.",
+   "t0": 9.56
+  },
+  {
+   "i": 39,
+   "w": "una",
+   "t0": 14.56
+  },
+  {
+   "i": 55,
+   "w": "cuatro",
+   "t0": 19.44
+  },
+  {
+   "i": 66,
+   "w": "uno",
+   "t0": 22.92
+  },
+  {
+   "i": 73,
+   "w": "una",
+   "t0": 25.08
+  },
+  {
+   "i": 81,
+   "w": "una",
+   "t0": 27.36
+  },
+  {
+   "i": 86,
+   "w": "dos",
+   "t0": 28.68
+  },
+  {
+   "i": 104,
+   "w": "12",
+   "t0": 34.44
+  },
+  {
+   "i": 149,
+   "w": "Una",
+   "t0": 47.58
+  },
+  {
+   "i": 160,
+   "w": "una",
+   "t0": 51.54
+  },
+  {
+   "i": 190,
+   "w": "11",
+   "t0": 61.84
+  },
+  {
+   "i": 236,
+   "w": "750",
+   "t0": 76.46
+  },
+  {
+   "i": 277,
+   "w": "260",
+   "t0": 91.38
+  },
+  {
+   "i": 294,
+   "w": "uno",
+   "t0": 99.02
+  },
+  {
+   "i": 315,
+   "w": "una",
+   "t0": 105.7
+  },
+  {
+   "i": 324,
+   "w": "2",
+   "t0": 108.18
+  }
+ ],
+ "words": 337
+}
