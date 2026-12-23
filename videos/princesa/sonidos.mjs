@@ -1,0 +1,63 @@
+// Sonidos de cada acción, sin música de fondo (lo pidió la persona).  node sonidos.mjs -> music.wav (la pista que mezcla core/mix.ts)
+import fs from 'node:fs'; import path from 'node:path';
+const D = import.meta.dirname, E = JSON.parse(fs.readFileSync(path.join(D, 'scenes.json'))), SR = 48000, N = Math.ceil(E.duration * SR), TAU = 2 * Math.PI, L = new Float32Array(N), R = new Float32Array(N);
+let seed = 77; const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296), nz = () => rnd() * 2 - 1, cl = (x) => Math.min(1, Math.max(0, x));
+const add = (t0, d, fn, v, pan = 0) => { const a = Math.max(0, Math.floor(t0 * SR)), b = Math.min(N, Math.floor((t0 + d) * SR)), l = v * Math.cos((pan + 1) * Math.PI / 4), r = v * Math.sin((pan + 1) * Math.PI / 4); for (let i = a; i < b; i++) { const y = fn(i / SR - t0); L[i] += y * l; R[i] += y * r; } };
+// ruido filtrado en banda (f puede cambiar con el tiempo)
+const band = (t0, d, f, q, env, v, pan) => { let lo = 0, bp = 0; add(t0, d, (u) => { const w = 2 * Math.sin(Math.PI * Math.min(0.24, (typeof f === 'function' ? f(u) : f) / SR)); lo += w * bp; bp += w * (nz() - lo - bp / q); return bp * env(u); }, v, pan); };
+const fade = (u, d, a = 0.12) => cl(u / a) * cl((d - u) / a);
+const thud = (t, v = 0.6, f = 62) => add(t, 0.45, (u) => Math.sin(TAU * (f * u + 3 * (1 - Math.exp(-u * 30)))) * Math.exp(-u * 11), v);
+const metal = (t, v, k = 1, dec = 9, pan = 0) => add(t, 1.6, (u) => [523, 871, 1307, 2111, 3203].reduce((s, f, i) => s + Math.sin(TAU * f * k * u) * Math.exp(-u * dec * (1 + i * 0.5)) / (i + 1.4), 0) * cl(u / 0.001), v, pan);
+const sello = (t, v = 1) => { thud(t, 0.8 * v, 70); band(t, 0.09, 1500, 1.2, (u) => Math.exp(-u * 60), 0.7 * v); band(t + 0.05, 0.16, 4200, 1, (u) => Math.exp(-u * 26), 0.12 * v); };
+const paso = (t, v = 0.3, pan = 0) => { add(t, 0.12, (u) => Math.sin(TAU * 95 * u) * Math.exp(-u * 40), v, pan); band(t, 0.05, 1900, 1.5, (u) => Math.exp(-u * 90), v * 0.8, pan); };
+const pasos = (a, b, d = 0.36, v = 0.3) => { for (let t = a, i = 0; t < b; t += d, i++) paso(t, v, i % 2 ? 0.2 : -0.2); };
+const swish = (t, d = 0.4, v = 0.3, f = 1400) => band(t - d * 0.4, d, (u) => f * (0.5 + Math.sin(Math.PI * u / d)), 1.1, (u) => Math.sin(Math.PI * u / d) ** 2, v);
+const papel = (t, d = 0.3, v = 0.16, pan = 0) => { let g = 0, c = 0; band(t, d, 4300, 0.9, (u) => { if (c-- <= 0) { c = 200 + rnd() * 900; g = rnd() ** 2; } return g * Math.sin(Math.PI * cl(u / d)); }, v * 2.2, pan); };
+const aleteo = (a, b, n, v = 0.1) => { for (let i = 0; i < n; i++) papel(a + (b - a) * (i + rnd() * 0.8) / n, 0.12 + rnd() * 0.2, v * (0.5 + rnd()), rnd() * 1.6 - 0.8); };
+const prensa = (a, b, v = 1, p = 0.29) => { band(a, b - a, 170, 0.8, (u) => fade(u, b - a) * (0.8 + 0.2 * Math.sin(TAU * u / p)), 0.28 * v); for (let t = a, i = 0; t < b - 0.05; t += p, i++) { const g = v * cl((b - t) / 0.4); thud(t, 0.34 * g, 82); metal(t + p * 0.5, 0.035 * g, i % 2 ? 0.8 : 1, 26, i % 2 ? 0.4 : -0.4); band(t + p * 0.25, 0.1, 5200, 1, (u) => Math.exp(-u * 30), 0.07 * g); } };
+const pluma = (a, b, v = 0.16) => { for (let t = a; t < b; t += 0.13 + rnd() * 0.05) band(t, 0.1, 3600 + rnd() * 1500, 2, (u) => Math.sin(Math.PI * u / 0.1), v * (0.6 + rnd() * 0.6)); };
+const viento = (a, b, v = 0.3) => band(a, b - a, (u) => 330 + 160 * Math.sin(u * 1.1), 1.2, (u) => fade(u, b - a, 0.3) * (0.7 + 0.3 * Math.sin(u * 1.7)), v);
+const mar = (a, b, v = 0.45) => { band(a, b - a, (u) => 480 + 260 * Math.sin(u * 1.9), 0.6, (u) => fade(u, b - a, 0.25) * (0.55 + 0.45 * Math.sin(u * 1.9 + 1)), v); };
+const tic = (t, v = 0.2, f = 2100) => add(t, 0.05, (u) => Math.sin(TAU * f * u) * Math.exp(-u * 130), v);
+const plop = (t, v = 0.2) => add(t, 0.1, (u) => Math.sin(TAU * (420 * u + 2600 * u * u)) * Math.exp(-u * 32), v);
+const cuenta = (a, b, n, v = 0.12) => { for (let i = 0; i < n; i++) tic(a + (b - a) * i / n, v, 1700 + 500 * i / n); };
+const puerta = (t, d = 0.45, v = 0.16) => { let ph = 0; add(t, d, (u) => { ph += (70 + 130 * u / d + 14 * Math.sin(u * 40)) / SR; const s = (ph % 1) < 0.08 ? 1 : 0; return s * Math.sin(Math.PI * u / d); }, v); };
+const lapiz = (a, b) => pluma(a, b, 0.1);
+// ---------- escena por escena
+const golpe = (t, v = 0.4) => { metal(t, 0.16 * v, 1.7, 18, 0.2); band(t, 0.06, 2600, 1.4, (u) => Math.exp(-u * 70), 0.9 * v); thud(t, 0.35 * v, 130); };
+const migas = (t, v = 0.12) => { for (let i = 0; i < 6; i++) band(t + 0.03 + rnd() * 0.25, 0.03, 2000 + rnd() * 3000, 2, (u) => Math.exp(-u * 120), v * rnd(), rnd() - 0.5); };
+const derrumbe = (t, v = 1) => { thud(t, 1 * v, 44); thud(t + 0.09, 0.7 * v, 58); band(t, 1.1, (u) => 900 - 600 * u, 0.7, (u) => Math.exp(-u * 3.6), 0.8 * v); for (let i = 0; i < 12; i++) band(t + rnd() * 0.7, 0.07, 500 + rnd() * 1800, 1.5, (u) => Math.exp(-u * 50), 0.4 * v * rnd(), rnd() * 1.4 - 0.7); };
+const madera = (t, v = 0.8) => { thud(t, 0.9 * v, 84); band(t, 0.12, 620, 1.6, (u) => Math.exp(-u * 34), 1.1 * v); band(t + 0.04, 0.1, 1100, 2, (u) => Math.exp(-u * 40), 0.4 * v); };
+const roce = (t, d, v = 0.2) => { let g = 0, c = 0; band(t, d, 1900, 1, (u) => { if (c-- <= 0) { c = 500 + rnd() * 900; g = 0.4 + rnd() * 0.6; } return g * Math.sin(Math.PI * u / d); }, v); };
+const aplauso = (a, b, v = 0.12) => { for (let i = 0; i < (b - a) * 60; i++) band(a + rnd() * (b - a), 0.03, 1100 + rnd() * 1400, 1.6, (u) => Math.exp(-u * 130), v * (0.4 + rnd()), rnd() * 1.6 - 0.8); };
+const grillos = (a, b, v = 0.03) => { for (let t = a; t < b; t += 0.42) for (let k = 0; k < 3; k++) add(t + k * 0.05, 0.035, (u) => Math.sin(TAU * 4300 * u) * Math.sin(Math.PI * u / 0.035), v, 0.5); };
+const pajaro = (t, v = 0.05, p = 0.4) => { for (let k = 0; k < 3; k++) add(t + k * 0.13, 0.09, (u) => Math.sin(TAU * (2600 * u + 7000 * u * u)) * Math.sin(Math.PI * u / 0.09), v, p); };
+const riser = (a, b, v = 0.4) => band(a, b - a, (u) => 220 + 1500 * (u / (b - a)) ** 2, 1.2, (u) => (u / (b - a)) ** 2, v);
+band(0, E.duration, 150, 0.7, () => 1, 0.035);
+sello(0.02, 0.4); roce(0.1, 4.6, 0.05); for (const t of [0.99, 1.99]) tic(t, 0.3, 1500); for (const [t, f] of [[1.985, 1500], [2.98, 1500], [3.97, 1900]]) { tic(t, 0.6, f); thud(t, 0.5, 90); } for (let t = 2.23; t < 4.9; t += 0.2475) tic(t, 0.12, 2300); riser(4.0, 4.95, 0.35);
+swish(4.95, 0.4, 0.5, 700); derrumbe(5.42, 1.1); pajaro(6.0); for (let i = 0; i < 3; i++) { golpe(6.62 + i * 0.898, 0.9); migas(6.62 + i * 0.898, 0.3); }
+swish(9.6, 0.4, 0.3); madera(10.0, 1); sello(10.4, 0.8); puerta(11.5, 0.2, 0.15); madera(11.72, 0.4); swish(11.75, 0.4, 0.35); for (let i = 0; i < 4; i++) madera(12.0 + i * 0.05, 0.6); pasos(12.0, 12.6, 0.3, 0.24); 
+viento(14.2, 16.2, 0.14); pajaro(14.6); pajaro(15.7, 0.04, -0.5); plop(15.25); papel(16.95, 0.4, 0.3); cuenta(17.05, 18.6, 34, 0.1); metal(18.65, 0.16, 2.6, 6);
+viento(19.5, 22.6, 0.36); plop(20.4); plop(21.45); pasos(22.7, 23.3, 0.3, 0.16); roce(23.4, 0.8, 0.12); roce(24.4, 0.6, 0.1); sello(25.65, 1.1);
+thud(26.45, 0.4, 50); plop(27.45); thud(27.5, 0.6, 52); swish(28.3, 0.5, 0.12, 700); swish(29.0, 0.5, 0.12, 700); pluma(29.02, 29.35, 0.35);
+swish(30.5, 0.35, 0.3); for (let i = 0; i < 16; i++) tic(30.52 + i * 0.056, 0.22, 1500 + rnd() * 500); pluma(31.6, 31.9, 0.35); add(31.78, 0.28, (u) => Math.sign(Math.sin(TAU * 190 * u)) * (1 - u / 0.28), 0.09); 
+for (let k = 0; k < 9; k++) { const t = (Math.PI * (k + 78) + Math.PI) / 7.5; if (t > 32.6 && t < 36.7) { golpe(t, 0.75); migas(t, 0.25); } } swish(33.8, 0.4, 0.25); thud(34.0, 0.4);
+for (let t = 36.8; t < 39.0; t += 0.17) { golpe(t, 0.45); migas(t, 0.25); } plop(37.05); plop(37.75); sello(38.55, 0.8);
+papel(40.3, 0.3, 0.2); cuenta(41.0, 41.7, 18, 0.14); thud(41.72, 0.5, 60); plop(43.25); roce(42.2, 0.9, 0.06);
+papel(44.3, 0.5, 0.3); madera(44.75, 0.5); sello(46.2, 0.8); papel(48.05, 0.6, 0.34); roce(48.6, 1.4, 0.07);
+for (let i = 0; i < 8; i++) madera(50.45 + i * 0.13, 0.32); sello(52.45, 0.7); riser(54.0, 54.95, 0.3); tic(54.95, 0.5, 1200); swish(55.05, 0.35, 0.35); thud(55.05, 0.6, 60);
+for (let t = 55.7; t < 58.6; t += 0.19) tic(t, 0.09, 900 + rnd() * 300); band(55.6, 3, 300, 1.4, (u) => fade(u, 3, 0.4), 0.16); puerta(55.65, 0.4, 0.14);
+plop(60.4); plop(61.65); pajaro(62.0); pajaro(62.8, 0.04, -0.4); 
+riser(63.5, 64.4, 0.3); swish(64.35, 0.35, 0.4, 700); derrumbe(64.5, 1.1); sello(64.42, 0.8);
+pasos(65.5, 66.4, 0.34, 0.24); swish(67.2, 0.3, 0.15); metal(67.5, 0.14, 3.4, 16); band(67.55, 0.12, 3800, 2, (u) => Math.exp(-u * 30), 0.5); aplauso(67.65, 68.6, 0.32); aplauso(65.0, 65.5, 0.05);
+for (let i = 0; i < 3; i++) { const T = 68.55 + i * 1.1; swish(T + 0.25, 0.35, 0.25); madera(T + 0.58, 0.8); sello(T + 0.7, 0.7); } for (const T of [71.95, 72.8, 73.35]) for (let i = 0; i < 3; i++) { thud(T + 0.1 + i * 0.16, 0.45, 100); band(T + 0.1 + i * 0.16, 0.05, 1400, 1.4, (u) => Math.exp(-u * 60), 0.35); }
+roce(74.4, 0.8, 0.1); golpe(75.0, 0.4); plop(75.8); thud(75.85, 0.6, 55); for (const T of [77.43, 77.83, 78.23]) derrumbe(T, 0.75); riser(79.4, 81.0, 0.18); roce(79.6, 1.8, 0.1);
+viento(81.9, 84.9, 0.16); grillos(82, 84.8); sello(84.05, 1.1); pasos(85.0, 85.9, 0.36, 0.24); roce(86.2, 0.9, 0.1); plop(87.6); add(87.62, 0.3, (u) => Math.sign(Math.sin(TAU * 170 * u)) * (1 - u / 0.3), 0.08); sello(88.05, 1.2);
+swish(89.6, 0.5, 0.14, 700); swish(90.6, 0.5, 0.14, 700); swish(91.6, 0.5, 0.14, 700); riser(92.2, 93.2, 0.3); pluma(93.25, 93.7, 0.45); sello(94.05, 1.2);
+grillos(95.3, 97.0); { let ph = 0; add(95.25, 1.85, (u) => { ph += (620 + 200 * Math.sin(TAU * 1.6 * u)) / SR; return Math.sin(TAU * ph) * fade(u, 1.85, 0.2); }, 0.13); } band(95.3, 1.2, 260, 1, (u) => fade(u, 1.2, 0.2), 0.35); band(96.15, 0.3, 2400, 3, (u) => Math.sin(Math.PI * u / 0.3), 0.14);
+puerta(97.15, 0.45, 0.22); pasos(97.4, 99.4, 0.42, 0.26); for (const t of [97.75, 98.0, 98.2]) metal(t, 0.09, 1.5, 14); madera(98.9, 0.3); for (const t of [99.75, 100.03]) { swish(t + 0.25, 0.55, 0.4, 1000); papel(t, 0.5, 0.3); } thud(100.45, 0.6, 55); sello(100.6, 0.9);
+for (const [t, v] of [[102.16, 1.3], [102.5, 0.6]]) { madera(t, v); band(t, 0.05, 1900, 1.4, (u) => Math.exp(-u * 60), v); } plop(102.75); metal(104.3, 0.2, 0.6, 5); thud(104.3, 0.5, 60);
+plop(105.05); swish(106.3, 0.7, 0.4, 700); band(106.0, 0.9, 240, 1.4, (u) => fade(u, 0.9, 0.1), 0.4); madera(106.88, 0.6); riser(107.9, 108.9, 0.18); swish(109.0, 0.3, 0.3); tic(109.27, 0.4, 1200); sello(109.17, 1.2);
+pasos(110.2, 110.7, 0.25, 0.2); swish(111.7, 0.4, 0.25); plop(112.25); thud(112.25, 0.4); plop(113.15); thud(113.15, 0.4); swish(113.85, 0.5, 0.3, 700); roce(114, 1.8, 0.05); tic(115.0, 0.5, 1500); tic(115.5, 0.3, 1500);
+const b = Buffer.alloc(44 + N * 4); b.write('RIFF', 0); b.writeUInt32LE(36 + N * 4, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(2, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 4, 28); b.writeUInt16LE(4, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(N * 4, 40);
+let pk = 0; for (let i = 0; i < N; i++) { pk = Math.max(pk, Math.abs(L[i]), Math.abs(R[i])); b.writeInt16LE(Math.round(Math.tanh(L[i]) * 32000), 44 + i * 4); b.writeInt16LE(Math.round(Math.tanh(R[i]) * 32000), 46 + i * 4); } fs.writeFileSync(path.join(D, 'music.wav'), b); console.log('sonidos listos, pico', pk.toFixed(2));

@@ -2,6 +2,9 @@
 
 Lee esto antes de hacer una animación. La persona es principiante y escribe en español: explica cada paso en una línea simple.
 
+## Antes de animar: lee el otro chat (regla de la persona)
+Cada vez que mande un audio, **primero revisa el chat donde escribió el guion** («Guiones para mis videos» o el más reciente de guiones): `list_sessions` con `mine: true` y luego `list_events` de ese chat. Busca el guion final, el gancho que eligió, las imágenes de muestra, la lista de escenas, los cambios que pidió y las dudas sobre los datos. Lo que haya elegido allí manda. No empieces a dibujar antes de leerlo.
+
 ## La persona
 - Trabaja desde el teléfono. Mándale todo (video, storyboard) con SendUserFile; la vista previa en localhost no la puede abrir.
 - Sube a GitHub cada animación terminada (lo pidió). Lo que esté a medias no se sube, aunque lo pida un aviso automático.
@@ -72,3 +75,6 @@ Es el estilo que pidió con dos imágenes de muestra: adultos, borde de luz dora
 Pidió 3D donde quede bien: lugares, máquinas, montones, barcos. Los personajes siguen en 2D, delante del escenario. Un video de 1:53 (casi la mitad en 3D) tarda unos 7 minutos en dibujarse.
 - `mundo3d.ts` tiene los escenarios 3D; `dibuja.mjs` junta 2D y 3D y retoma las partes que falten (borra `render/p*.mp4` si cambias escenas).
 - En este video pidió **sin música de fondo, solo sonidos** de cada acción: `sonidos.mjs`. Pregúntale si lo quiere así también en los siguientes.
+
+## Estatuas, museo y taller en 3D (`videos/princesa/`)
+`estatuas.ts` añade estatua antigua rota, sala de museo con vitrina, taller, jardín con cobertizo, calle inglesa, Egipto, estante y piedras talladas. Reutiliza `../billetes/mundo3d.ts` y `../londres/world.ts`: no borres ni cambies nombres allí. Tardó unos 13 minutos en dibujarse (casi todo es 3D). También va sin música.
