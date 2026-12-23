@@ -1,0 +1,804 @@
+{
+ "duration": 113.554,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 4.8,
+   "from": 0,
+   "to": 13,
+   "text": "Estos billetes son falsos y los imprimió la misma fábrica que hace los verdaderos.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 5.08,
+   "t1": 6.06,
+   "from": 14,
+   "to": 16,
+   "text": "No son copias,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 6.42,
+   "t1": 7.98,
+   "from": 17,
+   "to": 22,
+   "text": "salieron de una imprenta de verdad.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 8.58,
+   "t1": 8.96,
+   "from": 23,
+   "to": 23,
+   "text": "Portugal,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 9.32,
+   "t1": 10.46,
+   "from": 24,
+   "to": 24,
+   "text": "1925.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 11.18,
+   "t1": 13.84,
+   "from": 25,
+   "to": 36,
+   "text": "El hombre detrás de todo no llega ni a los 30 años,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 14.2,
+   "t1": 15.76,
+   "from": 37,
+   "to": 41,
+   "text": "se llama Alves dos Reis.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 16.16,
+   "t1": 17.54,
+   "from": 42,
+   "to": 46,
+   "text": "Y aquí está el misterio.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 18.02,
+   "t1": 19.84,
+   "from": 47,
+   "to": 54,
+   "text": "Si sus billetes son iguales a los buenos,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 20.28,
+   "t1": 21.08,
+   "from": 55,
+   "to": 57,
+   "text": "¿cómo lo descubren?",
+   "question": true
+  },
+  {
+   "n": 11,
+   "t0": 21.56,
+   "t1": 23.7,
+   "from": 58,
+   "to": 64,
+   "text": "La respuesta está en un detalle diminuto,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 24,
+   "t1": 25.2,
+   "from": 65,
+   "to": 68,
+   "text": "impreso en cada uno.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 25.2,
+   "t1": 26.82,
+   "from": 69,
+   "to": 72,
+   "text": "Él ya tenía práctica.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 27.24,
+   "t1": 29.84,
+   "from": 73,
+   "to": 82,
+   "text": "Antes se había fabricado un título de ingeniero de Oxford,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 30.16,
+   "t1": 31.66,
+   "from": 83,
+   "to": 88,
+   "text": "de una escuela que ni existía.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 32,
+   "t1": 33.88,
+   "from": 89,
+   "to": 94,
+   "text": "Y con ese papel consiguió trabajo.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 34.34,
+   "t1": 35.92,
+   "from": 95,
+   "to": 100,
+   "text": "Así que ahora no falsifica dinero,",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 36.4,
+   "t1": 37.82,
+   "from": 101,
+   "to": 103,
+   "text": "falsifica un permiso.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 38.28,
+   "t1": 40.68,
+   "from": 104,
+   "to": 112,
+   "text": "Un contrato que parece venir del Banco de Portugal.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 41.2,
+   "t1": 42.54,
+   "from": 113,
+   "to": 118,
+   "text": "Un socio lo lleva a Londres,",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 42.84,
+   "t1": 44.7,
+   "from": 119,
+   "to": 127,
+   "text": "a la imprenta que hace los billetes de verdad.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 45.18,
+   "t1": 47.9,
+   "from": 128,
+   "to": 135,
+   "text": "Le piden discreción, porque es un asunto secreto.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 48.24,
+   "t1": 49.66,
+   "from": 136,
+   "to": 139,
+   "text": "Y la imprenta acepta.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 50.1,
+   "t1": 52.26,
+   "from": 140,
+   "to": 144,
+   "text": "Primero salen 200 .000 billetes.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 52.26,
+   "t1": 55.46,
+   "from": 145,
+   "to": 149,
+   "text": "Meses después otros 380 .000.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 55.82,
+   "t1": 58.64,
+   "from": 150,
+   "to": 157,
+   "text": "Apilados harían una torre de unos 20 pisos.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 58.94,
+   "t1": 60.26,
+   "from": 158,
+   "to": 162,
+   "text": "¿Y dónde guardas tanto dinero?",
+   "question": true
+  },
+  {
+   "n": 28,
+   "t0": 60.8,
+   "t1": 61.88,
+   "from": 163,
+   "to": 166,
+   "text": "En tu propio banco.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 62.46,
+   "t1": 63.28,
+   "from": 167,
+   "to": 169,
+   "text": "Él abre uno.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 63.74,
+   "t1": 66.26,
+   "from": 170,
+   "to": 179,
+   "text": "Y luego empieza a comprar acciones del Banco de Portugal.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 66.74,
+   "t1": 67.08,
+   "from": 180,
+   "to": 181,
+   "text": "O sea,",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 67.36,
+   "t1": 70.26,
+   "from": 182,
+   "to": 190,
+   "text": "quiere ser dueño del único banco que puede denunciarlo.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 70.7,
+   "t1": 74.04,
+   "from": 191,
+   "to": 201,
+   "text": "Cuentan que la imprenta notó algo raro y escribió para avisar.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 74.32,
+   "t1": 75.74,
+   "from": 202,
+   "to": 208,
+   "text": "Pero la carta le llegó a él.",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 76.18,
+   "t1": 78.08,
+   "from": 209,
+   "to": 215,
+   "text": "En diciembre, en la ciudad de Oporto,",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 78.42,
+   "t1": 80.5,
+   "from": 216,
+   "to": 221,
+   "text": "alguien sospecha de tantos billetes nuevos.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 80.5,
+   "t1": 81.9,
+   "from": 222,
+   "to": 224,
+   "text": "Llega un inspector.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 82.38,
+   "t1": 84.52,
+   "from": 225,
+   "to": 229,
+   "text": "Los compara y parecen perfectos.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 84.86,
+   "t1": 86.82,
+   "from": 230,
+   "to": 235,
+   "text": "Entonces ordenan los billetes por número,",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 87.14,
+   "t1": 88.18,
+   "from": 236,
+   "to": 239,
+   "text": "uno detrás de otro.",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 88.58,
+   "t1": 90.08,
+   "from": 240,
+   "to": 244,
+   "text": "Y ahí aparece el detalle.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 90.54,
+   "t1": 93.08,
+   "from": 245,
+   "to": 251,
+   "text": "Dos billetes distintos con el mismo número.",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 93.58,
+   "t1": 95,
+   "from": 252,
+   "to": 258,
+   "text": "A él lo detienen en un barco.",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 95.42,
+   "t1": 98.26,
+   "from": 259,
+   "to": 267,
+   "text": "Años después lo condenan a 20 años de prisión.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 98.62,
+   "t1": 100.16,
+   "from": 268,
+   "to": 272,
+   "text": "Pero queda un problema enorme.",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 100.62,
+   "t1": 103.5,
+   "from": 273,
+   "to": 283,
+   "text": "Nadie puede separar los falsos de los buenos a simple vista.",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 103.94,
+   "t1": 106.52,
+   "from": 284,
+   "to": 293,
+   "text": "Así que el banco retira todos los billetes de 500.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 106.52,
+   "t1": 108.78,
+   "from": 294,
+   "to": 300,
+   "text": "Si los hizo la fábrica de verdad,",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 109.12,
+   "t1": 110.34,
+   "from": 301,
+   "to": 304,
+   "text": "para ti eran falsos?",
+   "question": true
+  },
+  {
+   "n": 50,
+   "t0": 110.68,
+   "t1": 113.4,
+   "from": 305,
+   "to": 311,
+   "text": "Piénsalo y abre tu cartera, porque quizá...",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 4.8,
+   "t1": 5.08,
+   "dur": 0.28,
+   "after": 13
+  },
+  {
+   "t0": 6.06,
+   "t1": 6.42,
+   "dur": 0.36,
+   "after": 16
+  },
+  {
+   "t0": 7.98,
+   "t1": 8.58,
+   "dur": 0.6,
+   "after": 22
+  },
+  {
+   "t0": 8.96,
+   "t1": 9.32,
+   "dur": 0.36,
+   "after": 23
+  },
+  {
+   "t0": 10.46,
+   "t1": 11.18,
+   "dur": 0.72,
+   "after": 24
+  },
+  {
+   "t0": 13.84,
+   "t1": 14.2,
+   "dur": 0.36,
+   "after": 36
+  },
+  {
+   "t0": 15.76,
+   "t1": 16.16,
+   "dur": 0.4,
+   "after": 41
+  },
+  {
+   "t0": 17.54,
+   "t1": 18.02,
+   "dur": 0.48,
+   "after": 46
+  },
+  {
+   "t0": 19.84,
+   "t1": 20.28,
+   "dur": 0.44,
+   "after": 54
+  },
+  {
+   "t0": 21.08,
+   "t1": 21.56,
+   "dur": 0.48,
+   "after": 57
+  },
+  {
+   "t0": 23.7,
+   "t1": 24,
+   "dur": 0.3,
+   "after": 64
+  },
+  {
+   "t0": 26.82,
+   "t1": 27.24,
+   "dur": 0.42,
+   "after": 72
+  },
+  {
+   "t0": 29.84,
+   "t1": 30.16,
+   "dur": 0.32,
+   "after": 82
+  },
+  {
+   "t0": 31.66,
+   "t1": 32,
+   "dur": 0.34,
+   "after": 88
+  },
+  {
+   "t0": 33.88,
+   "t1": 34.34,
+   "dur": 0.46,
+   "after": 94
+  },
+  {
+   "t0": 35.92,
+   "t1": 36.4,
+   "dur": 0.48,
+   "after": 100
+  },
+  {
+   "t0": 37.82,
+   "t1": 38.28,
+   "dur": 0.46,
+   "after": 103
+  },
+  {
+   "t0": 40.68,
+   "t1": 41.2,
+   "dur": 0.52,
+   "after": 112
+  },
+  {
+   "t0": 42.54,
+   "t1": 42.84,
+   "dur": 0.3,
+   "after": 118
+  },
+  {
+   "t0": 44.7,
+   "t1": 45.18,
+   "dur": 0.48,
+   "after": 127
+  },
+  {
+   "t0": 47.9,
+   "t1": 48.24,
+   "dur": 0.34,
+   "after": 135
+  },
+  {
+   "t0": 49.66,
+   "t1": 50.1,
+   "dur": 0.44,
+   "after": 139
+  },
+  {
+   "t0": 55.46,
+   "t1": 55.82,
+   "dur": 0.36,
+   "after": 149
+  },
+  {
+   "t0": 58.64,
+   "t1": 58.94,
+   "dur": 0.3,
+   "after": 157
+  },
+  {
+   "t0": 60.26,
+   "t1": 60.8,
+   "dur": 0.54,
+   "after": 162
+  },
+  {
+   "t0": 61.88,
+   "t1": 62.46,
+   "dur": 0.58,
+   "after": 166
+  },
+  {
+   "t0": 63.28,
+   "t1": 63.74,
+   "dur": 0.46,
+   "after": 169
+  },
+  {
+   "t0": 66.26,
+   "t1": 66.74,
+   "dur": 0.48,
+   "after": 179
+  },
+  {
+   "t0": 67.08,
+   "t1": 67.36,
+   "dur": 0.28,
+   "after": 181
+  },
+  {
+   "t0": 70.26,
+   "t1": 70.7,
+   "dur": 0.44,
+   "after": 190
+  },
+  {
+   "t0": 75.74,
+   "t1": 76.18,
+   "dur": 0.44,
+   "after": 208
+  },
+  {
+   "t0": 78.08,
+   "t1": 78.42,
+   "dur": 0.34,
+   "after": 215
+  },
+  {
+   "t0": 81.9,
+   "t1": 82.38,
+   "dur": 0.48,
+   "after": 224
+  },
+  {
+   "t0": 84.52,
+   "t1": 84.86,
+   "dur": 0.34,
+   "after": 229
+  },
+  {
+   "t0": 86.82,
+   "t1": 87.14,
+   "dur": 0.32,
+   "after": 235
+  },
+  {
+   "t0": 88.18,
+   "t1": 88.58,
+   "dur": 0.4,
+   "after": 239
+  },
+  {
+   "t0": 90.08,
+   "t1": 90.54,
+   "dur": 0.46,
+   "after": 244
+  },
+  {
+   "t0": 93.08,
+   "t1": 93.58,
+   "dur": 0.5,
+   "after": 251
+  },
+  {
+   "t0": 95,
+   "t1": 95.42,
+   "dur": 0.42,
+   "after": 258
+  },
+  {
+   "t0": 98.26,
+   "t1": 98.62,
+   "dur": 0.36,
+   "after": 267
+  },
+  {
+   "t0": 100.16,
+   "t1": 100.62,
+   "dur": 0.46,
+   "after": 272
+  },
+  {
+   "t0": 103.5,
+   "t1": 103.94,
+   "dur": 0.44,
+   "after": 283
+  },
+  {
+   "t0": 108.78,
+   "t1": 109.12,
+   "dur": 0.34,
+   "after": 300
+  },
+  {
+   "t0": 110.34,
+   "t1": 110.68,
+   "dur": 0.34,
+   "after": 304
+  }
+ ],
+ "numbers": [
+  {
+   "i": 19,
+   "w": "una",
+   "t0": 7.02
+  },
+  {
+   "i": 24,
+   "w": "1925.",
+   "t0": 9.32
+  },
+  {
+   "i": 35,
+   "w": "30",
+   "t0": 13.1
+  },
+  {
+   "i": 40,
+   "w": "dos",
+   "t0": 15.12
+  },
+  {
+   "i": 68,
+   "w": "uno.",
+   "t0": 24.84
+  },
+  {
+   "i": 71,
+   "w": "tenía",
+   "t0": 26.06
+  },
+  {
+   "i": 84,
+   "w": "una",
+   "t0": 30.3
+  },
+  {
+   "i": 142,
+   "w": "200",
+   "t0": 50.78
+  },
+  {
+   "i": 148,
+   "w": "380",
+   "t0": 53.88
+  },
+  {
+   "i": 152,
+   "w": "una",
+   "t0": 56.86
+  },
+  {
+   "i": 156,
+   "w": "20",
+   "t0": 57.64
+  },
+  {
+   "i": 169,
+   "w": "uno.",
+   "t0": 62.98
+  },
+  {
+   "i": 236,
+   "w": "uno",
+   "t0": 87.14
+  },
+  {
+   "i": 245,
+   "w": "Dos",
+   "t0": 90.54
+  },
+  {
+   "i": 264,
+   "w": "20",
+   "t0": 96.98
+  },
+  {
+   "i": 293,
+   "w": "500.",
+   "t0": 106.3
+  }
+ ],
+ "words": 312
+}

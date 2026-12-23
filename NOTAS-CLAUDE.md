@@ -67,3 +67,8 @@ Es el estilo que pidió con dos imágenes de muestra: adultos, borde de luz dora
 - No usa `core/render.ts`: se dibuja con `node dibuja.mjs video` (o `node dibuja.mjs foto salida.png 1.5,3` para probar momentos). Después, `core/music.ts`, `core/mix.ts` y `core/review.ts`.
 - Para otro video, copia `world.ts` y `dibuja.mjs` y escribe tomas nuevas en `visuals.ts`.
 - Desde el 23 de diciembre de 2026 pidió subir a GitHub cada animación terminada. El MP4 no se sube (`.gitignore`): se entrega en el chat.
+
+## 2D con escenarios 3D (`videos/billetes/`)
+Pidió 3D donde quede bien: lugares, máquinas, montones, barcos. Los personajes siguen en 2D, delante del escenario. Un video de 1:53 (casi la mitad en 3D) tarda unos 7 minutos en dibujarse.
+- `mundo3d.ts` tiene los escenarios 3D; `dibuja.mjs` junta 2D y 3D y retoma las partes que falten (borra `render/p*.mp4` si cambias escenas).
+- En este video pidió **sin música de fondo, solo sonidos** de cada acción: `sonidos.mjs`. Pregúntale si lo quiere así también en los siguientes.
