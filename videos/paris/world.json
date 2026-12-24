@@ -1,0 +1,85 @@
+{
+ "style": "3d",
+ "shots": [
+  {
+   "id": "w-front",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-back",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-plat",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-city",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-tower",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-balcony",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-street",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-hq",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-shop",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-gotha",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  }
+ ]
+}

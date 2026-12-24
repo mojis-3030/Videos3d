@@ -1,0 +1,801 @@
+{
+ "duration": 110.263,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 1.96,
+   "from": 0,
+   "to": 5,
+   "text": "Este hombre cruzó la meta primero.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 2.54,
+   "t1": 3.78,
+   "from": 6,
+   "to": 9,
+   "text": "Pero no venía corriendo:",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 4.26,
+   "t1": 5.62,
+   "from": 10,
+   "to": 13,
+   "text": "había venido en carro.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 6.08,
+   "t1": 8.2,
+   "from": 14,
+   "to": 22,
+   "text": "Y no fue lo más raro de esa carrera.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 8.56,
+   "t1": 12.42,
+   "from": 23,
+   "to": 35,
+   "text": "Porque el que ganó de verdad cruzó la meta sin tocar el suelo.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 12.94,
+   "t1": 13.78,
+   "from": 36,
+   "to": 37,
+   "text": "Estados Unidos,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 14.08,
+   "t1": 15.14,
+   "from": 38,
+   "to": 38,
+   "text": "1904.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 15.78,
+   "t1": 16.72,
+   "from": 39,
+   "to": 40,
+   "text": "Maratón olímpico:",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 17.12,
+   "t1": 18.1,
+   "from": 41,
+   "to": 42,
+   "text": "40 kilómetros,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 18.5,
+   "t1": 19.48,
+   "from": 43,
+   "to": 45,
+   "text": "un calor brutal,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 19.96,
+   "t1": 22.34,
+   "from": 46,
+   "to": 52,
+   "text": "puro polvo y casi nada de agua.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 23,
+   "t1": 23.72,
+   "from": 53,
+   "to": 54,
+   "text": "Salen 32.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 24.36,
+   "t1": 26.26,
+   "from": 55,
+   "to": 60,
+   "text": "Uno es Félix, un cartero cubano.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 26.68,
+   "t1": 29.74,
+   "from": 61,
+   "to": 70,
+   "text": "Juntó dinero corriendo por toda Cuba para pagarse el viaje.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 30.26,
+   "t1": 31.78,
+   "from": 71,
+   "to": 77,
+   "text": "Y lo perdió jugando a los dados.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 32.54,
+   "t1": 35.96,
+   "from": 78,
+   "to": 87,
+   "text": "Llegó pidiendo aventones, con zapatos de calle y pantalón largo.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 36.52,
+   "t1": 38.4,
+   "from": 88,
+   "to": 95,
+   "text": "Otro atleta se lo cortó con unas tijeras.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 38.72,
+   "t1": 39.2,
+   "from": 96,
+   "to": 97,
+   "text": "Y listo:",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 39.56,
+   "t1": 40.48,
+   "from": 98,
+   "to": 100,
+   "text": "ya era corredor.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 40.96,
+   "t1": 41.92,
+   "from": 101,
+   "to": 103,
+   "text": "Empieza la carrera.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 42.4,
+   "t1": 45.34,
+   "from": 104,
+   "to": 115,
+   "text": "A un sudafricano lo persiguen unos perros y lo sacan del camino.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 45.8,
+   "t1": 46.4,
+   "from": 116,
+   "to": 118,
+   "text": "Y aun así,",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 46.68,
+   "t1": 47.7,
+   "from": 119,
+   "to": 120,
+   "text": "termina noveno.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 47.7,
+   "t1": 49.2,
+   "from": 121,
+   "to": 125,
+   "text": "A Félix le da hambre.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 49.64,
+   "t1": 53.1,
+   "from": 126,
+   "to": 139,
+   "text": "Cuentan que se comió unas manzanas podridas y se acostó a dormir una siesta,",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 53.4,
+   "t1": 55.06,
+   "from": 140,
+   "to": 143,
+   "text": "en plena carrera olímpica.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 55.5,
+   "t1": 56.2,
+   "from": 144,
+   "to": 147,
+   "text": "¿Y el del carro?",
+   "question": true
+  },
+  {
+   "n": 28,
+   "t0": 56.2,
+   "t1": 57.38,
+   "from": 148,
+   "to": 150,
+   "text": "Se llamaba Fred.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 57.86,
+   "t1": 61.14,
+   "from": 151,
+   "to": 165,
+   "text": "Le dieron calambres, se subió a un carro y se fue saludando a los demás.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 61.56,
+   "t1": 62.82,
+   "from": 166,
+   "to": 171,
+   "text": "Hasta que el carro se dañó.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 63.22,
+   "t1": 64.12,
+   "from": 172,
+   "to": 174,
+   "text": "Entonces se bajó,",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 64.44,
+   "t1": 67.1,
+   "from": 175,
+   "to": 183,
+   "text": "corrió lo que faltaba y entró solito al estadio.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 67.52,
+   "t1": 68.52,
+   "from": 184,
+   "to": 186,
+   "text": "La gente gritaba.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 68.94,
+   "t1": 70.06,
+   "from": 187,
+   "to": 193,
+   "text": "Ya le iban a dar la medalla,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 70.36,
+   "t1": 71.14,
+   "from": 194,
+   "to": 196,
+   "text": "cuando alguien dijo:",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 71.52,
+   "t1": 72.72,
+   "from": 197,
+   "to": 204,
+   "text": "yo a ese lo vi en un carro.",
+   "question": false
+  },
+  {
+   "n": 37,
+   "t0": 73.22,
+   "t1": 74.72,
+   "from": 205,
+   "to": 210,
+   "text": "Fred contestó que era una broma.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 74.72,
+   "t1": 75.48,
+   "from": 211,
+   "to": 211,
+   "text": "Entonces,",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 76,
+   "t1": 77.02,
+   "from": 212,
+   "to": 216,
+   "text": "¿de quién era la medalla?",
+   "question": true
+  },
+  {
+   "n": 40,
+   "t0": 77.58,
+   "t1": 79.98,
+   "from": 217,
+   "to": 224,
+   "text": "Atrás venía Thomas, que ya no podía más.",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 80.32,
+   "t1": 81.04,
+   "from": 225,
+   "to": 226,
+   "text": "Pedía agua.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 81.48,
+   "t1": 83.74,
+   "from": 227,
+   "to": 234,
+   "text": "Y sus ayudantes le dieron brandy con estricnina:",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 84.1,
+   "t1": 85.32,
+   "from": 235,
+   "to": 238,
+   "text": "un veneno para ratas.",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 85.76,
+   "t1": 87.88,
+   "from": 239,
+   "to": 246,
+   "text": "Thomas empezó a ver cosas que no existían.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 88.24,
+   "t1": 93.6,
+   "from": 247,
+   "to": 267,
+   "text": "Así que lo levantaron entre dos y cruzó la meta moviendo los pies en el aire y le dieron el oro.",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 94.2,
+   "t1": 95.52,
+   "from": 268,
+   "to": 273,
+   "text": "¿Y Félix, el de la siesta?",
+   "question": true
+  },
+  {
+   "n": 47,
+   "t0": 95.9,
+   "t1": 96.56,
+   "from": 274,
+   "to": 275,
+   "text": "Quedó cuarto.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 97.06,
+   "t1": 98.28,
+   "from": 276,
+   "to": 280,
+   "text": "Imagínate si no se duerme.",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 98.86,
+   "t1": 100.98,
+   "from": 281,
+   "to": 287,
+   "text": "A Fred lo castigaron, pero lo perdonaron.",
+   "question": false
+  },
+  {
+   "n": 50,
+   "t0": 101.34,
+   "t1": 105.56,
+   "from": 288,
+   "to": 302,
+   "text": "Y al año siguiente corrió el maratón de Boston, esta vez con sus propias piernas.",
+   "question": false
+  },
+  {
+   "n": 51,
+   "t0": 106.04,
+   "t1": 106.68,
+   "from": 303,
+   "to": 306,
+   "text": "¿Y sabes qué pasó?",
+   "question": true
+  },
+  {
+   "n": 52,
+   "t0": 107.3,
+   "t1": 109.2,
+   "from": 307,
+   "to": 312,
+   "text": "Este hombre cruzó la meta primero.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 1.96,
+   "t1": 2.54,
+   "dur": 0.58,
+   "after": 5
+  },
+  {
+   "t0": 3.78,
+   "t1": 4.26,
+   "dur": 0.48,
+   "after": 9
+  },
+  {
+   "t0": 5.62,
+   "t1": 6.08,
+   "dur": 0.46,
+   "after": 13
+  },
+  {
+   "t0": 8.2,
+   "t1": 8.56,
+   "dur": 0.36,
+   "after": 22
+  },
+  {
+   "t0": 12.42,
+   "t1": 12.94,
+   "dur": 0.52,
+   "after": 35
+  },
+  {
+   "t0": 13.78,
+   "t1": 14.08,
+   "dur": 0.3,
+   "after": 37
+  },
+  {
+   "t0": 15.14,
+   "t1": 15.78,
+   "dur": 0.64,
+   "after": 38
+  },
+  {
+   "t0": 16.72,
+   "t1": 17.12,
+   "dur": 0.4,
+   "after": 40
+  },
+  {
+   "t0": 18.1,
+   "t1": 18.5,
+   "dur": 0.4,
+   "after": 42
+  },
+  {
+   "t0": 19.48,
+   "t1": 19.96,
+   "dur": 0.48,
+   "after": 45
+  },
+  {
+   "t0": 22.34,
+   "t1": 23,
+   "dur": 0.66,
+   "after": 52
+  },
+  {
+   "t0": 23.72,
+   "t1": 24.36,
+   "dur": 0.64,
+   "after": 54
+  },
+  {
+   "t0": 26.26,
+   "t1": 26.68,
+   "dur": 0.42,
+   "after": 60
+  },
+  {
+   "t0": 29.74,
+   "t1": 30.26,
+   "dur": 0.52,
+   "after": 70
+  },
+  {
+   "t0": 31.78,
+   "t1": 32.54,
+   "dur": 0.76,
+   "after": 77
+  },
+  {
+   "t0": 35.96,
+   "t1": 36.52,
+   "dur": 0.56,
+   "after": 87
+  },
+  {
+   "t0": 38.4,
+   "t1": 38.72,
+   "dur": 0.32,
+   "after": 95
+  },
+  {
+   "t0": 39.2,
+   "t1": 39.56,
+   "dur": 0.36,
+   "after": 97
+  },
+  {
+   "t0": 40.48,
+   "t1": 40.96,
+   "dur": 0.48,
+   "after": 100
+  },
+  {
+   "t0": 41.92,
+   "t1": 42.4,
+   "dur": 0.48,
+   "after": 103
+  },
+  {
+   "t0": 45.34,
+   "t1": 45.8,
+   "dur": 0.46,
+   "after": 115
+  },
+  {
+   "t0": 46.4,
+   "t1": 46.68,
+   "dur": 0.28,
+   "after": 118
+  },
+  {
+   "t0": 49.2,
+   "t1": 49.64,
+   "dur": 0.44,
+   "after": 125
+  },
+  {
+   "t0": 53.1,
+   "t1": 53.4,
+   "dur": 0.3,
+   "after": 139
+  },
+  {
+   "t0": 55.06,
+   "t1": 55.5,
+   "dur": 0.44,
+   "after": 143
+  },
+  {
+   "t0": 57.38,
+   "t1": 57.86,
+   "dur": 0.48,
+   "after": 150
+  },
+  {
+   "t0": 61.14,
+   "t1": 61.56,
+   "dur": 0.42,
+   "after": 165
+  },
+  {
+   "t0": 62.82,
+   "t1": 63.22,
+   "dur": 0.4,
+   "after": 171
+  },
+  {
+   "t0": 64.12,
+   "t1": 64.44,
+   "dur": 0.32,
+   "after": 174
+  },
+  {
+   "t0": 67.1,
+   "t1": 67.52,
+   "dur": 0.42,
+   "after": 183
+  },
+  {
+   "t0": 68.52,
+   "t1": 68.94,
+   "dur": 0.42,
+   "after": 186
+  },
+  {
+   "t0": 70.06,
+   "t1": 70.36,
+   "dur": 0.3,
+   "after": 193
+  },
+  {
+   "t0": 71.14,
+   "t1": 71.52,
+   "dur": 0.38,
+   "after": 196
+  },
+  {
+   "t0": 72.72,
+   "t1": 73.22,
+   "dur": 0.5,
+   "after": 204
+  },
+  {
+   "t0": 75.48,
+   "t1": 76,
+   "dur": 0.52,
+   "after": 211
+  },
+  {
+   "t0": 77.02,
+   "t1": 77.58,
+   "dur": 0.56,
+   "after": 216
+  },
+  {
+   "t0": 79.98,
+   "t1": 80.32,
+   "dur": 0.34,
+   "after": 224
+  },
+  {
+   "t0": 81.04,
+   "t1": 81.48,
+   "dur": 0.44,
+   "after": 226
+  },
+  {
+   "t0": 83.74,
+   "t1": 84.1,
+   "dur": 0.36,
+   "after": 234
+  },
+  {
+   "t0": 85.32,
+   "t1": 85.76,
+   "dur": 0.44,
+   "after": 238
+  },
+  {
+   "t0": 87.88,
+   "t1": 88.24,
+   "dur": 0.36,
+   "after": 246
+  },
+  {
+   "t0": 93.6,
+   "t1": 94.2,
+   "dur": 0.6,
+   "after": 267
+  },
+  {
+   "t0": 95.52,
+   "t1": 95.9,
+   "dur": 0.38,
+   "after": 273
+  },
+  {
+   "t0": 96.56,
+   "t1": 97.06,
+   "dur": 0.5,
+   "after": 275
+  },
+  {
+   "t0": 98.28,
+   "t1": 98.86,
+   "dur": 0.58,
+   "after": 280
+  },
+  {
+   "t0": 100.98,
+   "t1": 101.34,
+   "dur": 0.36,
+   "after": 287
+  },
+  {
+   "t0": 105.56,
+   "t1": 106.04,
+   "dur": 0.48,
+   "after": 302
+  },
+  {
+   "t0": 106.68,
+   "t1": 107.3,
+   "dur": 0.62,
+   "after": 306
+  }
+ ],
+ "numbers": [
+  {
+   "i": 38,
+   "w": "1904.",
+   "t0": 14.08
+  },
+  {
+   "i": 41,
+   "w": "40",
+   "t0": 17.12
+  },
+  {
+   "i": 54,
+   "w": "32.",
+   "t0": 23.32
+  },
+  {
+   "i": 55,
+   "w": "Uno",
+   "t0": 24.36
+  },
+  {
+   "i": 138,
+   "w": "una",
+   "t0": 52.46
+  },
+  {
+   "i": 209,
+   "w": "una",
+   "t0": 74.24
+  },
+  {
+   "i": 252,
+   "w": "dos",
+   "t0": 89.4
+  }
+ ],
+ "words": 313
+}

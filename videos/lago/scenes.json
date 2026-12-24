@@ -1,0 +1,351 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Lago Peigneur, 1980. No mostrar la mina antes de 'Era una mina de sal' ni el rescate antes de 'Salieron todos'.",
+ "music": {
+  "bpm": 92,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "type": "question",
+   "mood": "curious",
+   "title": "¿Y el lago?",
+   "highlight": "lago",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "bote de pesca con neblina al amanecer; el bote se mueve solo; el muelle se queda sin agua",
+   "keys": [
+    {
+     "id": "irse",
+     "at": 13,
+     "sfx": "riser",
+     "t": 4.06
+    }
+   ],
+   "t0": 0,
+   "t1": 6.39
+  },
+  {
+   "id": "remolino",
+   "from": 18,
+   "type": "object",
+   "mood": "tense",
+   "title": "Un remolino",
+   "highlight": "remolino",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "cielo tranquilo, casa quieta; en medio del lago se abre el remolino",
+   "keys": [
+    {
+     "id": "abre",
+     "at": 30,
+     "sfx": "impact",
+     "t": 10.96
+    }
+   ],
+   "t0": 6.39,
+   "t1": 12.35
+  },
+  {
+   "id": "torre",
+   "from": 33,
+   "type": "object",
+   "mood": "tense",
+   "title": "La torre",
+   "highlight": "torre",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "torre petrolera; el taladro baja y se atasca; la torre se inclina; los trabajadores saltan al remolcador",
+   "keys": [
+    {
+     "id": "atasco",
+     "at": 44,
+     "sfx": "hit",
+     "t": 17.12
+    },
+    {
+     "id": "inclina",
+     "at": 49,
+     "sfx": "riser",
+     "t": 18.98
+    }
+   ],
+   "t0": 12.35,
+   "t1": 22.21
+  },
+  {
+   "id": "mina",
+   "from": 55,
+   "type": "object",
+   "mood": "dark",
+   "title": "Una mina de sal",
+   "highlight": "sal",
+   "ambience": [
+    "room"
+   ],
+   "visual": "corte de la tierra; galerías de sal con gente; salón gigante",
+   "keys": [
+    {
+     "id": "mina",
+     "at": 66,
+     "sfx": "impact",
+     "t": 26.64
+    },
+    {
+     "id": "gente",
+     "at": 74,
+     "sfx": "pop",
+     "t": 29.24
+    }
+   ],
+   "t0": 22.21,
+   "t1": 31.47
+  },
+  {
+   "id": "agujero",
+   "from": 77,
+   "type": "process",
+   "mood": "tense",
+   "title": "El agujero crece",
+   "highlight": "crece",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "chorro de agua en la mina; agujero junto a una pizza; crece tres veces",
+   "keys": [
+    {
+     "id": "cae",
+     "at": 79,
+     "sfx": "impact",
+     "t": 32.1
+    },
+    {
+     "id": "pizza",
+     "at": 87,
+     "sfx": "pop",
+     "t": 34.4
+    },
+    {
+     "id": "c1",
+     "at": 99,
+     "sfx": "hit",
+     "t": 38.16
+    },
+    {
+     "id": "c2",
+     "at": 101,
+     "sfx": "hit",
+     "t": 39.24
+    },
+    {
+     "id": "c3",
+     "at": 103,
+     "sfx": "impact",
+     "t": 40.32
+    }
+   ],
+   "t0": 31.47,
+   "t1": 41.13
+  },
+  {
+   "id": "traga",
+   "from": 104,
+   "type": "object",
+   "mood": "energetic",
+   "title": "Se lo traga todo",
+   "highlight": "todo",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "el remolino se traga la torre, el remolcador, once barcazas y árboles",
+   "keys": [
+    {
+     "id": "torre",
+     "at": 110,
+     "sfx": "impact",
+     "t": 42.64
+    },
+    {
+     "id": "tug",
+     "at": 115,
+     "sfx": "whoosh",
+     "t": 43.84
+    },
+    {
+     "id": "once",
+     "at": 118,
+     "sfx": "riser",
+     "t": 45.12
+    },
+    {
+     "id": "arb",
+     "at": 120,
+     "sfx": "hit",
+     "t": 46.44
+    }
+   ],
+   "t0": 41.13,
+   "t1": 48.79
+  },
+  {
+   "id": "canal",
+   "from": 127,
+   "type": "object",
+   "mood": "tense",
+   "title": "Al revés",
+   "highlight": "revés",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "el canal cambia de dirección y cae en cascada",
+   "keys": [
+    {
+     "id": "corre",
+     "at": 136,
+     "sfx": "whoosh",
+     "t": 51.54
+    }
+   ],
+   "t0": 48.79,
+   "t1": 52.44
+  },
+  {
+   "id": "luces",
+   "from": 139,
+   "type": "process",
+   "mood": "dark",
+   "title": "Tres veces",
+   "highlight": "Tres",
+   "ambience": [
+    "room"
+   ],
+   "visual": "el electricista ve el agua; apaga y prende las luces; todos corren",
+   "keys": [
+    {
+     "id": "ve",
+     "at": 142,
+     "sfx": "riser",
+     "t": 54.58
+    },
+    {
+     "id": "apaga",
+     "at": 153,
+     "sfx": "tick",
+     "t": 58.28
+    },
+    {
+     "id": "prende",
+     "at": 155,
+     "sfx": "tick",
+     "t": 58.98
+    },
+    {
+     "id": "tres",
+     "at": 161,
+     "sfx": "hit",
+     "t": 60.78
+    },
+    {
+     "id": "senal",
+     "at": 165,
+     "sfx": "pop",
+     "t": 62.32
+    }
+   ],
+   "t0": 52.44,
+   "t1": 63.59
+  },
+  {
+   "id": "vacio",
+   "from": 168,
+   "type": "object",
+   "mood": "dark",
+   "title": "Desapareció",
+   "highlight": "Desapareció",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "el lago se vacía y queda barro seco con el bote varado",
+   "keys": [
+    {
+     "id": "lago",
+     "at": 172,
+     "sfx": "impact",
+     "t": 65.1
+    }
+   ],
+   "t0": 63.59,
+   "t1": 66.87
+  },
+  {
+   "id": "mineros",
+   "from": 175,
+   "type": "object",
+   "mood": "triumphant",
+   "title": "Salieron todos",
+   "highlight": "todos",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "el elevador sube; los mineros salen y celebran",
+   "keys": [
+    {
+     "id": "todos",
+     "at": 179,
+     "sfx": "impact",
+     "t": 68.92
+    },
+    {
+     "id": "nadie",
+     "at": 181,
+     "sfx": "shimmer",
+     "t": 70.02
+    }
+   ],
+   "t0": 66.87,
+   "t1": 72.01
+  },
+  {
+   "id": "final",
+   "from": 186,
+   "type": "closing",
+   "mood": "wonder",
+   "title": "Ellas solas",
+   "highlight": "solas",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "el lago se llena; nueve barcazas saltan a la superficie; el pescador mira desde el muelle",
+   "keys": [
+    {
+     "id": "nueve",
+     "at": 193,
+     "sfx": "riser",
+     "t": 74.9
+    },
+    {
+     "id": "flote",
+     "at": 200,
+     "sfx": "impact",
+     "t": 77.04
+    },
+    {
+     "id": "solas",
+     "at": 202,
+     "sfx": "shimmer",
+     "t": 78.36
+    }
+   ],
+   "t0": 72.01,
+   "t1": 80.797
+  }
+ ],
+ "duration": 80.797
+}

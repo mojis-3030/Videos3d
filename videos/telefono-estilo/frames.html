@@ -1,0 +1,49 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#000"><canvas id=k width=1080 height=1920></canvas><script src="adult.js"></script><script>
+const c=k.getContext('2d'),W=1080,H=1920;const f=new FontFace('FigV','url(data:font/woff2;base64,FONT)',{weight:'300 900'});
+const cap=(a,b,key)=>{const g=G(c,0,0,0,640,'rgba(4,6,16,.85)','rgba(4,6,16,.5)','rgba(4,6,16,0)');c.fillStyle=g;c.fillRect(0,0,W,640);c.textAlign='left';c.font='500 72px FigV';const w1=c.measureText(a+' ').width;c.font='800 72px FigV';const w2=c.measureText(b).width,x=(W-w1-w2)/2;if(key){c.fillStyle='#f0a81c';c.beginPath();c.roundRect(x+w1-6,412,w2+12,16,8);c.fill()}c.font='500 72px FigV';c.fillStyle='rgba(255,255,255,.6)';c.fillText(a,x,400);c.font='800 72px FigV';c.fillStyle='#fff';c.fillText(b,x+w1,400)};
+const glow=(x,y,r,col,a=1)=>{c.save();c.globalCompositeOperation='screen';c.globalAlpha=a;c.fillStyle=RG(c,x,y,r,col,col+'55',col+'00');c.fillRect(x-r,y-r,r*2,r*2);c.restore()};
+const at=(x,y,s,fn,r=0)=>{c.save();c.translate(x,y);c.rotate(r);c.scale(s,s);fn();c.restore()};
+const box=(x,y,w,h,r,fl)=>{c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=fl;c.fill()};
+const vig=()=>{c.fillStyle=RG(c,540,1050,1250,'rgba(0,0,0,0)','rgba(0,0,0,.12)','rgba(0,0,8,.75)');c.fillRect(0,0,W,H)};
+const phoneBack=(w,h,col='#20242f')=>{box(-w/2,-h/2,w,h,w*.16,G(c,-w/2,-h/2,w/2,h/2,'#4a5164',col,'#0d0f16'));c.lineWidth=3;c.strokeStyle='rgba(180,210,255,.35)';c.stroke();box(-w/2+w*.1,-h/2+w*.1,w*.3,w*.42,w*.09,'#0c0e14');for(const y of[.2,.4]){c.beginPath();c.arc(-w/2+w*.25,-h/2+w*y,w*.07,0,7);c.fillStyle='#2b3550';c.fill()}};
+const city=(y0,n,col,win)=>{for(let i=0;i<n;i++){const w=90+(i*37%70),h=260+(i*0.618%1)*520,x=i*(W/n)-20;c.fillStyle=G(c,0,y0-h,0,y0,col,'#0a0d1c');c.fillRect(x,y0-h,w,h);for(let a=0;a<h/46;a++)for(let b=0;b<3;b++)if((i*7+a*5+b*3)%4<1.4){c.fillStyle=win;c.fillRect(x+14+b*26,y0-h+18+a*46,13,22)}}};
+const S={
+1(){ // living room at night: two brothers
+ c.fillStyle=G(c,0,0,0,H,'#0b1020','#18223a','#2a2a40');c.fillRect(0,0,W,H);c.save();c.beginPath();c.rect(560,430,420,640);c.clip();c.fillStyle=G(c,0,430,0,1070,'#101c3c','#2b3e6c','#6a5a7e');c.fillRect(560,430,420,640);c.translate(500,0);city(1070,9,'#1b2748','#e8b45c');c.restore();c.lineWidth=18;c.strokeStyle='#0a0e1a';c.strokeRect(560,430,420,640);c.beginPath();c.moveTo(770,430);c.lineTo(770,1070);c.lineWidth=10;c.stroke();
+ // lamp
+ fill(c,[[120,700],[250,700],[290,850],[80,850]],G(c,0,700,0,850,'#f2b868','#c97a34'));c.fillStyle='#0c0f18';c.fillRect(180,850,10,560);glow(185,800,520,'#d8803a',.75);
+ // sofa
+ box(-60,1240,1200,460,70,G(c,0,1240,0,1700,'#3a2f42','#1c1826'));box(-60,1470,1200,500,60,G(c,0,1470,0,1900,'#2c2434','#110e18'));
+ // the brother behind, warm light from the lamp
+ at(315,1040,.92,()=>{torso(c,{col:'#6b4a35',dark:'#2c1c1a',lit:'#a87048',kind:'shirt',key:-1,rim:'#4f7fc8'});at(0,0,1,()=>head(c,{key:-1,style:'swept',beard:.32,mouth:1.6,lx:.9,ly:.4,brow:.5,hair:'#241812',hairL:'#5a3a24',rim:'#4f7fc8'}),.05);arm(c,[-196,306],[-206,590],[30,560],{col:'#6b4a35',dark:'#2c1c1a',lit:'#a87048',cuff:'#4a3024'});at(118,520,1,()=>phoneBack(120,230,'#6a6258'),.12)});
+ // our man, lit blue by his phone
+ at(745,1130,1.12,()=>{torso(c,{key:-1,kind:'hoodie',col:'#2c3a55',dark:'#121a2c',lit:'#5b86b8',rim:'#e08a48'});at(0,0,1,()=>head(c,{key:-1,style:'short',lx:-.95,ly:.2,brow:-.8,mouth:-1.4,open:.85,beard:.2,skin:'#b98a78',shade:'#5b3a42',lit:'#cfe0f2',rim:'#e08a48',glasses:1}),-.04);arm(c,[198,306],[222,600],[10,560],{flip:-1,col:'#2c3a55',dark:'#121a2c',lit:'#466a98',skin:'#b98a78',shade:'#5b3a42'});at(-84,510,1,()=>phoneBack(124,244),-.1)});
+ glow(640,1560,520,'#3a78c8',.5);vig();cap('Y el viejo era','más rápido.',1)},
+2(){ // close-up: the wait
+ c.fillStyle=G(c,0,0,W,H,'#070b16','#111a30','#0a0e1a');c.fillRect(0,0,W,H);for(let i=0;i<16;i++){c.beginPath();c.arc((i*.618%1)*W,520+(i*.37%1)*700,26+(i%4)*22,0,7);c.fillStyle=i%3?'rgba(232,150,70,.16)':'rgba(90,150,230,.16)';c.fill()}
+ at(560,1080,3.1,()=>{torso(c,{key:-1,kind:'hoodie',col:'#2c3a55',dark:'#0e1626',lit:'#4a76a8',rim:'#e08a48'});head(c,{key:-1,style:'short',lx:-.15,ly:.75,open:.66,brow:-.6,mouth:-1,beard:.22,skin:'#a88482',shade:'#46303c',lit:'#c6e2ff',rim:'#e08a48',glasses:2});for(const s of[-1,1]){c.save();c.beginPath();c.roundRect(s*44-32,-23,64,46,16);c.clip();c.beginPath();c.arc(s*44+12,-6,8,0,4.6);c.lineWidth=2.6;c.strokeStyle='#fff';c.stroke();c.restore()}});
+ glow(360,1900,900,'#3f8ae0',.62);at(300,1880,1,()=>phoneBack(420,860),-.16);vig();cap('Abre una aplicación,','y espera.',0)},
+3(){ // repair bench from above-front
+ c.fillStyle=G(c,0,0,0,H,'#0c0d14','#1c1a22','#0e0c12');c.fillRect(0,0,W,H);for(let i=0;i<4;i++){box(70,470+i*150,940,12,4,'#2a2430');for(let j=0;j<9;j++)box(90+j*104,470+i*150-(50+(i*3+j*7)%5*14),62,50+(i*3+j*7)%5*14,6,['#2b3344','#3a2c30','#25302e','#3c3426'][(i+j*3)%4])}
+ at(540,900,1.35,()=>{torso(c,{key:1,kind:'hoodie',col:'#31405a',dark:'#101624',lit:'#8a7a68',rim:'#4f8ad0'});at(0,0,1,()=>head(c,{key:1,style:'short',lx:.1,ly:1,open:.45,brow:-.5,mouth:-.4,beard:.22,skin:'#cf9468',shade:'#5e3432',lit:'#ffd9a0',rim:'#4f8ad0',glasses:1}),.03)});
+ // lamp cone
+ c.save();c.globalCompositeOperation='screen';c.fillStyle=G(c,0,560,0,1650,'rgba(255,196,110,.5)','rgba(255,170,80,0)');path(c,[[830,560],[980,640],[900,1700],[60,1700]]);c.fill();c.restore();fill(c,[[800,500],[1010,612],[960,690],[760,580]],G(c,760,500,1000,690,'#5a6478','#1a1e2a'));line(c,[[900,540],[1040,420,1100,520]],16,'#2a3040');
+ // desk
+ fill(c,[[0,1500],[1080,1500],[1080,1920],[0,1920]],G(c,0,1500,0,1920,'#8a5a38','#4a2c1e','#1e120e'));c.fillStyle=RG(c,560,1650,560,'rgba(255,206,130,.55)','rgba(255,170,80,.12)','rgba(0,0,0,0)');c.fillRect(0,1500,W,420);
+ at(500,1700,1,()=>{c.transform(1,0,-.18,.72,0,0);box(-160,-250,320,520,40,'#0c0e14');box(-146,-236,292,492,32,G(c,-140,-236,140,256,'#38404e','#1b202b'));box(-122,-210,116,150,10,'#143a30');for(let i=0;i<9;i++)box(-114+i%3*36,-202+(i/3|0)*46,28,34,4,i%2?'#0a0d12':'#c8a45a');box(6,-214,126,190,10,'#0a0d12');box(-122,-46,244,20,6,'#c8a45a');box(-118,-10,236,240,12,'#07090d');c.lineWidth=4;c.setLineDash([14,12]);c.strokeStyle='#f0a81c';c.strokeRect(-110,-2,220,224);c.setLineDash([])});
+ // battery held
+ const o={col:'#31405a',dark:'#101624',lit:'#8a7a68',skin:'#cf9468',shade:'#6e3e34'};arm(c,[272,1312],[140,1600],[300,1420],{...o,w:1.25,hold:'pinch',flip:1});arm(c,[808,1312],[944,1610],[790,1430],{...o,w:1.25,hold:'pinch',flip:-1});
+ at(545,1330,1,()=>{c.shadowColor='#ffb84a';c.shadowBlur=70;box(-122,-88,244,176,18,G(c,-122,-88,122,88,'#3d4656','#171b24'));c.shadowBlur=0;box(-122,-88,34,176,12,'#c8a45a');c.lineWidth=7;c.strokeStyle='#e8edf5';c.beginPath();c.roundRect(-46,-34,110,62,10);c.stroke();box(66,-16,10,26,3,'#e8edf5');box(-38,-26,26,46,5,'#e0503a')});
+ vig();cap('¿La pieza?','La batería.',1)},
+4(){ // boardroom: who holds the brake
+ c.fillStyle=G(c,0,0,0,H,'#0d1428','#22304e','#0b0e18');c.fillRect(0,0,W,H);c.fillStyle=G(c,0,430,0,1250,'#1a2850','#5a5c86','#d08a5c');c.fillRect(0,430,W,820);city(1250,12,'#1c2644','#f0c070');for(let i=0;i<5;i++){c.fillStyle='#090c16';c.fillRect(i*262-8,420,18,840)}
+ at(250,1090,.92,()=>{torso(c,{kind:'suit',key:1,col:'#2a3040',dark:'#10131e',lit:'#4c566e',rim:'#e8995c'});head(c,{key:1,style:'long',hair:'#2a1a1a',hairL:'#5a3a30',lx:.5,ly:.1,mouth:-.4,brow:-.2,skin:'#d8a07c',shade:'#6e3e3c',rim:'#e8995c'})});
+ at(845,1080,.94,()=>{torso(c,{kind:'suit',key:-1,col:'#33323c',dark:'#13121a',lit:'#565468',tie:'#2a4a7a',rim:'#e8995c'});head(c,{key:-1,style:'swept',hair:'#4a4850',hairL:'#8a8894',lx:-.6,ly:.1,mouth:-1,brow:-.8,age:1,skin:'#a87050',shade:'#4a2a28',rim:'#e8995c'})});
+ at(545,1090,1.2,()=>{torso(c,{kind:'suit',key:-1,col:'#1d2230',dark:'#090b12',lit:'#3a4660',rim:'#e8995c',tie:'#8a2a34'});head(c,{key:-1,style:'bald',hair:'#6a6670',lx:0,ly:0,open:.72,mouth:-.5,brow:-1,age:1,skin:'#cfa082',shade:'#5a363a',rim:'#e8995c'})});
+ fill(c,[[0,1540],[1080,1540],[1080,1920],[0,1920]],G(c,0,1540,0,1920,'#4a3230','#1c1214'));c.fillStyle='rgba(255,190,130,.18)';c.fillRect(0,1540,W,8);
+ // brake lever
+ at(660,1700,1,()=>{box(-120,30,260,90,22,G(c,0,30,0,120,'#5a6478','#1c202c'));c.save();c.rotate(.34);box(-20,-330,40,390,16,G(c,-20,0,20,0,'#c8d0dc','#5a6478'));box(-38,-430,76,150,34,G(c,-38,0,38,0,'#e0503a','#7a1c1c'));c.restore();c.font='800 44px FigV';c.textAlign='center';c.fillStyle='#ffd9a0';c.fillText('FRENO',10,92)});
+ arm(c,[778,1448],[950,1620],[868,1392],{col:'#1d2230',dark:'#090b12',lit:'#3a4660',skin:'#cfa082',shade:'#7a4a44',cuff:'#d9dde6',w:1.15,flip:-1});
+ vig();cap('Alguien había pisado','el freno,',1)}};
+window.go=async n=>{await f.load();document.fonts.add(f);c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);S[n]()};
+</script>

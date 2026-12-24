@@ -1,0 +1,85 @@
+{
+ "style": "3d",
+ "shots": [
+  {
+   "id": "w-boat",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-whirl",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-rig",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-cut",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-mine",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-flood",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-hole",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-canal",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-head",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "w-empty",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  }
+ ]
+}

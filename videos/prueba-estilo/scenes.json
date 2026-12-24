@@ -1,0 +1,69 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Prueba corta del estilo db_curious: low-poly de bloques, subtítulo central blanco con palabra amarilla, letreros amarillos con borde azul marino.",
+ "music": {
+  "bpm": 90,
+  "key": "C"
+ },
+ "scenes": [
+  {
+   "id": "castigo",
+   "from": 0,
+   "type": "object",
+   "mood": "tense",
+   "title": "Su empresa en 34 pedazos",
+   "highlight": "34",
+   "visual": "muro azul LA EMPRESA en una sala de columnas; mazo que golpea; el muro se parte en 34 bloques; letrero 34",
+   "keys": [
+    {
+     "id": "golpe",
+     "at": 1,
+     "sfx": "hit",
+     "t": 0.2
+    },
+    {
+     "id": "parte",
+     "at": 2,
+     "sfx": "whoosh",
+     "t": 0.78
+    },
+    {
+     "id": "n34",
+     "at": 6,
+     "sfx": "pop",
+     "t": 1.96
+    }
+   ],
+   "t0": 0,
+   "t1": 4.6
+  },
+  {
+   "id": "rico",
+   "from": 8,
+   "type": "stat",
+   "mood": "triumphant",
+   "title": "Tres veces más rico",
+   "highlight": "rico",
+   "visual": "el dueño de bloques junto a una torre de monedas que sube de x1 a x3",
+   "keys": [
+    {
+     "id": "tres",
+     "at": 12,
+     "sfx": "hit",
+     "t": 5.46
+    },
+    {
+     "id": "rico",
+     "at": 15,
+     "sfx": "shimmer",
+     "t": 6.2
+    }
+   ],
+   "t0": 4.6,
+   "t1": 8.352
+  }
+ ],
+ "duration": 8.352
+}

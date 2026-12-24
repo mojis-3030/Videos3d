@@ -1,0 +1,417 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "París falso de 1918. Noche azul y luz que sigue a los personajes. No mostrar la torre encendida antes de 'Y la encendió entera'.",
+ "music": {
+  "bpm": 88,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "type": "question",
+   "mood": "curious",
+   "title": "Una ciudad falsa",
+   "highlight": "falsa",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "fachadas pintadas al atardecer; la cámara rodea y se ve que son paredes con palos; aviones",
+   "keys": [
+    {
+     "id": "const",
+     "at": 6,
+     "sfx": "tick",
+     "t": 2.04
+    },
+    {
+     "id": "falsa",
+     "at": 9,
+     "sfx": "whoosh",
+     "t": 3.2
+    },
+    {
+     "id": "bomb",
+     "at": 14,
+     "sfx": "riser",
+     "t": 5.02
+    }
+   ],
+   "t0": 0,
+   "t1": 5.99
+  },
+  {
+   "id": "estacion",
+   "from": 15,
+   "type": "object",
+   "mood": "curious",
+   "title": "Una estación vacía",
+   "highlight": "vacía",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "levantan la fachada de la estación; andén vacío; tren de madera con luces que corren",
+   "keys": [
+    {
+     "id": "est",
+     "at": 17,
+     "sfx": "impact",
+     "t": 7.02
+    },
+    {
+     "id": "pone",
+     "at": 25,
+     "sfx": "whoosh",
+     "t": 10.7
+    },
+    {
+     "id": "nadie",
+     "at": 33,
+     "sfx": "pop",
+     "t": 13.88
+    }
+   ],
+   "t0": 5.99,
+   "t1": 15.04
+  },
+  {
+   "id": "lamparas",
+   "from": 36,
+   "type": "object",
+   "mood": "tense",
+   "title": "Casi apagadas",
+   "highlight": "apagadas",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "él enciende las lámparas y las baja casi del todo",
+   "keys": [
+    {
+     "id": "luz",
+     "at": 38,
+     "sfx": "shimmer",
+     "t": 15.88
+    },
+    {
+     "id": "apag",
+     "at": 44,
+     "sfx": "tick",
+     "t": 18.94
+    }
+   ],
+   "t0": 15.04,
+   "t1": 20.93
+  },
+  {
+   "id": "guerra",
+   "from": 47,
+   "type": "object",
+   "mood": "dark",
+   "title": "París, 1918",
+   "highlight": "1918",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "París de noche, reflectores, aviones; las luces se apagan; velas",
+   "keys": [
+    {
+     "id": "ano",
+     "at": 48,
+     "sfx": "hit",
+     "t": 21.44
+    },
+    {
+     "id": "atacan",
+     "at": 55,
+     "sfx": "impact",
+     "t": 26.14
+    },
+    {
+     "id": "velas",
+     "at": 65,
+     "sfx": "thump",
+     "t": 29.32
+    }
+   ],
+   "t0": 20.93,
+   "t1": 31.53
+  },
+  {
+   "id": "pilotos",
+   "from": 69,
+   "type": "object",
+   "mood": "tense",
+   "title": "Sin radar",
+   "highlight": "radar",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "cabina del avión; abajo el río brilla y luego las luces",
+   "keys": [
+    {
+     "id": "radar",
+     "at": 73,
+     "sfx": "tick",
+     "t": 32.92
+    },
+    {
+     "id": "luces",
+     "at": 85,
+     "sfx": "shimmer",
+     "t": 37.06
+    }
+   ],
+   "t0": 31.53,
+   "t1": 37.89
+  },
+  {
+   "id": "locura",
+   "from": 87,
+   "type": "process",
+   "mood": "curious",
+   "title": "Haz otra",
+   "highlight": "otra",
+   "ambience": [
+    "room"
+   ],
+   "visual": "cuartel con la maqueta de París; la copia sale de la primera",
+   "keys": [
+    {
+     "id": "loc",
+     "at": 95,
+     "sfx": "pop",
+     "t": 40
+    },
+    {
+     "id": "otra",
+     "at": 102,
+     "sfx": "impact",
+     "t": 43.06
+    }
+   ],
+   "t0": 37.89,
+   "t1": 43.83
+  },
+  {
+   "id": "copiar",
+   "from": 104,
+   "type": "process",
+   "mood": "wonder",
+   "title": "Copiar París",
+   "highlight": "Copiar",
+   "ambience": [
+    "room"
+   ],
+   "visual": "en la segunda maqueta aparecen barrios, fábricas y estación; las dos curvas del río",
+   "keys": [
+    {
+     "id": "bar",
+     "at": 106,
+     "sfx": "pop",
+     "t": 44.84
+    },
+    {
+     "id": "fab",
+     "at": 107,
+     "sfx": "pop",
+     "t": 45.7
+    },
+    {
+     "id": "est",
+     "at": 109,
+     "sfx": "pop",
+     "t": 46.28
+    },
+    {
+     "id": "rio",
+     "at": 115,
+     "sfx": "whoosh",
+     "t": 48.16
+    }
+   ],
+   "t0": 43.83,
+   "t1": 50.36
+  },
+  {
+   "id": "italiano",
+   "from": 122,
+   "type": "object",
+   "mood": "wonder",
+   "title": "Jacopozzi",
+   "highlight": "Jacopozzi",
+   "ambience": [
+    "room"
+   ],
+   "visual": "taller lleno de bombillas; él con una bombilla en la mano",
+   "keys": [
+    {
+     "id": "luces",
+     "at": 126,
+     "sfx": "shimmer",
+     "t": 51.34
+    },
+    {
+     "id": "nombre",
+     "at": 131,
+     "sfx": "hit",
+     "t": 53.26
+    }
+   ],
+   "t0": 50.36,
+   "t1": 54.21
+  },
+  {
+   "id": "prueba",
+   "from": 132,
+   "type": "object",
+   "mood": "tense",
+   "title": "Desde la torre",
+   "highlight": "torre",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "desde el balcón de la torre miran el tren falso a lo lejos",
+   "keys": [
+    {
+     "id": "lejos",
+     "at": 140,
+     "sfx": "whoosh",
+     "t": 56.88
+    }
+   ],
+   "t0": 54.21,
+   "t1": 58.97
+  },
+  {
+   "id": "fin",
+   "from": 145,
+   "type": "object",
+   "mood": "epic",
+   "title": "Se acabó la guerra",
+   "highlight": "guerra",
+   "ambience": [
+    "crowd"
+   ],
+   "visual": "la obra a medias; campana y fiesta con banderas; la ciudad falsa abandonada",
+   "keys": [
+    {
+     "id": "acabo",
+     "at": 153,
+     "sfx": "impact",
+     "t": 62.28
+    },
+    {
+     "id": "nunca",
+     "at": 159,
+     "sfx": "whoosh",
+     "t": 64.32
+    }
+   ],
+   "t0": 58.97,
+   "t1": 65.49
+  },
+  {
+   "id": "secreto",
+   "from": 162,
+   "type": "object",
+   "mood": "sad",
+   "title": "No queda nada",
+   "highlight": "nada",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "desmontan las fachadas; periódico de 1920; campo vacío",
+   "keys": [
+    {
+     "id": "dura",
+     "at": 166,
+     "sfx": "whoosh",
+     "t": 66.86
+    }
+   ],
+   "t0": 65.49,
+   "t1": 70.43
+  },
+  {
+   "id": "vuelve",
+   "from": 171,
+   "type": "object",
+   "mood": "wonder",
+   "title": "Vuelve a la torre",
+   "highlight": "torre",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "él camina hacia la torre apagada; cajas con 250.000 bombillas; la palanca",
+   "keys": [
+    {
+     "id": "siete",
+     "at": 177,
+     "sfx": "hit",
+     "t": 72.38
+    },
+    {
+     "id": "mil",
+     "at": 191,
+     "sfx": "shimmer",
+     "t": 76.72
+    }
+   ],
+   "t0": 70.43,
+   "t1": 78.89
+  },
+  {
+   "id": "enciende",
+   "from": 193,
+   "type": "object",
+   "mood": "triumphant",
+   "title": "La encendió",
+   "highlight": "encendió",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "baja la palanca y la torre se enciende de abajo arriba",
+   "keys": [
+    {
+     "id": "enc",
+     "at": 195,
+     "sfx": "impact",
+     "t": 79.46
+    }
+   ],
+   "t0": 78.89,
+   "t1": 80.99
+  },
+  {
+   "id": "final",
+   "from": 197,
+   "type": "closing",
+   "mood": "triumphant",
+   "title": "La llenó de luz",
+   "highlight": "luz",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "él frente a la torre; recuerdo de la ciudad falsa; París entero se enciende",
+   "keys": [
+    {
+     "id": "falsas",
+     "at": 205,
+     "sfx": "whoosh",
+     "t": 83.42
+    },
+    {
+     "id": "lleno",
+     "at": 210,
+     "sfx": "shimmer",
+     "t": 85.22
+    }
+   ],
+   "t0": 80.99,
+   "t1": 87.928
+  }
+ ],
+ "duration": 87.928
+}

@@ -1,0 +1,153 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "duration": 123.86,
+ "format": "9:16",
+ "notes": "El freno invisible",
+ "scenes": [
+  {
+   "id": "hermanos",
+   "type": "object",
+   "title": "",
+   "visual": "hermanos",
+   "transition": "cut",
+   "t0": 0.0,
+   "t1": 5.415
+  },
+  {
+   "id": "freno",
+   "type": "object",
+   "title": "",
+   "visual": "freno",
+   "transition": "cut",
+   "t0": 5.415,
+   "t1": 11.906
+  },
+  {
+   "id": "pista",
+   "type": "object",
+   "title": "",
+   "visual": "pista",
+   "transition": "cut",
+   "t0": 11.906,
+   "t1": 16.34
+  },
+  {
+   "id": "harto",
+   "type": "object",
+   "title": "",
+   "visual": "harto",
+   "transition": "cut",
+   "t0": 16.34,
+   "t1": 27.321
+  },
+  {
+   "id": "medir",
+   "type": "object",
+   "title": "",
+   "visual": "medir",
+   "transition": "cut",
+   "t0": 27.321,
+   "t1": 36.962
+  },
+  {
+   "id": "abre",
+   "type": "object",
+   "title": "",
+   "visual": "abre",
+   "transition": "cut",
+   "t0": 36.962,
+   "t1": 50.585
+  },
+  {
+   "id": "bateria",
+   "type": "object",
+   "title": "",
+   "visual": "bateria",
+   "transition": "cut",
+   "t0": 50.585,
+   "t1": 52.981
+  },
+  {
+   "id": "raro",
+   "type": "object",
+   "title": "",
+   "visual": "raro",
+   "transition": "cut",
+   "t0": 52.981,
+   "t1": 60.151
+  },
+  {
+   "id": "publica",
+   "type": "object",
+   "title": "",
+   "visual": "publica",
+   "transition": "cut",
+   "t0": 60.151,
+   "t1": 67.302
+  },
+  {
+   "id": "escalones",
+   "type": "object",
+   "title": "",
+   "visual": "escalones",
+   "transition": "cut",
+   "t0": 67.302,
+   "t1": 74.396
+  },
+  {
+   "id": "admite",
+   "type": "object",
+   "title": "",
+   "visual": "admite",
+   "transition": "cut",
+   "t0": 74.396,
+   "t1": 81.472
+  },
+  {
+   "id": "vender",
+   "type": "object",
+   "title": "",
+   "visual": "vender",
+   "transition": "cut",
+   "t0": 81.472,
+   "t1": 91.755
+  },
+  {
+   "id": "avisar",
+   "type": "object",
+   "title": "",
+   "visual": "avisar",
+   "transition": "cut",
+   "t0": 91.755,
+   "t1": 100.17
+  },
+  {
+   "id": "multas",
+   "type": "object",
+   "title": "",
+   "visual": "multas",
+   "transition": "cut",
+   "t0": 100.17,
+   "t1": 114.189
+  },
+  {
+   "id": "ajustes",
+   "type": "object",
+   "title": "",
+   "visual": "ajustes",
+   "transition": "cut",
+   "t0": 114.189,
+   "t1": 119.547
+  },
+  {
+   "id": "final",
+   "type": "object",
+   "title": "",
+   "visual": "final",
+   "transition": "cut",
+   "t0": 119.547,
+   "t1": 123.86
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Estilo maqueta en miniatura: personajes de plastilina, mundo de cartón y papel, efecto miniatura. Método viral: no mostrar el sol ni el nombre antes de la escena 'sol'. Subtítulo central blanco con palabra amarilla, letreros amarillos con borde azul marino.",
+ "music": {
+  "bpm": 84,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "sirena",
+   "from": 0,
+   "type": "object",
+   "mood": "tense",
+   "title": "Sonó una sirena",
+   "highlight": "sirena",
+   "ambience": [
+    "room"
+   ],
+   "visual": "búnker oscuro, la alarma roja parpadea, la pantalla se enciende: LANZAMIENTO",
+   "keys": [
+    {
+     "id": "lanza",
+     "at": 12,
+     "sfx": "hit",
+     "t": 5.9
+    }
+   ],
+   "t0": 0,
+   "t1": 7.73
+  },
+  {
+   "id": "quieto",
+   "from": 13,
+   "type": "object",
+   "mood": "tense",
+   "title": "No se movió",
+   "highlight": "movió",
+   "ambience": [
+    "room"
+   ],
+   "visual": "el soldado de espaldas, quieto frente a la pantalla; giro lento hasta su cara",
+   "keys": [
+    {
+     "id": "nomovio",
+     "at": 20,
+     "t": 9.82
+    }
+   ],
+   "t0": 7.73,
+   "t1": 11.45
+  },
+  {
+   "id": "riesgo",
+   "from": 23,
+   "type": "map",
+   "mood": "tense",
+   "title": "Misiles en minutos",
+   "highlight": "minutos",
+   "visual": "mapa de cartón: los cohetes soviéticos se inclinan listos para despegar",
+   "keys": [
+    {
+     "id": "misiles",
+     "at": 29,
+     "sfx": "riser",
+     "t": 14
+    }
+   ],
+   "t0": 11.45,
+   "t1": 16.97
+  },
+  {
+   "id": "satelite",
+   "from": 35,
+   "type": "object",
+   "mood": "curious",
+   "title": "Venía un misil",
+   "highlight": "misil",
+   "visual": "espacio de cartón con estrellas de papel: el satélite sobre el mapa; sale 1 misil de EE. UU.",
+   "keys": [
+    {
+     "id": "misil1",
+     "at": 42,
+     "sfx": "whoosh",
+     "t": 19.9
+    },
+    {
+     "id": "orden",
+     "at": 46,
+     "sfx": "tick",
+     "t": 21.82
+    }
+   ],
+   "t0": 16.97,
+   "t1": 23.98
+  },
+  {
+   "id": "avion",
+   "from": 50,
+   "type": "object",
+   "mood": "tense",
+   "title": "Un avión derribado",
+   "highlight": "avión",
+   "visual": "noche de cartón con luna: un avión de pasajeros de plastilina cae con humo de algodón",
+   "keys": [
+    {
+     "id": "semanas",
+     "at": 56,
+     "sfx": "pop",
+     "t": 26.12
+    },
+    {
+     "id": "derribado",
+     "at": 62,
+     "sfx": "impact",
+     "t": 28.28
+    },
+    {
+     "id": "guerra",
+     "at": 70,
+     "t": 31.4
+    }
+   ],
+   "t0": 23.98,
+   "t1": 32.17
+  },
+  {
+   "id": "cinco",
+   "from": 72,
+   "type": "stat",
+   "mood": "tense",
+   "title": "Cinco misiles",
+   "highlight": "cinco",
+   "visual": "mapa: aparecen las estelas 2, 3, 4 y 5; el contador sube",
+   "keys": [
+    {
+     "id": "n2",
+     "at": 76,
+     "sfx": "tick",
+     "t": 34.34
+    },
+    {
+     "id": "n3",
+     "at": 78,
+     "sfx": "tick",
+     "t": 35.36
+    },
+    {
+     "id": "n4",
+     "at": 79,
+     "sfx": "tick",
+     "t": 36
+    }
+   ],
+   "t0": 32.17,
+   "t1": 37.29
+  },
+  {
+   "id": "fiab",
+   "from": 81,
+   "type": "object",
+   "mood": "tense",
+   "title": "Nadie a quien preguntar",
+   "highlight": "nadie",
+   "ambience": [
+    "room"
+   ],
+   "visual": "primer plano de su cara sudando con la luz roja; la pantalla detrás",
+   "keys": [
+    {
+     "id": "nadie",
+     "at": 89,
+     "t": 41.32
+    }
+   ],
+   "t0": 37.29,
+   "t1": 42.69
+  },
+  {
+   "id": "telefono",
+   "from": 93,
+   "type": "object",
+   "mood": "calm",
+   "title": "Falsa alarma",
+   "highlight": "alarma",
+   "ambience": [
+    "room"
+   ],
+   "visual": "levanta el teléfono rojo; al decir falsa alarma la luz roja se apaga",
+   "keys": [
+    {
+     "id": "dijo",
+     "at": 97,
+     "t": 45.1
+    },
+    {
+     "id": "falsa",
+     "at": 98,
+     "sfx": "scratch",
+     "t": 45.44
+    }
+   ],
+   "t0": 42.69,
+   "t1": 47.23
+  },
+  {
+   "id": "espera",
+   "from": 100,
+   "type": "object",
+   "mood": "calm",
+   "title": "¿Se acabó?",
+   "highlight": "acabó",
+   "ambience": [
+    "room"
+   ],
+   "visual": "el reloj de pared avanza rápido; la pantalla dice SIN NOVEDAD; el soldado espera",
+   "keys": [
+    {
+     "id": "nada",
+     "at": 105,
+     "t": 49.66
+    },
+    {
+     "id": "acabo",
+     "at": 106,
+     "sfx": "pop",
+     "t": 50.46
+    }
+   ],
+   "t0": 47.23,
+   "t1": 51.87
+  },
+  {
+   "id": "regano",
+   "from": 108,
+   "type": "object",
+   "mood": "curious",
+   "title": "Lo regañaron",
+   "highlight": "regañaron",
+   "visual": "el oficial con medallas lo regaña; la medalla cae; el cuaderno recibe el sello REGAÑADO; letrero 15 AÑOS",
+   "keys": [
+    {
+     "id": "medalla",
+     "at": 113,
+     "sfx": "whoosh",
+     "t": 53.5
+    },
+    {
+     "id": "regano",
+     "at": 115,
+     "sfx": "hit",
+     "t": 54.38
+    },
+    {
+     "id": "quince",
+     "at": 128,
+     "sfx": "pop",
+     "t": 58.42
+    }
+   ],
+   "t0": 51.87,
+   "t1": 59.55
+  },
+  {
+   "id": "porque",
+   "from": 130,
+   "type": "map",
+   "mood": "wonder",
+   "title": "No cinco: cientos",
+   "highlight": "cientos",
+   "visual": "mapa: 5 estelas; al decir cientos se llena de estelas; al decir razón desaparecen",
+   "keys": [
+    {
+     "id": "cinco",
+     "at": 143,
+     "t": 64.36
+    },
+    {
+     "id": "cientos",
+     "at": 146,
+     "sfx": "riser",
+     "t": 66.18
+    },
+    {
+     "id": "razon",
+     "at": 148,
+     "sfx": "impact",
+     "t": 67.44
+    }
+   ],
+   "t0": 59.55,
+   "t1": 68.33
+  },
+  {
+   "id": "sol",
+   "from": 150,
+   "type": "object",
+   "mood": "wonder",
+   "title": "Era el sol",
+   "highlight": "sol",
+   "visual": "amanecer de cartón: el sol sale detrás de nubes de papel, brillos en las nubes, el satélite mira desde arriba",
+   "keys": [
+    {
+     "id": "sol",
+     "at": 154,
+     "sfx": "shimmer",
+     "t": 70.16
+    }
+   ],
+   "t0": 68.33,
+   "t1": 72.43
+  },
+  {
+   "id": "final",
+   "from": 159,
+   "type": "closing",
+   "mood": "triumphant",
+   "title": "Stanislav Petrov",
+   "highlight": "Petrov",
+   "ambience": [
+    "room"
+   ],
+   "visual": "retrato de Petrov sonriendo en el búnker; al decir sonó una sirena vuelve la alarma (bucle)",
+   "keys": [
+    {
+     "id": "nombre",
+     "at": 161,
+     "sfx": "shimmer",
+     "t": 73.42
+    },
+    {
+     "id": "sirena",
+     "at": 166,
+     "sfx": "hit",
+     "t": 75.94
+    }
+   ],
+   "t0": 72.43,
+   "t1": 79.412
+  }
+ ],
+ "duration": 79.412
+}

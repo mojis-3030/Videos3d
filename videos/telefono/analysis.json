@@ -1,0 +1,854 @@
+{
+ "duration": 131.318,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 2.887,
+   "from": 0,
+   "to": 9,
+   "text": "Su hermano tenía un teléfono más viejo que el suyo.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 2.887,
+   "t1": 4.925,
+   "from": 10,
+   "to": 15,
+   "text": "Y el viejo era más rápido.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 5.472,
+   "t1": 6.283,
+   "from": 16,
+   "to": 19,
+   "text": "No era un virus.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 6.792,
+   "t1": 8.094,
+   "from": 20,
+   "to": 24,
+   "text": "No era la memoria llena.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 8.66,
+   "t1": 11.698,
+   "from": 25,
+   "to": 32,
+   "text": "Alguien había pisado el freno desde muy lejos.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 11.962,
+   "t1": 15.811,
+   "from": 33,
+   "to": 44,
+   "text": "Y la pista estaba escondida en una pieza que casi nadie mira.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 16.396,
+   "t1": 17.83,
+   "from": 45,
+   "to": 47,
+   "text": "Diciembre de 2017,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 18.491,
+   "t1": 20.528,
+   "from": 48,
+   "to": 53,
+   "text": "un usuario de internet está harto.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 21.057,
+   "t1": 22.604,
+   "from": 54,
+   "to": 58,
+   "text": "Abre una aplicación y espera.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 23.17,
+   "t1": 24.792,
+   "from": 59,
+   "to": 63,
+   "text": "Escribe un mensaje y espera.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 25.377,
+   "t1": 27.377,
+   "from": 64,
+   "to": 69,
+   "text": "Lo normal sería comprarse otro teléfono.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 27.377,
+   "t1": 29.415,
+   "from": 70,
+   "to": 73,
+   "text": "Pero él decide medirlo.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 29.792,
+   "t1": 31.132,
+   "from": 74,
+   "to": 79,
+   "text": "Le hace una prueba de velocidad:",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 31.547,
+   "t1": 33.566,
+   "from": 80,
+   "to": 81,
+   "text": "1.466 puntos.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 34.132,
+   "t1": 36.396,
+   "from": 82,
+   "to": 87,
+   "text": "Lo normal eran más de 2.300.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 37.019,
+   "t1": 40.132,
+   "from": 88,
+   "to": 96,
+   "text": "Entonces abre el teléfono y cambia una sola cosa.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 40.66,
+   "t1": 41.34,
+   "from": 97,
+   "to": 100,
+   "text": "No es la pantalla.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 41.849,
+   "t1": 42.849,
+   "from": 101,
+   "to": 104,
+   "text": "No es el procesador.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 43.283,
+   "t1": 44.151,
+   "from": 105,
+   "to": 107,
+   "text": "Repite la prueba:",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 44.698,
+   "t1": 46.17,
+   "from": 108,
+   "to": 108,
+   "text": "2.526.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 46.698,
+   "t1": 50.132,
+   "from": 109,
+   "to": 115,
+   "text": "El mismo teléfono, un 70% más rápido.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 50.66,
+   "t1": 51.434,
+   "from": 116,
+   "to": 118,
+   "text": "¿Qué había cambiado?",
+   "question": true
+  },
+  {
+   "n": 23,
+   "t0": 51.868,
+   "t1": 52.604,
+   "from": 119,
+   "to": 120,
+   "text": "La batería.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 53.038,
+   "t1": 54.453,
+   "from": 121,
+   "to": 127,
+   "text": "Y ahí es donde se pone raro.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 54.783,
+   "t1": 56.849,
+   "from": 128,
+   "to": 133,
+   "text": "Una batería gastada dura menos, claro.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 57.321,
+   "t1": 59.679,
+   "from": 134,
+   "to": 143,
+   "text": "Pero ¿por qué iba a volver lento a un teléfono?",
+   "question": true
+  },
+  {
+   "n": 27,
+   "t0": 60.208,
+   "t1": 60.849,
+   "from": 144,
+   "to": 145,
+   "text": "Lo publica.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 61.17,
+   "t1": 63.151,
+   "from": 146,
+   "to": 153,
+   "text": "Otros prueban lo mismo y les pasa igual.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 63.736,
+   "t1": 66.849,
+   "from": 154,
+   "to": 162,
+   "text": "Un experto compara muchísimas mediciones y ve un patrón:",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 67.358,
+   "t1": 69.528,
+   "from": 163,
+   "to": 170,
+   "text": "los teléfonos no se cansaban poco a poco.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 69.962,
+   "t1": 71.925,
+   "from": 171,
+   "to": 175,
+   "text": "Bajaban de velocidad por escalones.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 72.321,
+   "t1": 73.962,
+   "from": 176,
+   "to": 182,
+   "text": "Como si alguien les pusiera un límite.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 74.453,
+   "t1": 75.075,
+   "from": 183,
+   "to": 184,
+   "text": "Días después,",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 75.491,
+   "t1": 77.83,
+   "from": 185,
+   "to": 194,
+   "text": "una de las marcas más grandes del mundo lo admite:",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 78.264,
+   "t1": 81.528,
+   "from": 195,
+   "to": 203,
+   "text": "una actualización frenaba los teléfonos con la batería gastada.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 81.528,
+   "t1": 82.642,
+   "from": 204,
+   "to": 206,
+   "text": "¿Para vender más?",
+   "question": true
+  },
+  {
+   "n": 37,
+   "t0": 83.113,
+   "t1": 84.019,
+   "from": 207,
+   "to": 210,
+   "text": "Ellos dijeron que no.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 84.415,
+   "t1": 89.17,
+   "from": 211,
+   "to": 227,
+   "text": "Una batería vieja a veces no aguanta un esfuerzo grande y el teléfono se apaga de golpe.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 89.717,
+   "t1": 91.415,
+   "from": 228,
+   "to": 233,
+   "text": "El freno era para evitar eso.",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 91.811,
+   "t1": 92.491,
+   "from": 234,
+   "to": 236,
+   "text": "Y tenía sentido.",
+   "question": false
+  },
+  {
+   "n": 41,
+   "t0": 93.057,
+   "t1": 94.755,
+   "from": 237,
+   "to": 241,
+   "text": "El problema fue no avisar.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 95.17,
+   "t1": 99.679,
+   "from": 242,
+   "to": 256,
+   "text": "Porque mucha gente creyó que necesitaba un teléfono nuevo cuando le bastaba con una batería.",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 100.226,
+   "t1": 102.925,
+   "from": 257,
+   "to": 267,
+   "text": "La marca pidió perdón y bajó el precio de la batería:",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 103.226,
+   "t1": 104.962,
+   "from": 268,
+   "to": 272,
+   "text": "de 79 dólares a 29.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 105.585,
+   "t1": 108.528,
+   "from": 273,
+   "to": 282,
+   "text": "Francia le puso una multa de 25 millones de euros.",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 108.528,
+   "t1": 112.453,
+   "from": 283,
+   "to": 292,
+   "text": "En Estados Unidos aceptó pagar hasta 500 millones de dólares.",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 112.736,
+   "t1": 113.792,
+   "from": 293,
+   "to": 295,
+   "text": "Sin admitir culpa.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 114.245,
+   "t1": 116.264,
+   "from": 296,
+   "to": 302,
+   "text": "Así que antes de cambiar tu teléfono,",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 116.642,
+   "t1": 119.17,
+   "from": 303,
+   "to": 313,
+   "text": "entra en los ajustes y mira el estado de la batería.",
+   "question": false
+  },
+  {
+   "n": 50,
+   "t0": 119.604,
+   "t1": 120.679,
+   "from": 314,
+   "to": 319,
+   "text": "A lo mejor no está viejo.",
+   "question": false
+  },
+  {
+   "n": 51,
+   "t0": 121.113,
+   "t1": 123.057,
+   "from": 320,
+   "to": 329,
+   "text": "A lo mejor te pasa lo mismo que a él.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 4.925,
+   "t1": 5.472,
+   "dur": 0.547,
+   "after": 15
+  },
+  {
+   "t0": 6.283,
+   "t1": 6.792,
+   "dur": 0.509,
+   "after": 19
+  },
+  {
+   "t0": 8.094,
+   "t1": 8.66,
+   "dur": 0.566,
+   "after": 24
+  },
+  {
+   "t0": 15.811,
+   "t1": 16.396,
+   "dur": 0.585,
+   "after": 44
+  },
+  {
+   "t0": 17.83,
+   "t1": 18.491,
+   "dur": 0.661,
+   "after": 47
+  },
+  {
+   "t0": 20.528,
+   "t1": 21.057,
+   "dur": 0.529,
+   "after": 53
+  },
+  {
+   "t0": 22.604,
+   "t1": 23.17,
+   "dur": 0.566,
+   "after": 58
+  },
+  {
+   "t0": 24.792,
+   "t1": 25.377,
+   "dur": 0.585,
+   "after": 63
+  },
+  {
+   "t0": 29.415,
+   "t1": 29.792,
+   "dur": 0.377,
+   "after": 73
+  },
+  {
+   "t0": 31.132,
+   "t1": 31.547,
+   "dur": 0.415,
+   "after": 79
+  },
+  {
+   "t0": 33.566,
+   "t1": 34.132,
+   "dur": 0.566,
+   "after": 81
+  },
+  {
+   "t0": 36.396,
+   "t1": 37.019,
+   "dur": 0.623,
+   "after": 87
+  },
+  {
+   "t0": 40.132,
+   "t1": 40.66,
+   "dur": 0.528,
+   "after": 96
+  },
+  {
+   "t0": 41.34,
+   "t1": 41.849,
+   "dur": 0.509,
+   "after": 100
+  },
+  {
+   "t0": 42.849,
+   "t1": 43.283,
+   "dur": 0.434,
+   "after": 104
+  },
+  {
+   "t0": 44.151,
+   "t1": 44.698,
+   "dur": 0.547,
+   "after": 107
+  },
+  {
+   "t0": 46.17,
+   "t1": 46.698,
+   "dur": 0.528,
+   "after": 108
+  },
+  {
+   "t0": 50.132,
+   "t1": 50.66,
+   "dur": 0.528,
+   "after": 115
+  },
+  {
+   "t0": 51.434,
+   "t1": 51.868,
+   "dur": 0.434,
+   "after": 118
+  },
+  {
+   "t0": 52.604,
+   "t1": 53.038,
+   "dur": 0.434,
+   "after": 120
+  },
+  {
+   "t0": 54.453,
+   "t1": 54.783,
+   "dur": 0.33,
+   "after": 127
+  },
+  {
+   "t0": 56.849,
+   "t1": 57.321,
+   "dur": 0.472,
+   "after": 133
+  },
+  {
+   "t0": 59.679,
+   "t1": 60.208,
+   "dur": 0.529,
+   "after": 143
+  },
+  {
+   "t0": 60.849,
+   "t1": 61.17,
+   "dur": 0.321,
+   "after": 145
+  },
+  {
+   "t0": 63.151,
+   "t1": 63.736,
+   "dur": 0.585,
+   "after": 153
+  },
+  {
+   "t0": 66.849,
+   "t1": 67.358,
+   "dur": 0.509,
+   "after": 162
+  },
+  {
+   "t0": 69.528,
+   "t1": 69.962,
+   "dur": 0.434,
+   "after": 170
+  },
+  {
+   "t0": 71.925,
+   "t1": 72.321,
+   "dur": 0.396,
+   "after": 175
+  },
+  {
+   "t0": 73.962,
+   "t1": 74.453,
+   "dur": 0.491,
+   "after": 182
+  },
+  {
+   "t0": 75.075,
+   "t1": 75.491,
+   "dur": 0.416,
+   "after": 184
+  },
+  {
+   "t0": 77.83,
+   "t1": 78.264,
+   "dur": 0.434,
+   "after": 194
+  },
+  {
+   "t0": 82.642,
+   "t1": 83.113,
+   "dur": 0.471,
+   "after": 206
+  },
+  {
+   "t0": 84.019,
+   "t1": 84.415,
+   "dur": 0.396,
+   "after": 210
+  },
+  {
+   "t0": 89.17,
+   "t1": 89.717,
+   "dur": 0.547,
+   "after": 227
+  },
+  {
+   "t0": 91.415,
+   "t1": 91.811,
+   "dur": 0.396,
+   "after": 233
+  },
+  {
+   "t0": 92.491,
+   "t1": 93.057,
+   "dur": 0.566,
+   "after": 236
+  },
+  {
+   "t0": 94.755,
+   "t1": 95.17,
+   "dur": 0.415,
+   "after": 241
+  },
+  {
+   "t0": 99.679,
+   "t1": 100.226,
+   "dur": 0.547,
+   "after": 256
+  },
+  {
+   "t0": 102.925,
+   "t1": 103.226,
+   "dur": 0.301,
+   "after": 267
+  },
+  {
+   "t0": 104.962,
+   "t1": 105.585,
+   "dur": 0.623,
+   "after": 272
+  },
+  {
+   "t0": 112.453,
+   "t1": 112.736,
+   "dur": 0.283,
+   "after": 292
+  },
+  {
+   "t0": 113.792,
+   "t1": 114.245,
+   "dur": 0.453,
+   "after": 295
+  },
+  {
+   "t0": 116.264,
+   "t1": 116.642,
+   "dur": 0.378,
+   "after": 302
+  },
+  {
+   "t0": 119.17,
+   "t1": 119.604,
+   "dur": 0.434,
+   "after": 313
+  },
+  {
+   "t0": 120.679,
+   "t1": 121.113,
+   "dur": 0.434,
+   "after": 319
+  }
+ ],
+ "numbers": [
+  {
+   "i": 2,
+   "w": "tenía",
+   "t0": 0.528
+  },
+  {
+   "i": 39,
+   "w": "una",
+   "t0": 13.962
+  },
+  {
+   "i": 47,
+   "w": "2017,",
+   "t0": 17.094
+  },
+  {
+   "i": 55,
+   "w": "una",
+   "t0": 21.245
+  },
+  {
+   "i": 76,
+   "w": "una",
+   "t0": 30.132
+  },
+  {
+   "i": 80,
+   "w": "1.466",
+   "t0": 31.547
+  },
+  {
+   "i": 87,
+   "w": "2.300.",
+   "t0": 35.453
+  },
+  {
+   "i": 94,
+   "w": "una",
+   "t0": 39.132
+  },
+  {
+   "i": 108,
+   "w": "2.526.",
+   "t0": 44.698
+  },
+  {
+   "i": 113,
+   "w": "70%",
+   "t0": 48.302
+  },
+  {
+   "i": 128,
+   "w": "Una",
+   "t0": 54.783
+  },
+  {
+   "i": 185,
+   "w": "una",
+   "t0": 75.491
+  },
+  {
+   "i": 195,
+   "w": "una",
+   "t0": 78.264
+  },
+  {
+   "i": 211,
+   "w": "Una",
+   "t0": 84.415
+  },
+  {
+   "i": 235,
+   "w": "tenía",
+   "t0": 91.906
+  },
+  {
+   "i": 255,
+   "w": "una",
+   "t0": 99.019
+  },
+  {
+   "i": 269,
+   "w": "79",
+   "t0": 103.396
+  },
+  {
+   "i": 272,
+   "w": "29.",
+   "t0": 104.66
+  },
+  {
+   "i": 276,
+   "w": "una",
+   "t0": 106.415
+  },
+  {
+   "i": 279,
+   "w": "25",
+   "t0": 106.981
+  },
+  {
+   "i": 280,
+   "w": "millones",
+   "t0": 107.528
+  },
+  {
+   "i": 289,
+   "w": "500",
+   "t0": 110.811
+  },
+  {
+   "i": 290,
+   "w": "millones",
+   "t0": 111.226
+  }
+ ],
+ "words": 330
+}

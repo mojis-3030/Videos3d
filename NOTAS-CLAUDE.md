@@ -60,3 +60,153 @@ Revisa con capturas que el cartel no tape a los personajes ni los títulos.
 ## Al entregar
 Video, storyboard y un análisis corto del gancho: qué funciona, qué falla, y qué mejorar en orden. Sé honesto: nadie puede prometer que un video se haga viral.
 - No hagas versión ligera/móvil (_movil.mp4): entrega solo el FINAL.
+
+## (Reemplazada en sus subtítulos por la regla db_curious de abajo) Regla de estilo (19-12-2026): inspirarse en su video de referencia (respuesta de Sheinbaum, 3D caricatura)
+Aplícala a todos sus videos desde ahora, salvo que pida otra cosa.
+- **Subtítulos arriba (karaoke):** 2–4 palabras a la altura del 15 % superior. La palabra que se dice va en blanco y negrita; las ya dichas quedan grises y transparentes. La palabra clave va dentro de un recuadro azul redondeado.
+- **Subtítulos abajo:** la frase completa en letra pequeña blanca, sobre una barra oscura semitransparente cerca del 85 % inferior. Encima aparecen etiquetas de colores en mayúsculas ("6 AÑOS", "FÍSICA", "PRESIDENTA DE MÉXICO"), en rosa, azul, amarillo o rojo. Cuando hay lista, llevan un círculo con el número.
+- **Citas:** tarjeta negra redondeada con el texto entre « » y una etiqueta roja pequeña con el nombre de quien habla.
+- **Imagen:** 3D de caricatura low-poly, colores limpios, sets sencillos. Un corte cada 1–2 s, acercamientos lentos y objetos que aparecen (medalla que gira, globo terráqueo, urna que se llena).
+- **Estructura:** conflicto desde el segundo 0 → "no se quedó callada" → "pero para entender…, primero…" → contexto → lista del 1 al 7, cada número una escena → la respuesta (cita) → moraleja en una frase → bucle: la última frase empalma con la primera.
+- **Música:** el video de referencia no tiene música (en las pausas hay silencio total), pero en sus videos hay que dejar la música de fondo que ya llevan (`core/music.ts`); no la quites.
+
+## Regla de estilo db_curious (pedida el 22-12-2026): manda sobre la anterior en todos sus videos
+Análisis completo en `guiones/analisis-db-curious.md`.
+- **Gancho:** empieza por el final o el dato imposible + giro en ≤ 15 palabras («…y eso lo hizo tres veces más rico»). El nombre del protagonista se dice hacia el segundo 8–10 («Se llamaba…»). La primera imagen ya se mueve (algo se rompe, cae o sube).
+- **Estructura:** historia por fechas, una frase = un hecho con número o fecha; giros con «Pero…» cada 20–30 s; el final explica la paradoja y la última frase empalma con la primera (bucle). Sin saludos ni «en este video».
+- **Imagen:** 3D low-poly de bloques (cabeza cuadrada, ojos de punto, colores mates, sombra suave). Paleta arena/beige + azul marino + dorado para historia y dinero; verdes para naturaleza. Cámara tres cuartos o cenital siempre en movimiento lento, plano nuevo cada 2–3 s. Los números se muestran con objetos (bloques, torres de monedas ×1→×3, mapas que se llenan de iconos, «1 icono = 20 000»). Documentos dentro de la escena (sellos «ANULADO», calendarios, pizarras). Objetos aparecen con rebote.
+- **Subtítulos:** UNA línea de 2–4 palabras en el centro (≈ 57 % de alto), letra redonda muy gruesa blanca con borde oscuro, sin caja; la palabra que se dice en amarillo #FFD21F. Ya no uses el karaoke de arriba ni la barra de abajo.
+- **Letreros:** nombres, fechas y cifras en MAYÚSCULAS, amarillo con borde azul marino, con rebote («1911», «16 AÑOS», «DÍA 3»).
+- **Voz:** hombre, español latino neutro, documental calmado, ≈ 2,6 palabras/s. **Música:** el canal no lleva; en sus videos se mantiene la música de fondo suave salvo que pida quitarla.
+
+## Estilo MAQUETA EN MINIATURA (elegido el 22-12-2026; ya NO es el estilo por defecto: manda «Estilo del foco», al final; usarlo solo si lo pide)
+Base de código: `videos/petrov/world3d.ts` (prefijo `pt`). Cópialo con otro prefijo para cada video nuevo.
+- **Personajes de plastilina:** cuerpo de piezas redondeadas, cabeza grande (≈ 40 % del alto), ojos grandes brillantes con dos reflejos, cejas, mejillas rosadas; material de plastilina (mate con brillo suave, marcas de dedos).
+- **Mundo de cartón y papel:** cartón pintado con fibra, bordes cortados de kraft, tubos de cartón como columnas, planchas pegadas de suelo, nubes y estrellas de papel en palitos, humo de algodón (bolitas), mapas de cartón recortado.
+- **Efecto miniatura (tilt-shift):** franja nítida en el centro y desenfoque arriba y abajo (`ptTilt`), luz cálida de estudio; búnkeres y noches con luces de color.
+- **Calidad:** ratio 1.25, colores en espacio lineal (`ptHex` con potencia 2.2). Un video de 80 s tarda unas 3 h en dibujarse.
+- **Textos:** los de la regla db_curious (subtítulo central blanco con la palabra en amarillo, letreros amarillos con borde azul marino, fuentes Fredoka y Lilita One instaladas en `~/.local/share/fonts`).
+
+## Método de guion viral (pedido el 22-12-2026): úsalo en TODOS sus guiones de ElevenLabs y al animar sus audios
+Completo en `guiones/metodo-shorts-virales.md`. Manda sobre cualquier regla de gancho anterior.
+- **Frase 1 = una pregunta abierta:** alguien haciendo algo raro, en plena acción. Nunca un dato tipo Wikipedia, ni «hola», ni «¿sabías que…?». El contexto llega después.
+- **La respuesta va al final** (último tramo). Si algo se responde antes, ya tiene que haber otra pregunta más gorda abierta. Escribe al revés: primero la última frase, luego la primera, luego el medio.
+- **Algo nuevo cada 10–15 s** que complique o empeore las cosas; lo que está en juego, pronto; un falso final («¿se acabó?») y una última puerta hacia la respuesta. Si la historia no tiene 3–4 giros, no da para un minuto: elige otra.
+- **Antes de entregar un guion**, pásale las 3 pruebas y anota el resultado: ① la frase 1 deja una pregunta; ② segundo en que se responde (debe estar en el último 15 %); ③ ningún tramo de más de 15 s sin algo nuevo.
+- **Cuando mande un audio para animar:** pásale las mismas 3 pruebas y díselo en una línea (sin rehacer su audio salvo que lo pida). En la animación **no destripes la respuesta antes que la voz**: ni letreros, ni imágenes, ni subtítulos destacados que la adelanten. Marca cada giro con un cambio fuerte de plano o de escena.
+
+## Voz propia (gratis), elegida el 19-12-2026
+- Le gustó la voz de **Chatterbox multilingüe con voz de hombre**, suave y narrativa. Úsala cuando pida que tú hagas la voz.
+- Instalación: entorno aparte con Python 3.11: `uv venv -p 3.11 tts && uv pip install chatterbox-tts kokoro soundfile "setuptools<81"`, más `apt-get install espeak-ng`.
+- La muestra de voz es Kokoro `em_alex` (licencia libre): `audio_prompt_path=kokoro_em_alex.wav`, `language_id='es'`, `exaggeration=0.4`, `cfg_weight=0.3`, `temperature=0.7`. Trozos de menos de 220 caracteres, 0,3 s de silencio entre trozos y 0,35 s extra entre párrafos.
+- No clones voces de otras personas.
+
+## Cámara y "enséñalo todo" (pedido el 22-12-2026, tras el video de Petrov): manda en TODAS sus animaciones
+Le gustó la calidad del video de Petrov. Lo que no le gustó fueron los **movimientos de cámara**: cada escena era un solo empuje lento de 5 a 9 s. También pidió que **todo lo que dice la voz se vea**. Su meta: enganchar a la gente.
+
+**Cámara (nunca quieta, nunca un solo movimiento por escena):**
+- Cortar o cambiar de movimiento **cada 2 a 3 s** dentro de la misma escena: plano general → medio → detalle, o al revés. Nunca dejar más de 3 s con el mismo plano.
+- Variar el tipo de movimiento. No repetir el mismo en dos tomas seguidas. Hay que mezclar:
+  - **órbita** de 30 a 90° alrededor del personaje u objeto;
+  - **grúa**: sube y revela, o baja y entra;
+  - **acercamiento rápido** (snap-zoom, en unos 0.25 s con frenado) en la palabra clave;
+  - **barrido rápido** (whip pan con desenfoque) para pasar de escena;
+  - **cámara que sigue** al objeto que se mueve (misil, avión, teléfono);
+  - **plano holandés** (inclinado) en tensión, y **contrapicado** en el héroe.
+- En cada giro de la historia, hacer un movimiento fuerte: acercamiento rápido con sacudida, un **match cut** (una forma que continúa en la siguiente escena) o un corte a negro de 0.2 s.
+- Los primeros 3 s son los más movidos: al menos 2 cambios de plano.
+- Revisarlo en el storyboard: cada panel de ~1 s tiene que verse distinto al anterior (otro encuadre, otro ángulo o otra distancia). Si dos paneles seguidos parecen iguales, la cámara está floja y hay que arreglarla antes de dibujar.
+
+**Enséñalo todo (lo que dice la voz se ve en ese mismo segundo):**
+- Antes de escribir `scenes.json`, recorrer el guion frase por frase y apuntar en `plan.md` qué se VE en cada frase:
+  - cada sustantivo es un objeto o lugar;
+  - cada verbo es una acción animada;
+  - cada número son objetos contados que aparecen uno a uno;
+  - cada idea abstracta lleva una metáfora visual: "nadie a quien preguntar" = el personaje solo y la cámara alejándose en una sala vacía; "15 años en secreto" = un calendario que pasa las hojas y el polvo cae.
+- Un letrero solo no basta para explicar algo: el letrero acompaña a la acción, no la reemplaza.
+- Tiene que entrar algo nuevo en pantalla al menos cada 2 s: un objeto, una acción o un gesto del personaje.
+- Los personajes actúan: gestos, caminar, mirar, reaccionar con la cara. No se quedan parados mientras la voz habla de ellos.
+
+## Música según el género (pedido el 22-12-2026): en TODOS sus videos
+La música de fondo tiene que ir con el tipo de video. Siempre suave, debajo de la voz (unos -16 dB).
+- **Misterio o crimen:** piano oscuro y lento, ambiente grave, cuerdas tensas.
+- **Explicativo o curiosidades:** ritmo ligero y curioso (pizzicato, marimba, lo-fi suave).
+- **Épico o de superación:** cuerdas y percusión que van subiendo.
+- **Gracioso o absurdo:** algo juguetón (ukelele, silbidos).
+- **Triste o emotivo:** piano suave con cuerdas.
+
+Cómo hacerlo:
+- Elegir el género en `plan.md`.
+- Opción 1: buscar una pista con licencia CC0 en freesound.org (en jamendo, solo si la licencia lo permite), verificar la licencia y guardarla como `videos/<t>/own-music.wav`. Con ese archivo, `core/music.ts` se salta su propia música.
+- Opción 2: si no hay una pista buena, poner los moods de `scenes.json` que correspondan al género (dark/tense en misterio).
+
+## Personajes "stickman sin rostro" (Junior Cápsula)
+Cuando pida "los personajes de Junior Cápsula", son las siluetas negras sin cara de `videos/junior-capsula/world3d.ts` (prefijo jc), con escenarios de crimen bien detallados: cárcel con lluvia, celda, estudio noir, mar de noche y calles de noche. Se reusan en el estilo 3D, con las reglas de cámara y de "enséñalo todo" de arriba.
+
+## Historias POCO conocidas (pedido el 22-12-2026): en TODOS sus guiones
+No quiere historias que muchos ya subieron, como Alcatraz, el Titanic, Dyatlov, D.B. Cooper, Chernóbil o El Chapo. Quiere contenido propio.
+- Antes de proponer una historia, preguntarse si ya está en miles de videos de TikTok o YouTube en español. Si es así, descartarla.
+- Buscar casos reales poco contados: de Latinoamérica, Europa o Asia, de la prensa local, o detalles raros de casos conocidos que casi nadie cuenta.
+- Siempre verificar los datos, porque una historia poco contada tiene menos fuentes. Lo dudoso va con "según…".
+- Su guion de Alcatraz (guiones/guion-alcatraz.md) queda descartado por ser demasiado conocido.
+
+## Noche y luz de los personajes (pedido el 22-12-2026, tras el video de Hinds): en TODAS sus animaciones 3D
+Dijo que la noche se veía mal (cielo negro vacío) y que los personajes necesitaban mejor luz (siluetas negras que se perdían).
+- Código base ya probado: `videos/prueba-noche/world3d.ts` (prefijo `nc`): `NC.dome`, `NC.rimA`, `NC.rimB`, `NC.key` y el final de `ncLook`.
+- **Cielo:** nunca negro. Cúpula azul noche con degradado hasta un horizonte lila, estrellas y nubes suaves; la niebla es azul (#22356e), no gris ni negra.
+- **Personajes:** tres focos estrechos que siguen al personaje (`NC.focus` = su posición en cada plano): contraluz azul por detrás, contraluz naranja del otro lado y una luz cálida suave de frente. Tienen que recortarse del fondo en todos los planos, también en interiores oscuros.
+- **Silueta:** azul carbón (#20263a), no negro puro, para que la luz le dé volumen. Uniformes #26375e. Los hombros van unidos (cápsulas en `hdMan`).
+- **Que siga siendo noche:** luz general baja (luna 0.75, ambiente 0.5). Si se suben, parece de día. Usar focos estrechos, no luces direccionales, para no aclarar todo el suelo.
+- Ventanas, faroles y puertas dan los puntos cálidos.
+- `core/storyboard.ts` con 100 tiempos o más ordena mal los paneles (10, 100, 101, 11…): reordenar o usar tandas de menos de 100.
+
+## No tocar styles/3d/project mientras se dibuja un video
+- `core/review.ts` (y world/storyboard/build) reescriben `styles/3d/project`. Si se lanza la revisión de un video mientras OTRO se está dibujando, el segundo sale roto (cubos de prueba, escenas del otro video). Pasó con el lago. Durante un dibujo: solo `core/mix.ts` y `mix_sfx.py`; la revisión se hace al terminar el dibujo.
+- Antes de dibujar: mirar el inicio (6 %) y el final (90 %) de CADA plano, no solo el medio (así se vio una torre flotando sobre césped y una raya en el cielo).
+
+## Estilo VECTOR EN MUNDO 3D (referencia del teléfono, pedido el 22-12-2026)
+Quiere que el próximo video se sienta del mismo universo que su referencia, sin copiarla. Análisis: `guiones/analisis-referencia-telefono.md`. Código base: `videos/prueba-vector/` (prefijo `vc`). **Muestra aprobada ("me gusta")**: usarlo en el video de los focos (`guiones/guion-foco-saboteado.md`), que se anima cuando mande el audio. Sin texturas realistas; cámara que viaja con pocos cortes secos, pero siempre con algo nuevo cada 1–2 s.
+
+- **Voz de este estilo: etiquetas SUAVES** (pedido el 22-12-2026: «etiquetas, pero que peguen con el video»). Usar conversational, curious, warm, amused, playful, confident, matter-of-fact, deadpan, impressed. No usar whispers, mysterious, dramatic, shocked ni [pause]. Frases cortas, sin puntos suspensivos.
+
+## ESTILO DEL FOCO: el estilo por defecto de TODAS sus animaciones (pedido el 22-12-2026; manda sobre los estilos anteriores)
+Pidió: «quiero aplicar el estilo de la animación de focos en las otras animaciones, también sus ganchos y todas sus características». Código: `videos/foco/` (`kit.src.txt` + `sets.src.txt` -> `build-world.sh` -> `world3d.ts`; planos en `visuals3d.ts`; sonido en `sfx/make_sound.py`). Copiar el kit (prefijo `vc`), pero crear personajes y escenarios propios de cada historia.
+- **Gancho (0-5 s):** una frase que contradice lo que uno cree («Este foco no se está fundiendo por viejo»), con el protagonista ya en movimiento desde el primer cuadro y algo que le pasa antes del segundo 2. Luego se agranda («no fue uno, fueron millones») y se promete un misterio («pero hay uno que nunca obedeció»).
+- **Objeto misterioso:** se muestra tapado con una tela con «?» cerca del segundo 9 y se destapa solo en el último cuarto.
+- **Personaje guía:** el objeto de la historia con ojos, brazos y piernas; reacciona a lo que dice la voz. Los demás son caricaturas originales de color plano con contorno limpio.
+- **Datos como objetos:** cada número es algo que se ve (barras de horas, montaña de focos, calendario, sello, multa, letreros), nunca solo texto.
+- **Cámara:** viaja y se acerca dentro del escenario; algo nuevo cada 1-2 s; golpes de cámara en los impactos.
+- **Subtítulos arriba:** palabras dichas en gris, la actual en blanco, la clave subrayada en amarillo. Los letreros van debajo de los subtítulos y sin cortarse.
+- **Sonido propio:** pizzicato y marimba curiosos que cambian con cada parte, silencio en los golpes y un efecto para cada cosa que aparece.
+- **Final:** una pregunta al espectador y el último cuadro igual al primero (bucle), repitiendo la frase del gancho.
+- **Voz:** etiquetas suaves (ver arriba). Historias reales, datos verificados, sin marcas.
+- En temas con muertos o muy tristes, mismo estilo pero con humor contenido y colores más oscuros.
+
+## Personajes ADULTOS, no infantiles (pedido el 23-12-2026)
+«Quiero que cuando hagas las animaciones los personajes no parezcan que fueron dibujados para niños.» Desde ahora: proporciones reales (cuerpo de 7 cabezas), ojos de tamaño normal con párpados, nariz y mandíbula dibujadas, ropa con pliegues y sombras, luz de cine con sombra en media cara, colores más sobrios. Nada de ojos gigantes, manos de bolita ni caras o piernas en los objetos. Lo demás del estilo del foco (cámara, datos como objetos, subtítulos arriba, misterio, bucle) se mantiene.
+
+## Cada guion se adapta al video (pedido el 23-12-2026)
+«Quiero que cada vez que me mandes un guión, lo adaptes a que pegue con el video.» Antes de mandar CUALQUIER guion, revisar:
+- **Tono y etiquetas** iguales al estilo visual: investigación oscura con personajes adultos -> curious, confident, matter-of-fact, deadpan, conversational; historia divertida -> también amused, playful, warm. Siempre suaves (nada de whispers, dramatic, shocked).
+- **Cada frase se puede dibujar:** si no se ve en pantalla, se cambia o se quita. Algo nuevo que mostrar cada 1-2 s.
+- **El gancho hablado dice justo lo que se ve** en los primeros segundos (y si cambia el gancho visual, se cambia la frase).
+- **Duración** calculada con su voz (unas 2,7-2,9 palabras por segundo) y dicha con honestidad.
+- Misterio, datos como objetos, final en bucle y vocabulario de su público.
+
+## Sonido de mucha calidad y con sonidos extra (pedido el 23-12-2026)
+«También quiero que en el video hagas sonidos, tenga mucha calidad y sonidos extras.» En cada video:
+- **Efectos grabados de verdad** (CC0 de freesound, como en Paris y el lago) para lo que existe en la vida real; los sintetizados (`make_sound.py`) solo para golpes, transiciones y acentos. Apuntar los números de freesound en `mix_sfx.py`.
+- **Tres capas a la vez:** ambiente del lugar (cuarto, lluvia, taller, oficina), efecto de cada acción visible (toques, pasos, tornillos, ropa) y acento de cámara o letrero.
+- **Sonidos extra** que no se ven pero dan vida: coches lejanos, reloj, zumbido de lámpara, notificación, respiración de la sala.
+- Estéreo según el lado de la pantalla, eco según el tamaño del lugar, silencio corto antes de los golpes.
+- La voz siempre se entiende: comprobarlo transcribiendo la mezcla final. Mezcla a -14 LUFS.
+
+**Personajes adultos: aprobados («Me gustan así», 23-12-2026).** Código base: `videos/telefono-estilo/adult.js` (`head`, `torso`, `arm`) y muestra `PERSONAJES_ADULTOS.png`. Usarlos en el video del teléfono (`guiones/guion-telefono-frenado.md`) cuando mande el audio, dentro del mundo 3D del estilo del foco, y en los siguientes videos.
+- **Velocidad de la voz (23-12-2026):** pidió el audio «un poco más rápido, un chinchín nada más». En el video del teléfono se subió un 6 % con `rubberband` (sin cambiar el tono) y se escalaron `words.json`, `scenes.json`, las escenas y los efectos. Escuchar si le gusta y, si sí, usarlo como base.
+
+## Escenario vectorial nítido (23-12-2026): motor de los próximos videos con personajes adultos
+Pidió «que los escenarios tengan bastante nitidez y calidad». `videos/telefono/`: `kit.src.txt` (capas con profundidad `L(d, fn)`, cámara `view`), `people.src.txt`, `sets.src.txt` (sala, cuarto, taller, oficina, tienda, laboratorio, tribunal, prensa), `visuals.src.txt` -> `make.py`. Todo se redibuja en vector a 1080x1920 en cada cuadro: no se ve borroso al acercar y se dibuja en unos 20 min. Para corregir un trozo: renderizar solo esa escena en un tema aparte y empalmar con `overlay` usando `setpts=PTS-STARTPTS+T/TB` (con `-itsoffset` no funcionó); comprobar los cuadros antes de mezclar.
+Los letreros por debajo de y=1700 se cortan cuando la cámara se acerca.
+
+## Dos chats (pedido el 23-12-2026)
+Los guiones se escriben en un chat aparte, «Guiones para mis videos». ESTE chat es solo para animaciones: la persona trae el audio, el guion y el gancho elegido, y aquí se anima, se pone el sonido y se entrega. Si trae solo el audio, transcribirlo y comprobar los datos dudosos.

@@ -1,0 +1,1025 @@
+{
+ "duration": 140.826,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 2.02,
+   "from": 0,
+   "to": 6,
+   "text": "Este foco no se fundió por viejo.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 2.42,
+   "t1": 4.64,
+   "from": 7,
+   "to": 15,
+   "text": "alguien decidió el día en que iba a morir.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 4.98,
+   "t1": 5.7,
+   "from": 16,
+   "to": 19,
+   "text": "Y no fue uno,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 6.06,
+   "t1": 6.84,
+   "from": 20,
+   "to": 21,
+   "text": "fueron millones,",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 7.28,
+   "t1": 8.44,
+   "from": 22,
+   "to": 26,
+   "text": "en casi todo el mundo.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 8.86,
+   "t1": 12.12,
+   "from": 27,
+   "to": 36,
+   "text": "Pero hay un foco que nunca obedeció y sigue encendido.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 12.66,
+   "t1": 14.48,
+   "from": 37,
+   "to": 43,
+   "text": "¿Quién querría que los focos duraran menos?",
+   "question": true
+  },
+  {
+   "n": 8,
+   "t0": 15.18,
+   "t1": 16.46,
+   "from": 44,
+   "to": 47,
+   "text": "Imagina a tu bisabuelo.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 16.78,
+   "t1": 19.88,
+   "from": 48,
+   "to": 59,
+   "text": "Compa un foco, lo enrosca y le dura unas dos mil horas.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 20.38,
+   "t1": 23.26,
+   "from": 60,
+   "to": 68,
+   "text": "Años después compra otro y se funde mucho antes.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 23.86,
+   "t1": 25.46,
+   "from": 69,
+   "to": 74,
+   "text": "Y piensa lo que pensaría cualquiera.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 25.88,
+   "t1": 26.72,
+   "from": 75,
+   "to": 77,
+   "text": "Me salió malo.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 27.08,
+   "t1": 28.26,
+   "from": 78,
+   "to": 81,
+   "text": "No le salió malo.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 28.26,
+   "t1": 29.48,
+   "from": 82,
+   "to": 84,
+   "text": "Así lo hicieron.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 30.06,
+   "t1": 31.94,
+   "from": 85,
+   "to": 87,
+   "text": "Diciembre de 1924.",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 32.46,
+   "t1": 37.04,
+   "from": 88,
+   "to": 103,
+   "text": "En Suiza, los fabricantes de focos más grandes del mundo se sientan en la misma mesa.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 37.46,
+   "t1": 39.94,
+   "from": 104,
+   "to": 110,
+   "text": "Eran rivales, pero tenían el mismo problema.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 40.34,
+   "t1": 43,
+   "from": 111,
+   "to": 120,
+   "text": "Un foco que dura mucho se vende una sola vez.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 43.4,
+   "t1": 44.94,
+   "from": 121,
+   "to": 124,
+   "text": "Entonces pusieron una regla.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 45.28,
+   "t1": 47.8,
+   "from": 125,
+   "to": 133,
+   "text": "Ningún foco de casa debía pasar de mil horas.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 48.22,
+   "t1": 48.94,
+   "from": 134,
+   "to": 135,
+   "text": "Suena fácil.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 49.26,
+   "t1": 52.28,
+   "from": 136,
+   "to": 145,
+   "text": "Pero sus fábricas llevaban años aprendiendo a hacerlos durar más.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 52.7,
+   "t1": 55.26,
+   "from": 146,
+   "to": 153,
+   "text": "Ahora tenían que aprender a hacerlos durar menos.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 55.64,
+   "t1": 57.26,
+   "from": 154,
+   "to": 159,
+   "text": "Y para que nadie hiciera trampa,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 57.58,
+   "t1": 60.38,
+   "from": 160,
+   "to": 169,
+   "text": "cada fábrica mandaba sus focos a un laboratorio en Suiza.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 60.78,
+   "t1": 62.94,
+   "from": 170,
+   "to": 176,
+   "text": "Allí los encendían y contaban las horas.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 63.48,
+   "t1": 64.44,
+   "from": 177,
+   "to": 180,
+   "text": "¿Tu foco duraba demasiado?",
+   "question": true
+  },
+  {
+   "n": 28,
+   "t0": 65.1,
+   "t1": 65.68,
+   "from": 181,
+   "to": 181,
+   "text": "Multa.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 66.02,
+   "t1": 66.28,
+   "from": 182,
+   "to": 182,
+   "text": "Sí,",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 66.68,
+   "t1": 68.8,
+   "from": 183,
+   "to": 188,
+   "text": "los castigaban por hacerlo demasiado bien.",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 69.24,
+   "t1": 69.94,
+   "from": 189,
+   "to": 190,
+   "text": "Y funcionó.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 70.32,
+   "t1": 71.58,
+   "from": 191,
+   "to": 192,
+   "text": "En 1926,",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 71.94,
+   "t1": 73.94,
+   "from": 193,
+   "to": 198,
+   "text": "un foco duraba 1 .800 horas.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 74.46,
+   "t1": 75.2,
+   "from": 199,
+   "to": 201,
+   "text": "Ocho años después,",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 75.58,
+   "t1": 76.04,
+   "from": 202,
+   "to": 203,
+   "text": "1 .200.",
+   "question": false
+  },
+  {
+   "n": 36,
+   "t0": 76.86,
+   "t1": 77.58,
+   "from": 204,
+   "to": 206,
+   "text": "¿Y las ventas?",
+   "question": true
+  },
+  {
+   "n": 37,
+   "t0": 77.98,
+   "t1": 84.12,
+   "from": 207,
+   "to": 220,
+   "text": "En solo cuatro años, subieron de 335 a 420 millones de focos al año.",
+   "question": false
+  },
+  {
+   "n": 38,
+   "t0": 84.12,
+   "t1": 85.72,
+   "from": 221,
+   "to": 224,
+   "text": "Pero hay algo raro.",
+   "question": false
+  },
+  {
+   "n": 39,
+   "t0": 86.08,
+   "t1": 87.84,
+   "from": 225,
+   "to": 231,
+   "text": "Ellos juraban que lo hacían por ti.",
+   "question": false
+  },
+  {
+   "n": 40,
+   "t0": 88.3,
+   "t1": 88.76,
+   "from": 232,
+   "to": 233,
+   "text": "¿Por ti?",
+   "question": true
+  },
+  {
+   "n": 41,
+   "t0": 89.2,
+   "t1": 89.94,
+   "from": 234,
+   "to": 235,
+   "text": "Decían esto.",
+   "question": false
+  },
+  {
+   "n": 42,
+   "t0": 90.36,
+   "t1": 92.7,
+   "from": 236,
+   "to": 244,
+   "text": "Un foco es un ilito de metal muy caliente.",
+   "question": false
+  },
+  {
+   "n": 43,
+   "t0": 93.04,
+   "t1": 93.94,
+   "from": 245,
+   "to": 248,
+   "text": "Si lo calientas más,",
+   "question": false
+  },
+  {
+   "n": 44,
+   "t0": 94.28,
+   "t1": 97.26,
+   "from": 249,
+   "to": 259,
+   "text": "da más luz con la misma electricidad, pero se rompe antes.",
+   "question": false
+  },
+  {
+   "n": 45,
+   "t0": 97.7,
+   "t1": 98.66,
+   "from": 260,
+   "to": 263,
+   "text": "Si lo calientas menos,",
+   "question": false
+  },
+  {
+   "n": 46,
+   "t0": 99.08,
+   "t1": 99.8,
+   "from": 264,
+   "to": 265,
+   "text": "dura muchísimo,",
+   "question": false
+  },
+  {
+   "n": 47,
+   "t0": 100.22,
+   "t1": 101.34,
+   "from": 266,
+   "to": 269,
+   "text": "pero casi no alumbra.",
+   "question": false
+  },
+  {
+   "n": 48,
+   "t0": 101.72,
+   "t1": 102.5,
+   "from": 270,
+   "to": 273,
+   "text": "Y eso es verdad.",
+   "question": false
+  },
+  {
+   "n": 49,
+   "t0": 102.96,
+   "t1": 107.5,
+   "from": 274,
+   "to": 290,
+   "text": "Lo que no era normal era ponerse de acuerdo en secreto y multar al que durara más.",
+   "question": false
+  },
+  {
+   "n": 50,
+   "t0": 107.96,
+   "t1": 110.06,
+   "from": 291,
+   "to": 296,
+   "text": "El plan debía seguir hasta 1955.",
+   "question": false
+  },
+  {
+   "n": 51,
+   "t0": 111.3,
+   "t1": 112.34,
+   "from": 297,
+   "to": 301,
+   "text": "No lo paró un juez.",
+   "question": false
+  },
+  {
+   "n": 52,
+   "t0": 112.54,
+   "t1": 114,
+   "from": 302,
+   "to": 306,
+   "text": "No lo pararon los clientes.",
+   "question": false
+  },
+  {
+   "n": 53,
+   "t0": 114,
+   "t1": 116.22,
+   "from": 307,
+   "to": 312,
+   "text": "Lo paró la Segunda Guerra Mundial.",
+   "question": false
+  },
+  {
+   "n": 54,
+   "t0": 116.68,
+   "t1": 118.16,
+   "from": 313,
+   "to": 318,
+   "text": "¿Y el foco que nunca obedeció?",
+   "question": true
+  },
+  {
+   "n": 55,
+   "t0": 118.56,
+   "t1": 120.78,
+   "from": 319,
+   "to": 326,
+   "text": "Está en una estación de bomberos, en California.",
+   "question": false
+  },
+  {
+   "n": 56,
+   "t0": 121.28,
+   "t1": 124.7,
+   "from": 327,
+   "to": 335,
+   "text": "Lo encendieron en 1901, mucho antes de aquella mesa.",
+   "question": false
+  },
+  {
+   "n": 57,
+   "t0": 125.18,
+   "t1": 125.86,
+   "from": 336,
+   "to": 337,
+   "text": "Alumbra poquito,",
+   "question": false
+  },
+  {
+   "n": 58,
+   "t0": 126.26,
+   "t1": 127.54,
+   "from": 338,
+   "to": 342,
+   "text": "como una lucecita de noche.",
+   "question": false
+  },
+  {
+   "n": 59,
+   "t0": 128.16,
+   "t1": 130.74,
+   "from": 343,
+   "to": 347,
+   "text": "Pero lleva 125 años encendido.",
+   "question": false
+  },
+  {
+   "n": 60,
+   "t0": 131.2,
+   "t1": 134.26,
+   "from": 348,
+   "to": 359,
+   "text": "Así que, la próxima vez que algo se te rompa muy pronto,",
+   "question": false
+  },
+  {
+   "n": 61,
+   "t0": 134.62,
+   "t1": 136.62,
+   "from": 360,
+   "to": 365,
+   "text": "pregúntate si de verdad estaba viejo.",
+   "question": false
+  },
+  {
+   "n": 62,
+   "t0": 136.96,
+   "t1": 139.5,
+   "from": 366,
+   "to": 373,
+   "text": "Porque este foco no se fundió por viejo.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 2.02,
+   "t1": 2.42,
+   "dur": 0.4,
+   "after": 6
+  },
+  {
+   "t0": 4.64,
+   "t1": 4.98,
+   "dur": 0.34,
+   "after": 15
+  },
+  {
+   "t0": 5.7,
+   "t1": 6.06,
+   "dur": 0.36,
+   "after": 19
+  },
+  {
+   "t0": 6.84,
+   "t1": 7.28,
+   "dur": 0.44,
+   "after": 21
+  },
+  {
+   "t0": 8.44,
+   "t1": 8.86,
+   "dur": 0.42,
+   "after": 26
+  },
+  {
+   "t0": 12.12,
+   "t1": 12.66,
+   "dur": 0.54,
+   "after": 36
+  },
+  {
+   "t0": 14.48,
+   "t1": 15.18,
+   "dur": 0.7,
+   "after": 43
+  },
+  {
+   "t0": 16.46,
+   "t1": 16.78,
+   "dur": 0.32,
+   "after": 47
+  },
+  {
+   "t0": 19.88,
+   "t1": 20.38,
+   "dur": 0.5,
+   "after": 59
+  },
+  {
+   "t0": 23.26,
+   "t1": 23.86,
+   "dur": 0.6,
+   "after": 68
+  },
+  {
+   "t0": 25.46,
+   "t1": 25.88,
+   "dur": 0.42,
+   "after": 74
+  },
+  {
+   "t0": 26.72,
+   "t1": 27.08,
+   "dur": 0.36,
+   "after": 77
+  },
+  {
+   "t0": 29.48,
+   "t1": 30.06,
+   "dur": 0.58,
+   "after": 84
+  },
+  {
+   "t0": 31.94,
+   "t1": 32.46,
+   "dur": 0.52,
+   "after": 87
+  },
+  {
+   "t0": 37.04,
+   "t1": 37.46,
+   "dur": 0.42,
+   "after": 103
+  },
+  {
+   "t0": 39.94,
+   "t1": 40.34,
+   "dur": 0.4,
+   "after": 110
+  },
+  {
+   "t0": 43,
+   "t1": 43.4,
+   "dur": 0.4,
+   "after": 120
+  },
+  {
+   "t0": 44.94,
+   "t1": 45.28,
+   "dur": 0.34,
+   "after": 124
+  },
+  {
+   "t0": 47.8,
+   "t1": 48.22,
+   "dur": 0.42,
+   "after": 133
+  },
+  {
+   "t0": 48.94,
+   "t1": 49.26,
+   "dur": 0.32,
+   "after": 135
+  },
+  {
+   "t0": 52.28,
+   "t1": 52.7,
+   "dur": 0.42,
+   "after": 145
+  },
+  {
+   "t0": 55.26,
+   "t1": 55.64,
+   "dur": 0.38,
+   "after": 153
+  },
+  {
+   "t0": 57.26,
+   "t1": 57.58,
+   "dur": 0.32,
+   "after": 159
+  },
+  {
+   "t0": 60.38,
+   "t1": 60.78,
+   "dur": 0.4,
+   "after": 169
+  },
+  {
+   "t0": 62.94,
+   "t1": 63.48,
+   "dur": 0.54,
+   "after": 176
+  },
+  {
+   "t0": 64.44,
+   "t1": 65.1,
+   "dur": 0.66,
+   "after": 180
+  },
+  {
+   "t0": 65.68,
+   "t1": 66.02,
+   "dur": 0.34,
+   "after": 181
+  },
+  {
+   "t0": 66.28,
+   "t1": 66.68,
+   "dur": 0.4,
+   "after": 182
+  },
+  {
+   "t0": 68.8,
+   "t1": 69.24,
+   "dur": 0.44,
+   "after": 188
+  },
+  {
+   "t0": 69.94,
+   "t1": 70.32,
+   "dur": 0.38,
+   "after": 190
+  },
+  {
+   "t0": 71.58,
+   "t1": 71.94,
+   "dur": 0.36,
+   "after": 192
+  },
+  {
+   "t0": 73.94,
+   "t1": 74.46,
+   "dur": 0.52,
+   "after": 198
+  },
+  {
+   "t0": 75.2,
+   "t1": 75.58,
+   "dur": 0.38,
+   "after": 201
+  },
+  {
+   "t0": 76.04,
+   "t1": 76.86,
+   "dur": 0.82,
+   "after": 203
+  },
+  {
+   "t0": 77.58,
+   "t1": 77.98,
+   "dur": 0.4,
+   "after": 206
+  },
+  {
+   "t0": 85.72,
+   "t1": 86.08,
+   "dur": 0.36,
+   "after": 224
+  },
+  {
+   "t0": 87.84,
+   "t1": 88.3,
+   "dur": 0.46,
+   "after": 231
+  },
+  {
+   "t0": 88.76,
+   "t1": 89.2,
+   "dur": 0.44,
+   "after": 233
+  },
+  {
+   "t0": 89.94,
+   "t1": 90.36,
+   "dur": 0.42,
+   "after": 235
+  },
+  {
+   "t0": 92.7,
+   "t1": 93.04,
+   "dur": 0.34,
+   "after": 244
+  },
+  {
+   "t0": 93.94,
+   "t1": 94.28,
+   "dur": 0.34,
+   "after": 248
+  },
+  {
+   "t0": 97.26,
+   "t1": 97.7,
+   "dur": 0.44,
+   "after": 259
+  },
+  {
+   "t0": 98.66,
+   "t1": 99.08,
+   "dur": 0.42,
+   "after": 263
+  },
+  {
+   "t0": 99.8,
+   "t1": 100.22,
+   "dur": 0.42,
+   "after": 265
+  },
+  {
+   "t0": 101.34,
+   "t1": 101.72,
+   "dur": 0.38,
+   "after": 269
+  },
+  {
+   "t0": 102.5,
+   "t1": 102.96,
+   "dur": 0.46,
+   "after": 273
+  },
+  {
+   "t0": 107.5,
+   "t1": 107.96,
+   "dur": 0.46,
+   "after": 290
+  },
+  {
+   "t0": 110.06,
+   "t1": 111.3,
+   "dur": 1.24,
+   "after": 296
+  },
+  {
+   "t0": 116.22,
+   "t1": 116.68,
+   "dur": 0.46,
+   "after": 312
+  },
+  {
+   "t0": 118.16,
+   "t1": 118.56,
+   "dur": 0.4,
+   "after": 318
+  },
+  {
+   "t0": 120.78,
+   "t1": 121.28,
+   "dur": 0.5,
+   "after": 326
+  },
+  {
+   "t0": 124.7,
+   "t1": 125.18,
+   "dur": 0.48,
+   "after": 335
+  },
+  {
+   "t0": 125.86,
+   "t1": 126.26,
+   "dur": 0.4,
+   "after": 337
+  },
+  {
+   "t0": 127.54,
+   "t1": 128.16,
+   "dur": 0.62,
+   "after": 342
+  },
+  {
+   "t0": 130.74,
+   "t1": 131.2,
+   "dur": 0.46,
+   "after": 347
+  },
+  {
+   "t0": 134.26,
+   "t1": 134.62,
+   "dur": 0.36,
+   "after": 359
+  },
+  {
+   "t0": 136.62,
+   "t1": 136.96,
+   "dur": 0.34,
+   "after": 365
+  }
+ ],
+ "numbers": [
+  {
+   "i": 19,
+   "w": "uno,",
+   "t0": 5.44
+  },
+  {
+   "i": 21,
+   "w": "millones,",
+   "t0": 6.3
+  },
+  {
+   "i": 57,
+   "w": "dos",
+   "t0": 19
+  },
+  {
+   "i": 58,
+   "w": "mil",
+   "t0": 19.24
+  },
+  {
+   "i": 87,
+   "w": "1924.",
+   "t0": 30.7
+  },
+  {
+   "i": 107,
+   "w": "tenían",
+   "t0": 38.56
+  },
+  {
+   "i": 118,
+   "w": "una",
+   "t0": 41.98
+  },
+  {
+   "i": 123,
+   "w": "una",
+   "t0": 44.36
+  },
+  {
+   "i": 132,
+   "w": "mil",
+   "t0": 47.3
+  },
+  {
+   "i": 147,
+   "w": "tenían",
+   "t0": 53.04
+  },
+  {
+   "i": 192,
+   "w": "1926,",
+   "t0": 70.44
+  },
+  {
+   "i": 196,
+   "w": "1",
+   "t0": 72.68
+  },
+  {
+   "i": 199,
+   "w": "Ocho",
+   "t0": 74.46
+  },
+  {
+   "i": 202,
+   "w": "1",
+   "t0": 75.58
+  },
+  {
+   "i": 209,
+   "w": "cuatro",
+   "t0": 78.34
+  },
+  {
+   "i": 213,
+   "w": "335",
+   "t0": 79.92
+  },
+  {
+   "i": 215,
+   "w": "420",
+   "t0": 81.52
+  },
+  {
+   "i": 216,
+   "w": "millones",
+   "t0": 82.3
+  },
+  {
+   "i": 296,
+   "w": "1955.",
+   "t0": 109.22
+  },
+  {
+   "i": 321,
+   "w": "una",
+   "t0": 119
+  },
+  {
+   "i": 330,
+   "w": "1901,",
+   "t0": 122.02
+  },
+  {
+   "i": 339,
+   "w": "una",
+   "t0": 126.42
+  },
+  {
+   "i": 345,
+   "w": "125",
+   "t0": 128.48
+  }
+ ],
+ "words": 374
+}

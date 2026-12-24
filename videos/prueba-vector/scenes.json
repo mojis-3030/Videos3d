@@ -1,0 +1,4 @@
+{"style":"3d","fps":30,"duration":10,"format":"9:16","notes":"Muestra de estilo: personajes planos en mundo 3D pintado","scenes":[
+{"id":"calle","type":"object","title":"","visual":"foco camina de noche","transition":"cut","t0":0,"t1":4},
+{"id":"cocina","type":"object","title":"","visual":"abuelo con foco fundido","transition":"cut","t0":4,"t1":7},
+{"id":"taller","type":"object","title":"","visual":"barras de horas","transition":"cut","t0":7,"t1":10}]}

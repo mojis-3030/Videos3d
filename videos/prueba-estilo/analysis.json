@@ -1,0 +1,44 @@
+{
+ "duration": 8.352,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 3.1,
+   "from": 0,
+   "to": 7,
+   "text": "lo castigaron partiendo su empresa en 34 pedazos",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 4.85,
+   "t1": 6.46,
+   "from": 8,
+   "to": 15,
+   "text": "y eso lo hizo tres veces más rico.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 3.1,
+   "t1": 4.85,
+   "dur": 1.75,
+   "after": 7
+  }
+ ],
+ "numbers": [
+  {
+   "i": 6,
+   "w": "34",
+   "t0": 1.96
+  },
+  {
+   "i": 12,
+   "w": "tres",
+   "t0": 5.46
+  }
+ ],
+ "words": 16
+}

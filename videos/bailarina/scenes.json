@@ -1,0 +1,311 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Estilo del video de referencia: 3D caricatura, subtítulos karaoke arriba + barra abajo con etiquetas. Datos: G20 Miami dic 2026; física UNAM; Berkeley; doctorado en ingeniería en energía; panel IPCC (Nobel de la Paz 2007); primera presidenta.",
+ "music": {
+  "bpm": 92,
+  "key": "A"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "mood": "tense",
+   "title": "Presentada como bailarina",
+   "highlight": "bailarina",
+   "keys": [
+    {
+     "id": "lideres",
+     "at": 3,
+     "sfx": "whoosh",
+     "t": 0.62
+    },
+    {
+     "id": "bail",
+     "at": 13,
+     "sfx": "hit",
+     "t": 4.36
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 0,
+   "t1": 8.29
+  },
+  {
+   "id": "callada",
+   "from": 26,
+   "type": "object",
+   "mood": "tense",
+   "title": "Ella no se quedó callada",
+   "highlight": "callada",
+   "keys": [
+    {
+     "id": "pero",
+     "at": 31,
+     "sfx": "whoosh",
+     "t": 10.2
+    },
+    {
+     "id": "nadie",
+     "at": 42,
+     "t": 12.88
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 8.29,
+   "t1": 14.23
+  },
+  {
+   "id": "ballet",
+   "from": 44,
+   "type": "object",
+   "mood": "wonder",
+   "title": "De niña bailó ballet",
+   "highlight": "ballet",
+   "keys": [
+    {
+     "id": "nina",
+     "at": 47,
+     "sfx": "pop",
+     "t": 15.28
+    },
+    {
+     "id": "escoger",
+     "at": 58,
+     "sfx": "tick",
+     "t": 18.92
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 14.23,
+   "t1": 20.59
+  },
+  {
+   "id": "fisica",
+   "from": 65,
+   "type": "object",
+   "mood": "triumphant",
+   "title": "Eligió la física",
+   "highlight": "física",
+   "keys": [
+    {
+     "id": "fis",
+     "at": 66,
+     "sfx": "shimmer",
+     "t": 21.22
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 20.59,
+   "t1": 22.79
+  },
+  {
+   "id": "uno",
+   "from": 68,
+   "type": "object",
+   "mood": "curious",
+   "title": "1 · Física en la UNAM",
+   "highlight": "física",
+   "keys": [
+    {
+     "id": "unam",
+     "at": 73,
+     "sfx": "pop",
+     "t": 24.58
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 22.79,
+   "t1": 25.43
+  },
+  {
+   "id": "dos",
+   "from": 74,
+   "type": "object",
+   "mood": "wonder",
+   "title": "2 · Un laboratorio en California",
+   "highlight": "laboratorio",
+   "keys": [
+    {
+     "id": "berk",
+     "at": 82,
+     "sfx": "pop",
+     "t": 28.4
+    }
+   ],
+   "ambience": [],
+   "t0": 25.43,
+   "t1": 30.43
+  },
+  {
+   "id": "tres",
+   "from": 85,
+   "type": "object",
+   "mood": "epic",
+   "title": "3 · Se doctoró en energía",
+   "highlight": "doctoró",
+   "keys": [
+    {
+     "id": "doc",
+     "at": 87,
+     "sfx": "impact",
+     "t": 31.38
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 30.43,
+   "t1": 33.61
+  },
+  {
+   "id": "cuatro",
+   "from": 92,
+   "type": "object",
+   "mood": "epic",
+   "title": "4 · Un Premio Nobel de la Paz",
+   "highlight": "Nobel",
+   "keys": [
+    {
+     "id": "panel",
+     "at": 96,
+     "sfx": "whoosh",
+     "t": 35.42
+    },
+    {
+     "id": "nobel",
+     "at": 106,
+     "sfx": "shimmer",
+     "t": 37.48
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 33.61,
+   "t1": 39.81
+  },
+  {
+   "id": "cinco",
+   "from": 112,
+   "type": "object",
+   "mood": "triumphant",
+   "title": "5 · La primera presidenta",
+   "highlight": "presidenta",
+   "keys": [
+    {
+     "id": "pres",
+     "at": 119,
+     "sfx": "impact",
+     "t": 42.36
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 39.81,
+   "t1": 44.11
+  },
+  {
+   "id": "micro",
+   "from": 122,
+   "type": "object",
+   "mood": "tense",
+   "title": "Tomó el micrófono",
+   "highlight": "micrófono",
+   "keys": [
+    {
+     "id": "mic",
+     "at": 127,
+     "sfx": "tick",
+     "t": 45.6
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 44.11,
+   "t1": 47.05
+  },
+  {
+   "id": "cita",
+   "from": 132,
+   "type": "object",
+   "mood": "calm",
+   "title": "Es verdad, fui bailarina",
+   "highlight": "bailarina",
+   "keys": [
+    {
+     "id": "pero",
+     "at": 136,
+     "t": 48.92
+    },
+    {
+     "id": "doc",
+     "at": 143,
+     "sfx": "pop",
+     "t": 50.5
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 47.05,
+   "t1": 53.71
+  },
+  {
+   "id": "moraleja",
+   "from": 148,
+   "type": "object",
+   "mood": "sad",
+   "title": "Le sumó todo lo demás",
+   "highlight": "sumó",
+   "keys": [
+    {
+     "id": "suma",
+     "at": 153,
+     "sfx": "shimmer",
+     "t": 55.68
+    }
+   ],
+   "ambience": [
+    "room"
+   ],
+   "t0": 53.71,
+   "t1": 56.79
+  },
+  {
+   "id": "loop",
+   "from": 157,
+   "type": "closing",
+   "mood": "tense",
+   "title": "La presentaron como bailarina",
+   "highlight": "presentaron",
+   "keys": [
+    {
+     "id": "pres",
+     "at": 167,
+     "t": 59.58
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 56.79,
+   "t1": 63.451
+  }
+ ],
+ "duration": 63.451
+}

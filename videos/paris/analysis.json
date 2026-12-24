@@ -1,0 +1,558 @@
+{
+ "duration": 87.928,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 1.1,
+   "from": 0,
+   "to": 3,
+   "text": "En un campo vacío,",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 1.7,
+   "t1": 5.72,
+   "from": 4,
+   "to": 14,
+   "text": "un hombre construye una ciudad falsa y quiere que la bombardeen.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 6.24,
+   "t1": 7.92,
+   "from": 15,
+   "to": 19,
+   "text": "Levanta una estación de tren,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 8.46,
+   "t1": 10.06,
+   "from": 20,
+   "to": 24,
+   "text": "pero no llega ningún pasajero.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 10.7,
+   "t1": 12.5,
+   "from": 25,
+   "to": 30,
+   "text": "Pone un tren que parece moverse.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 13.2,
+   "t1": 15,
+   "from": 31,
+   "to": 35,
+   "text": "pero adentro no viaja nadie.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 15,
+   "t1": 17.4,
+   "from": 36,
+   "to": 41,
+   "text": "Y lo llena todo de lámparas,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 17.74,
+   "t1": 18.18,
+   "from": 42,
+   "to": 42,
+   "text": "pocas,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 18.72,
+   "t1": 19.52,
+   "from": 43,
+   "to": 44,
+   "text": "casi apagadas,",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 20,
+   "t1": 20.72,
+   "from": 45,
+   "to": 46,
+   "text": "a propósito.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 21.18,
+   "t1": 22.48,
+   "from": 47,
+   "to": 48,
+   "text": "Es 1918,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 23.42,
+   "t1": 24.5,
+   "from": 49,
+   "to": 51,
+   "text": "primera guerra mundial.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 25.08,
+   "t1": 27.34,
+   "from": 52,
+   "to": 58,
+   "text": "Los aviones alemanes atacan París de noche.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 27.94,
+   "t1": 31.14,
+   "from": 59,
+   "to": 68,
+   "text": "En una sola noche de enero mueren decenas de personas.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 31.78,
+   "t1": 33.24,
+   "from": 69,
+   "to": 73,
+   "text": "Los pilotos no tienen radar,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 33.64,
+   "t1": 35.6,
+   "from": 74,
+   "to": 81,
+   "text": "solo pueden guiarse por lo que ven abajo,",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 36.14,
+   "t1": 37.58,
+   "from": 82,
+   "to": 86,
+   "text": "el río y las luces.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 38.14,
+   "t1": 40.5,
+   "from": 87,
+   "to": 95,
+   "text": "Y a los franceses se les ocurre una locura.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 40.94,
+   "t1": 42.4,
+   "from": 96,
+   "to": 101,
+   "text": "Si no puedes esconder una ciudad,",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 43.06,
+   "t1": 43.52,
+   "from": 102,
+   "to": 103,
+   "text": "haz otra.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 44.08,
+   "t1": 45.38,
+   "from": 104,
+   "to": 106,
+   "text": "Querían copiar barrios,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 45.7,
+   "t1": 54,
+   "from": 107,
+   "to": 131,
+   "text": "fábricas y estaciones de París junto a una curva del río parecida a la verdadera y le dieron las luces a un italiano, Fernand Jacopozzi.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 54.46,
+   "t1": 58.76,
+   "from": 132,
+   "to": 144,
+   "text": "Para probar su tren falso lo miraron de lejos desde la Torre Eiffel.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 59.22,
+   "t1": 61.66,
+   "from": 145,
+   "to": 151,
+   "text": "Pero cuando apenas había un pedazo terminado,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 62.02,
+   "t1": 62.94,
+   "from": 152,
+   "to": 155,
+   "text": "se acabó la guerra.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 63.4,
+   "t1": 65.22,
+   "from": 156,
+   "to": 161,
+   "text": "La ciudad falsa nunca se usó.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 65.74,
+   "t1": 67.74,
+   "from": 162,
+   "to": 166,
+   "text": "El secreto duró hasta 1920.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 68.78,
+   "t1": 70.12,
+   "from": 167,
+   "to": 170,
+   "text": "Hoy no queda nada.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 70.68,
+   "t1": 71.8,
+   "from": 171,
+   "to": 176,
+   "text": "Y el hombre de las luces,",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 72.38,
+   "t1": 73.94,
+   "from": 177,
+   "to": 182,
+   "text": "siete años después de la guerra,",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 74.24,
+   "t1": 75.5,
+   "from": 183,
+   "to": 187,
+   "text": "volvió a la Torre Eiffel,",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 75.88,
+   "t1": 78.72,
+   "from": 188,
+   "to": 192,
+   "text": "esta vez con 250.000 bombillas.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 79.14,
+   "t1": 80.7,
+   "from": 193,
+   "to": 196,
+   "text": "Y la encendió entera.",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 81.24,
+   "t1": 85.92,
+   "from": 197,
+   "to": 212,
+   "text": "El hombre que quiso esconder París con luces falsas, fue el que la llenó de luz.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 1.1,
+   "t1": 1.7,
+   "dur": 0.6,
+   "after": 3
+  },
+  {
+   "t0": 5.72,
+   "t1": 6.24,
+   "dur": 0.52,
+   "after": 14
+  },
+  {
+   "t0": 7.92,
+   "t1": 8.46,
+   "dur": 0.54,
+   "after": 19
+  },
+  {
+   "t0": 10.06,
+   "t1": 10.7,
+   "dur": 0.64,
+   "after": 24
+  },
+  {
+   "t0": 12.5,
+   "t1": 13.2,
+   "dur": 0.7,
+   "after": 30
+  },
+  {
+   "t0": 17.4,
+   "t1": 17.74,
+   "dur": 0.34,
+   "after": 41
+  },
+  {
+   "t0": 18.18,
+   "t1": 18.72,
+   "dur": 0.54,
+   "after": 42
+  },
+  {
+   "t0": 19.52,
+   "t1": 20,
+   "dur": 0.48,
+   "after": 44
+  },
+  {
+   "t0": 20.72,
+   "t1": 21.18,
+   "dur": 0.46,
+   "after": 46
+  },
+  {
+   "t0": 22.48,
+   "t1": 23.42,
+   "dur": 0.94,
+   "after": 48
+  },
+  {
+   "t0": 24.5,
+   "t1": 25.08,
+   "dur": 0.58,
+   "after": 51
+  },
+  {
+   "t0": 27.34,
+   "t1": 27.94,
+   "dur": 0.6,
+   "after": 58
+  },
+  {
+   "t0": 31.14,
+   "t1": 31.78,
+   "dur": 0.64,
+   "after": 68
+  },
+  {
+   "t0": 33.24,
+   "t1": 33.64,
+   "dur": 0.4,
+   "after": 73
+  },
+  {
+   "t0": 35.6,
+   "t1": 36.14,
+   "dur": 0.54,
+   "after": 81
+  },
+  {
+   "t0": 37.58,
+   "t1": 38.14,
+   "dur": 0.56,
+   "after": 86
+  },
+  {
+   "t0": 40.5,
+   "t1": 40.94,
+   "dur": 0.44,
+   "after": 95
+  },
+  {
+   "t0": 42.4,
+   "t1": 43.06,
+   "dur": 0.66,
+   "after": 101
+  },
+  {
+   "t0": 43.52,
+   "t1": 44.08,
+   "dur": 0.56,
+   "after": 103
+  },
+  {
+   "t0": 45.38,
+   "t1": 45.7,
+   "dur": 0.32,
+   "after": 106
+  },
+  {
+   "t0": 54,
+   "t1": 54.46,
+   "dur": 0.46,
+   "after": 131
+  },
+  {
+   "t0": 58.76,
+   "t1": 59.22,
+   "dur": 0.46,
+   "after": 144
+  },
+  {
+   "t0": 61.66,
+   "t1": 62.02,
+   "dur": 0.36,
+   "after": 151
+  },
+  {
+   "t0": 62.94,
+   "t1": 63.4,
+   "dur": 0.46,
+   "after": 155
+  },
+  {
+   "t0": 65.22,
+   "t1": 65.74,
+   "dur": 0.52,
+   "after": 161
+  },
+  {
+   "t0": 67.74,
+   "t1": 68.78,
+   "dur": 1.04,
+   "after": 166
+  },
+  {
+   "t0": 70.12,
+   "t1": 70.68,
+   "dur": 0.56,
+   "after": 170
+  },
+  {
+   "t0": 71.8,
+   "t1": 72.38,
+   "dur": 0.58,
+   "after": 176
+  },
+  {
+   "t0": 73.94,
+   "t1": 74.24,
+   "dur": 0.3,
+   "after": 182
+  },
+  {
+   "t0": 75.5,
+   "t1": 75.88,
+   "dur": 0.38,
+   "after": 187
+  },
+  {
+   "t0": 78.72,
+   "t1": 79.14,
+   "dur": 0.42,
+   "after": 192
+  },
+  {
+   "t0": 80.7,
+   "t1": 81.24,
+   "dur": 0.54,
+   "after": 196
+  }
+ ],
+ "numbers": [
+  {
+   "i": 7,
+   "w": "una",
+   "t0": 2.72
+  },
+  {
+   "i": 16,
+   "w": "una",
+   "t0": 6.82
+  },
+  {
+   "i": 48,
+   "w": "1918,",
+   "t0": 21.44
+  },
+  {
+   "i": 60,
+   "w": "una",
+   "t0": 28.06
+  },
+  {
+   "i": 94,
+   "w": "una",
+   "t0": 39.78
+  },
+  {
+   "i": 100,
+   "w": "una",
+   "t0": 41.92
+  },
+  {
+   "i": 114,
+   "w": "una",
+   "t0": 48.02
+  },
+  {
+   "i": 166,
+   "w": "1920.",
+   "t0": 66.86
+  },
+  {
+   "i": 177,
+   "w": "siete",
+   "t0": 72.38
+  },
+  {
+   "i": 191,
+   "w": "250.000",
+   "t0": 76.72
+  }
+ ],
+ "words": 213
+}

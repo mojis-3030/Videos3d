@@ -1,0 +1,273 @@
+{
+ "duration": 59.193,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 4.02,
+   "from": 0,
+   "to": 12,
+   "text": "¿Por qué algunas personas compran casas que parecen estar a punto de caerse,",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 4.32,
+   "t1": 5.98,
+   "from": 13,
+   "to": 18,
+   "text": "en lugar de comprar casas bonitas?",
+   "question": true
+  },
+  {
+   "n": 3,
+   "t0": 6.54,
+   "t1": 13.04,
+   "from": 19,
+   "to": 36,
+   "text": "¿Por qué han descubierto una estrategia inmobiliaria que puede convertir una propiedad deteriorada en una oportunidad de negocio?",
+   "question": true
+  },
+  {
+   "n": 4,
+   "t0": 13.58,
+   "t1": 14.26,
+   "from": 37,
+   "to": 38,
+   "text": "Funciona así.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 14.7,
+   "t1": 20.9,
+   "from": 39,
+   "to": 57,
+   "text": "Una inversionista encuentra una casa que necesita muchas reparaciones y negocia un precio por debajo de su valor potencial.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 21.38,
+   "t1": 23.06,
+   "from": 58,
+   "to": 60,
+   "text": "Después contrata trabajadores,",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 23.4,
+   "t1": 29.2,
+   "from": 61,
+   "to": 74,
+   "text": "renueva los pisos, arregla las paredes, cambia la cocina y transforma completamente su apariencia.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 29.64,
+   "t1": 34.2,
+   "from": 75,
+   "to": 87,
+   "text": "Imagina comprar una casa por 100.000 dólares y gastar otros 30.000 en renovaciones.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 34.66,
+   "t1": 40.02,
+   "from": 88,
+   "to": 99,
+   "text": "Si después puedes venderla por 170.000, la diferencia sería de 40.000 dólares.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 40.48,
+   "t1": 40.94,
+   "from": 100,
+   "to": 101,
+   "text": "Pero cuidado,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 41.46,
+   "t1": 43.16,
+   "from": 102,
+   "to": 105,
+   "text": "todavía debes descontar impuestos,",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 43.5,
+   "t1": 45.92,
+   "from": 106,
+   "to": 110,
+   "text": "intereses, comisiones y otros gastos.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 46.18,
+   "t1": 48.72,
+   "from": 111,
+   "to": 119,
+   "text": "Y tampoco existe garantía de venderla por ese precio.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 49.22,
+   "t1": 52.94,
+   "from": 120,
+   "to": 130,
+   "text": "El verdadero secreto no está en comprar la casa más bonita.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 53.38,
+   "t1": 56.74,
+   "from": 131,
+   "to": 140,
+   "text": "Está en descubrir el potencial que nadie más está viendo.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 4.02,
+   "t1": 4.32,
+   "dur": 0.3,
+   "after": 12
+  },
+  {
+   "t0": 5.98,
+   "t1": 6.54,
+   "dur": 0.56,
+   "after": 18
+  },
+  {
+   "t0": 13.04,
+   "t1": 13.58,
+   "dur": 0.54,
+   "after": 36
+  },
+  {
+   "t0": 14.26,
+   "t1": 14.7,
+   "dur": 0.44,
+   "after": 38
+  },
+  {
+   "t0": 20.9,
+   "t1": 21.38,
+   "dur": 0.48,
+   "after": 57
+  },
+  {
+   "t0": 23.06,
+   "t1": 23.4,
+   "dur": 0.34,
+   "after": 60
+  },
+  {
+   "t0": 29.2,
+   "t1": 29.64,
+   "dur": 0.44,
+   "after": 74
+  },
+  {
+   "t0": 34.2,
+   "t1": 34.66,
+   "dur": 0.46,
+   "after": 87
+  },
+  {
+   "t0": 40.02,
+   "t1": 40.48,
+   "dur": 0.46,
+   "after": 99
+  },
+  {
+   "t0": 40.94,
+   "t1": 41.46,
+   "dur": 0.52,
+   "after": 101
+  },
+  {
+   "t0": 43.16,
+   "t1": 43.5,
+   "dur": 0.34,
+   "after": 105
+  },
+  {
+   "t0": 48.72,
+   "t1": 49.22,
+   "dur": 0.5,
+   "after": 119
+  },
+  {
+   "t0": 52.94,
+   "t1": 53.38,
+   "dur": 0.44,
+   "after": 130
+  }
+ ],
+ "numbers": [
+  {
+   "i": 23,
+   "w": "una",
+   "t0": 7.5
+  },
+  {
+   "i": 29,
+   "w": "una",
+   "t0": 9.88
+  },
+  {
+   "i": 33,
+   "w": "una",
+   "t0": 11.64
+  },
+  {
+   "i": 39,
+   "w": "Una",
+   "t0": 14.7
+  },
+  {
+   "i": 42,
+   "w": "una",
+   "t0": 15.84
+  },
+  {
+   "i": 77,
+   "w": "una",
+   "t0": 30.32
+  },
+  {
+   "i": 80,
+   "w": "100.000",
+   "t0": 31.04
+  },
+  {
+   "i": 85,
+   "w": "30.000",
+   "t0": 32.7
+  },
+  {
+   "i": 93,
+   "w": "170.000,",
+   "t0": 36.12
+  },
+  {
+   "i": 98,
+   "w": "40.000",
+   "t0": 38.66
+  }
+ ],
+ "words": 141
+}

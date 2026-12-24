@@ -1,0 +1,57 @@
+CC0 - freesound.org
+city: 572530 180912 Night city rumble quiet distant t
+clock: 449019 Ticking Clock.wav
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+rain: 616530 120503 Rain on skylight window, interior
+room: 886311 Experimental community roomtone
+tap: 332713 Tap.flac
+tap2: 496456 Tap_Tablet.wav
+keys: 615887 Smartphone typing (gs)
+keyb: 754201 Fast keyboard typing
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+screw: 755026 Clickity clak sound library
+pry: 448393 Satisfying Plastic Handle Unlock
+case: 520955 Flicking-open an Airpods Case
+tweez: 199921 Tweezers Short.WAV
+lever: 752067 Mechanism Activation Sequence
+lever2: 506146 lever_chains14.wav
+breaker: 131599 Kill Switch (Large Breaker Switch) .WAV
+pedal: 123016 carclutch2.wav
+brake: 540019 Nissan skyline Gtr Brakes
+powerdown: 463850 Power down.wav
+power2: 636578 Cutting Power
+stamp: 470710 traditional stamp.wav
+papers: 180244 shuffle-papers_1.wav
+paper2: 683428 Paper_Jiggle.wav
+flash: 718594 camera flash
+shutter: 784946 Camera Shutter Snap
+flash2: 249193 Camera Flash
+polaroid: 444682 taking a Polaroid photo
+murmur: 480800 R08-53-Men Talking Indoors.wav
+crowd: 353704 Large_crowd_very_close.wav
+coins: 842173 Coins Fall on Table Free
+coins2: 360763 Coin Sound, Long, 02
+gavel: 618138 Gavel on wooden desk
+whoosh: 812685 Sound Design Elements Whoosh SFX 048
+whoosh2: 812689 Sound Design Elements Whoosh SFX 052
+whoosh3: 812644 Sound Design Elements Whoosh SFX 009
+boom: 826216 POWERFUL RUMBLY HELLISH IMPACT
+boom2: 748752 Sound Design Elements SFX PS 002
+riser: 754772 Riser Hit sfx 098
+riser2: 822419 Riser Hit sfx 119
+heart: 815790 Fast heartbeats after 3000m run
+vib: 476836 phone short buzz
+bag: 365520 Plastic bags rustling.mp3
+server: 646682 Server Room Ambience
+cloth: 493505 Clothes Rustling Movement 13_22
+cloth2: 320144 Blanket Movement 6
+laugh: 720133 Wholesome Genuine Laugh (male)
+sigh: 519201 Man sighs in frustration.m4a
+box: 712043 Opening box
+pin: 119798 Thumb Tack.wav
+marker: 154700 WRITING_MARKER_1-2.aif
+scribble: 326961 PEN SIGNATURE SIGNING 2.wav
+printer: 476011 Receipt Printer 01.wav
+creak: 559266 Reclinable_chair.wav
+glitch: 253789 glitchy5.wav
+bigswitch: 688743 Big switch

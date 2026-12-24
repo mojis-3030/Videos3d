@@ -1,0 +1,562 @@
+{
+ "duration": 80.797,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 6.06,
+   "from": 0,
+   "to": 17,
+   "text": "Un pescador y su sobrino están en un lago tranquilo, y de pronto el lago empieza a irse.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 6.64,
+   "t1": 7.56,
+   "from": 18,
+   "to": 20,
+   "text": "No hay tormenta,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 8.04,
+   "t1": 8.74,
+   "from": 21,
+   "to": 23,
+   "text": "no hay terremoto,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 9.26,
+   "t1": 12.06,
+   "from": 24,
+   "to": 32,
+   "text": "pero en medio del lago se abre un remolino.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 12.6,
+   "t1": 13.38,
+   "from": 33,
+   "to": 34,
+   "text": "Minutos antes,",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 13.76,
+   "t1": 15.82,
+   "from": 35,
+   "to": 40,
+   "text": "una torre petrolera perforaba el fondo.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 16.44,
+   "t1": 17.52,
+   "from": 41,
+   "to": 44,
+   "text": "El taladro se atascó,",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 18.04,
+   "t1": 21.84,
+   "from": 45,
+   "to": 54,
+   "text": "la torre empezó a inclinarse y los trabajadores salieron corriendo.",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 22.46,
+   "t1": 25.46,
+   "from": 55,
+   "to": 63,
+   "text": "Lo que había debajo del lago no era petróleo.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 25.46,
+   "t1": 27.5,
+   "from": 64,
+   "to": 68,
+   "text": "Era una mina de sal,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 27.98,
+   "t1": 30.94,
+   "from": 69,
+   "to": 76,
+   "text": "y adentro había más de 50 personas trabajando.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 31.72,
+   "t1": 34.74,
+   "from": 77,
+   "to": 87,
+   "text": "El agua cae por un agujero más pequeño que una pizza,",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 35.22,
+   "t1": 37.12,
+   "from": 88,
+   "to": 95,
+   "text": "pero la sal se deshace con el agua,",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 37.46,
+   "t1": 38.72,
+   "from": 96,
+   "to": 99,
+   "text": "y el agujero crece,",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 39.2,
+   "t1": 39.78,
+   "from": 100,
+   "to": 101,
+   "text": "y crece,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 40.24,
+   "t1": 40.84,
+   "from": 102,
+   "to": 103,
+   "text": "y crece.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 41.38,
+   "t1": 43,
+   "from": 104,
+   "to": 110,
+   "text": "El remolino se traga a la torre,",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 43.3,
+   "t1": 44.36,
+   "from": 111,
+   "to": 115,
+   "text": "se traga a un remolcador,",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 44.76,
+   "t1": 48.68,
+   "from": 116,
+   "to": 126,
+   "text": "se traga 11 barcazas, árboles y pedazos enteros de la orilla.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 49.04,
+   "t1": 52.4,
+   "from": 127,
+   "to": 138,
+   "text": "Hasta el canal que salía del lago empieza a correr al revés.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 52.4,
+   "t1": 53.32,
+   "from": 139,
+   "to": 139,
+   "text": "Abajo,",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 53.76,
+   "t1": 55.46,
+   "from": 140,
+   "to": 145,
+   "text": "un electricista ve venir el agua.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 55.94,
+   "t1": 57.42,
+   "from": 146,
+   "to": 150,
+   "text": "No puede gritarles a todos.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 57.86,
+   "t1": 60.32,
+   "from": 151,
+   "to": 160,
+   "text": "Así que apaga y prende las luces de la mina,",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 60.78,
+   "t1": 61.42,
+   "from": 161,
+   "to": 162,
+   "text": "tres veces.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 62.04,
+   "t1": 63.28,
+   "from": 163,
+   "to": 167,
+   "text": "Es la señal para huir.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 63.84,
+   "t1": 64.6,
+   "from": 168,
+   "to": 170,
+   "text": "En pocas horas,",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 65,
+   "t1": 66.54,
+   "from": 171,
+   "to": 174,
+   "text": "el lago entero desapareció.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 67.12,
+   "t1": 67.72,
+   "from": 175,
+   "to": 177,
+   "text": "¿Y los mineros?",
+   "question": true
+  },
+  {
+   "n": 30,
+   "t0": 68.4,
+   "t1": 69.36,
+   "from": 178,
+   "to": 179,
+   "text": "Salieron todos,",
+   "question": false
+  },
+  {
+   "n": 31,
+   "t0": 69.84,
+   "t1": 71.7,
+   "from": 180,
+   "to": 185,
+   "text": "no murió ni una sola persona.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 72.26,
+   "t1": 72.98,
+   "from": 186,
+   "to": 188,
+   "text": "Y días después,",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 73.4,
+   "t1": 74.52,
+   "from": 189,
+   "to": 192,
+   "text": "cuando el agua volvió,",
+   "question": false
+  },
+  {
+   "n": 34,
+   "t0": 74.9,
+   "t1": 77.38,
+   "from": 193,
+   "to": 200,
+   "text": "9 de las 11 barcazas salieron a flote.",
+   "question": false
+  },
+  {
+   "n": 35,
+   "t0": 77.92,
+   "t1": 78.82,
+   "from": 201,
+   "to": 202,
+   "text": "Ellas solas.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 6.06,
+   "t1": 6.64,
+   "dur": 0.58,
+   "after": 17
+  },
+  {
+   "t0": 7.56,
+   "t1": 8.04,
+   "dur": 0.48,
+   "after": 20
+  },
+  {
+   "t0": 8.74,
+   "t1": 9.26,
+   "dur": 0.52,
+   "after": 23
+  },
+  {
+   "t0": 12.06,
+   "t1": 12.6,
+   "dur": 0.54,
+   "after": 32
+  },
+  {
+   "t0": 13.38,
+   "t1": 13.76,
+   "dur": 0.38,
+   "after": 34
+  },
+  {
+   "t0": 15.82,
+   "t1": 16.44,
+   "dur": 0.62,
+   "after": 40
+  },
+  {
+   "t0": 17.52,
+   "t1": 18.04,
+   "dur": 0.52,
+   "after": 44
+  },
+  {
+   "t0": 21.84,
+   "t1": 22.46,
+   "dur": 0.62,
+   "after": 54
+  },
+  {
+   "t0": 27.5,
+   "t1": 27.98,
+   "dur": 0.48,
+   "after": 68
+  },
+  {
+   "t0": 30.94,
+   "t1": 31.72,
+   "dur": 0.78,
+   "after": 76
+  },
+  {
+   "t0": 34.74,
+   "t1": 35.22,
+   "dur": 0.48,
+   "after": 87
+  },
+  {
+   "t0": 37.12,
+   "t1": 37.46,
+   "dur": 0.34,
+   "after": 95
+  },
+  {
+   "t0": 38.72,
+   "t1": 39.2,
+   "dur": 0.48,
+   "after": 99
+  },
+  {
+   "t0": 39.78,
+   "t1": 40.24,
+   "dur": 0.46,
+   "after": 101
+  },
+  {
+   "t0": 40.84,
+   "t1": 41.38,
+   "dur": 0.54,
+   "after": 103
+  },
+  {
+   "t0": 43,
+   "t1": 43.3,
+   "dur": 0.3,
+   "after": 110
+  },
+  {
+   "t0": 44.36,
+   "t1": 44.76,
+   "dur": 0.4,
+   "after": 115
+  },
+  {
+   "t0": 48.68,
+   "t1": 49.04,
+   "dur": 0.36,
+   "after": 126
+  },
+  {
+   "t0": 53.32,
+   "t1": 53.76,
+   "dur": 0.44,
+   "after": 139
+  },
+  {
+   "t0": 55.46,
+   "t1": 55.94,
+   "dur": 0.48,
+   "after": 145
+  },
+  {
+   "t0": 57.42,
+   "t1": 57.86,
+   "dur": 0.44,
+   "after": 150
+  },
+  {
+   "t0": 60.32,
+   "t1": 60.78,
+   "dur": 0.46,
+   "after": 160
+  },
+  {
+   "t0": 61.42,
+   "t1": 62.04,
+   "dur": 0.62,
+   "after": 162
+  },
+  {
+   "t0": 63.28,
+   "t1": 63.84,
+   "dur": 0.56,
+   "after": 167
+  },
+  {
+   "t0": 64.6,
+   "t1": 65,
+   "dur": 0.4,
+   "after": 170
+  },
+  {
+   "t0": 66.54,
+   "t1": 67.12,
+   "dur": 0.58,
+   "after": 174
+  },
+  {
+   "t0": 67.72,
+   "t1": 68.4,
+   "dur": 0.68,
+   "after": 177
+  },
+  {
+   "t0": 69.36,
+   "t1": 69.84,
+   "dur": 0.48,
+   "after": 179
+  },
+  {
+   "t0": 71.7,
+   "t1": 72.26,
+   "dur": 0.56,
+   "after": 185
+  },
+  {
+   "t0": 72.98,
+   "t1": 73.4,
+   "dur": 0.42,
+   "after": 188
+  },
+  {
+   "t0": 74.52,
+   "t1": 74.9,
+   "dur": 0.38,
+   "after": 192
+  },
+  {
+   "t0": 77.38,
+   "t1": 77.92,
+   "dur": 0.54,
+   "after": 200
+  }
+ ],
+ "numbers": [
+  {
+   "i": 35,
+   "w": "una",
+   "t0": 13.76
+  },
+  {
+   "i": 65,
+   "w": "una",
+   "t0": 26.42
+  },
+  {
+   "i": 74,
+   "w": "50",
+   "t0": 29.24
+  },
+  {
+   "i": 86,
+   "w": "una",
+   "t0": 34.22
+  },
+  {
+   "i": 118,
+   "w": "11",
+   "t0": 45.12
+  },
+  {
+   "i": 161,
+   "w": "tres",
+   "t0": 60.78
+  },
+  {
+   "i": 183,
+   "w": "una",
+   "t0": 70.54
+  },
+  {
+   "i": 193,
+   "w": "9",
+   "t0": 74.9
+  },
+  {
+   "i": 196,
+   "w": "11",
+   "t0": 75.5
+  }
+ ],
+ "words": 203
+}

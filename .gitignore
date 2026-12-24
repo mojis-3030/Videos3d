@@ -46,3 +46,14 @@ videos/*/final.mp4
 
 # finished videos are too big for GitHub (>100 MB): they stay local
 videos/*/*.mp4
+
+# sound that each video's own script makes again (python3 sfx/make_sound.py or make_music.py)
+videos/foco/own-music.wav
+videos/foco/sfx/sfx.wav
+videos/maraton/own-music.wav
+videos/maraton/sfx/sfx.wav
+videos/telefono/own-music.wav
+videos/telefono/sfx/sfx.wav
+videos/paris/own-music.wav
+videos/lago/own-music.wav
+videos/hinds/storyboard_v1.png

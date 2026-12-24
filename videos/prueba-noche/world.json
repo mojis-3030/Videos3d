@@ -1,0 +1,37 @@
+{
+ "style": "3d",
+ "shots": [
+  {
+   "id": "n-muro",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "n-londres",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "n-arresto",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  },
+  {
+   "id": "n-castillo",
+   "title": " ",
+   "duration": 2,
+   "snap": [
+    1.0
+   ]
+  }
+ ]
+}

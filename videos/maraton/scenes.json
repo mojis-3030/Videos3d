@@ -1,0 +1,162 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "duration": 110.26,
+ "format": "9:16",
+ "notes": "El que ganó la carrera en carro",
+ "scenes": [
+  {
+   "id": "gancho",
+   "type": "object",
+   "title": "",
+   "visual": "gancho",
+   "transition": "cut",
+   "t0": 0,
+   "t1": 6.0
+  },
+  {
+   "id": "raro",
+   "type": "object",
+   "title": "",
+   "visual": "raro",
+   "transition": "cut",
+   "t0": 6.0,
+   "t1": 12.88
+  },
+  {
+   "id": "eeuu",
+   "type": "object",
+   "title": "",
+   "visual": "eeuu",
+   "transition": "cut",
+   "t0": 12.88,
+   "t1": 22.94
+  },
+  {
+   "id": "salen",
+   "type": "object",
+   "title": "",
+   "visual": "salen",
+   "transition": "cut",
+   "t0": 22.94,
+   "t1": 26.62
+  },
+  {
+   "id": "cuba",
+   "type": "object",
+   "title": "",
+   "visual": "cuba",
+   "transition": "cut",
+   "t0": 26.62,
+   "t1": 32.48
+  },
+  {
+   "id": "llego",
+   "type": "object",
+   "title": "",
+   "visual": "llego",
+   "transition": "cut",
+   "t0": 32.48,
+   "t1": 40.9
+  },
+  {
+   "id": "perros",
+   "type": "object",
+   "title": "",
+   "visual": "perros",
+   "transition": "cut",
+   "t0": 40.9,
+   "t1": 47.64
+  },
+  {
+   "id": "siesta",
+   "type": "object",
+   "title": "",
+   "visual": "siesta",
+   "transition": "cut",
+   "t0": 47.64,
+   "t1": 55.44
+  },
+  {
+   "id": "fred",
+   "type": "object",
+   "title": "",
+   "visual": "fred",
+   "transition": "cut",
+   "t0": 55.44,
+   "t1": 61.5
+  },
+  {
+   "id": "danado",
+   "type": "object",
+   "title": "",
+   "visual": "danado",
+   "transition": "cut",
+   "t0": 61.5,
+   "t1": 67.46
+  },
+  {
+   "id": "grita",
+   "type": "object",
+   "title": "",
+   "visual": "grita",
+   "transition": "cut",
+   "t0": 67.46,
+   "t1": 74.66
+  },
+  {
+   "id": "dequien",
+   "type": "object",
+   "title": "",
+   "visual": "dequien",
+   "transition": "cut",
+   "t0": 74.66,
+   "t1": 85.7
+  },
+  {
+   "id": "visiones",
+   "type": "object",
+   "title": "",
+   "visual": "visiones",
+   "transition": "cut",
+   "t0": 85.7,
+   "t1": 92.06
+  },
+  {
+   "id": "oro",
+   "type": "object",
+   "title": "",
+   "visual": "oro",
+   "transition": "cut",
+   "t0": 92.06,
+   "t1": 94.14
+  },
+  {
+   "id": "cuarto",
+   "type": "object",
+   "title": "",
+   "visual": "cuarto",
+   "transition": "cut",
+   "t0": 94.14,
+   "t1": 98.8
+  },
+  {
+   "id": "perdon",
+   "type": "object",
+   "title": "",
+   "visual": "perdon",
+   "transition": "cut",
+   "t0": 98.8,
+   "t1": 105.98
+  },
+  {
+   "id": "final",
+   "type": "object",
+   "title": "",
+   "visual": "final",
+   "transition": "cut",
+   "t0": 105.98,
+   "t1": 110.26
+  }
+ ]
+}
