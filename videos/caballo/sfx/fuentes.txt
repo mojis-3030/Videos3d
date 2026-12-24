@@ -1,0 +1,31 @@
+CC0 - freesound.org
+salto: 813401 Vaulting over a gymnastics box
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+pasos: 609173 Walking On Gravel
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+marcha: 333907 squad march.wav
+pala: 707536 Shovel in dirt (calm).wav
+pala2: 675977 S04-30 Digging with shovel; poking ground.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+sierra: 516610 Woodsaw
+martillo: 204946 Hammering_Wood.wav
+cruje: 495659 Floor Creak
+pajaros: 855953 03 - Birds_stereo
+perro: 54545 distant_dog.wav
+tren: 578759 Steam train passing by.wav
+chuf: 619241 Steam Train Chugging.wav
+silbato: 870876 Large Steam Engine Whistle, Close, Slowly By
+bocina: 507471 Long Distant Foghorn.aiff
+olas: 341491 waves.wav
+tela: 850705 Soft Fabric Rustle
+jadeo: 163383 Heavy Breathing
+grillos: 521129 crickets_chirping.wav
+puerta: 345311 Cottage Wooden Doors - Assorted Squeaks and Creaks
+alambre: 392060 METAL SFX & FOLEY, metal wire fence hit on a metal table.wav
+tabla: 537755 Wooden Planks 01.wav
+mapa: 447931 Unfold a map
+farol: 411530 Lantern swinging.wav
+quejido: 803168 Soft Male Vocal, Short Pained/Exhertion Groans - Vocal Efforts
+risa: 480768 R15-84-Intimate Group Laughing.wav
+gaviotas: 512099 seagulls lake wind
+golpe: 364690 Human Impact on Ground

@@ -243,9 +243,18 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Prueba siempre una foto de cerca de cada escenario 3D antes de dibujar el video: el blanco quemado y las manchas solo se ven así.
 - Pidió la voz «un poco rápida, no muy»: 1,08.
 
+**Aprendido con `videos/caballo/`**
+- **Personajes 2D bien apoyados en el 3D:** `pie(c, k, ropa, [x, y, z], pose)` calcula tamaño y sitio con la cámara, pone sombra de contacto y sombra larga al lado contrario del sol, y tiñe ropa y piel según la hora (amanecer, mediodía, tarde, noche).
+- Con la cámara a menos de 5 m los de los lados se salen del cuadro vertical: para dos personas y un objeto en medio hacen falta 8 o 9 m.
+- El salto se escribe en segundos propios (`salto(u)`) y la toma decide el ritmo: sirve para cámara lenta, varios días seguidos y el bucle final.
+- Un corte del suelo cuenta dos acciones a la vez (arriba saltan, abajo cavan) y deja ver lo que nadie ve.
+- Bosques: con luz a contra se vuelven negros; darles algo de luz propia (`pinta_`) y que no tapen el cielo.
+- Sonidos grabados de verdad (freesound, solo CC0): `s(nombre, desde, dura, momento, volumen)` en `sonidos.mjs`. Suenan mucho mejor que los inventados.
+- Voz pedida: 8 % más rápida (1,08).
+
 **Por mejorar en el próximo**
-- Más gestos de cara y manos en los personajes, y que miren a lo que pasa.
-- Sombras de contacto y luz del escenario 3D sobre los personajes 2D, para que no parezcan pegados.
+- Que los objetos 3D puedan tapar a los personajes (pasar por detrás de verdad).
+- Más variedad de caras y cuerpos, y caras de frente, no solo de perfil.
 
 ## Subir a GitHub (confirmado por la persona el 24-12-2026 en los dos chats)
 Cada animación terminada se sube a la rama `claude/determined-gates-hske7h`, sin forzar. Antes: `git fetch` y unir lo del otro chat, y revisar que no vayan claves ni datos personales. El repositorio es público. Los `.mp4` y los sonidos que se regeneran no se suben.

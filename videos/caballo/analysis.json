@@ -1,0 +1,540 @@
+{
+ "duration": 102.918,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 7.389,
+   "from": 0,
+   "to": 22,
+   "text": "Los guardias ven a estos presos saltar un caballo de gimnasia todos los días y nadie sospecha que ahí dentro viajan dos hombres.",
+   "question": false
+  },
+  {
+   "n": 2,
+   "t0": 8.037,
+   "t1": 8.444,
+   "from": 23,
+   "to": 23,
+   "text": "Alemania,",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 8.741,
+   "t1": 9.519,
+   "from": 24,
+   "to": 24,
+   "text": "1943.",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 10.481,
+   "t1": 14.704,
+   "from": 25,
+   "to": 37,
+   "text": "Es un campo para aviadores prisioneros y escapar por un túnel parece imposible.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 15.204,
+   "t1": 20.315,
+   "from": 38,
+   "to": 56,
+   "text": "Las barracas están muy lejos de la valla y en el suelo hay micrófonos que escuchan si alguien cava.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 20.759,
+   "t1": 25.889,
+   "from": 57,
+   "to": 75,
+   "text": "Entonces a dos prisioneros se les ocurre una idea absurda ¿y si el túnel empieza en medio del patio?",
+   "question": true
+  },
+  {
+   "n": 7,
+   "t0": 26.093,
+   "t1": 26.778,
+   "from": 76,
+   "to": 78,
+   "text": "Delante de todos.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 27.296,
+   "t1": 29.241,
+   "from": 79,
+   "to": 84,
+   "text": "Construyen un caballo de madera, hueco,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 29.63,
+   "t1": 33.241,
+   "from": 85,
+   "to": 99,
+   "text": "lo sacan cargando al patio cada día y lo ponen siempre en el mismo sitio.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 33.685,
+   "t1": 37.778,
+   "from": 100,
+   "to": 112,
+   "text": "Mientras unos saltan, otro cava debajo y los saltos sirven para algo más.",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 38.204,
+   "t1": 43.352,
+   "from": 113,
+   "to": 132,
+   "text": "El golpe de los pies tapa el ruido y confunde a los micrófonos y si un guardia quiere mirar dentro.",
+   "question": false
+  },
+  {
+   "n": 12,
+   "t0": 43.889,
+   "t1": 44.833,
+   "from": 133,
+   "to": 135,
+   "text": "También lo pensaron.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 45.241,
+   "t1": 49.185,
+   "from": 136,
+   "to": 150,
+   "text": "Al principio salen con el caballo vacío y lo tiran al suelo como por accidente.",
+   "question": false
+  },
+  {
+   "n": 14,
+   "t0": 49.481,
+   "t1": 50.537,
+   "from": 151,
+   "to": 156,
+   "text": "Todos ven que no hay nada.",
+   "question": false
+  },
+  {
+   "n": 15,
+   "t0": 50.537,
+   "t1": 51.5,
+   "from": 157,
+   "to": 158,
+   "text": "Al terminar,",
+   "question": false
+  },
+  {
+   "n": 16,
+   "t0": 51.833,
+   "t1": 54.148,
+   "from": 159,
+   "to": 168,
+   "text": "tapan el hoyo con una tabla y encima ponen arena.",
+   "question": false
+  },
+  {
+   "n": 17,
+   "t0": 54.648,
+   "t1": 57.87,
+   "from": 169,
+   "to": 179,
+   "text": "El caballo vuelve adentro, con los hombres y la tierra escondidos.",
+   "question": false
+  },
+  {
+   "n": 18,
+   "t0": 58.426,
+   "t1": 60.296,
+   "from": 180,
+   "to": 184,
+   "text": "Cavan con tazones, casi a oscuras.",
+   "question": false
+  },
+  {
+   "n": 19,
+   "t0": 60.796,
+   "t1": 65.074,
+   "from": 185,
+   "to": 198,
+   "text": "Sostienen el túnel con tablas de sus propias camas y así unos tres meses.",
+   "question": false
+  },
+  {
+   "n": 20,
+   "t0": 65.648,
+   "t1": 66.519,
+   "from": 199,
+   "to": 202,
+   "text": "Imagina a los demás.",
+   "question": false
+  },
+  {
+   "n": 21,
+   "t0": 66.963,
+   "t1": 69.796,
+   "from": 203,
+   "to": 210,
+   "text": "Tienen hambre, están agotados y les toca saltar.",
+   "question": false
+  },
+  {
+   "n": 22,
+   "t0": 70.167,
+   "t1": 72.056,
+   "from": 211,
+   "to": 215,
+   "text": "Otra vez y otra vez.",
+   "question": false
+  },
+  {
+   "n": 23,
+   "t0": 72.426,
+   "t1": 77.343,
+   "from": 216,
+   "to": 234,
+   "text": "Se les une un tercer hombre y una tarde de octubre salen los tres al otro lado de la valla.",
+   "question": false
+  },
+  {
+   "n": 24,
+   "t0": 77.731,
+   "t1": 79.935,
+   "from": 235,
+   "to": 241,
+   "text": "Pero todavía falta cruzar un país enemigo.",
+   "question": false
+  },
+  {
+   "n": 25,
+   "t0": 80.38,
+   "t1": 82.491,
+   "from": 242,
+   "to": 248,
+   "text": "Dos se hacen pasar por obreros franceses.",
+   "question": false
+  },
+  {
+   "n": 26,
+   "t0": 82.824,
+   "t1": 85.065,
+   "from": 249,
+   "to": 256,
+   "text": "El otro por un vendedor noruego de margarina.",
+   "question": false
+  },
+  {
+   "n": 27,
+   "t0": 85.491,
+   "t1": 88.528,
+   "from": 257,
+   "to": 266,
+   "text": "Toman trenes, se esconden en barcos y llegan a Suecia.",
+   "question": false
+  },
+  {
+   "n": 28,
+   "t0": 88.954,
+   "t1": 89.398,
+   "from": 267,
+   "to": 268,
+   "text": "Los tres.",
+   "question": false
+  },
+  {
+   "n": 29,
+   "t0": 89.88,
+   "t1": 91.176,
+   "from": 269,
+   "to": 271,
+   "text": "Ninguno fue capturado.",
+   "question": false
+  },
+  {
+   "n": 30,
+   "t0": 91.694,
+   "t1": 92.454,
+   "from": 272,
+   "to": 275,
+   "text": "¿Y los que saltaban?",
+   "question": true
+  },
+  {
+   "n": 31,
+   "t0": 92.454,
+   "t1": 93.88,
+   "from": 276,
+   "to": 280,
+   "text": "Se quedaron en el campo.",
+   "question": false
+  },
+  {
+   "n": 32,
+   "t0": 94.287,
+   "t1": 97.009,
+   "from": 281,
+   "to": 288,
+   "text": "Saltaron durante meses para que otros fueran libres.",
+   "question": false
+  },
+  {
+   "n": 33,
+   "t0": 97.009,
+   "t1": 99.824,
+   "from": 289,
+   "to": 299,
+   "text": "¿Tú que habrías sido, el que cava o el que salta?",
+   "question": true
+  },
+  {
+   "n": 34,
+   "t0": 100.194,
+   "t1": 102.657,
+   "from": 300,
+   "to": 307,
+   "text": "Piénsalo, porque es de mañana y otra vez.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 7.389,
+   "t1": 8.037,
+   "dur": 0.648,
+   "after": 22
+  },
+  {
+   "t0": 8.444,
+   "t1": 8.741,
+   "dur": 0.297,
+   "after": 23
+  },
+  {
+   "t0": 9.519,
+   "t1": 10.481,
+   "dur": 0.962,
+   "after": 24
+  },
+  {
+   "t0": 14.704,
+   "t1": 15.204,
+   "dur": 0.5,
+   "after": 37
+  },
+  {
+   "t0": 20.315,
+   "t1": 20.759,
+   "dur": 0.444,
+   "after": 56
+  },
+  {
+   "t0": 26.778,
+   "t1": 27.296,
+   "dur": 0.518,
+   "after": 78
+  },
+  {
+   "t0": 29.241,
+   "t1": 29.63,
+   "dur": 0.389,
+   "after": 84
+  },
+  {
+   "t0": 33.241,
+   "t1": 33.685,
+   "dur": 0.444,
+   "after": 99
+  },
+  {
+   "t0": 37.778,
+   "t1": 38.204,
+   "dur": 0.426,
+   "after": 112
+  },
+  {
+   "t0": 43.352,
+   "t1": 43.889,
+   "dur": 0.537,
+   "after": 132
+  },
+  {
+   "t0": 44.833,
+   "t1": 45.241,
+   "dur": 0.408,
+   "after": 135
+  },
+  {
+   "t0": 49.185,
+   "t1": 49.481,
+   "dur": 0.296,
+   "after": 150
+  },
+  {
+   "t0": 51.5,
+   "t1": 51.833,
+   "dur": 0.333,
+   "after": 158
+  },
+  {
+   "t0": 54.148,
+   "t1": 54.648,
+   "dur": 0.5,
+   "after": 168
+  },
+  {
+   "t0": 57.87,
+   "t1": 58.426,
+   "dur": 0.556,
+   "after": 179
+  },
+  {
+   "t0": 60.296,
+   "t1": 60.796,
+   "dur": 0.5,
+   "after": 184
+  },
+  {
+   "t0": 65.074,
+   "t1": 65.648,
+   "dur": 0.574,
+   "after": 198
+  },
+  {
+   "t0": 66.519,
+   "t1": 66.963,
+   "dur": 0.444,
+   "after": 202
+  },
+  {
+   "t0": 69.796,
+   "t1": 70.167,
+   "dur": 0.371,
+   "after": 210
+  },
+  {
+   "t0": 72.056,
+   "t1": 72.426,
+   "dur": 0.37,
+   "after": 215
+  },
+  {
+   "t0": 77.343,
+   "t1": 77.731,
+   "dur": 0.388,
+   "after": 234
+  },
+  {
+   "t0": 79.935,
+   "t1": 80.38,
+   "dur": 0.445,
+   "after": 241
+  },
+  {
+   "t0": 82.491,
+   "t1": 82.824,
+   "dur": 0.333,
+   "after": 248
+  },
+  {
+   "t0": 85.065,
+   "t1": 85.491,
+   "dur": 0.426,
+   "after": 256
+  },
+  {
+   "t0": 88.528,
+   "t1": 88.954,
+   "dur": 0.426,
+   "after": 266
+  },
+  {
+   "t0": 89.398,
+   "t1": 89.88,
+   "dur": 0.482,
+   "after": 268
+  },
+  {
+   "t0": 91.176,
+   "t1": 91.694,
+   "dur": 0.518,
+   "after": 271
+  },
+  {
+   "t0": 93.88,
+   "t1": 94.287,
+   "dur": 0.407,
+   "after": 280
+  },
+  {
+   "t0": 99.824,
+   "t1": 100.194,
+   "dur": 0.37,
+   "after": 299
+  }
+ ],
+ "numbers": [
+  {
+   "i": 21,
+   "w": "dos",
+   "t0": 6.778
+  },
+  {
+   "i": 24,
+   "w": "1943.",
+   "t0": 8.741
+  },
+  {
+   "i": 59,
+   "w": "dos",
+   "t0": 21.426
+  },
+  {
+   "i": 64,
+   "w": "una",
+   "t0": 22.685
+  },
+  {
+   "i": 163,
+   "w": "una",
+   "t0": 52.519
+  },
+  {
+   "i": 197,
+   "w": "tres",
+   "t0": 64.296
+  },
+  {
+   "i": 223,
+   "w": "una tarde",
+   "t0": 74.185
+  },
+  {
+   "i": 228,
+   "w": "tres",
+   "t0": 75.676
+  },
+  {
+   "i": 242,
+   "w": "Dos",
+   "t0": 80.38
+  },
+  {
+   "i": 268,
+   "w": "tres.",
+   "t0": 89.065
+  }
+ ],
+ "words": 308
+}
