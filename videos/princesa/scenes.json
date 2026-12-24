@@ -1,0 +1,396 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "gancho «Tres segundos» elegido en el chat de guiones; 2D con 3D; sin música, solo sonidos",
+ "music": {
+  "bpm": 92,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "gancho",
+   "from": 0,
+   "type": "question",
+   "mood": "tense",
+   "title": "¿Cuál tiene más de 3.000 años?",
+   "highlight": "años",
+   "visual": "3D: estatuas A y B, cuenta 3-2-1; caen las paredes y es un cobertizo",
+   "keys": [
+    {
+     "id": "ninguna",
+     "at": 14,
+     "t": 5
+    }
+   ],
+   "t0": 0,
+   "t1": 8.71
+  },
+  {
+   "id": "caja",
+   "from": 27,
+   "type": "process",
+   "mood": "playful",
+   "title": "Le vendieron una a un museo",
+   "highlight": "museo",
+   "visual": "3D: la estatua entra en una caja y aparece en la vitrina",
+   "keys": [
+    {
+     "id": "museo",
+     "at": 37,
+     "t": 11.14
+    }
+   ],
+   "t0": 8.71,
+   "t1": 14.17
+  },
+  {
+   "id": "paga",
+   "from": 46,
+   "type": "stat",
+   "mood": "epic",
+   "title": "440.000 libras",
+   "highlight": "libras",
+   "visual": "calle inglesa, museo y cheque; Egipto imaginado",
+   "keys": [
+    {
+     "id": "paga",
+     "at": 53,
+     "t": 17.38
+    }
+   ],
+   "t0": 14.17,
+   "t1": 22.59
+  },
+  {
+   "id": "expertos",
+   "from": 68,
+   "type": "object",
+   "mood": "curious",
+   "title": "Expertos la revisan",
+   "highlight": "Expertos",
+   "visual": "dos expertos con lupa; sello AUTÉNTICA",
+   "keys": [
+    {
+     "id": "aut",
+     "at": 77,
+     "t": 25.58
+    }
+   ],
+   "t0": 22.59,
+   "t1": 26.29
+  },
+  {
+   "id": "rayita",
+   "from": 78,
+   "type": "question",
+   "mood": "tense",
+   "title": "¿Qué los delata?",
+   "highlight": "delata",
+   "visual": "lupa con una rayita roja misteriosa; un teléfono marca una falta",
+   "keys": [
+    {
+     "id": "error",
+     "at": 83,
+     "t": 28.84
+    }
+   ],
+   "t0": 26.29,
+   "t1": 32.49
+  },
+  {
+   "id": "artista",
+   "from": 95,
+   "type": "object",
+   "mood": "curious",
+   "title": "Shaun Greenhalgh",
+   "highlight": "Shaun",
+   "visual": "el artista talla en el cobertizo; su nombre",
+   "keys": [
+    {
+     "id": "nombre",
+     "at": 99,
+     "t": 33.68
+    }
+   ],
+   "t0": 32.49,
+   "t1": 36.67
+  },
+  {
+   "id": "semanas",
+   "from": 109,
+   "type": "process",
+   "mood": "wonder",
+   "title": "Tres semanas",
+   "highlight": "semanas",
+   "visual": "3D: la piedra se vuelve princesa; calendario",
+   "keys": [
+    {
+     "id": "tres",
+     "at": 115,
+     "t": 38.68
+    }
+   ],
+   "t0": 36.67,
+   "t1": 39.67
+  },
+  {
+   "id": "pasado",
+   "from": 117,
+   "type": "process",
+   "mood": "playful",
+   "title": "Le inventan un pasado",
+   "highlight": "pasado",
+   "visual": "estatua con precio bajo; la familia planea",
+   "keys": [
+    {
+     "id": "poco",
+     "at": 123,
+     "t": 41.5
+    }
+   ],
+   "t0": 39.67,
+   "t1": 44.19
+  },
+  {
+   "id": "catalogo",
+   "from": 131,
+   "type": "object",
+   "mood": "curious",
+   "title": "El catálogo de 1892",
+   "highlight": "catálogo",
+   "visual": "libro viejo de subasta",
+   "keys": [
+    {
+     "id": "anio",
+     "at": 138,
+     "t": 46.14
+    }
+   ],
+   "t0": 44.19,
+   "t1": 47.81
+  },
+  {
+   "id": "ocho",
+   "from": 140,
+   "type": "object",
+   "mood": "playful",
+   "title": "Una de esas ocho es la suya",
+   "highlight": "ocho",
+   "visual": "3D: ocho siluetas y una se convierte en la princesa",
+   "keys": [
+    {
+     "id": "suya",
+     "at": 156,
+     "t": 54.2
+    }
+   ],
+   "t0": 47.81,
+   "t1": 55.47
+  },
+  {
+   "id": "papa",
+   "from": 160,
+   "type": "object",
+   "mood": "playful",
+   "title": "Entra el papá",
+   "highlight": "papá",
+   "visual": "el padre llega en silla de ruedas; la imagina de adorno en el jardín",
+   "keys": [
+    {
+     "id": "herencia",
+     "at": 177,
+     "t": 60.52
+    }
+   ],
+   "t0": 55.47,
+   "t1": 63.39
+  },
+  {
+   "id": "cae",
+   "from": 187,
+   "type": "object",
+   "mood": "epic",
+   "title": "El museo cae",
+   "highlight": "cae",
+   "visual": "el museo cae; la exposición y la reina de espaldas",
+   "keys": [
+    {
+     "id": "cae",
+     "at": 189,
+     "t": 64.3
+    }
+   ],
+   "t0": 63.39,
+   "t1": 68.45
+  },
+  {
+   "id": "estante",
+   "from": 201,
+   "type": "object",
+   "mood": "curious",
+   "title": "No era la primera vez",
+   "highlight": "primera",
+   "visual": "3D: estante lleno de obras falsas",
+   "keys": [
+    {
+     "id": "estatuas",
+     "at": 212,
+     "t": 72.04
+    },
+    {
+     "id": "cuadros",
+     "at": 213,
+     "t": 72.88
+    }
+   ],
+   "t0": 68.45,
+   "t1": 74.17
+  },
+  {
+   "id": "piedras",
+   "from": 216,
+   "type": "object",
+   "mood": "tense",
+   "title": "Tres piedras de Asiria",
+   "highlight": "piedras",
+   "visual": "3D: caen tres piedras talladas",
+   "keys": [
+    {
+     "id": "tres",
+     "at": 224,
+     "t": 77.14
+    }
+   ],
+   "t0": 74.17,
+   "t1": 81.85
+  },
+  {
+   "id": "cree",
+   "from": 238,
+   "type": "object",
+   "mood": "curious",
+   "title": "Otro gran museo las cree",
+   "highlight": "cree",
+   "visual": "3D: el gran museo; sello AUTÉNTICAS",
+   "keys": [
+    {
+     "id": "aut",
+     "at": 243,
+     "t": 83.84
+    }
+   ],
+   "t0": 81.85,
+   "t1": 84.94
+  },
+  {
+   "id": "experto",
+   "from": 246,
+   "type": "object",
+   "mood": "tense",
+   "title": "Una falsificación obvia",
+   "highlight": "obvia",
+   "visual": "un experto en subastas mira con lupa",
+   "keys": [
+    {
+     "id": "ve",
+     "at": 254,
+     "t": 87.6
+    }
+   ],
+   "t0": 84.94,
+   "t1": 89.33
+  },
+  {
+   "id": "falta",
+   "from": 258,
+   "type": "question",
+   "mood": "tense",
+   "title": "Una falta de ortografía",
+   "highlight": "ortografía",
+   "visual": "la lupa recorre la escritura; vuelve la rayita roja",
+   "keys": [
+    {
+     "id": "mal",
+     "at": 268,
+     "t": 92.46
+    }
+   ],
+   "t0": 89.33,
+   "t1": 95.23
+  },
+  {
+   "id": "policia",
+   "from": 275,
+   "type": "object",
+   "mood": "tense",
+   "title": "La policía registra la casa",
+   "highlight": "policía",
+   "visual": "3D: la casa de noche y el taller; otras dos princesas",
+   "keys": [
+    {
+     "id": "dos",
+     "at": 285,
+     "t": 99.76
+    }
+   ],
+   "t0": 95.23,
+   "t1": 101.39
+  },
+  {
+   "id": "juzgado",
+   "from": 288,
+   "type": "object",
+   "mood": "epic",
+   "title": "4 años y 8 meses",
+   "highlight": "años",
+   "visual": "juzgado: el juez golpea con el mazo",
+   "keys": [
+    {
+     "id": "cond",
+     "at": 291,
+     "t": 102.12
+    }
+   ],
+   "t0": 101.39,
+   "t1": 104.67
+  },
+  {
+   "id": "vuelve",
+   "from": 300,
+   "type": "object",
+   "mood": "playful",
+   "title": "Ahora la muestran como falsa",
+   "highlight": "falsa",
+   "visual": "3D: vuelve a la vitrina y el cartel gira a FALSA",
+   "keys": [
+    {
+     "id": "falsa",
+     "at": 311,
+     "t": 108.48
+    }
+   ],
+   "t0": 104.67,
+   "t1": 109.67
+  },
+  {
+   "id": "final",
+   "from": 314,
+   "type": "closing",
+   "mood": "curious",
+   "title": "¿Basura o arte?",
+   "highlight": "arte",
+   "visual": "una estatua entre dos respuestas; vuelven las estatuas A y B",
+   "keys": [
+    {
+     "id": "arte",
+     "at": 325,
+     "t": 113.34
+    }
+   ],
+   "t0": 109.67,
+   "t1": 115.957
+  }
+ ],
+ "duration": 115.957
+}

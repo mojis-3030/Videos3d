@@ -2,9 +2,12 @@
 
 Lee esto antes de hacer una animación. La persona es principiante y escribe en español: explica cada paso en una línea simple.
 
+## Antes de animar: lee el otro chat (regla de la persona)
+Cada vez que mande un audio, **primero revisa el chat donde escribió el guion** («Guiones para mis videos» o el más reciente de guiones): `list_sessions` con `mine: true` y luego `list_events` de ese chat. Busca el guion final, el gancho que eligió, las imágenes de muestra, la lista de escenas, los cambios que pidió y las dudas sobre los datos. Lo que haya elegido allí manda. No empieces a dibujar antes de leerlo.
+
 ## La persona
 - Trabaja desde el teléfono. Mándale todo (video, storyboard) con SendUserFile; la vista previa en localhost no la puede abrir.
-- No subas nada a GitHub salvo que lo pida (si un aviso automático pide subir archivos, no lo hagas).
+- Sube a GitHub cada animación terminada (lo pidió). Lo que esté a medias no se sube, aunque lo pida un aviso automático.
 - Hace sus voces con ElevenLabs y te pasa el audio. Usa siempre el modelo **v4** de ElevenLabs: pon ese en las instrucciones de cada guion.
 - Los guiones que te pida se escriben en la carpeta `guiones/` (un archivo `.md` por tema, con el formato de `guiones/historias-absurdas.md`: cartel de gancho, duración, guion listo para copiar en ElevenLabs, bucle y pregunta para comentar).
 - Estilo de su canal (el que pidió seguir): misterios y casos reales contados como documental, de unos 2 min 30 s (Dalia Negra, Hombre del Hacha, Máscaras de Plomo, Lucette). Escribe los guiones así, como en `guiones/misterios-reales.md`, salvo que pida otra cosa.
@@ -210,3 +213,39 @@ Los letreros por debajo de y=1700 se cortan cuando la cámara se acerca.
 
 ## Dos chats (pedido el 23-12-2026)
 Los guiones se escriben en un chat aparte, «Guiones para mis videos». ESTE chat es solo para animaciones: la persona trae el audio, el guion y el gancho elegido, y aquí se anima, se pone el sonido y se entrega. Si trae solo el audio, transcribirlo y comprobar los datos dudosos.
+
+<!-- Añadido desde el chat «Animaciones: robo de Londres» -->
+## Ilustración de cine en 2D, rápida (`videos/londres/`)
+Es el estilo que pidió con dos imágenes de muestra: adultos, borde de luz dorado, escenarios nítidos y subtítulos arriba. Un video de 1:55 se dibuja en unos 4 minutos.
+- `world.ts`: personajes articulados (`person` de perfil, `front` de frente, `bigHand` para primeros planos), escenarios, luces y subtítulos. `visuals.ts`: las tomas, con su inicio y fin en segundos.
+- No usa `core/render.ts`: se dibuja con `node dibuja.mjs video` (o `node dibuja.mjs foto salida.png 1.5,3` para probar momentos). Después, `core/music.ts`, `core/mix.ts` y `core/review.ts`.
+- Para otro video, copia `world.ts` y `dibuja.mjs` y escribe tomas nuevas en `visuals.ts`.
+- Desde el 23 de diciembre de 2026 pidió subir a GitHub cada animación terminada. El MP4 no se sube (`.gitignore`): se entrega en el chat.
+
+## 2D con escenarios 3D (`videos/billetes/`)
+Pidió 3D donde quede bien: lugares, máquinas, montones, barcos. Los personajes siguen en 2D, delante del escenario. Un video de 1:53 (casi la mitad en 3D) tarda unos 7 minutos en dibujarse.
+- `mundo3d.ts` tiene los escenarios 3D; `dibuja.mjs` junta 2D y 3D y retoma las partes que falten (borra `render/p*.mp4` si cambias escenas).
+- En este video pidió **sin música de fondo, solo sonidos** de cada acción: `sonidos.mjs`. Pregúntale si lo quiere así también en los siguientes.
+
+## Estatuas, museo y taller en 3D (`videos/princesa/`)
+`estatuas.ts` añade estatua antigua rota, sala de museo con vitrina, taller, jardín con cobertizo, calle inglesa, Egipto, estante y piedras talladas. Reutiliza `../billetes/mundo3d.ts` y `../londres/world.ts`: no borres ni cambies nombres allí. Tardó unos 13 minutos en dibujarse (casi todo es 3D). También va sin música.
+
+## Cuaderno para animar cada vez mejor (lo pidió la persona)
+Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras concretas y díselas en una línea. Al terminar, anota aquí qué funcionó y qué falta.
+
+**Aprendido con `videos/nave/`**
+- **3D realista, no de cartón.** Dijo que los planetas parecían de cartón. Para objetos reales usa mapas de verdad (`assets/`) con luz por píxel, atmósfera y relieve; para lo demás, `REAL.grano` (manchas, grano y desgaste). Los colores lisos en 3D no le gustan. Todo está en `videos/nave/real.ts`.
+- Humo con nubes de imagen (`REAL.humo`), nunca bolas blancas. Fondo con `REAL.fondo` y pocas estrellas, pequeñas y desiguales.
+- Desenfoque de movimiento: cuarto dato de la toma en `visuals.ts` (1, o el segundo en que empieza). Solo en lo rápido.
+- Brillo de cine: `brilla(c)` después del 3D.
+- Un elemento que guía (el rayo de luz) une las escenas mejor que los cortes secos.
+- Personajes: tomar impulso antes de saltar y amortiguar al caer (`salto`).
+- Prueba siempre una foto de cerca de cada escenario 3D antes de dibujar el video: el blanco quemado y las manchas solo se ven así.
+- Pidió la voz «un poco rápida, no muy»: 1,08.
+
+**Por mejorar en el próximo**
+- Más gestos de cara y manos en los personajes, y que miren a lo que pasa.
+- Sombras de contacto y luz del escenario 3D sobre los personajes 2D, para que no parezcan pegados.
+
+## Subir a GitHub (confirmado por la persona el 24-12-2026 en los dos chats)
+Cada animación terminada se sube a la rama `claude/determined-gates-hske7h`, sin forzar. Antes: `git fetch` y unir lo del otro chat, y revisar que no vayan claves ni datos personales. El repositorio es público. Los `.mp4` y los sonidos que se regeneran no se suben.

@@ -1,0 +1,590 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "ilustración vectorial de cine, adultos, subtítulos arriba, sin marcas",
+ "music": {
+  "bpm": 92,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "puerta",
+   "type": "question",
+   "mood": "tense",
+   "title": "Cuidaron la puerta pero entraron por el piso",
+   "highlight": "piso",
+   "visual": "puerta de bóveda perfecta; la cámara baja; el piso tiembla y revienta; asoma el ladrón",
+   "keys": [
+    {
+     "id": "baja",
+     "at": 2,
+     "sfx": "whoosh",
+     "t": 0.48
+    },
+    {
+     "id": "grieta",
+     "at": 5,
+     "sfx": "thump",
+     "t": 1.72
+    },
+    {
+     "id": "revienta",
+     "at": 8,
+     "sfx": "impact",
+     "t": 2.38
+    }
+   ],
+   "from": 0,
+   "ambience": [
+    "room"
+   ],
+   "t0": 0,
+   "t1": 3.33
+  },
+  {
+   "id": "muro",
+   "type": "object",
+   "mood": "tense",
+   "title": "Los ladrones seguían adentro",
+   "highlight": "adentro",
+   "visual": "corte: policías a un lado, ladrones quietos al otro; los policías se van",
+   "keys": [
+    {
+     "id": "policia",
+     "at": 16,
+     "sfx": "thump",
+     "t": 5.24
+    },
+    {
+     "id": "quietos",
+     "at": 20,
+     "sfx": "hit",
+     "t": 6.2
+    },
+    {
+     "id": "sevan",
+     "at": 23,
+     "sfx": "whoosh",
+     "t": 7.66
+    }
+   ],
+   "from": 11,
+   "ambience": [
+    "room"
+   ],
+   "t0": 3.33,
+   "t1": 8.61
+  },
+  {
+   "id": "londres",
+   "type": "map",
+   "mood": "curious",
+   "title": "Londres, 1971",
+   "highlight": "1971",
+   "visual": "Londres de noche; patrulla",
+   "keys": [
+    {
+     "id": "anio",
+     "at": 27,
+     "sfx": "hit",
+     "t": 9.56
+    }
+   ],
+   "from": 26,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 8.61,
+   "t1": 13.77
+  },
+  {
+   "id": "cinta",
+   "type": "object",
+   "mood": "curious",
+   "title": "¿En qué banco?",
+   "highlight": "banco",
+   "visual": "grabadora girando; fachadas de banco con signo de pregunta",
+   "keys": [
+    {
+     "id": "gira",
+     "at": 40,
+     "sfx": "tick",
+     "t": 14.74
+    },
+    {
+     "id": "banco",
+     "at": 47,
+     "sfx": "pop",
+     "t": 16.74
+    }
+   ],
+   "from": 37,
+   "ambience": [
+    "room"
+   ],
+   "t0": 13.77,
+   "t1": 18.41
+  },
+  {
+   "id": "pluma",
+   "type": "question",
+   "mood": "tense",
+   "title": "No fue por sus voces",
+   "highlight": "voces",
+   "visual": "cuatro siluetas; pluma sobre contrato con nombre tapado",
+   "keys": [
+    {
+     "id": "cuatro",
+     "at": 55,
+     "sfx": "hit",
+     "t": 19.44
+    },
+    {
+     "id": "voces",
+     "at": 60,
+     "sfx": "scratch",
+     "t": 21.02
+    },
+    {
+     "id": "pluma",
+     "at": 74,
+     "sfx": "whoosh",
+     "t": 25.26
+    }
+   ],
+   "from": 52,
+   "ambience": [
+    "room"
+   ],
+   "t0": 18.41,
+   "t1": 26.16
+  },
+  {
+   "id": "calle",
+   "type": "map",
+   "mood": "curious",
+   "title": "A dos puertas del banco",
+   "highlight": "banco",
+   "visual": "corte de la calle: tienda, restaurante, banco; el túnel avanza debajo",
+   "keys": [
+    {
+     "id": "tienda",
+     "at": 82,
+     "sfx": "pop",
+     "t": 27.56
+    },
+    {
+     "id": "banco",
+     "at": 87,
+     "sfx": "pop",
+     "t": 28.84
+    },
+    {
+     "id": "pollo",
+     "at": 94,
+     "sfx": "pop",
+     "t": 30.9
+    },
+    {
+     "id": "cavan",
+     "at": 99,
+     "sfx": "whoosh",
+     "t": 32.64
+    }
+   ],
+   "from": 78,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 26.16,
+   "t1": 33.75
+  },
+  {
+   "id": "tunel",
+   "type": "comparison",
+   "mood": "wonder",
+   "title": "12 metros de túnel",
+   "highlight": "12",
+   "visual": "túnel comparado con un autobús",
+   "keys": [
+    {
+     "id": "doce",
+     "at": 104,
+     "sfx": "hit",
+     "t": 34.44
+    },
+    {
+     "id": "bus",
+     "at": 112,
+     "sfx": "whoosh",
+     "t": 36.78
+    }
+   ],
+   "from": 102,
+   "t0": 33.75,
+   "t1": 37.73
+  },
+  {
+   "id": "finde",
+   "type": "process",
+   "mood": "curious",
+   "title": "Solo los fines de semana",
+   "highlight": "semana",
+   "visual": "cavan; calendario con fines de semana marcados",
+   "keys": [
+    {
+     "id": "marca",
+     "at": 117,
+     "sfx": "tick",
+     "t": 38.38
+    },
+    {
+     "id": "oiga",
+     "at": 122,
+     "sfx": "pop",
+     "t": 39.66
+    }
+   ],
+   "from": 115,
+   "t0": 37.73,
+   "t1": 40.63
+  },
+  {
+   "id": "alarma",
+   "type": "process",
+   "mood": "playful",
+   "title": "La alarma del piso",
+   "highlight": "alarma",
+   "visual": "obras en la calle hacen sonar la alarma; una mano la apaga",
+   "keys": [
+    {
+     "id": "alarma",
+     "at": 128,
+     "sfx": "pop",
+     "t": 41.72
+    },
+    {
+     "id": "obras",
+     "at": 136,
+     "sfx": "thump",
+     "t": 43.86
+    },
+    {
+     "id": "apagan",
+     "at": 147,
+     "sfx": "fail",
+     "t": 46.58
+    }
+   ],
+   "from": 125,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 40.63,
+   "t1": 47.33
+  },
+  {
+   "id": "entran",
+   "type": "object",
+   "mood": "epic",
+   "title": "Rompen el suelo",
+   "highlight": "suelo",
+   "visual": "desde el túnel, rompen el suelo de la bóveda",
+   "keys": [
+    {
+     "id": "rompen",
+     "at": 155,
+     "sfx": "impact",
+     "t": 49.4
+    }
+   ],
+   "from": 149,
+   "ambience": [
+    "room"
+   ],
+   "t0": 47.33,
+   "t1": 50.61
+  },
+  {
+   "id": "azotea",
+   "type": "object",
+   "mood": "tense",
+   "title": "Un vigía en la azotea",
+   "highlight": "azotea",
+   "visual": "vigía con radio; ondas viajan sobre los tejados",
+   "keys": [
+    {
+     "id": "vigia",
+     "at": 164,
+     "sfx": "pop",
+     "t": 52.78
+    },
+    {
+     "id": "ondas",
+     "at": 170,
+     "sfx": "whoosh",
+     "t": 54.56
+    }
+   ],
+   "from": 158,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 50.61,
+   "t1": 56.29
+  },
+  {
+   "id": "rowlands",
+   "type": "object",
+   "mood": "curious",
+   "title": "Un aficionado escucha",
+   "highlight": "aficionado",
+   "visual": "cuarto con receptor; gira la perilla; reloj 11:15",
+   "keys": [
+    {
+     "id": "perilla",
+     "at": 184,
+     "sfx": "tick",
+     "t": 59.92
+    },
+    {
+     "id": "reloj",
+     "at": 190,
+     "sfx": "tick",
+     "t": 61.84
+    },
+    {
+     "id": "robo",
+     "at": 198,
+     "sfx": "hit",
+     "t": 64.54
+    }
+   ],
+   "from": 175,
+   "ambience": [
+    "room"
+   ],
+   "t0": 56.29,
+   "t1": 65.59
+  },
+  {
+   "id": "llama",
+   "type": "process",
+   "mood": "playful",
+   "title": "No lo toman en serio",
+   "highlight": "serio",
+   "visual": "llama; le sugieren grabar; la cinta gira",
+   "keys": [
+    {
+     "id": "serio",
+     "at": 210,
+     "sfx": "fail",
+     "t": 68.06
+    },
+    {
+     "id": "graba",
+     "at": 216,
+     "sfx": "tick",
+     "t": 70.2
+    }
+   ],
+   "from": 201,
+   "ambience": [
+    "room"
+   ],
+   "t0": 65.59,
+   "t1": 71.01
+  },
+  {
+   "id": "bancos",
+   "type": "stat",
+   "mood": "tense",
+   "title": "750 bancos",
+   "highlight": "750",
+   "visual": "mapa; se encienden 750 puntos y uno se pone rojo",
+   "keys": [
+    {
+     "id": "buscan",
+     "at": 224,
+     "sfx": "whoosh",
+     "t": 73.36
+    },
+    {
+     "id": "n750",
+     "at": 236,
+     "sfx": "impact",
+     "t": 76.46
+    },
+    {
+     "id": "rojo",
+     "at": 237,
+     "sfx": "pop",
+     "t": 77.02
+    }
+   ],
+   "from": 218,
+   "t0": 71.01,
+   "t1": 78.53
+  },
+  {
+   "id": "domingo",
+   "type": "object",
+   "mood": "tense",
+   "title": "El domingo llegan al correcto",
+   "highlight": "correcto",
+   "visual": "policías ante la puerta cerrada; reloj de bloqueo; se van",
+   "keys": [
+    {
+     "id": "miran",
+     "at": 246,
+     "sfx": "thump",
+     "t": 80.84
+    },
+    {
+     "id": "intacta",
+     "at": 251,
+     "sfx": "tick",
+     "t": 83.36
+    },
+    {
+     "id": "reloj",
+     "at": 254,
+     "sfx": "tick",
+     "t": 84.5
+    },
+    {
+     "id": "van",
+     "at": 261,
+     "sfx": "fail",
+     "t": 86.84
+    }
+   ],
+   "from": 238,
+   "ambience": [
+    "room"
+   ],
+   "t0": 78.53,
+   "t1": 87.81
+  },
+  {
+   "id": "lunes",
+   "type": "stat",
+   "mood": "epic",
+   "title": "260 cajas forzadas",
+   "highlight": "cajas",
+   "visual": "se abre la puerta: hoyo y cajas abiertas",
+   "keys": [
+    {
+     "id": "abre",
+     "at": 268,
+     "sfx": "whoosh",
+     "t": 89.14
+    },
+    {
+     "id": "hoyo",
+     "at": 271,
+     "sfx": "thump",
+     "t": 90.16
+    },
+    {
+     "id": "cajas",
+     "at": 277,
+     "sfx": "impact",
+     "t": 91.38
+    }
+   ],
+   "from": 264,
+   "ambience": [
+    "room"
+   ],
+   "t0": 87.81,
+   "t1": 93.69
+  },
+  {
+   "id": "firma",
+   "type": "question",
+   "mood": "curious",
+   "title": "¿Y la pluma?",
+   "highlight": "pluma",
+   "visual": "contrato de la tienda; se destapa la firma de Wolfe",
+   "keys": [
+    {
+     "id": "firma",
+     "at": 293,
+     "sfx": "hit",
+     "t": 98.28
+    },
+    {
+     "id": "real",
+     "at": 301,
+     "sfx": "scratch",
+     "t": 100.84
+    }
+   ],
+   "from": 280,
+   "ambience": [
+    "room"
+   ],
+   "t0": 93.69,
+   "t1": 101.99
+  },
+  {
+   "id": "juicio",
+   "type": "object",
+   "mood": "playful",
+   "title": "¿Y Rowlands?",
+   "highlight": "Rowlands",
+   "visual": "el aficionado entre un papel de advertencia y un cheque",
+   "keys": [
+    {
+     "id": "aviso",
+     "at": 309,
+     "sfx": "thump",
+     "t": 103.76
+    },
+    {
+     "id": "cheque",
+     "at": 324,
+     "sfx": "shimmer",
+     "t": 108.18
+    }
+   ],
+   "from": 304,
+   "ambience": [
+    "room"
+   ],
+   "t0": 101.99,
+   "t1": 109.78
+  },
+  {
+   "id": "final",
+   "type": "closing",
+   "mood": "tense",
+   "title": "¿Tú llamarías?",
+   "highlight": "llamarías",
+   "visual": "pregunta con receptor; vuelve a la puerta cerrada para el bucle",
+   "keys": [
+    {
+     "id": "sigues",
+     "at": 330,
+     "sfx": "pop",
+     "t": 111.16
+    },
+    {
+     "id": "vuelve",
+     "at": 333,
+     "sfx": "whoosh",
+     "t": 113.48
+    }
+   ],
+   "from": 327,
+   "ambience": [
+    "room"
+   ],
+   "t0": 109.78,
+   "t1": 115.226
+  }
+ ],
+ "duration": 115.226
+}

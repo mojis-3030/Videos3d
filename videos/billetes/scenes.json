@@ -1,0 +1,755 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "2D de cine con personajes + escenarios 3D; subtítulos arriba",
+ "music": {
+  "bpm": 96,
+  "key": "E"
+ },
+ "scenes": [
+  {
+   "id": "gancho",
+   "type": "question",
+   "mood": "tense",
+   "title": "Billetes falsos de la fábrica verdadera",
+   "highlight": "falsos",
+   "visual": "3D: billete de cerca, sello FALSO, la cámara se aleja a la imprenta",
+   "keys": [
+    {
+     "id": "falso",
+     "at": 3,
+     "sfx": "impact",
+     "t": 1
+    },
+    {
+     "id": "aleja",
+     "at": 6,
+     "sfx": "whoosh",
+     "t": 2.08
+    },
+    {
+     "id": "verd",
+     "at": 13,
+     "sfx": "pop",
+     "t": 4.06
+    }
+   ],
+   "from": 0,
+   "ambience": [
+    "room"
+   ],
+   "t0": 0,
+   "t1": 4.84
+  },
+  {
+   "id": "imprenta",
+   "type": "process",
+   "mood": "energetic",
+   "title": "No son copias",
+   "highlight": "copias",
+   "visual": "3D: la imprenta por dentro, billetes por la cinta",
+   "keys": [
+    {
+     "id": "no",
+     "at": 16,
+     "sfx": "hit",
+     "t": 5.62
+    },
+    {
+     "id": "salen",
+     "at": 17,
+     "sfx": "whoosh",
+     "t": 6.42
+    }
+   ],
+   "from": 14,
+   "ambience": [
+    "room"
+   ],
+   "t0": 4.84,
+   "t1": 8.33
+  },
+  {
+   "id": "portugal",
+   "type": "map",
+   "mood": "curious",
+   "title": "Portugal, 1925",
+   "highlight": "1925",
+   "visual": "3D: Lisboa al atardecer, tranvía",
+   "keys": [
+    {
+     "id": "anio",
+     "at": 24,
+     "sfx": "hit",
+     "t": 9.32
+    }
+   ],
+   "from": 23,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 8.33,
+   "t1": 10.93
+  },
+  {
+   "id": "hombre",
+   "type": "object",
+   "mood": "tense",
+   "title": "Alves dos Reis",
+   "highlight": "Reis",
+   "visual": "el hombre en la sombra; se enciende la luz; su nombre",
+   "keys": [
+    {
+     "id": "luz",
+     "at": 30,
+     "sfx": "tick",
+     "t": 12.2
+    },
+    {
+     "id": "edad",
+     "at": 35,
+     "sfx": "pop",
+     "t": 13.1
+    },
+    {
+     "id": "nombre",
+     "at": 39,
+     "sfx": "hit",
+     "t": 14.6
+    }
+   ],
+   "from": 25,
+   "ambience": [
+    "room"
+   ],
+   "t0": 10.93,
+   "t1": 15.91
+  },
+  {
+   "id": "misterio",
+   "type": "question",
+   "mood": "curious",
+   "title": "¿Cómo lo descubren?",
+   "highlight": "descubren",
+   "visual": "dos billetes iguales bajo la lupa",
+   "keys": [
+    {
+     "id": "misterio",
+     "at": 46,
+     "sfx": "thump",
+     "t": 17
+    },
+    {
+     "id": "iguales",
+     "at": 51,
+     "sfx": "pop",
+     "t": 18.88
+    }
+   ],
+   "from": 42,
+   "ambience": [
+    "room"
+   ],
+   "t0": 15.91,
+   "t1": 21.31
+  },
+  {
+   "id": "detalle",
+   "type": "object",
+   "mood": "tense",
+   "title": "Un detalle diminuto",
+   "highlight": "diminuto",
+   "visual": "la cámara entra en el billete hasta un dato tapado",
+   "keys": [
+    {
+     "id": "zoom",
+     "at": 63,
+     "sfx": "whoosh",
+     "t": 22.62
+    }
+   ],
+   "from": 58,
+   "t0": 21.31,
+   "t1": 25.24
+  },
+  {
+   "id": "titulo",
+   "type": "process",
+   "mood": "playful",
+   "title": "Un título falso",
+   "highlight": "título",
+   "visual": "él escribe; aparece un título de Oxford",
+   "keys": [
+    {
+     "id": "pluma",
+     "at": 72,
+     "sfx": "tick",
+     "t": 26.3
+    },
+    {
+     "id": "titulo",
+     "at": 78,
+     "sfx": "pop",
+     "t": 28.46
+    },
+    {
+     "id": "sello",
+     "at": 80,
+     "sfx": "thump",
+     "t": 28.92
+    }
+   ],
+   "from": 69,
+   "ambience": [
+    "room"
+   ],
+   "t0": 25.24,
+   "t1": 29.91
+  },
+  {
+   "id": "escuela",
+   "type": "object",
+   "mood": "playful",
+   "title": "La escuela no existía",
+   "highlight": "existía",
+   "visual": "3D: la fachada de la escuela se cae",
+   "keys": [
+    {
+     "id": "cae",
+     "at": 87,
+     "sfx": "fail",
+     "t": 30.96
+    }
+   ],
+   "from": 83,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 29.91,
+   "t1": 31.75
+  },
+  {
+   "id": "trabajo",
+   "type": "object",
+   "mood": "playful",
+   "title": "Consiguió trabajo",
+   "highlight": "trabajo",
+   "visual": "entrega el papel y lo contratan",
+   "keys": [
+    {
+     "id": "papel",
+     "at": 92,
+     "sfx": "whoosh",
+     "t": 32.5
+    },
+    {
+     "id": "si",
+     "at": 93,
+     "sfx": "pop",
+     "t": 32.82
+    }
+   ],
+   "from": 89,
+   "ambience": [
+    "room"
+   ],
+   "t0": 31.75,
+   "t1": 34.09
+  },
+  {
+   "id": "permiso",
+   "type": "process",
+   "mood": "tense",
+   "title": "Falsifica un permiso",
+   "highlight": "permiso",
+   "visual": "billete tachado; cae un permiso con sello",
+   "keys": [
+    {
+     "id": "no",
+     "at": 98,
+     "sfx": "scratch",
+     "t": 34.92
+    },
+    {
+     "id": "permiso",
+     "at": 101,
+     "sfx": "impact",
+     "t": 36.4
+    }
+   ],
+   "from": 95,
+   "ambience": [
+    "room"
+   ],
+   "t0": 34.09,
+   "t1": 38.03
+  },
+  {
+   "id": "contrato",
+   "type": "object",
+   "mood": "tense",
+   "title": "Un contrato del banco",
+   "highlight": "contrato",
+   "visual": "contrato con sello de lacre",
+   "keys": [
+    {
+     "id": "sello",
+     "at": 110,
+     "sfx": "thump",
+     "t": 39.82
+    }
+   ],
+   "from": 104,
+   "ambience": [
+    "room"
+   ],
+   "t0": 38.03,
+   "t1": 40.95
+  },
+  {
+   "id": "londres",
+   "type": "map",
+   "mood": "curious",
+   "title": "A la imprenta de Londres",
+   "highlight": "Londres",
+   "visual": "el socio con su maletín; la puerta de la imprenta",
+   "keys": [
+    {
+     "id": "camina",
+     "at": 116,
+     "sfx": "whoosh",
+     "t": 41.82
+    },
+    {
+     "id": "imprenta",
+     "at": 121,
+     "sfx": "pop",
+     "t": 42.98
+    }
+   ],
+   "from": 113,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 40.95,
+   "t1": 44.93
+  },
+  {
+   "id": "secreto",
+   "type": "object",
+   "mood": "tense",
+   "title": "Un asunto secreto",
+   "highlight": "secreto",
+   "visual": "pide silencio; la imprenta acepta",
+   "keys": [
+    {
+     "id": "shh",
+     "at": 130,
+     "sfx": "thump",
+     "t": 45.56
+    },
+    {
+     "id": "secreto",
+     "at": 133,
+     "sfx": "hit",
+     "t": 46.96
+    }
+   ],
+   "from": 128,
+   "ambience": [
+    "room"
+   ],
+   "t0": 44.93,
+   "t1": 47.99
+  },
+  {
+   "id": "pilas",
+   "type": "stat",
+   "mood": "epic",
+   "title": "580.000 billetes",
+   "visual": "3D: caen fajos y crecen dos pilas",
+   "keys": [
+    {
+     "id": "acepta",
+     "at": 139,
+     "sfx": "tick",
+     "t": 49.06
+    },
+    {
+     "id": "p1",
+     "at": 142,
+     "sfx": "impact",
+     "t": 50.78
+    },
+    {
+     "id": "p2",
+     "at": 148,
+     "sfx": "impact",
+     "t": 53.88
+    }
+   ],
+   "from": 136,
+   "ambience": [
+    "room"
+   ],
+   "t0": 47.99,
+   "t1": 55.57
+  },
+  {
+   "id": "torre",
+   "type": "comparison",
+   "mood": "wonder",
+   "title": "Una torre de 20 pisos",
+   "highlight": "torre",
+   "visual": "3D: la torre de billetes sube junto a un edificio",
+   "keys": [
+    {
+     "id": "sube",
+     "at": 153,
+     "sfx": "riser",
+     "t": 57.06
+    },
+    {
+     "id": "pisos",
+     "at": 155,
+     "sfx": "hit",
+     "t": 57.48
+    }
+   ],
+   "from": 150,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 55.57,
+   "t1": 58.69
+  },
+  {
+   "id": "banco",
+   "type": "question",
+   "mood": "playful",
+   "title": "Su propio banco",
+   "highlight": "banco",
+   "visual": "3D: montaña de dinero; un banco se arma solo",
+   "keys": [
+    {
+     "id": "dinero",
+     "at": 162,
+     "sfx": "pop",
+     "t": 60
+    },
+    {
+     "id": "abre",
+     "at": 168,
+     "sfx": "impact",
+     "t": 62.62
+    }
+   ],
+   "from": 158,
+   "ambience": [
+    "room"
+   ],
+   "t0": 58.69,
+   "t1": 63.49
+  },
+  {
+   "id": "acciones",
+   "type": "process",
+   "mood": "tense",
+   "title": "Compra el banco que lo vigila",
+   "highlight": "banco",
+   "visual": "junta acciones; 3D: el gran banco de noche",
+   "keys": [
+    {
+     "id": "acc",
+     "at": 175,
+     "sfx": "pop",
+     "t": 64.76
+    },
+    {
+     "id": "dueno",
+     "at": 184,
+     "sfx": "hit",
+     "t": 67.8
+    },
+    {
+     "id": "unico",
+     "at": 186,
+     "sfx": "thump",
+     "t": 68.28
+    }
+   ],
+   "from": 170,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 63.49,
+   "t1": 70.45
+  },
+  {
+   "id": "carta",
+   "type": "process",
+   "mood": "playful",
+   "title": "La carta le llegó a él",
+   "highlight": "carta",
+   "visual": "la imprenta escribe; 3D: vuela el sobre; lo recibe él",
+   "keys": [
+    {
+     "id": "raro",
+     "at": 197,
+     "sfx": "scratch",
+     "t": 72.26
+    },
+    {
+     "id": "escribe",
+     "at": 199,
+     "sfx": "tick",
+     "t": 72.92
+    },
+    {
+     "id": "vuela",
+     "at": 204,
+     "sfx": "whoosh",
+     "t": 74.64
+    }
+   ],
+   "from": 191,
+   "ambience": [
+    "room"
+   ],
+   "t0": 70.45,
+   "t1": 75.93
+  },
+  {
+   "id": "oporto",
+   "type": "map",
+   "mood": "tense",
+   "title": "Oporto sospecha",
+   "highlight": "sospecha",
+   "visual": "3D: el puerto y el puente; un cajero duda; llega el inspector",
+   "keys": [
+    {
+     "id": "ciudad",
+     "at": 213,
+     "sfx": "pop",
+     "t": 77.18
+    },
+    {
+     "id": "duda",
+     "at": 217,
+     "sfx": "thump",
+     "t": 78.62
+    },
+    {
+     "id": "insp",
+     "at": 222,
+     "sfx": "hit",
+     "t": 80.5
+    }
+   ],
+   "from": 209,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 75.93,
+   "t1": 82.13
+  },
+  {
+   "id": "numeros",
+   "type": "process",
+   "mood": "tense",
+   "title": "Billete por billete",
+   "highlight": "billete",
+   "visual": "comparación; 3D: billetes en fila por número",
+   "keys": [
+    {
+     "id": "perf",
+     "at": 229,
+     "sfx": "pop",
+     "t": 83.78
+    },
+    {
+     "id": "orden",
+     "at": 231,
+     "sfx": "whoosh",
+     "t": 85.22
+    },
+    {
+     "id": "uno",
+     "at": 236,
+     "sfx": "tick",
+     "t": 87.14
+    }
+   ],
+   "from": 225,
+   "ambience": [
+    "room"
+   ],
+   "t0": 82.13,
+   "t1": 88.33
+  },
+  {
+   "id": "mismo",
+   "type": "stat",
+   "mood": "epic",
+   "title": "El mismo número",
+   "highlight": "número",
+   "visual": "dos billetes distintos, el mismo número",
+   "keys": [
+    {
+     "id": "ahi",
+     "at": 242,
+     "sfx": "whoosh",
+     "t": 89.02
+    },
+    {
+     "id": "mismo",
+     "at": 250,
+     "sfx": "impact",
+     "t": 92.3
+    }
+   ],
+   "from": 240,
+   "ambience": [
+    "room"
+   ],
+   "t0": 88.33,
+   "t1": 93.33
+  },
+  {
+   "id": "barco",
+   "type": "object",
+   "mood": "epic",
+   "title": "Lo detienen en un barco",
+   "highlight": "barco",
+   "visual": "3D: barco en el mar de noche; luego la celda",
+   "keys": [
+    {
+     "id": "det",
+     "at": 255,
+     "sfx": "hit",
+     "t": 93.98
+    },
+    {
+     "id": "reja",
+     "at": 262,
+     "sfx": "impact",
+     "t": 96.4
+    },
+    {
+     "id": "veinte",
+     "at": 264,
+     "sfx": "hit",
+     "t": 96.98
+    }
+   ],
+   "from": 252,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 93.33,
+   "t1": 98.37
+  },
+  {
+   "id": "separar",
+   "type": "question",
+   "mood": "curious",
+   "title": "Nadie puede separarlos",
+   "highlight": "separar",
+   "visual": "3D: tres billetes que se mezclan",
+   "keys": [
+    {
+     "id": "prob",
+     "at": 271,
+     "sfx": "thump",
+     "t": 99.24
+    },
+    {
+     "id": "mezcla",
+     "at": 275,
+     "sfx": "whoosh",
+     "t": 101.14
+    }
+   ],
+   "from": 268,
+   "t0": 98.37,
+   "t1": 103.69
+  },
+  {
+   "id": "retira",
+   "type": "process",
+   "mood": "epic",
+   "title": "El banco retira todos",
+   "highlight": "todos",
+   "visual": "3D: los billetes vuelan al banco",
+   "keys": [
+    {
+     "id": "retira",
+     "at": 288,
+     "sfx": "whoosh",
+     "t": 104.62
+    },
+    {
+     "id": "todos",
+     "at": 289,
+     "sfx": "impact",
+     "t": 105.06
+    }
+   ],
+   "from": 284,
+   "ambience": [
+    "wind"
+   ],
+   "t0": 103.69,
+   "t1": 106.56
+  },
+  {
+   "id": "pregunta",
+   "type": "question",
+   "mood": "curious",
+   "title": "¿Para ti eran falsos?",
+   "highlight": "falsos",
+   "visual": "un billete en medio de dos respuestas",
+   "keys": [
+    {
+     "id": "verdad",
+     "at": 300,
+     "sfx": "pop",
+     "t": 108.46
+    },
+    {
+     "id": "falsos",
+     "at": 302,
+     "sfx": "hit",
+     "t": 109.32
+    }
+   ],
+   "from": 294,
+   "t0": 106.56,
+   "t1": 110.43
+  },
+  {
+   "id": "final",
+   "type": "closing",
+   "mood": "tense",
+   "title": "Abre tu cartera",
+   "highlight": "cartera",
+   "visual": "3D: la cartera se abre y sale el billete del principio",
+   "keys": [
+    {
+     "id": "abre",
+     "at": 307,
+     "sfx": "whoosh",
+     "t": 111.48
+    }
+   ],
+   "from": 305,
+   "ambience": [
+    "room"
+   ],
+   "t0": 110.43,
+   "t1": 113.554
+  }
+ ],
+ "duration": 113.554
+}
