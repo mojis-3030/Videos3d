@@ -78,3 +78,20 @@ Pidió 3D donde quede bien: lugares, máquinas, montones, barcos. Los personajes
 
 ## Estatuas, museo y taller en 3D (`videos/princesa/`)
 `estatuas.ts` añade estatua antigua rota, sala de museo con vitrina, taller, jardín con cobertizo, calle inglesa, Egipto, estante y piedras talladas. Reutiliza `../billetes/mundo3d.ts` y `../londres/world.ts`: no borres ni cambies nombres allí. Tardó unos 13 minutos en dibujarse (casi todo es 3D). También va sin música.
+
+## Cuaderno para animar cada vez mejor (lo pidió la persona)
+Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras concretas y díselas en una línea. Al terminar, anota aquí qué funcionó y qué falta.
+
+**Aprendido con `videos/nave/`**
+- **3D realista, no de cartón.** Dijo que los planetas parecían de cartón. Para objetos reales usa mapas de verdad (`assets/`) con luz por píxel, atmósfera y relieve; para lo demás, `REAL.grano` (manchas, grano y desgaste). Los colores lisos en 3D no le gustan. Todo está en `videos/nave/real.ts`.
+- Humo con nubes de imagen (`REAL.humo`), nunca bolas blancas. Fondo con `REAL.fondo` y pocas estrellas, pequeñas y desiguales.
+- Desenfoque de movimiento: cuarto dato de la toma en `visuals.ts` (1, o el segundo en que empieza). Solo en lo rápido.
+- Brillo de cine: `brilla(c)` después del 3D.
+- Un elemento que guía (el rayo de luz) une las escenas mejor que los cortes secos.
+- Personajes: tomar impulso antes de saltar y amortiguar al caer (`salto`).
+- Prueba siempre una foto de cerca de cada escenario 3D antes de dibujar el video: el blanco quemado y las manchas solo se ven así.
+- Pidió la voz «un poco rápida, no muy»: 1,08.
+
+**Por mejorar en el próximo**
+- Más gestos de cara y manos en los personajes, y que miren a lo que pasa.
+- Sombras de contacto y luz del escenario 3D sobre los personajes 2D, para que no parezcan pegados.
