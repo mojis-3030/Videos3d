@@ -266,5 +266,11 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Más variedad de cuerpos (altos, bajos, anchos) y caras de tres cuartos, no solo de frente o de perfil.
 - Manos con más gestos.
 
+## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
+- Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
+- De vez en cuando, también las fotos de prueba de las tomas.
+- Nada de mensajes largos ni explicaciones que no pidió: gastan su crédito.
+- La revisión con agentes (inspector y director) se mantiene, antes del dibujo final.
+
 ## Subir a GitHub (confirmado por la persona el 24-12-2026 en los dos chats)
 Cada animación terminada se sube a la rama `claude/determined-gates-hske7h`, sin forzar. Antes: `git fetch` y unir lo del otro chat, y revisar que no vayan claves ni datos personales. El repositorio es público. Los `.mp4` y los sonidos que se regeneran no se suben.
