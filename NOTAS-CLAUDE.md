@@ -268,6 +268,13 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Revisar con los agentes ANTES del dibujo final: no hay que dibujar dos veces.
 - El video entregado se comprime a unos 9 Mb/s (el mar pesa mucho).
 
+**Aprendido con `videos/fuga/` (la fuga por la sala)**
+- `escenas.ts`: sala con baldosas que se rompen (`rompe`, `tiembla`), corte cárcel-calle-casa con túnel, celda, barrio, travesía de una casa a otra, plaza con multitud y mapa de Sudamérica.
+- Personajes nuevos: señoras mayores con bata y moño (`mujer`, `bata`, `mono`), ropa manchada (`barro`), siluetas (`sil`), gente que sale de un hoyo (`trepa`) o gatea (`gatea`), y persona de espaldas (`espalda`) para no retratar a nadie real.
+- El gancho tiene que romper antes de 0,7 s, justo cuando la voz lo dice.
+- Ninguna cámara con posición fija: siempre un avance o un giro lento.
+- Si cambias la ropa de un personaje, su color se guarda en memoria (`tinte`): la clave debe incluir todo lo que cambia.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y caras de tres cuartos, no solo de frente o de perfil.
 - Manos con más gestos.

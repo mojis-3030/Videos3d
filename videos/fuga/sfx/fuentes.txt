@@ -1,0 +1,41 @@
+CC0 - freesound.org
+baldosa: 148036 tiles smashing.mp3
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+clock: 449019 Ticking Clock.wav
+coche_pasa: 465397 One car passing
+coche_va: 832224 old car motor driving
+correr: 459970 Footsteps on hollow wood
+cruje: 495659 Floor Creak
+disco: 344459 rotary phone
+estadio: 649156 09032022.wav
+farol: 411530 Lantern swinging.wav
+golpe: 364690 Human Impact on Ground
+grillos: 521129 crickets_chirping.wav
+grito: 318078 Whimper_Gasp_1_Female
+heart: 815790 Fast heartbeats after 3000m run
+jadeo: 163383 Heavy Breathing
+mapa: 447931 Unfold a map
+marcha: 333907 squad march.wav
+martillo: 204946 Hammering_Wood.wav
+murmur: 480800 R08-53-Men Talking Indoors.wav
+pala: 707536 Shovel in dirt (calm).wav
+pala2: 675977 S04-30 Digging with shovel; poking ground.wav
+paper2: 683428 Paper_Jiggle.wav
+pasos: 609173 Walking On Gravel
+perro: 54545 distant_dog.wav
+piedra: 431019 Stone hit
+puerta: 345311 Cottage Wooden Doors - Assorted Squeaks and Creaks
+puerta_abre: 390123 Door Creak 02
+quejido: 803168 Soft Male Vocal, Short Pained/Exhertion Groans - Vocal Efforts
+reja: 80449 JailDoorClose.wav
+risa: 480768 R15-84-Intimate Group Laughing.wav
+room: 886311 Experimental community roomtone
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+scribble: 326961 PEN SIGNATURE SIGNING 2.wav
+sigh: 519201 Man sighs in frustration.m4a
+stamp: 470710 traditional stamp.wav
+tabla: 537755 Wooden Planks 01.wav
+tela: 850705 Soft Fabric Rustle
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+toca: 256513 Knock on the door
+pajaros: 855953 03 - Birds_stereo
