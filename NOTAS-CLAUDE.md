@@ -262,6 +262,12 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Revisar siempre el inicio y el final de cada toma antes de dibujar el video, y pasar la crítica de dos agentes (inspector y director) con esas fotos: encontraron que gritaba de pie cuando debía seguir colgado.
 - Si alguien está boca abajo, sigue boca abajo hasta que la historia lo endereza.
 
+**Aprendido con `videos/isla/` (la isla que se mueve)**
+- `escenas.ts`: mar con cuatro horas de luz, islas con selva, barco que se cubre de árboles (`verde`) y se pinta (`camo`), cruceros, avión, cubierta, playa, fondo del mar con hélice y ancla, sala de máquinas y muelle.
+- Si algo «se mueve», la cámara se queda fija: si lo sigue, parece quieto.
+- Revisar con los agentes ANTES del dibujo final: no hay que dibujar dos veces.
+- El video entregado se comprime a unos 9 Mb/s (el mar pesa mucho).
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y caras de tres cuartos, no solo de frente o de perfil.
 - Manos con más gestos.

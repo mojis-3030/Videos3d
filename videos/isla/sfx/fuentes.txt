@@ -1,0 +1,41 @@
+CC0 - freesound.org
+arbol: 494071 Big Tree Fall in Forest
+bocina: 507471 Long Distant Foghorn.aiff
+burbujas: 539823 Bubbles 001.wav
+cadena: 347837 anchor and chain.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+campana: 353233 Ship Bell Single Ring
+canon: 372086 Distant Explosion
+clock: 449019 Ticking Clock.wav
+cruje: 495659 Floor Creak
+estela: 570926 pope sailing wake.wav
+farol: 411530 Lantern swinging.wav
+fondo: 504641 Underwater Ambience
+gaviotas: 512099 seagulls lake wind
+golpe: 364690 Human Impact on Ground
+grillos: 521129 crickets_chirping.wav
+hacha: 753925 Axe chopping wood
+heart: 815790 Fast heartbeats after 3000m run
+helice: 251971 Propeller Plane
+hojas: 445788 Rustling foliage.WAV
+jadeo: 163383 Heavy Breathing
+mapa: 447931 Unfold a map
+marcha: 333907 squad march.wav
+mosca: 46938 flys-I.wav
+motor: 587171 Running ship steam engine
+olas: 341491 waves.wav
+pajaros: 855953 03 - Birds_stereo
+paper2: 683428 Paper_Jiggle.wav
+pasos: 609173 Walking On Gravel
+pincel: 86113 normal paint strokes
+quejido: 803168 Soft Male Vocal, Short Pained/Exhertion Groans - Vocal Efforts
+risa: 480768 R15-84-Intimate Group Laughing.wav
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+selva: 423711 Jungle, Tropical birds and insects
+sigh: 519201 Man sighs in frustration.m4a
+stamp: 470710 traditional stamp.wav
+tabla: 537755 Wooden Planks 01.wav
+tela: 850705 Soft Fabric Rustle
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+timbre: 221515 service bell ring
+vitores: 274510 3 Men Cheering
