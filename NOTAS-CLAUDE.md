@@ -275,6 +275,13 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Ninguna cámara con posición fija: siempre un avance o un giro lento.
 - Si cambias la ropa de un personaje, su color se guarda en memoria (`tinte`): la clave debe incluir todo lo que cambia.
 
+**Aprendido con `videos/yipeta/` (Junior Cápsula, parte 2)**
+- `escenas.ts`: parqueo con yipeta que abre las puertas (`garaje`), torre en corte, apartamento de lujo, mesa de pruebas, tribunal, escalinata, mar de noche con lancha, aeropuerto, escondite con persianas y estudio de entrevista.
+- Siluetas sin cara para personas reales y vivas: ropa de color distinto y contraluz azul y naranja para reconocerlas (`SI`, `EL`, `JU`, `sent` para sentarlas de frente).
+- Lo no probado se dibuja como contorno vacío y el rótulo lo dice («SEGÚN ÉL», «SI NO MIENTE»). Ningún documento inventado puede dar por buena una cifra dudosa.
+- Una revelación no se adelanta con la imagen: el objeto que la delata aparece en la misma palabra.
+- Para sacar fotos en paralelo, cada tanda necesita su carpeta: `FD=g0 ./prueba.sh …`.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y caras de tres cuartos, no solo de frente o de perfil.
 - Manos con más gestos.
