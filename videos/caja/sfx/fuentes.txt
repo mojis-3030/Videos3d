@@ -1,0 +1,53 @@
+CC0 - freesound.org
+bocina2: 675698 S32-03 Two tone foghorn.wav
+box: 712043 Opening box
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+caja_cae: 443958 box-dropping-with-stones.wav
+cerveza: 377991 Opening a bottle of beer.WAV
+clock: 449019 Ticking Clock.wav
+cloth: 493505 Clothes Rustling Movement 13_22
+coche_pasa: 465397 One car passing
+coche_va: 832224 old car motor driving
+coins: 842173 Coins Fall on Table Free
+cruje: 495659 Floor Creak
+estadio: 649156 09032022.wav
+farol: 411530 Lantern swinging.wav
+flash: 718594 camera flash
+golpe: 364690 Human Impact on Ground
+grillos: 521129 crickets_chirping.wav
+heart: 815790 Fast heartbeats after 3000m run
+jadeo: 163383 Heavy Breathing
+jet_dentro: 806562 Inside Airplane, Bangkok, Thailand (Feb 20, 2019)
+jet_goma: 479498 R02-24-Airplane Tire Skid.wav
+jet_sube: 251976 Takeoff 5 (Distant)
+mapa: 447931 Unfold a map
+marker: 154700 WRITING_MARKER_1-2.aif
+martillo: 204946 Hammering_Wood.wav
+mercado: 453005 Mumbai - Market
+murmur: 480800 R08-53-Men Talking Indoors.wav
+nina: 457275 Giggles.aiff
+pajaros: 855953 03 - Birds_stereo
+paper2: 683428 Paper_Jiggle.wav
+pasos: 609173 Walking On Gravel
+perro: 54545 distant_dog.wav
+pry: 448393 Satisfying Plastic Handle Unlock
+puerta_abre: 390123 Door Creak 02
+quejido: 803168 Soft Male Vocal, Short Pained/Exhertion Groans - Vocal Efforts
+risa: 480768 R15-84-Intimate Group Laughing.wav
+room: 886311 Experimental community roomtone
+scribble: 326961 PEN SIGNATURE SIGNING 2.wav
+sierra: 516610 Woodsaw
+sigh: 519201 Man sighs in frustration.m4a
+soplo: 656818 Candle blow.wav
+stamp: 470710 traditional stamp.wav
+tabla: 537755 Wooden Planks 01.wav
+tela: 850705 Soft Fabric Rustle
+telefono: 456433 Western Electric Bell 500 phone
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+toca: 256513 Knock on the door
+trago: 528182 Drink, gulp, and sigh
+viento: 675710 S41-20 Gusty desert wind.wav
+whoosh2: 812689 Sound Design Elements Whoosh SFX 052
+marcha: 333907 squad march.wav
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+brake: 540019 Nissan skyline Gtr Brakes

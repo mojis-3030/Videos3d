@@ -252,9 +252,19 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Sonidos grabados de verdad (freesound, solo CC0): `s(nombre, desde, dura, momento, volumen)` en `sonidos.mjs`. Suenan mucho mejor que los inventados.
 - Voz pedida: 8 % más rápida (1,08).
 
+**Aprendido con `videos/caballo10/` (corte de 10 s) y `videos/caja/` (el hombre de la caja)**
+- **Personas de frente, ya hechas:** `frente` y `busto` en `videos/caja/visuals.ts` (camisa o traje, gorra o pelo, gestos con las dos manos, pulgar arriba). Mezclarlas con las de perfil.
+- **Objetos 3D que tapan a los personajes:** `draw3.solo(c, k, 'caja' | 'cinta' | 'coche')` vuelve a dibujar solo ese objeto encima. Así alguien puede estar detrás de verdad.
+- **Escenarios nuevos** en `videos/caja/escenas.ts`: nave de carga con cinta (Londres, India, Perth, taller, noche), pista con avión y niebla, bodega del avión, estadio, carretera del desierto con coches y porche con puerta. Mapas del mundo y de Australia.
+- **Subtítulos por frases** (`frases`), no por número de palabras: nunca dejar «y nadie» colgando.
+- **Una escena por archivo** (`cortes.json`): para corregir una toma se borra su `render/p*.mp4` y solo se redibuja esa.
+- Con campo de visión 42, una caja de 1,5 m entera necesita la cámara a unos 4 m; dos personas con la caja en medio, a 6 o 7 m.
+- Revisar siempre el inicio y el final de cada toma antes de dibujar el video, y pasar la crítica de dos agentes (inspector y director) con esas fotos: encontraron que gritaba de pie cuando debía seguir colgado.
+- Si alguien está boca abajo, sigue boca abajo hasta que la historia lo endereza.
+
 **Por mejorar en el próximo**
-- Que los objetos 3D puedan tapar a los personajes (pasar por detrás de verdad).
-- Más variedad de caras y cuerpos, y caras de frente, no solo de perfil.
+- Más variedad de cuerpos (altos, bajos, anchos) y caras de tres cuartos, no solo de frente o de perfil.
+- Manos con más gestos.
 
 ## Subir a GitHub (confirmado por la persona el 24-12-2026 en los dos chats)
 Cada animación terminada se sube a la rama `claude/determined-gates-hske7h`, sin forzar. Antes: `git fetch` y unir lo del otro chat, y revisar que no vayan claves ni datos personales. El repositorio es público. Los `.mp4` y los sonidos que se regeneran no se suben.
