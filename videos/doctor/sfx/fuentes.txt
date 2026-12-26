@@ -1,0 +1,42 @@
+CC0 - freesound.org
+bigswitch: 688743 Big switch
+burbujas: 539823 Bubbles 001.wav
+cadena: 347837 anchor and chain.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+clock: 449019 Ticking Clock.wav
+cloth: 493505 Clothes Rustling Movement 13_22
+coche_pasa: 465397 One car passing
+coche_va: 832224 old car motor driving
+cruje: 495659 Floor Creak
+disco: 344459 rotary phone
+farol: 411530 Lantern swinging.wav
+flash: 718594 camera flash
+gavel: 618138 Gavel on wooden desk
+golpe: 364690 Human Impact on Ground
+grillos: 521129 crickets_chirping.wav
+heart: 815790 Fast heartbeats after 3000m run
+jadeo: 163383 Heavy Breathing
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+marcha: 333907 squad march.wav
+marker: 154700 WRITING_MARKER_1-2.aif
+martillo: 204946 Hammering_Wood.wav
+murmur: 480800 R08-53-Men Talking Indoors.wav
+pajaros: 855953 03 - Birds_stereo
+pala: 707536 Shovel in dirt (calm).wav
+pala2: 675977 S04-30 Digging with shovel; poking ground.wav
+papers: 180244 shuffle-papers_1.wav
+pasos: 609173 Walking On Gravel
+perro: 54545 distant_dog.wav
+pry: 448393 Satisfying Plastic Handle Unlock
+puerta_abre: 390123 Door Creak 02
+reja: 80449 JailDoorClose.wav
+room: 886311 Experimental community roomtone
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+scribble: 326961 PEN SIGNATURE SIGNING 2.wav
+sigh: 519201 Man sighs in frustration.m4a
+stamp: 470710 traditional stamp.wav
+tabla: 537755 Wooden Planks 01.wav
+tela: 850705 Soft Fabric Rustle
+telefono: 456433 Western Electric Bell 500 phone
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+toca: 256513 Knock on the door

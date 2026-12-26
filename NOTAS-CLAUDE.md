@@ -282,6 +282,13 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Una revelación no se adelanta con la imagen: el objeto que la delata aparece en la misma palabra.
 - Para sacar fotos en paralelo, cada tanda necesita su carpeta: `FD=g0 ./prueba.sh …`.
 
+**Aprendido con `videos/doctor/` (¿Le abres a este doctor?)**
+- `escenas.ts`: garita del guardia con botón y pasillo (`control`), reja con candados que se abren solos, lavamanos con agua que se tiñe y camisa (`lavabo`), cárcel por fuera, carretera con taxi y ciudad al fondo (`ruta`), cuarto de cuidados, cable de teléfono que la cámara recorre y cristal de visitas.
+- Gancho en primera persona: la mano del que mira (`dedo`) sobre un botón, y al final vuelve al mismo cuadro.
+- Personas que caminan de frente hacia la cámara: `anda` mueve las piernas (`fr`).
+- `draw3.solo(c, k, 'x')` vuelve a pintar encima lo marcado con `userData.pon` (rejas, mostrador, cristal): así la persona queda detrás.
+- Si un truco se cuenta después, su foto sale antes solo como silueta con «?».
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y caras de tres cuartos, no solo de frente o de perfil.
 - Manos con más gestos.
