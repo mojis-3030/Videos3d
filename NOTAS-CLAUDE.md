@@ -289,8 +289,16 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - `draw3.solo(c, k, 'x')` vuelve a pintar encima lo marcado con `userData.pon` (rejas, mostrador, cristal): así la persona queda detrás.
 - Si un truco se cuenta después, su foto sale antes solo como silueta con «?».
 
+**Aprendido con `videos/liga/` (¿Quién le habla al árbitro?)**
+- `escenas.ts`: finca disfrazada de cancha (`finca`: focos, bancas, bafles, cámara de video, patrullas, casa, cultivos), cabina de narrador, apartamento de noche, despacho del jefe con monedas, mesa con torres de billetes (`cuentas`) y mapa de Asia y Europa (`LG.mapa`, sin rayas en el norte).
+- `visuals.ts`: caras de tres cuartos (`gira`), gorra (`beis`) y sombrero (`panama`), bateo y lanzamiento, vaca, radio, teléfono en la mano (`movil`), pantalla de tele (`tele`), visor que se abre (`abre`), marioneta (`hilos`).
+- Lo que se revela después (la casa de la finca) se oculta por tiempo en el escenario, para que ninguna toma anterior lo enseñe.
+- Cada persona en silueta debe ser solo una en la historia; las demás, a color.
+- El ruido del primer segundo no puede tapar la primera palabra: transcribir la mezcla y comprobar el inicio.
+- `storyboard.py` hace el storyboard numerado.
+
 **Por mejorar en el próximo**
-- Más variedad de cuerpos (altos, bajos, anchos) y caras de tres cuartos, no solo de frente o de perfil.
+- Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.
 
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
