@@ -312,6 +312,13 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - La avalancha de boletos (miles de copias en 3D con caída calculada) sirve de gancho; repetirla al revés cierra el bucle.
 - No mezclar el sonido y dibujar otro video a la vez: las dos cosas tardan el triple.
 
+**Aprendido con `videos/ballena/`** (la dinamita de Oregón, 1970)
+- El `audio.mp3` de la carpeta tiene que ser ya el acelerado con `rubberband`. Copiarlo a 1x desfasa todo el video: comprobar que dura fin/1.08 ANTES de dibujar.
+- El chiste no se enseña antes que la voz: la explosión y los «golpes» van solo con arena y polvo, y el primer pedazo aparece en «está lloviendo ballena».
+- Arena clara sobre cielo claro no se ve. El humo de una explosión necesita un color bastante más oscuro que el fondo.
+- Si la voz dice que algo NO apareció (las gaviotas), se dibuja el hueco: postes vacíos y contornos de puntos que se borran.
+- Para reutilizar: `escenas.ts` tiene la playa con mar y ola, la ballena entera y rota, la explosión, la lluvia de pedazos, el tractor, el carro que se aplasta y la carretera.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.

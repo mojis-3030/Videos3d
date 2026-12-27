@@ -1,0 +1,60 @@
+CC0 - freesound.org
+aplauso: 884133 Crowd Applause 9
+bate2: 860786 Softball/Baseball Hit
+bate: 851452 Bat_hit2
+bigswitch: 688743 Big switch
+boom2: 748752 Sound Design Elements SFX PS 002
+boom: 826216 POWERFUL RUMBLY HELLISH IMPACT
+burbujas: 539823 Bubbles 001.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+caja: 794903 Cash Register (imitation with toaster and bells)
+camion: 361823 Truck Door Open and Close
+choque: 592388 Car Crash (with Glass)
+clock: 449019 Ticking Clock.wav
+coche_pasa: 465397 One car passing
+coins2: 360763 Coin Sound, Long, 02
+crowd: 353704 Large_crowd_very_close.wav
+cruje: 495659 Floor Creak
+explo: 177556 massive explosion
+farol: 411530 Lantern swinging.wav
+gav1: 861350 Seabirds - Ring-billed Gull; Single Call, Take 2
+gavel: 618138 Gavel on wooden desk
+gaviotas: 512099 seagulls lake wind
+golpe: 364690 Human Impact on Ground
+grada: 829453 Millerntor Stadium Crowd Reaction
+grillos: 521129 crickets_chirping.wav
+grito: 318078 Whimper_Gasp_1_Female
+heart: 815790 Fast heartbeats after 3000m run
+impresora: 339508 Receipt Printing
+jadeo: 163383 Heavy Breathing
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+llaves: 465462 key shaking, jingle
+marcha: 333907 squad march.wav
+martillo: 204946 Hammering_Wood.wav
+mecha: 316682 sparkler_fuse_nm.wav
+murmur: 480800 R08-53-Men Talking Indoors.wav
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+olas: 341491 waves.wav
+pajaros: 855953 03 - Birds_stereo
+pala: 707536 Shovel in dirt (calm).wav
+papers: 180244 shuffle-papers_1.wav
+paraguas: 872434 Umbrella opening
+pasos: 609173 Walking On Gravel
+plaf: 641046 Gore Impact
+radiobip: 701326 Walkie Talkie famous beep
+radiofin: 524205 Radio Sign Off / Squelch
+reja: 80449 JailDoorClose.wav
+room: 886311 Experimental community roomtone
+ruido: 759967 AM radio noise
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+scribble: 326961 PEN SIGNATURE SIGNING 2.wav
+sigh: 519201 Man sighs in frustration.m4a
+sirena: 746302 Police Siren
+stamp: 470710 traditional stamp.wav
+tabla: 537755 Wooden Planks 01.wav
+tap: 332713 Tap.flac
+tela: 850705 Soft Fabric Rustle
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+tiza: 378400 Writing by chalk on the blackboard.wav
+tractor: 118974 Small Bulldozer Engine.wav
+vaca: 546479 Cow Moo 2
