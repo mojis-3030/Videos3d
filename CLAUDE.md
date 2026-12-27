@@ -1,6 +1,6 @@
 # viral-claude-shorts
 
-**Antes de cualquier animación, lee `NOTAS-CLAUDE.md`**: lo que ya se aprendió con esta persona (velocidad, gancho, errores resueltos).
+**Antes de cualquier animación, lee `COMO-ANIMAR.md`** (el método actual, paso a paso) **y `NOTAS-CLAUDE.md`**: lo que ya se aprendió con esta persona (velocidad, gancho, errores resueltos).
 
 This repo turns the audio of a script (a narration: recorded or generated) into an animated 9:16 short, synced to what it says. The user may be a beginner: explain each step in one plain line, in the user's language, with no jargon.
 
