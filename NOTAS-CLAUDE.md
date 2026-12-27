@@ -297,6 +297,15 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - El ruido del primer segundo no puede tapar la primera palabra: transcribir la mezcla y comprobar el inicio.
 - `storyboard.py` hace el storyboard numerado.
 
+**Aprendido con `videos/closet/` (¿Quién camina por tu casa?)**
+- `escenas.ts`: sala japonesa (`salaC`), cocina con nevera que se abre y se vacía (`cocinaC`), cuarto con clóset y hueco de arriba (`cuartoC`), puerta con cerrojo (`puertaC`), casa y pueblo por fuera (`fueraC`), casa en maqueta con techo que se levanta (`maquetaC`), cafetería (`cafeC`) y baño (`banoC`).
+- `visuals.ts`: vista de cámara de seguridad (`vigila`), app de alarma (`alerta`), teléfono de tapa para historias de antes de 2010 (`tapaM`), linternas (`poliF`, `haz`), silueta tras una ventana (`ventSil`).
+- Ningún decorado puede parecerse a la respuesta antes de tiempo (puertas correderas, huecos negros).
+- Quien aparece en un descubrimiento sale opaco y de golpe con la luz, nunca con fundido.
+- A personas reales en mala situación: de espaldas o en silueta, con tonos naturales y luz cálida, sin rótulos encima.
+- Comparar SIEMPRE `words.json` con el guion palabra por palabra: la transcripción inventó «se lleva a la cena» y «manda en una foto».
+- Los sellos y las puertas suenan después de la palabra clave, no encima.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.
