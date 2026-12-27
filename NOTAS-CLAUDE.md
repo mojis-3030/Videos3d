@@ -306,6 +306,12 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Comparar SIEMPRE `words.json` con el guion palabra por palabra: la transcripción inventó «se lleva a la cena» y «manda en una foto».
 - Los sellos y las puertas suenan después de la palabra clave, no encima.
 
+**Aprendido con `videos/loteria/`** (millones de boletos)
+- Las monedas cayendo y la persiana metálica taparon «quiebra» y «Olvídalo». Los ruidos agudos encima de la palabra clave van a un tercio de volumen. Hay que transcribir la mezcla SIEMPRE antes de entregar.
+- Los contadores no pueden pasar del número que dice la voz, y una barra de avance debe seguir donde quedó en la toma anterior.
+- La avalancha de boletos (miles de copias en 3D con caída calculada) sirve de gancho; repetirla al revés cierra el bucle.
+- No mezclar el sonido y dibujar otro video a la vez: las dos cosas tardan el triple.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.

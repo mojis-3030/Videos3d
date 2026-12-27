@@ -1,0 +1,49 @@
+CC0 - freesound.org
+aplauso: 884133 Crowd Applause 9
+bate: 851452 Bat_hit2
+bate2: 860786 Softball/Baseball Hit
+bigswitch: 688743 Big switch
+burbujas: 539823 Bubbles 001.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+caja: 794903 Cash Register (imitation with toaster and bells)
+camion: 361823 Truck Door Open and Close
+clock: 449019 Ticking Clock.wav
+coche_pasa: 465397 One car passing
+coins2: 360763 Coin Sound, Long, 02
+cruje: 495659 Floor Creak
+farol: 411530 Lantern swinging.wav
+gavel: 618138 Gavel on wooden desk
+golpe: 364690 Human Impact on Ground
+grada: 829453 Millerntor Stadium Crowd Reaction
+grillos: 521129 crickets_chirping.wav
+heart: 815790 Fast heartbeats after 3000m run
+impresora: 339508 Receipt Printing
+jadeo: 163383 Heavy Breathing
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+marcha: 333907 squad march.wav
+marker: 154700 WRITING_MARKER_1-2.aif
+martillo: 204946 Hammering_Wood.wav
+murmur: 480800 R08-53-Men Talking Indoors.wav
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+pajaros: 855953 03 - Birds_stereo
+pala: 707536 Shovel in dirt (calm).wav
+papers: 180244 shuffle-papers_1.wav
+pasos: 609173 Walking On Gravel
+persiana: 350641 Van/shop Shutter.wav
+powerdown: 463850 Power down.wav
+radiobip: 701326 Walkie Talkie famous beep
+radiofin: 524205 Radio Sign Off / Squelch
+reja: 80449 JailDoorClose.wav
+room: 886311 Experimental community roomtone
+ruido: 759967 AM radio noise
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+scribble: 326961 PEN SIGNATURE SIGNING 2.wav
+sigh: 519201 Man sighs in frustration.m4a
+sirena: 746302 Police Siren
+stamp: 470710 traditional stamp.wav
+tabla: 537755 Wooden Planks 01.wav
+tap: 332713 Tap.flac
+tela: 850705 Soft Fabric Rustle
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+vaca: 546479 Cow Moo 2
+vitores: 274510 3 Men Cheering
