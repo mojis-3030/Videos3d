@@ -327,6 +327,16 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Cuando una acción se repite, cada vez debe pasar algo peor (gorra ladeada, parpadeo delante del guardia).
 - Para reutilizar: `esc2(escenario)` en `visuals.ts` recibe `gente: () => [[quién, {p, ry, anda, hL, hR, eye...}]]` en metros y elige sola la vista (frente, perfil o espalda) según la cámara. Los aspectos están en `AB.EL` de `escenas.ts`.
 
+**Aprendido con `videos/noela/`** (la mujer que fue a su propio funeral)
+- Personaje sentado visto de frente: las piernas llevan el color de la ropa (`F.leg`) y las manos salen de la manga; sin eso parecen óvalos sueltos.
+- Manos en primer plano que sostienen algo: moverlas con `hL`/`hR` del personaje. Dibujar brazos aparte deja cuatro brazos.
+- Quien está detrás de un estrado se dibuja en 2D recortado por el borde de la mesa; luego se redibuja al que está delante.
+- El globo de diálogo no puede tapar la cara ni el objeto que cuenta la escena (retrato, moño): moverlo o correr la cámara.
+- Una frase clave en dos golpes («nosotros no / matamos mujeres») aparece por partes, con la voz. El teléfono no muestra el nombre antes de que la voz lo diga.
+- Delito real: el secuestro y la violencia se cuentan sin mostrarlos (siluetas, puerta, flores, silla), y el culpable queda sin nombre.
+- Un busto de hombre termina en `y + 42·escala`: si eso no pasa de 1920 se le ve el cuerpo cortado. Con escala 1,7, `y` ≥ 1870.
+- La lluvia y un silbido taparon «funeral», la palabra clave del gancho. Bajar los sonidos mientras se dice esa palabra y transcribir también los primeros 6 s del video final.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.
