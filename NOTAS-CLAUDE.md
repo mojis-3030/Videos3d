@@ -319,6 +319,14 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Si la voz dice que algo NO apareció (las gaviotas), se dibuja el hueco: postes vacíos y contornos de puntos que se borran.
 - Para reutilizar: `escenas.ts` tiene la playa con mar y ola, la ballena entera y rota, la explosión, la lluvia de pedazos, el tractor, el carro que se aplasta y la carretera.
 
+**Aprendido con `videos/albert/`** (el muñeco del campo de presos)
+- **Personajes siempre en dibujo 2D sobre escenarios 3D.** Se probaron figuras 3D y la persona pidió volver al 2D. Solo va en 3D lo que hay que rodear (la espalda hueca de Albert).
+- El audio puede no ser el del último aviso del chat de guiones: transcribir primero y buscar el guion por su texto.
+- Si dos personajes comparten ropa, cada uno necesita un rasgo fijo (pelo, bufanda, gorra). El fugado y Albert parecían la misma persona.
+- Un muñeco sin cabeza parece macabro: tiene que asomar el relleno (periódico, alambre, palo).
+- Cuando una acción se repite, cada vez debe pasar algo peor (gorra ladeada, parpadeo delante del guardia).
+- Para reutilizar: `esc2(escenario)` en `visuals.ts` recibe `gente: () => [[quién, {p, ry, anda, hL, hR, eye...}]]` en metros y elige sola la vista (frente, perfil o espalda) según la cámara. Los aspectos están en `AB.EL` de `escenas.ts`.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.

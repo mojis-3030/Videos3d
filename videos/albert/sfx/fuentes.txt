@@ -1,0 +1,57 @@
+CC0 - freesound.org
+alarmaA: 882919 Air Raid Siren
+aplauso: 884133 Crowd Applause 9
+arruga: 334201 Paper Crumple 1
+bate2: 860786 Softball/Baseball Hit
+bate: 851452 Bat_hit2
+bigswitch: 688743 Big switch
+burbujas: 539823 Bubbles 001.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+caja: 794903 Cash Register (imitation with toaster and bells)
+camion: 361823 Truck Door Open and Close
+clock: 449019 Ticking Clock.wav
+coche_pasa: 465397 One car passing
+coins2: 360763 Coin Sound, Long, 02
+cruje: 495659 Floor Creak
+ducha: 384411 Shower water running
+farol: 411530 Lantern swinging.wav
+gavel: 618138 Gavel on wooden desk
+golpe: 364690 Human Impact on Ground
+grada: 829453 Millerntor Stadium Crowd Reaction
+grillos: 521129 crickets_chirping.wav
+heart: 815790 Fast heartbeats after 3000m run
+impresora: 339508 Receipt Printing
+jadeo: 163383 Heavy Breathing
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+marcha: 333907 squad march.wav
+marker: 154700 WRITING_MARKER_1-2.aif
+martillo: 204946 Hammering_Wood.wav
+murmur: 480800 R08-53-Men Talking Indoors.wav
+museo: 563379 Museum Gallery ambience soft walla calm steps
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+pajaros: 855953 03 - Birds_stereo
+pala: 707536 Shovel in dirt (calm).wav
+papers: 180244 shuffle-papers_1.wav
+pasopapel: 842491 Paper Rip and Stick
+pasos: 609173 Walking On Gravel
+perro: 54545 distant_dog.wav
+puertaC: 402465 Door Open Close Heavy Wooden Hard Loud Creak Seal Theatre
+radiobip: 701326 Walkie Talkie famous beep
+radiofin: 524205 Radio Sign Off / Squelch
+rain: 616530 120503 Rain on skylight window, interior
+reja: 80449 JailDoorClose.wav
+room: 886311 Experimental community roomtone
+ruido: 759967 AM radio noise
+salto2: 816822 vaulting-over-a-gymnastics-box 2 edit
+sigh: 519201 Man sighs in frustration.m4a
+silbato: 870876 Large Steam Engine Whistle, Close, Slowly By
+sirena: 746302 Police Siren
+stamp: 470710 traditional stamp.wav
+tabla: 537755 Wooden Planks 01.wav
+tap: 332713 Tap.flac
+tela: 850705 Soft Fabric Rustle
+tierra_pasos: 684454 StepsOnWoodtoDirt.wav
+tijera: 445965 Scissors / cutting / hair cutting
+tren: 578759 Steam train passing by.wav
+vaca: 546479 Cow Moo 2
+vitores: 274510 3 Men Cheering
