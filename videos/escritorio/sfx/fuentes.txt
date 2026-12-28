@@ -6,3 +6,16 @@ golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glit
 teclea: 631609 | creativecommons.org/publicdomain/zero | <title>Freesound - Blue Switch Mechanical Keyboard Typing by rhinenux | 19.200000 | mean_volume: -18.8 dB max_volume: 0.0 dB 
 grave: 856174 | creativecommons.org/publicdomain/zero | <title>Freesound - Subterranean Deep Sub-Bass Rumble Drop by brktkrgll | 4.056000 | mean_volume: -7.4 dB max_volume: -0.9 dB 
 mano.glb: modelo «generic-hand» de @webxr-input-profiles/assets (licencia MIT, Amazon). Letras: Figtree y JetBrains Mono (OFL). Música: original, hecha en sonidos.py. Voz: sintética (Chatterbox con muestra de Kokoro em_alex).
+pasa: 877978 | creativecommons.org/publicdomain/zero | <title>Freesound - Whoosh Fast Pass-By by Qvantor | 1.368000 | mean_volume: -26.4 dB max_volume: -4.6 dB 
+pasa2: 683101 | creativecommons.org/publicdomain/zero | <title>Freesound - quick woosh by florianreichelt | 2.112000 | mean_volume: -33.2 dB max_volume: -4.8 dB 
+espada: 886840 | creativecommons.org/publicdomain/zero | <title>Freesound - Energy Sword Swing Fast by Qvantor | 1.488000 | mean_volume: -22.6 dB max_volume: -9.8 dB 
+luz: 348225 | creativecommons.org/publicdomain/zero | <title>Freesound - Switch Light 05.wav by tbrook | 0.360000 | mean_volume: -35.6 dB max_volume: -8.0 dB 
+foto: 270435 | creativecommons.org/publicdomain/zero | <title>Freesound - shutter click canon eos 5D mark ii or iii.wav by chrisvink | 0.192000 | mean_volume: -21.4 dB max_volume: -0.3 dB 
+pop: 878253 | creativecommons.org/publicdomain/zero | <title>Freesound - UI Pop-up Open by Qvantor | 0.528000 | mean_volume: -24.9 dB max_volume: -9.3 dB 
+pop2: 878606 | creativecommons.org/publicdomain/zero | <title>Freesound - Task Complete Pop by Qvantor | 0.768000 | mean_volume: -25.7 dB max_volume: -9.6 dB 
+carta: 843344 | creativecommons.org/publicdomain/zero | <title>Freesound - Card slide by BapttX | 0.600000 | mean_volume: -34.8 dB max_volume: -9.4 dB 
+carta2: 571581 | creativecommons.org/publicdomain/zero | <title>Freesound - Playing Card Slide Right by el_boss | 0.336000 | mean_volume: -31.3 dB max_volume: -16.9 dB 
+clicr: 534103 | creativecommons.org/publicdomain/zero | <title>Freesound - mouse-click-single-00.flac by pbimal | 0.339592 | mean_volume: -30.2 dB max_volume: -3.3 dB 
+tela: 850705 Soft Fabric Rustle
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+bigswitch: 688743 Big switch

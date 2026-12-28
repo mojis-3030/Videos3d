@@ -342,7 +342,8 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Truco para que sea rápido: cada vista fija se dibuja una vez por grupo de luces (tres luces por dibujo, en rojo, verde y azul) y `montaje.py` las colorea en cada cuadro según lo que sale en la pantalla. Solo los cuadros con mano se dibujan uno a uno (unos 12 s cada uno).
 - Orden: `words.json` -> `node pantalla.mjs video` -> `montaje.py medias` -> `3d/vistas.py` -> `capas.py` y `3d/fallos.py` -> repetir `pantalla.mjs video todo` -> `3d/mano.py C0|W|C1|C2|C3|M1` -> `hacer.sh`.
 - Lo primero que se ve tiene que ser nítido: el arranque se dibuja a más tamaño que el resto.
-- `core/mix.ts` corta la música cuando acaba la voz: alargar la voz con silencio hasta el final del video.
+- `core/mix.ts` corta la música cuando acaba la voz y tapa los efectos: aquí se usa la mezcla propia de `sonidos.py`.
+- **Pidió sonidos según el movimiento.** Cada corte, acercamiento, tecla, roce del ratón, luz y cosa que entra en la pantalla lleva su propio sonido, colocado en el momento exacto. `sonidos.py` mezcla por separado voz, efectos y música: la música va muy por debajo y los efectos dejan libre la zona de la voz mientras habla.
 - Voz de otro creador: no se reutiliza ni se disfraza. Se escribe guion propio y se hace voz nueva.
 
 **Por mejorar en el próximo**
