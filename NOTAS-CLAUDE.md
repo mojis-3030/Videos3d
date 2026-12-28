@@ -337,6 +337,14 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Un busto de hombre termina en `y + 42·escala`: si eso no pasa de 1920 se le ve el cuerpo cortado. Con escala 1,7, `y` ≥ 1870.
 - La lluvia y un silbido taparon «funeral», la palabra clave del gancho. Bajar los sonidos mientras se dice esa palabra y transcribir también los primeros 6 s del video final.
 
+**Aprendido con `videos/escritorio/`** (cuarto realista con pantalla y teclado de colores, a partir de un video de referencia)
+- Realismo: Blender como paquete de Python (`pip install bpy opencv-python-headless OpenEXR`, en un entorno aparte) con Cycles. `3d/cuarto.py` tiene mesa, pantalla curva, teclado de 104 teclas, ratón, tapete, pared, taza y una mano con esqueleto.
+- Truco para que sea rápido: cada vista fija se dibuja una vez por grupo de luces (tres luces por dibujo, en rojo, verde y azul) y `montaje.py` las colorea en cada cuadro según lo que sale en la pantalla. Solo los cuadros con mano se dibujan uno a uno (unos 12 s cada uno).
+- Orden: `words.json` -> `node pantalla.mjs video` -> `montaje.py medias` -> `3d/vistas.py` -> `capas.py` y `3d/fallos.py` -> repetir `pantalla.mjs video todo` -> `3d/mano.py C0|W|C1|C2|C3|M1` -> `hacer.sh`.
+- Lo primero que se ve tiene que ser nítido: el arranque se dibuja a más tamaño que el resto.
+- `core/mix.ts` corta la música cuando acaba la voz: alargar la voz con silencio hasta el final del video.
+- Voz de otro creador: no se reutiliza ni se disfraza. Se escribe guion propio y se hace voz nueva.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.

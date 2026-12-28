@@ -1,0 +1,8 @@
+tecla: 813210 | creativecommons.org/publicdomain/zero | <title>Freesound - Single_Key_Stroke_Large_Key by Capt.Jack | 0.444082 | mean_volume: -48.2 dB max_volume: -20.9 dB 
+apaga: 159399 | creativecommons.org/publicdomain/zero | <title>Freesound - Power Down by noirenex | 1.920000 | mean_volume: -16.9 dB max_volume: -0.3 dB 
+teclab: 378085 | creativecommons.org/publicdomain/zero | <title>Freesound - mechanical key hard.wav by bigmonmulgrew | 0.360000 | mean_volume: -33.2 dB max_volume: -3.7 dB 
+fallo: 657811 | creativecommons.org/publicdomain/zero | <title>Freesound - Tech Glitch 13 Short Event by The-Sacha-Rush | 0.672000 | mean_volume: -34.2 dB max_volume: -12.6 dB 
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB 
+teclea: 631609 | creativecommons.org/publicdomain/zero | <title>Freesound - Blue Switch Mechanical Keyboard Typing by rhinenux | 19.200000 | mean_volume: -18.8 dB max_volume: 0.0 dB 
+grave: 856174 | creativecommons.org/publicdomain/zero | <title>Freesound - Subterranean Deep Sub-Bass Rumble Drop by brktkrgll | 4.056000 | mean_volume: -7.4 dB max_volume: -0.9 dB 
+mano.glb: modelo «generic-hand» de @webxr-input-profiles/assets (licencia MIT, Amazon). Letras: Figtree y JetBrains Mono (OFL). Música: original, hecha en sonidos.py. Voz: sintética (Chatterbox con muestra de Kokoro em_alex).

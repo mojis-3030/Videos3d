@@ -1,0 +1,7 @@
+render/
+rev/
+*.mp4
+mix*.wav
+music.wav
+audio.wav
+__pycache__/
