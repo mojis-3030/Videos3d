@@ -400,6 +400,17 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Nada de daño a niños: se cuenta con una pelota y una sombra.
 - Los efectos, unos 3 dB por debajo de la voz: más altos tapaban palabras. Comprobar pasando la mezcla a texto por tramos.
 
+**Aprendido con el mosquito (explicativo 2D con cámara que vuela y personas)**
+- Con personas, el dibujo se vuelve muy lento: cada persona se pinta una vez por cuadro y se reutiliza (`fijo` en `videos/mosquito/visuals.ts`). Cuatro veces más rápido, igual de bonito.
+- Arranque que engancha: el ojo del mosquito llena la pantalla con la víctima reflejada, y al alejarse se ve a los dos. El primer manotazo llega antes de 1,5 s.
+- Nada debe tapar o teñir una cara: el rastro azul pasa a la altura del pecho.
+- Una proporción se entiende contando cosas: «10→5» con 10 mosquitos y 5 que salen volando, no «la mitad» escrita.
+- Si se dice que algo desaparece, tiene que verse antes y verse irse (el rastro barrido por el viento).
+- Paredes, zócalos y ventanas: profundidad fija detrás de las personas; si no, saltan delante al girar la cámara.
+- Codos siempre hacia fuera al llevarse las manos a la cara.
+- Bichos que se posan o llegan: uno detrás de otro, nunca todos a la vez de golpe.
+- Contador y objetos nuevos, por debajo del subtítulo.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
 - De vez en cuando, también las fotos de prueba de las tomas.

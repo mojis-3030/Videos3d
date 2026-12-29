@@ -1,0 +1,28 @@
+ay: 402405 | creativecommons.org/publicdomain/zero | <title>Freesound - Susto by eudes87 | 0.816000 | mean_volume: -16.2 dB max_volume: -0.1 dB 
+bigswitch: 688743 Big switch
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB 
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB 
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+caja_cae: 443958 box-dropping-with-stones.wav
+choque: 592388 Car Crash (with Glass)
+clicr: 534103 | creativecommons.org/publicdomain/zero | <title>Freesound - mouse-click-single-00.flac by pbimal | 0.339592 | mean_volume: -30.2 dB max_volume: -3.3 dB 
+cruje: 495659 Floor Creak
+galleta2: 539163 | creativecommons.org/publicdomain/zero | <title>Freesound - Slap hit on the face or shoulder by khenshom | 1.464000 | mean_volume: -31.8 dB max_volume: -0.0 dB 
+galleta: 704179 | creativecommons.org/publicdomain/zero | <title>Freesound - Face slap sound effect by magicjoshua | 0.528000 | mean_volume: -29.2 dB max_volume: -3.1 dB 
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB 
+grillos: 521129 crickets_chirping.wav
+hielo: 634782 | creativecommons.org/publicdomain/zero | <title>Freesound - ice cubes in glass.mp3 by Lewooz | 3.504000 | mean_volume: -32.2 dB max_volume: -10.9 dB 
+hojas: 445788 Rustling foliage.WAV
+hojas: 727131 | creativecommons.org/publicdomain/zero | <title>Freesound - Page Flip/Page Turn by FERRETBYTE | 2.952000 | mean_volume: -26.4 dB max_volume: 0.0 dB 
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+luz: 348225 | creativecommons.org/publicdomain/zero | <title>Freesound - Switch Light 05.wav by tbrook | 0.360000 | mean_volume: -35.6 dB max_volume: -8.0 dB 
+motorc: 369054 | creativecommons.org/publicdomain/zero | <title>Freesound - car_idle_ext_loop.wav by AndrewAlexander | 4.416000 | mean_volume: -35.8 dB max_volume: -23.6 dB 
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+piedra: 431019 Stone hit
+pop2: 878606 | creativecommons.org/publicdomain/zero | <title>Freesound - Task Complete Pop by Qvantor | 0.768000 | mean_volume: -25.7 dB max_volume: -9.6 dB 
+pop: 878253 | creativecommons.org/publicdomain/zero | <title>Freesound - UI Pop-up Open by Qvantor | 0.528000 | mean_volume: -24.9 dB max_volume: -9.3 dB 
+sigh: 519201 Man sighs in frustration.m4a
+stamp: 470710 traditional stamp.wav
+tela: 850705 Soft Fabric Rustle
+ventila: 787708 | creativecommons.org/publicdomain/zero | <title>Freesound - Desk Fan by RealSquink | 28.536000 | mean_volume: -20.9 dB max_volume: -3.0 dB 
+zumb: 462440 | creativecommons.org/publicdomain/zero | <title>Freesound - MOSQUITO_01.wav by hectorsoto19 | 11.352000 | mean_volume: -17.5 dB max_volume: -13.8 dB 
