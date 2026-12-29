@@ -36,7 +36,9 @@ def temblor(t0, t1, v=.2): u = tt((t1 - t0) / VEL); y = np.sin(TAU * 52 * u) * (
 def latido(t0, t1, v=.4, paso=.5):
     t = t0
     while t < t1 - .2: grave(t, v, 50); grave(t + .16, v * .6, 44); t += paso
-cam = lambda a, b, v=.9, p0=-.5, p1=.5, g=300, h=2200: aire((b - a) / VEL, g, h, v, a, p0, p1)   # la cámara que se aleja o se acerca
+CAM = {.42, 29.6, 36.0, 39.95, 59.2}   # la persona: «hay mucho sonido cuando mueves la cámara». Solo suena en estos pocos momentos grandes
+def cam(a, b, v=.9, p0=-.5, p1=.5, g=300, h=2200):
+    if a in CAM: aire((b - a) / VEL, g, h, v * .75, a, p0, p1)
 def golpe(t, v=.8, p=0.): en('golpeg', t, .7 * v, p, .85); grave(t, .8 * v); en('cae', t, .35 * v, p, 1.1, .8)
 def patitas(t0, t1, v=.3, p=0., paso=.075): [en('piedra', t, v * (.7 + .3 * rng.random()), p + .2 * (k % 2), 1.6 + .5 * rng.random(), .1) for k, t in enumerate(np.arange(t0, t1, paso))]
 def gotas(t, v=.5, r=1.): en('burb', t, v, 0, 1.5 * r, .3, 1.2); blip(t, 1500 * r, .12, .14)

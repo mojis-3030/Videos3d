@@ -381,6 +381,10 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Revisarlo con una hoja de fotos cada 0,4 s antes del dibujo final: si tres fotos seguidas se parecen, falta algo.
 - Aplica a todas las animaciones.
 
+**REGLA FIJA: POCO SONIDO DE CÁMARA (pedido el 29-12-2026 tras el escorpión: «lo hace demasiadas veces»)**
+- El soplido de aire cuando se mueve la cámara, solo en 4 o 5 momentos grandes por video (arranque, entrar en algo, regreso final), y más bajo. Los demás movimientos de cámara van en silencio.
+- «Un sonido para cada movimiento» vale para lo que se mueve en la escena (caídas, golpes, pinzas, gotas), no para la cámara. En `sonidos.py`: lista `CAM`.
+
 **REGLA FIJA: APRENDER EN CADA VIDEO (pedido el 29-12-2026)**
 - Después de cada animación se apunta aquí qué funcionó y qué falló, pensando en que la gente se quede hasta el final. El siguiente empieza leyendo esto.
 
