@@ -441,6 +441,17 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - En `plano(..., { dz })` dar un `dz` fijo a mostrador, cama y mesa: si no, al girar la cámara cambian de orden y se ve a la persona a través. Si `fijo` corta una mano, agrandar su caja.
 - Cambios de lugar por negro: de 2 a 3 cuadros, no medio segundo.
 
+**Aprendido con la arena blanca (playa y arrecife en medio 3D)**
+- A la persona le gusta empezar en un **escenario amplio y medio 3D** con la cámara acercándose, y que el video **busque comentarios**: adivinar antes de que se vea, algo escondido una sola vez y pregunta final de dos bandos.
+- Lo escondido sale de verdad, menos de un segundo, sin sonido y sin nada parecido en otro momento. Al entregar, decir el segundo exacto.
+- En ese video pidió SOLO los sonidos de la muestra (campanita, soplido, tics y pop). Regla solo para ese video.
+- `videos/arena/arrecife.ts`: pez con volumen hecho de anillos (`REEF.pez`), sirve desde cualquier ángulo y para otros animales; corales, chorro de arena, montículo. `playa.ts`: playa completa.
+- Cada cosa brota con SU palabra: si las tres salen juntas, se adelanta la respuesta.
+- Un cartel con el nombre de la comida («PESCADO FRITO») también adelanta: sale con la palabra.
+- Dato con números: quitar lo de atrás para que se lea, y que pase algo con los objetos (el pez se traga 7 de 10).
+- Dibujos fijos y grandes (mesa, techo, letrero) con `quieto(...)`, que los pinta una sola vez: el puesto tardaba 5 veces más. El lienzo de `layer` mide 1080x1920: ancho x escala no puede pasar de ahí o se corta.
+- Tapar un cambio de lugar con algo (la ola) exige que siga en pantalla hasta que el color lo cubra todo.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
 - De vez en cuando, también las fotos de prueba de las tomas.
