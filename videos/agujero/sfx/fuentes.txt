@@ -1,0 +1,27 @@
+viento: 675710 S41-20 Gusty desert wind.wav
+cruje: 495659 Floor Creak
+choque: 592388 Car Crash (with Glass)
+hielo: 634782 | creativecommons.org/publicdomain/zero | <title>Freesound - ice cubes in glass.mp3 by Lewooz | 3.504000 | mean_volume: -32.2 dB max_volume: -10.9 dB
+burbujas: 539823 Bubbles 001.wav
+gomab: 792463 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber sound by hz37 | 2.400000 | mean_volume: -32.3 dB max_volume: -0.7 dB
+goma: 876909 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber stretch by ottoojala | 21.655510 | mean_volume: -25.1 dB max_volume: 0.0 dB
+tela: 850705 Soft Fabric Rustle
+stamp: 470710 traditional stamp.wav
+motorc: 369054 | creativecommons.org/publicdomain/zero | <title>Freesound - car_idle_ext_loop.wav by AndrewAlexander | 4.416000 | mean_volume: -35.8 dB max_volume: -23.6 dB
+ventila: 787708 | creativecommons.org/publicdomain/zero | <title>Freesound - Desk Fan by RealSquink | 28.536000 | mean_volume: -20.9 dB max_volume: -3.0 dB
+powerdown: 463850 Power down.wav
+clock: 449019 Ticking Clock.wav
+vib: 476836 phone short buzz
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB
+trago: 528182 Drink, gulp, and sigh
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+pop2: 878606 | creativecommons.org/publicdomain/zero | <title>Freesound - Task Complete Pop by Qvantor | 0.768000 | mean_volume: -25.7 dB max_volume: -9.6 dB
+piedra: 431019 Stone hit
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB
+botella: 135039 | creativecommons.org/publicdomain/zero | <title>Freesound - Glass Bottle Clink by twohoursago | 1.104000 | mean_volume: -17.0 dB max_volume: 0.0 dB
+clicr: 534103 | creativecommons.org/publicdomain/zero | <title>Freesound - mouse-click-single-00.flac by pbimal | 0.339592 | mean_volume: -30.2 dB max_volume: -3.3 dB
+trueno: 744722 Thunder 07
+creak: 559266 Reclinable_chair.wav
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum

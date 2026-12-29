@@ -452,6 +452,17 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Dibujos fijos y grandes (mesa, techo, letrero) con `quieto(...)`, que los pinta una sola vez: el puesto tardaba 5 veces más. El lienzo de `layer` mide 1080x1920: ancho x escala no puede pasar de ahí o se corta.
 - Tapar un cambio de lugar con algo (la ola) exige que siga en pantalla hasta que el color lo cubra todo.
 
+**Aprendido con el agujero negro (pueblo y espacio en medio 3D)**
+- `videos/agujero/espacio.ts`: Tierra con continentes, hielo, lava y cara (`ESP.tierra`), planetas, Sol y estrellas que se doblan. `pueblo.ts`: pueblo con casas de volumen.
+- Darle **cara a la Tierra** (susto, sueño, mirada) mantiene viva una explicación abstracta. La cara no puede contradecir la frase: congelada y sonriendo confundía.
+- Un cartel con la respuesta («NO») sale con la palabra, no 0,3 s antes; mientras tanto, tensión: la Tierra resbala hacia el agujero.
+- Pantalla negra a propósito («no verías nada»): dos ojos que buscan y un «ESTÁ AQUÍ» la hacen graciosa en vez de vacía.
+- Lo escondido: pequeño, un poco del color del fondo y entrando poco a poco. Si está en zona vacía y blanco puro, es demasiado obvio.
+- Datos en pantalla que se quedan quietos más de 1 s (650 años luz): una luz que recorre la línea y un acercamiento lento.
+- Un dedo o brazo que entra en cuadro llega siempre hasta el borde y va por delante de todo.
+- Al cerrar el bucle con tiempo negativo (`t - FIN`), los `% 1` dan números negativos: usar `((x % 1) + 1) % 1`.
+- Dato fresco: comprobar en internet antes de dibujar. En diciembre de 2026, Gaia BH21 (650 años luz) es el más cercano confirmado; hay otro candidato sin confirmar, a 422.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
 - De vez en cuando, también las fotos de prueba de las tomas.
