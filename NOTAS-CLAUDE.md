@@ -385,6 +385,13 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - El soplido de aire cuando se mueve la cámara, solo en 4 o 5 momentos grandes por video (arranque, entrar en algo, regreso final), y más bajo. Los demás movimientos de cámara van en silencio.
 - «Un sonido para cada movimiento» vale para lo que se mueve en la escena (caídas, golpes, pinzas, gotas), no para la cámara. En `sonidos.py`: lista `CAM`.
 
+**SONIDOS DEL REEL DE LA MADERA (pedido el 29-12-2026 en el chat de guiones: «usas esos mismos sonidos»)**
+- Aclaró después: «solo quiero que lo añadas, no dejes de usar los otros; cámbialos si es necesario o si los que te mandé quedan mejor». Se suman a los sonidos reales de siempre.
+- **Campanita** fina cuando algo brilla o en la palabra clave: unas 7 en 50 s. **Soplido** corto y agudo cuando llega o aterriza el protagonista: unas 4.
+- **Tics** suaves mientras sube un número; **pop** suave por cada objeto que aparece.
+- En los cambios de lugar, 0,3 a 0,4 s de silencio en los efectos. Todo muy por debajo de la voz y pocos golpes graves.
+- Se hacen por síntesis, sin copiar el audio del reel: `campanita()` y `soplido()` en `videos/oxido/sonidos.py`.
+
 **REGLA FIJA: APRENDER EN CADA VIDEO (pedido el 29-12-2026)**
 - Después de cada animación se apunta aquí qué funcionó y qué falló, pensando en que la gente se quede hasta el final. El siguiente empieza leyendo esto.
 

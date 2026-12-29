@@ -45,6 +45,9 @@ def gotas(t, v=.5, r=1.): en('burb', t, v, 0, 1.5 * r, .3, 1.2); blip(t, 1500 * 
 def servo(t0, t1, f0, f1, v=.1, p=0.): tono(t0, (t1 - t0) / VEL, f0, f1, v, p, .35); tramo('motorc', t0, t1, v * 2.2, p, .4)
 
 
+# sonidos del reel de referencia (29-12-2026), hechos por síntesis: se AÑADEN a los de siempre
+def campanita(t, v=.16, p=0.): u = tt(.5); pon(X, t, np.minimum(1, u * 2000) * (np.sin(TAU * 2420 * u) * np.exp(-9 * u) + .32 * np.sin(TAU * 2420 * 2.76 * u) * np.exp(-16 * u) + .12 * np.sin(TAU * 2420 * 5.4 * u) * np.exp(-30 * u)), v, p)   # algo brilla o palabra clave
+def soplido(t, v=.35, p=0.): u = tt(.28); x = rng.normal(0, 1, len(u)); x = filt(filt(x, 2200, 'high'), 16000); x /= np.abs(x).max(); pon(X, t, x * np.minimum(1, u / .012) * np.where(u < .1, 1, np.exp(-26 * (u - .1))), v, p)   # llega o aterriza el protagonista
 def metal(t, v=.8, p=0., r=1.): en('martillo', t, v, p, r); grave(t, v * .5)
 def liquido(t0, t1, v=.35): [en('burb', t, v * (.7 + .3 * rng.random()), .5 - rng.random(), 1. + .7 * rng.random(), .3, 1. + 6 * rng.random()) for t in np.arange(t0, t1, .14)]
 def cruj(t0, t1, v=.4, paso=.07): [en('piedra', t, v * (.5 + .5 * rng.random()), .6 - 1.2 * rng.random(), .8 + .8 * rng.random(), .12) for t in np.arange(t0, t1, paso)]
