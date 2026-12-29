@@ -463,6 +463,14 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Al cerrar el bucle con tiempo negativo (`t - FIN`), los `% 1` dan números negativos: usar `((x % 1) + 1) % 1`.
 - Dato fresco: comprobar en internet antes de dibujar. En diciembre de 2026, Gaia BH21 (650 años luz) es el más cercano confirmado; hay otro candidato sin confirmar, a 422.
 
+**Aprendido con los astronautas (órbita y cuerpo humano)**
+- Personas: nunca un busto cortado ni una cabeza suelta. Cuerpo hasta el borde, casco puesto, piernas con pantalón (`gemE` en `videos/astro/visuals.ts`).
+- Si alguien «se va» de una escena, se le ve irse (salta al cohete); no desaparece.
+- La pista de lo escondido no debe enseñar su forma: solo un «?».
+- «Casi todo volvió»: el tercer visto dice CASI. Cuidar el «casi», el «unas» y el «según» de la voz.
+- `fijo` ahora guarda y restaura el lienzo: sin eso, un `clip` dentro dejaba al personaje invisible.
+- Fundidos a oscuro entre escenas: 2 cuadros. Más largos se sienten como corte.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.

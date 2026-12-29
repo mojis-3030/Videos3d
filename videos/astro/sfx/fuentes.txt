@@ -1,0 +1,20 @@
+tela: 850705 Soft Fabric Rustle
+stamp: 470710 traditional stamp.wav
+trueno: 744722 Thunder 07
+goma: 876909 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber stretch by ottoojala | 21.655510 | mean_volume: -25.1 dB max_volume: 0.0 dB
+gomab: 792463 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber sound by hz37 | 2.400000 | mean_volume: -32.3 dB max_volume: -0.7 dB
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB
+botella: 135039 | creativecommons.org/publicdomain/zero | <title>Freesound - Glass Bottle Clink by twohoursago | 1.104000 | mean_volume: -17.0 dB max_volume: 0.0 dB
+clicr: 534103 | creativecommons.org/publicdomain/zero | <title>Freesound - mouse-click-single-00.flac by pbimal | 0.339592 | mean_volume: -30.2 dB max_volume: -3.3 dB
+hielo: 634782 | creativecommons.org/publicdomain/zero | <title>Freesound - ice cubes in glass.mp3 by Lewooz | 3.504000 | mean_volume: -32.2 dB max_volume: -10.9 dB
+cruje: 495659 Floor Creak
+piedra: 431019 Stone hit
+radiobip: 701326 Walkie Talkie famous beep
+sigh: 519201 Man sighs in frustration.m4a
+jet_sube: 251976 Takeoff 5 (Distant)
+heart: 815790 Fast heartbeats after 3000m run
+carta: 843344 | creativecommons.org/publicdomain/zero | <title>Freesound - Card slide by BapttX | 0.600000 | mean_volume: -34.8 dB max_volume: -9.4 dB
+viento: 675710 S41-20 Gusty desert wind.wav
