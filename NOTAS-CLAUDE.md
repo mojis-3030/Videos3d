@@ -430,6 +430,17 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Golpes de metal: el volumen final se pasaba del máximo. `hacer.sh` lleva ya un limitador; mirar siempre que el pico quede por debajo de -1.
 - Al copiar `palabras.py`, el final se cambia solo en la última línea: un reemplazo general cambió la hora de otra palabra.
 
+**Aprendido con el Vivaporú (explicativo 2D con cosas de casa y abuela)**
+- El dibujo no puede contradecir la frase ni un segundo: en «cuando no puedes dormir» el hombre salía ya dormido. Primero ojos abiertos dando vueltas; se duerme en «se agradece».
+- El contador llega al número justo cuando la voz lo dice (16 en «16»), no después; la palabra clave («mejor») sale solo cuando se oye.
+- Una X roja encima de un objeto se lee «sin eso». Para «no te la destapa» funciona mejor un gesto: el corcho sale un poco y vuelve a entrar.
+- Letreros del decorado (FARMACIA) abajo, en el mostrador: arriba chocan con los subtítulos.
+- Quien usa una herramienta la agarra, y la herramienta va a un lado: nunca delante de la cara.
+- Objetos en fila (sospechosos): se enciende un foco por objeto, así pasa algo cada 0,3 s.
+- Lo que va apoyado en una mesa no se va cayendo: se encoge en su sitio.
+- En `plano(..., { dz })` dar un `dz` fijo a mostrador, cama y mesa: si no, al girar la cámara cambian de orden y se ve a la persona a través. Si `fijo` corta una mano, agrandar su caja.
+- Cambios de lugar por negro: de 2 a 3 cuadros, no medio segundo.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
 - De vez en cuando, también las fotos de prueba de las tomas.
