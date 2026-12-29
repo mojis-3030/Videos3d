@@ -1,0 +1,8 @@
+rev/
+__pycache__/
+
+mezcla.wav
+render/
+rev/
+*.mp4
+__pycache__/

@@ -1,0 +1,30 @@
+bigswitch: 688743 Big switch
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB 
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB 
+burbujas: 539823 Bubbles 001.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+caja_cae: 443958 box-dropping-with-stones.wav
+choque: 592388 Car Crash (with Glass)
+clicr: 534103 | creativecommons.org/publicdomain/zero | <title>Freesound - mouse-click-single-00.flac by pbimal | 0.339592 | mean_volume: -30.2 dB max_volume: -3.3 dB 
+corredera: 452755 Sliding door opening and closing
+cruje: 495659 Floor Creak
+espada: 886840 | creativecommons.org/publicdomain/zero | <title>Freesound - Energy Sword Swing Fast by Qvantor | 1.488000 | mean_volume: -22.6 dB max_volume: -9.8 dB 
+flash: 718594 camera flash
+golpe: 364690 Human Impact on Ground
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB 
+gota: 740288 water dripping in bathroom tub
+hielo: 634782 | creativecommons.org/publicdomain/zero | <title>Freesound - ice cubes in glass.mp3 by Lewooz | 3.504000 | mean_volume: -32.2 dB max_volume: -10.9 dB 
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+lever: 752067 Mechanism Activation Sequence
+mosca: 46938 flys-I.wav
+motorc: 369054 | creativecommons.org/publicdomain/zero | <title>Freesound - car_idle_ext_loop.wav by AndrewAlexander | 4.416000 | mean_volume: -35.8 dB max_volume: -23.6 dB 
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+piedra: 431019 Stone hit
+plaf: 641046 Gore Impact
+pop2: 878606 | creativecommons.org/publicdomain/zero | <title>Freesound - Task Complete Pop by Qvantor | 0.768000 | mean_volume: -25.7 dB max_volume: -9.6 dB 
+pop: 878253 | creativecommons.org/publicdomain/zero | <title>Freesound - UI Pop-up Open by Qvantor | 0.528000 | mean_volume: -24.9 dB max_volume: -9.3 dB 
+stamp: 470710 traditional stamp.wav
+tela: 850705 Soft Fabric Rustle
+tweez: 199921 Tweezers Short.WAV
+ventila: 787708 | creativecommons.org/publicdomain/zero | <title>Freesound - Desk Fan by RealSquink | 28.536000 | mean_volume: -20.9 dB max_volume: -3.0 dB 
+viento: 675710 S41-20 Gusty desert wind.wav

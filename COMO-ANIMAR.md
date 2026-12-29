@@ -14,6 +14,8 @@ Léelo con `NOTAS-CLAUDE.md`. Es el camino de los últimos videos: caballo, caja
 - Personajes adultos. Caras inventadas; si la persona real vive, ningún parecido (o silueta sin cara).
 - Lo dudoso se ve como duda («según él», contorno vacío). Ninguna imagen adelanta una respuesta antes que la voz.
 - El gancho pasa algo antes de 0,7 s. La cámara nunca se queda quieta y cambia cada 1 a 3 s. El último cuadro es igual al primero (bucle).
+- **La cámara vuela casi sin cortes** (acercarse, alejarse, girar, atravesar cosas) y **nada aburrido: en cada frase pasa algo nuevo**. Siempre. Base: `videos/escorpion/`; reglas en `NOTAS-CLAUDE.md`.
+- Cada video deja apuntado lo que funcionó y lo que falló, para que el siguiente enganche más.
 
 ## Pasos
 1. **Guion:** busca con `list_sessions` el chat de guiones, y en `list_events` el guion, el gancho elegido, las escenas y los datos con dudas. Lo elegido allí manda.

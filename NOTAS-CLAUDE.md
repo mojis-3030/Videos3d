@@ -369,6 +369,33 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.
 
+**REGLA FIJA: LA CÁMARA VUELA (pedido el 29-12-2026, con un video de referencia de un escorpión)**
+- «Quiero más movimientos, alejamientos de cámara también.» Casi sin cortes: detalle muy cerca → alejamiento que descubre algo → pausa corta → acercamiento en la palabra clave → giro alrededor → otro alejamiento. Nunca a velocidad constante.
+- De un lugar a otro se pasa por algo que tapa la pantalla: entrar en una gota, un arco, una tenaza, un móvil, una chancla.
+- Objetos que caen, rebotan y levantan polvo; contadores; el final termina en el mismo detalle del principio.
+- Se copia la forma de mover la cámara de la referencia, no sus dibujos.
+- Base: `videos/escorpion/` (`motor.ts` = cámara, volúmenes, suelos, polvo; `cosas.ts` = objetos; `visuals.ts` = lugares). La persona preguntó si el audio del mosquito seguiría esta estructura y se le dijo que sí.
+
+**REGLA FIJA: SIN MOMENTOS ABURRIDOS (pedido el 29-12-2026: «y todo lo aburrido quítalo», «hazlo siempre»)**
+- En cada frase pasa algo nuevo que se ve. Más de un segundo con todo quieto se cambia: algo cae, alguien reacciona, la cámara entra o sale.
+- Revisarlo con una hoja de fotos cada 0,4 s antes del dibujo final: si tres fotos seguidas se parecen, falta algo.
+- Aplica a todas las animaciones.
+
+**REGLA FIJA: APRENDER EN CADA VIDEO (pedido el 29-12-2026)**
+- Después de cada animación se apunta aquí qué funcionó y qué falló, pensando en que la gente se quede hasta el final. El siguiente empieza leyendo esto.
+
+**Aprendido con el escorpión (explicativo 2D con cámara que vuela)**
+- Animales y objetos hechos con bolas y tubos con volumen se ven bien desde cualquier lado: la cámara puede girar alrededor sin volver a dibujar.
+- Todo el video se dibuja en unos 8 minutos: conviene dibujarlo entero, revisarlo y volver a dibujarlo.
+- El protagonista ocupa al menos el 70 % del ancho al alejarse; más lejos, el tercio de abajo queda vacío.
+- En la frase emotiva la cámara se ACERCA a la cara; la primera versión se alejaba y no se veía la sonrisa.
+- Las comparaciones se ven mejor puestas al lado con un «=» que una detrás de otra.
+- Lo que cae delante no debe tapar entero al protagonista: a un lado y más abajo.
+- Un frasco transparente delante de patas amarillas parece lleno de amarillo: fondo propio.
+- Personas junto a una mesa: el cuerpo llega hasta el suelo, y la mesa lleva tablero con fondo para que lo de encima no flote.
+- Nada de daño a niños: se cuenta con una pelota y una sombra.
+- Los efectos, unos 3 dB por debajo de la voz: más altos tapaban palabras. Comprobar pasando la mezcla a texto por tramos.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
 - De vez en cuando, también las fotos de prueba de las tomas.
