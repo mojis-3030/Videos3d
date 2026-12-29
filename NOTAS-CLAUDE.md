@@ -346,6 +346,11 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - **Pidió sonidos según el movimiento.** Cada corte, acercamiento, tecla, roce del ratón, luz y cosa que entra en la pantalla lleva su propio sonido, colocado en el momento exacto. `sonidos.py` mezcla por separado voz, efectos y música: la música va muy por debajo y los efectos dejan libre la zona de la voz mientras habla.
 - Voz de otro creador: no se reutiliza ni se disfraza. Se escribe guion propio y se hace voz nueva.
 
+**POR DEFECTO, TODO EN 2D (pedido el 29-12-2026): manda sobre las reglas anteriores de escenarios 3D**
+- Ahora va a subir **videos explicativos en 2D**: personajes, escenarios, objetos, mapas y diagramas dibujados en 2D.
+- El 3D es solo para **ocasiones especiales, si la escena lo necesita**: algo que hay que rodear o ver por dentro, o un mecanismo que en plano no se entiende. Pocas tomas por video; si se entiende igual en 2D, va en 2D.
+- Cuando haga falta 3D, se usa el estilo de abajo.
+
 **Estilo de lo que va en 3D: ANIMACIÓN 3D tipo película animada (pedido el 28-12-2026)**
 - Primero pidió plastilina y enseguida cambió: «mejor el estilo animacion 3d». La plastilina queda descartada.
 - Formas redondeadas, superficies limpias, colores vivos, luz de tarde y fondo desenfocado. Sin huellas ni aspecto de juguete viejo.

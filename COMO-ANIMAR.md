@@ -3,6 +3,7 @@
 Léelo con `NOTAS-CLAUDE.md`. Es el camino de los últimos videos: caballo, caja, isla, fuga, yipeta y doctor. Manda sobre `prompts/production.md` cuando no coincidan.
 
 ## Reglas de la persona
+- **Todo en 2D por defecto** (videos explicativos). 3D solo en ocasiones especiales, si la escena lo necesita: ver «POR DEFECTO, TODO EN 2D» en `NOTAS-CLAUDE.md`.
 - Manda **solo un audio**. Con eso basta: no pidas nada más, no preguntes el estilo.
 - **Gastar poco crédito:** pocos mensajes, cortos, solo lo importante. Nada de explicaciones técnicas.
 - Mientras se dibuja: manda **el cuadro con el porcentaje** (`core/avance.py`) hacia el 35 % y el 70 %, y unas pocas fotos de prueba antes de empezar. Y ya.
