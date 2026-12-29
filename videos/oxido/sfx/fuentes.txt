@@ -1,0 +1,29 @@
+bigswitch: 688743 Big switch
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB 
+botella: 135039 | creativecommons.org/publicdomain/zero | <title>Freesound - Glass Bottle Clink by twohoursago | 1.104000 | mean_volume: -17.0 dB max_volume: 0.0 dB 
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB 
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+chirri: 335752 | creativecommons.org/publicdomain/zero | <title>Freesound - painful_squeek_rust.wav by j1987 | 2.952000 | mean_volume: -24.8 dB max_volume: -6.9 dB 
+choque: 592388 Car Crash (with Glass)
+clicr: 534103 | creativecommons.org/publicdomain/zero | <title>Freesound - mouse-click-single-00.flac by pbimal | 0.339592 | mean_volume: -30.2 dB max_volume: -3.3 dB 
+clock: 449019 Ticking Clock.wav
+cruje: 495659 Floor Creak
+espada: 886840 | creativecommons.org/publicdomain/zero | <title>Freesound - Energy Sword Swing Fast by Qvantor | 1.488000 | mean_volume: -22.6 dB max_volume: -9.8 dB 
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB 
+gota: 740288 water dripping in bathroom tub
+hielo: 634782 | creativecommons.org/publicdomain/zero | <title>Freesound - ice cubes in glass.mp3 by Lewooz | 3.504000 | mean_volume: -32.2 dB max_volume: -10.9 dB 
+hojas: 445788 Rustling foliage.WAV
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+luz: 348225 | creativecommons.org/publicdomain/zero | <title>Freesound - Switch Light 05.wav by tbrook | 0.360000 | mean_volume: -35.6 dB max_volume: -8.0 dB 
+martillo: 204946 Hammering_Wood.wav
+notif: 571513 Soft-Notifications - Bell - Ding-Dong.mp
+piedra: 431019 Stone hit
+pop2: 878606 | creativecommons.org/publicdomain/zero | <title>Freesound - Task Complete Pop by Qvantor | 0.768000 | mean_volume: -25.7 dB max_volume: -9.6 dB 
+pop: 878253 | creativecommons.org/publicdomain/zero | <title>Freesound - UI Pop-up Open by Qvantor | 0.528000 | mean_volume: -24.9 dB max_volume: -9.3 dB 
+rain: 616530 120503 Rain on skylight window, interior
+spray: 738893 | creativecommons.org/publicdomain/zero | <title>Freesound - WD-40 Near Full can - Hard short Spray 2 by Sadiquecat | 1.584000 | mean_volume: -23.3 dB max_volume: -3.7 dB 
+stamp: 470710 traditional stamp.wav
+teclab: 378085 | creativecommons.org/publicdomain/zero | <title>Freesound - mechanical key hard.wav by bigmonmulgrew | 0.360000 | mean_volume: -33.2 dB max_volume: -3.7 dB 
+tela: 850705 Soft Fabric Rustle
+viento: 675710 S41-20 Gusty desert wind.wav
+lapiz: 801418 | creativecommons.org/publicdomain/zero | Freesound - pencil writing sound by Kookie_Child773

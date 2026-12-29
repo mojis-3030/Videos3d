@@ -411,6 +411,18 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Bichos que se posan o llegan: uno detrás de otro, nunca todos a la vez de golpe.
 - Contador y objetos nuevos, por debajo del subtítulo.
 
+**Aprendido con el WD-40 (explicativo de un objeto por dentro)**
+- El primer cuadro enseña el problema y el gesto a la vez: la gota sobre la cabeza oxidada del tornillo. Solo la gota no decía nada.
+- Lo que se ve al principio no puede contradecir lo que la voz explica después: el líquido moja el óxido, no lo hace desaparecer.
+- Objetos cortados por la mitad (bloque + tornillo entero) dejan entrar y salir con la cámara sin corte.
+- Flechas grandes pegadas a lo que empuja; pequeñas y al fondo no se entienden.
+- Lo que solo cuenta una empresa lleva escrito «según la compañía» en el cartel, además de la voz.
+- Marcas: se dice el nombre, pero la lata es inventada, sin copiar su etiqueta.
+- Lo que cambia de estado (óxido, líquido) se desvanece en 0,3 s; nunca en un solo cuadro.
+- Los brazos que entran en cuadro llegan hasta el borde: una manga cortada en el aire se nota.
+- Golpes de metal: el volumen final se pasaba del máximo. `hacer.sh` lleva ya un limitador; mirar siempre que el pico quede por debajo de -1.
+- Al copiar `palabras.py`, el final se cambia solo en la última línea: un reemplazo general cambió la hora de otra palabra.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
 - De vez en cuando, también las fotos de prueba de las tomas.
