@@ -350,7 +350,7 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Primero pidió plastilina y enseguida cambió: «mejor el estilo animacion 3d». La plastilina queda descartada.
 - Formas redondeadas, superficies limpias, colores vivos, luz de tarde y fondo desenfocado. Sin huellas ni aspecto de juguete viejo.
 - Base: `styles/animacion3d/anima3d.py` (Blender como paquete de Python, igual que en `videos/escritorio/`). Tiene materiales, casa, pasto, hojas, luces y `Persona` (cara con mirada, párpados, cejas y cuatro bocas; brazos con codo y mano). Ejemplo: `styles/animacion3d/prueba.py`; muestra en `muestra/animacion3d.jpg`.
-- **Personajes:** se le preguntó si los quiere también en 3D o en dibujo 2D como hasta ahora. Hasta que conteste, sigue valiendo la regla de 2D.
+- **Personajes: siempre en dibujo 2D** (lo confirmó al ver la muestra con personaje 3D). El estilo animación 3D es solo para escenarios, vehículos y objetos; los personajes van dibujados encima, con sombra en el suelo y teñidos con la luz del escenario. `Persona` de `anima3d.py` no se usa.
 
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
