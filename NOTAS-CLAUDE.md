@@ -389,7 +389,7 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Aclaró después: «solo quiero que lo añadas, no dejes de usar los otros; cámbialos si es necesario o si los que te mandé quedan mejor». Se suman a los sonidos reales de siempre.
 - **Campanita** fina cuando algo brilla o en la palabra clave: unas 7 en 50 s. **Soplido** corto y agudo cuando llega o aterriza el protagonista: unas 4.
 - **Tics** suaves mientras sube un número; **pop** suave por cada objeto que aparece.
-- En los cambios de lugar, 0,3 a 0,4 s de silencio en los efectos. Todo muy por debajo de la voz y pocos golpes graves.
+- En los cambios de lugar, 0,3 a 0,4 s de silencio en los efectos. Todo muy por debajo de la voz. Los golpes, caídas, gotas y telas de siempre siguen; las cantidades son una guía, no un límite.
 - Se hacen por síntesis, sin copiar el audio del reel: `campanita()` y `soplido()` en `videos/oxido/sonidos.py`.
 
 **REGLA FIJA: APRENDER EN CADA VIDEO (pedido el 29-12-2026)**
