@@ -1,0 +1,21 @@
+viento: 675710 S41-20 Gusty desert wind.wav
+olas: 341491 waves.wav
+burbujas: 539823 Bubbles 001.wav
+hielo: 634782 | creativecommons.org/publicdomain/zero | <title>Freesound - ice cubes in glass.mp3 by Lewooz | 3.504000 | mean_volume: -32.2 dB max_volume: -10.9 dB
+cruje: 495659 Floor Creak
+gota: 740288 water dripping in bathroom tub
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB
+bocina: 507471 Long Distant Foghorn.aiff
+sollozo: 643669 Man sobbing, crying, or whimpering
+creak: 559266 Reclinable_chair.wav
+stamp: 470710 traditional stamp.wav
+trueno: 744722 Thunder 07
+gomab: 792463 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber sound by hz37 | 2.400000 | mean_volume: -32.3 dB max_volume: -0.7 dB
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+botella: 135039 | creativecommons.org/publicdomain/zero | <title>Freesound - Glass Bottle Clink by twohoursago | 1.104000 | mean_volume: -17.0 dB max_volume: 0.0 dB
+clicr: 534103 | creativecommons.org/publicdomain/zero | <title>Freesound - mouse-click-single-00.flac by pbimal | 0.339592 | mean_volume: -30.2 dB max_volume: -3.3 dB
+plaf: 641046 Gore Impact
+campana: 353233 Ship Bell Single Ring
+piedra: 431019 Stone hit

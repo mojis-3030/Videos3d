@@ -471,6 +471,14 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - `fijo` ahora guarda y restaura el lienzo: sin eso, un `clip` dentro dejaba al personaje invisible.
 - Fundidos a oscuro entre escenas: 2 cuadros. Más largos se sienten como corte.
 
+**Aprendido con los icebergs (mar polar, pantalla partida por el agua)**
+- `videos/hielo/hielo.ts`: `ICE.escena(c, k, t, o)` parte la pantalla por la línea del agua; `noche`, `solo` (sin iceberg), `f` (deformar o girar el iceberg), `L` (cosas encima del agua).
+- La imagen dice lo mismo que la palabra exacta: en «lo de arriba» se ve la punta; la balanza no baja del lado equivocado ni un instante.
+- Un dato con dos valores (cinco a diez) crece con la voz: 5 pisos y luego 10, con un número grande, no una regla de números pequeños.
+- En el clímax (se voltea) acercar la cámara y dejar ver el resultado 0,3 s antes de taparlo con la ola.
+- Al sacudir la cámara, ampliar un poco: si no, se ve el borde.
+- Transparencias con muchas caras dejan ver las costuras: mejor mezclar el color hacia el del agua.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
