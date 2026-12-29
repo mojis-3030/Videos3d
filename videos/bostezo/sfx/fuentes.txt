@@ -1,0 +1,30 @@
+boste1: 240139 | creativecommons.org/publicdomain/zero | <title>Freesound - Yawn (Male) by DrFortyseven | 3.526531 | mean_volume: -22.1 dB max_volume: -5.4 dB 
+boste2: 460365 | creativecommons.org/publicdomain/zero | <title>Freesound - yawn.wav by boyan_chen | 10.416000 | mean_volume: -35.5 dB max_volume: -8.1 dB 
+boste3: 221519 | creativecommons.org/publicdomain/zero | <title>Freesound - yawning by Danieka | 4.248000 | mean_volume: -43.9 dB max_volume: -19.9 dB 
+boste4: 447460 | creativecommons.org/publicdomain/zero | <title>Freesound - yawning sound by a man by florianreichelt | 6.984000 | mean_volume: -32.9 dB max_volume: -10.3 dB 
+boste5: 25278 | creativecommons.org/publicdomain/zero | <title>Freesound - Yawns_ses2.wav by freesound | 23.352000 | mean_volume: -19.9 dB max_volume: -1.0 dB 
+hielo: 634782 | creativecommons.org/publicdomain/zero | <title>Freesound - ice cubes in glass.mp3 by Lewooz | 3.504000 | mean_volume: -32.2 dB max_volume: -10.9 dB 
+ventila: 787708 | creativecommons.org/publicdomain/zero | <title>Freesound - Desk Fan by RealSquink | 28.536000 | mean_volume: -20.9 dB max_volume: -3.0 dB 
+motorc: 369054 | creativecommons.org/publicdomain/zero | <title>Freesound - car_idle_ext_loop.wav by AndrewAlexander | 4.416000 | mean_volume: -35.8 dB max_volume: -23.6 dB 
+goma: 876909 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber stretch by ottoojala | 21.655510 | mean_volume: -25.1 dB max_volume: 0.0 dB 
+gomab: 792463 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber sound by hz37 | 2.400000 | mean_volume: -32.3 dB max_volume: -0.7 dB 
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB 
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB 
+pasa: 877978 | creativecommons.org/publicdomain/zero | <title>Freesound - Whoosh Fast Pass-By by Qvantor | 1.368000 | mean_volume: -26.4 dB max_volume: -4.6 dB 
+pasa2: 683101 | creativecommons.org/publicdomain/zero | <title>Freesound - quick woosh by florianreichelt | 2.112000 | mean_volume: -33.2 dB max_volume: -4.8 dB 
+espada: 886840 | creativecommons.org/publicdomain/zero | <title>Freesound - Energy Sword Swing Fast by Qvantor | 1.488000 | mean_volume: -22.6 dB max_volume: -9.8 dB 
+pop: 878253 | creativecommons.org/publicdomain/zero | <title>Freesound - UI Pop-up Open by Qvantor | 0.528000 | mean_volume: -24.9 dB max_volume: -9.3 dB 
+pop2: 878606 | creativecommons.org/publicdomain/zero | <title>Freesound - Task Complete Pop by Qvantor | 0.768000 | mean_volume: -25.7 dB max_volume: -9.6 dB 
+carta: 843344 | creativecommons.org/publicdomain/zero | <title>Freesound - Card slide by BapttX | 0.600000 | mean_volume: -34.8 dB max_volume: -9.4 dB 
+fallo: 657811 | creativecommons.org/publicdomain/zero | <title>Freesound - Tech Glitch 13 Short Event by The-Sacha-Rush | 0.672000 | mean_volume: -34.2 dB max_volume: -12.6 dB 
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB 
+luz: 348225 | creativecommons.org/publicdomain/zero | <title>Freesound - Switch Light 05.wav by tbrook | 0.360000 | mean_volume: -35.6 dB max_volume: -8.0 dB 
+murmur: 480800 R08-53-Men Talking Indoors.wav
+stamp: 470710 traditional stamp.wav
+clock: 449019 Ticking Clock.wav
+lamp: 671455 Bedroom Room Tone Electric Lamp Hum
+tela: 850705 Soft Fabric Rustle
+bigswitch: 688743 Big switch
+burbujas: 539823 Bubbles 001.wav
+sigh: 519201 Man sighs in frustration.m4a
+teclab: 378085 | creativecommons.org/publicdomain/zero | <title>Freesound - mechanical key hard.wav by bigmonmulgrew | 0.360000 | mean_volume: -33.2 dB max_volume: -3.7 dB 

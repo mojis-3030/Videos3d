@@ -346,6 +346,14 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - **Pidió sonidos según el movimiento.** Cada corte, acercamiento, tecla, roce del ratón, luz y cosa que entra en la pantalla lleva su propio sonido, colocado en el momento exacto. `sonidos.py` mezcla por separado voz, efectos y música: la música va muy por debajo y los efectos dejan libre la zona de la voz mientras habla.
 - Voz de otro creador: no se reutiliza ni se disfraza. Se escribe guion propio y se hace voz nueva.
 
+**Aprendido con `videos/bostezo/`** (Vas a bostezar): BASE PARA LOS EXPLICATIVOS EN 2D
+- Copiar esta carpeta para el próximo explicativo: `escenas.ts` (caras de frente y de perfil, fondos, laboratorio, medidor, termómetro, cerebro, pulmones, aire), `visuals.ts` (tomas), `sonidos.py`, `hacer.sh`. En `dibuja.mjs`, cambiar `{fin:…}`. 73 s se dibujan en unos 4 minutos.
+- `cabeza(c, quién, x, y, tamaño, t, {y: bostezo 0-1, e: ojos, aprieta, infla, sonrisa, ceja, encima…})`. La capa pone borde de luz azul a la izquierda y dorado a la derecha.
+- El gesto que debe contagiar no puede retroceder entre dos tomas: la segunda empieza donde acabó la primera.
+- Nada se adelanta a la voz: ni el cerebro, ni el oxígeno, ni el abanico antes de su palabra. Una teoría lleva su sello «ES UNA TEORÍA» mientras se cuenta.
+- Letreros por encima de y = 1500 (abajo va el texto de TikTok), sin tapar barbillas ni rótulos. En los planos de boca, el subtítulo va abajo. Si el letrero dice lo mismo que el subtítulo, solo se pone uno.
+- Sonidos humanos (bostezos, respiraciones) justo encima de la voz la vuelven confusa: muy bajos mientras habla, fuertes en las pausas. Transcribir la mezcla por tramos de 20 s.
+
 **POR DEFECTO, TODO EN 2D (pedido el 29-12-2026): manda sobre las reglas anteriores de escenarios 3D**
 - Ahora va a subir **videos explicativos en 2D**: personajes, escenarios, objetos, mapas y diagramas dibujados en 2D.
 - El 3D es solo para **ocasiones especiales, si la escena lo necesita**: algo que hay que rodear o ver por dentro, o un mecanismo que en plano no se entiende. Pocas tomas por video; si se entiende igual en 2D, va en 2D.
