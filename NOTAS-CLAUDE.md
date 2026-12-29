@@ -346,6 +346,12 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - **Pidió sonidos según el movimiento.** Cada corte, acercamiento, tecla, roce del ratón, luz y cosa que entra en la pantalla lleva su propio sonido, colocado en el momento exacto. `sonidos.py` mezcla por separado voz, efectos y música: la música va muy por debajo y los efectos dejan libre la zona de la voz mientras habla.
 - Voz de otro creador: no se reutiliza ni se disfraza. Se escribe guion propio y se hace voz nueva.
 
+**Estilo de lo que va en 3D: ANIMACIÓN 3D tipo película animada (pedido el 28-12-2026)**
+- Primero pidió plastilina y enseguida cambió: «mejor el estilo animacion 3d». La plastilina queda descartada.
+- Formas redondeadas, superficies limpias, colores vivos, luz de tarde y fondo desenfocado. Sin huellas ni aspecto de juguete viejo.
+- Base: `styles/animacion3d/anima3d.py` (Blender como paquete de Python, igual que en `videos/escritorio/`). Tiene materiales, casa, pasto, hojas, luces y `Persona` (cara con mirada, párpados, cejas y cuatro bocas; brazos con codo y mano). Ejemplo: `styles/animacion3d/prueba.py`; muestra en `muestra/animacion3d.jpg`.
+- **Personajes:** se le preguntó si los quiere también en 3D o en dibujo 2D como hasta ahora. Hasta que conteste, sigue valiendo la regla de 2D.
+
 **Por mejorar en el próximo**
 - Más variedad de cuerpos (altos, bajos, anchos) y público con más forma de persona.
 - Manos con más gestos.
