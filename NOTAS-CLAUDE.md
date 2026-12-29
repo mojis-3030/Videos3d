@@ -464,6 +464,7 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Dato fresco: comprobar en internet antes de dibujar. En diciembre de 2026, Gaia BH21 (650 años luz) es el más cercano confirmado; hay otro candidato sin confirmar, a 422.
 
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
+- **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
 - De vez en cuando, también las fotos de prueba de las tomas.
 - Nada de mensajes largos ni explicaciones que no pidió: gastan su crédito.
