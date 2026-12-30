@@ -490,6 +490,23 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Lo escondido, después de avisar: la gente sigue mirando para encontrarlo.
 - **Reglas pedidas por la persona el 30-12-2026, para todos los videos:** si alguien camina, AVANZA de verdad por el suelo (el pie apoyado no patina; nada de mover las piernas en el mismo sitio); y el lugar se parece a la época de la que se habla.
 
+**Aprendido con la tarjeta (dinero, plaza y personajes que son cosas)**
+- `videos/tarjeta/plaza.ts`: `PLAZA.escena` (plaza con tienda, banco, verifón; `pant` = lo que sale en la pantalla) y gente que camina sin patinar (`anda`). `bancoP` y `peda` en `visuals.ts`: un banco con columnas por dientes y un pedacito con cara.
+- Un número abstracto se vuelve objeto: 60 % = bloque que se parte en doce hojas de 5 %; interés = bola de nieve; deuda = agua dentro de un bote.
+- Si el inicio pregunta «¿tú o la tienda?», más adelante un sello da la respuesta en su palabra.
+- Letreros de abajo: que terminen por encima de y = 1600; más abajo los tapa la aplicación.
+- La pregunta final lleva «COMENTA 1 o 2» y las dos opciones numeradas.
+
+**Aprendido con el ejército (calzada romana)**
+- `videos/legion/marcha.ts`: `VIA.escena` (vía romana con la legión que avanza; `sinFila`, `L`), `VIA.soldado` (`ph` = paso, `atras` = visto de espaldas, `orejas`). `sigue()` en `visuals.ts`: la cámara camina con alguien que avanza de verdad.
+- Quien se va, se ve de espaldas; quien frena, termina el paso; quien construye, suelta el escudo y agarra el mazo.
+- Lo escondido: de un color que no haya en la escena y en un hueco vacío. Entre las filas y del mismo rojo no se reconocía.
+
+**Aprendido con las pirámides (Giza en el desierto del escorpión)**
+- `videos/piramide/giza.ts`: `GIZA.escena`, `GIZA.cuadrilla` (`q` = tiran sin avanzar, `hun` = trineo hundido, `seco` = sin agua). `piraN` en `visuals.ts`: pirámide que se arma por hiladas.
+- Le gusta el mundo del escorpión: desierto inmenso, cielo morado y naranja, sol grande y pocas cosas regadas.
+- Época también en los objetos que explican: nada de reloj de arena en Egipto; reloj de agua de barro.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
