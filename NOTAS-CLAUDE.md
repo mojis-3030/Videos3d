@@ -479,6 +479,17 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Al sacudir la cámara, ampliar un poco: si no, se ve el borde.
 - Transparencias con muchas caras dejan ver las costuras: mejor mezclar el color hacia el del agua.
 
+**Aprendido con los túneles (obra bajo el mar, corte de costa a costa)**
+- `videos/tunel/obra.ts`: `OBRA.escena` (obra con túnel de anillos bajo el mar; `sin` = mar sin obra, `zanja`, `LA`/`LB` = cosas arriba y abajo del agua) y `OBRA.corte` (mar y tierra cortados como un libro, de costa a costa, con túneles que crecen).
+- Un personaje que se repite (la gota que quiere entrar) une todo el video y hace graciosa una explicación seca. Grande desde el primer cuadro: pequeña no se ve en el teléfono.
+- Máquinas y rocas con ojos: el gesto (mirar atrás, masticar) explica lo que dice la voz.
+- Brazos doblados o manos en la cara: usar `brazoC` de `videos/tunel/visuals.ts` (codo puesto a mano y manga unida al hombro); el automático los rompe.
+- Una diferencia pequeña («menos de un metro») se dibuja de cerca, con franja y flechas en el escalón.
+- Pregunta final de dos bandos con «1» y «2»: contestar cuesta un solo número.
+- Una pared que se rompe se hace con piedras irregulares del mismo color; en cuadrícula parece un fallo.
+- Lo escondido, después de avisar: la gente sigue mirando para encontrarlo.
+- **Reglas pedidas por la persona el 30-12-2026, para todos los videos:** si alguien camina, AVANZA de verdad por el suelo (el pie apoyado no patina; nada de mover las piernas en el mismo sitio); y el lugar se parece a la época de la que se habla.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
