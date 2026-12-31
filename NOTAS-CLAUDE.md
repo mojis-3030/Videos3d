@@ -516,6 +516,11 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - Siguen valiendo: pausa antes del dato, dos opciones con reloj 3-2-1, cierre para mandar, nunca «sígueme».
 - Cómo se hace: `ritmo.json` traduce los tiempos de las tomas al tiempo final; en `visuals.ts`, `HK` es el segundo donde acaba el gancho.
 
+**OPINIÓN DE LA PERSONA (31-12-2026):** «estas animaciones (chicle y cara) no me gustaron tanto como la del escorpión». El escorpión es la vara de medir:
+- Una sola cámara que vuela casi sin cortes; el chicle y la cara tienen 37 tomas sueltas unidas con fundidos, y se nota.
+- Un protagonista enorme dentro de un mundo abierto, no dibujos planos de frente ni fondos cerrados.
+- Color de atardecer con profundidad, pocos objetos y pocos letreros; los objetos caen, rebotan y ruedan en el mismo sitio.
+
 ## Aprendido con el chicle
 - Base para los siguientes: `videos/chicle/visuals.ts` (letreros gigantes `LET`, subtítulos centrados palabra por palabra, barridos `barre`, golpes `tb`/`temb`, dos bandos con reloj 3-2-1) y `sonidos.py` (un pop automático por letrero; la música quedó apagada).
 - Las pausas que pide el guion se meten en el audio antes de sacar los tiempos.
