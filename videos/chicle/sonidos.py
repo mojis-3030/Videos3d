@@ -1,8 +1,8 @@
 """Sonidos y música (hecha por síntesis, propia) de «¿Qué pasa si te tragas un chicle?». Tiempos finales."""
 import numpy as np, subprocess, wave, json, os, re, glob
-D = os.path.dirname(os.path.abspath(__file__)); VEL = 1.; FIN = 52.2; DUR = FIN / VEL; SR = 48000; N = int(DUR * SR) + SR // 10; TAU = 2 * np.pi; rng = np.random.default_rng(5); X = np.zeros((N, 2)); tt = lambda d: np.arange(int(d * SR)) / SR
+D = os.path.dirname(os.path.abspath(__file__)); VEL = 1.; FIN = 52.2; RIT = json.load(open(D + '/ritmo.json')); DUR = RIT[-1][1]; aF = lambda s: float(np.interp(s, [k[0] for k in RIT], [k[1] for k in RIT])); SR = 48000; N = int(DUR * SR) + SR // 10; TAU = 2 * np.pi; rng = np.random.default_rng(5); X = np.zeros((N, 2)); tt = lambda d: np.arange(int(d * SR)) / SR
 def pon(buf, t, x, v=1., p=0.):
-    i = int(t / VEL * SR);
+    i = int(aF(max(0, t)) * SR);
     if i < 0: x = x[-i:]; i = 0
     n = min(len(x), N - i)
     if n <= 0: return
@@ -120,6 +120,14 @@ def latex(t, v=.4, r=1., p=0.): en('gomab', t, v, p, r)
 _s = open(D + '/visuals.ts').read(); _s = _s[_s.index('const LET = ['):_s.index('const letrero = ')]
 for k, q in enumerate(x for x in re.findall(r"'(?:[^']+)', (?:\w+|'#\w+'), \d+, (-?[\d.]+)\]", _s)):
     if .05 < float(q) < 51.5: pop(float(q) + .02, (420, 520, 640)[k % 3], .32)
+# PEDIDO (31-12-2026): sin música y la fórmula de antes: suena lo que se mueve en la escena; la cámara, no (solo en el gancho).
+_nada = lambda *a, **k: None
+HK = 11.66; _aire, _golpe, _zas = aire, golpe, zas
+aire = lambda d, f0, f1, v, t, *a, **k: _aire(d, f0, f1, v * (.8 if t < HK else .32), t, *a, **k)
+golpe = lambda t, v=.8, p=0.: _golpe(t, v * (1 if t < HK else .5), p)
+zas = lambda t, *a, **k: _zas(t, .3) if t < HK else None
+sube = subida = retumbo = latido = _nada
+M[:] = 0
 # gancho
 en('golpeg', .03, .5, 0, .9); grave(.02, .8); zas(.12, .5); [latex(a, .28, 1.2) for a in (.14, .42)]; golpe(.17, .6); zas(.62, .55); en('trago', 1.05, .8, 0, 1.1, .7); aire(.95, 300, 2600, .8, 1.14, -.3, .3); [en('burb', a, .4, p, 1.2, .3, 1.2) for a, p in ((1.35, -.4), (1.72, .4))]
 zas(2.06, .5); moja(2.12, .7); golpe(2.1, .7); tramo('cruje', 2.2, 3.8, .10, .3, .5); golpe(2.88, 1.1); en('campana', 2.9, .3, 0, .62)
@@ -152,9 +160,7 @@ zas(49.92, .4, .34, .6); [latex(a, .22, 1.3) for a in (50.05, 50.22, 50.36)]; en
 # --- mezcla: la voz manda
 def lee(f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(float)
 v_ = np.zeros(N); z = lee(D + '/audio.mp3'); v_[:min(N, len(z))] = z[:N]; v_ *= .13 / np.sqrt(np.mean(v_[np.abs(v_) > .01] ** 2)); sigue = lambda x, s_: np.sqrt(np.maximum(0, filt(x ** 2, 1 / s_, q=1))); ev = np.clip(sigue(v_, .12) / .10, 0, 1)[:, None]
-MU = np.tanh(M * .8) * float(os.environ.get('MU', .82)); MU = MU * (1 - .42 * ev); FX = np.tanh(X * .85) * float(os.environ.get('FX', 1.0)); vo = filt(filt(FX, 4200), 350, 'high'); FX = (FX - vo * .74 * ev) * (1 - .30 * ev)
+MU = np.tanh(M * .8) * float(os.environ.get('MU', .82)); MU = MU * (1 - .42 * ev); FX = np.tanh(X * .85) * float(os.environ.get('FX', 0.95)); vo = filt(filt(FX, 4200), 350, 'high'); FX = (FX - vo * .74 * ev) * (1 - .30 * ev)
 Y = v_[:, None] + FX + MU; f = int(.006 * SR); Y[:f] *= np.linspace(0, 1, f)[:, None]; Y[-f:] *= np.linspace(1, 0, f)[:, None]; Y /= max(1, np.abs(Y).max() / .98); assert np.isfinite(Y).all()
 def guarda(n, Y): w = wave.open(f'{D}/{n}', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(Y, -1, 1) * 32000).astype(np.int16).tobytes()); w.close()
 guarda('mezcla.wav', Y); r = lambda x: round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1); usados = set(re.findall(r"'(\w+)'", open(__file__).read())); print('voz', r(v_), 'efectos', r(FX), 'música', r(MU), 'dB; sin usar:', [n for n in C_ if n not in usados])
-db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); print('tomas flojas:', [(a, round(max(db(FX[int(q / VEL * SR):int(q / VEL * SR) + 4800]) for q in np.arange(a, b - .1, .1)))) for a, b in SH if max(db(FX[int(q / VEL * SR):int(q / VEL * SR) + 4800]) for q in np.arange(a, b - .1, .1)) < -27])
-print('música por tramo:', [(a, r(MU[int(a * SR):int(b * SR)])) for a, b in ((0, 3.9), (4, 11), (15, 30), (31, 33), (33.8, 34.6), (34.8, 36.4), (37, 42), (45.5, 47.4), (48, 49.8))])

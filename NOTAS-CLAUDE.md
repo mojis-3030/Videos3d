@@ -507,18 +507,18 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Le gusta el mundo del escorpión: desierto inmenso, cielo morado y naranja, sol grande y pocas cosas regadas.
 - Época también en los objetos que explican: nada de reloj de arena en Egipto; reloj de agua de barro.
 
-## FÓRMULA NUEVA de la persona (31-12-2026): para TODOS los videos, manda sobre lo anterior
-- **Ritmo:** cortes cada 1 a 3 s, ningún plano de más de 3 s, nada estático. En el gancho (0–3 s), cortes de 0,5 a 1 s, zoom agresivo y leve temblor; nunca empezar con una imagen normal.
-- **Orden:** gancho 0–3 s · segundo gancho 3–10 s (lo escondido: «comenta el segundo») · giro mostrado, no explicado · tres pasos, cada uno con su texto de 3 o 4 palabras · un dato enorme que GOLPEA, con pausa antes · dos opciones, izquierda contra derecha, con 2 s para pensar · cierre para mandar por WhatsApp, nunca «sígueme».
-- **Cámara:** zooms rápidos, paneos, travellings, barridos entre pasos y acercamiento de golpe en cada dato.
-- **Subtítulos:** palabra por palabra, grandes, centrados; la palabra clave en amarillo o rojo. Nada importante en el tercio de abajo.
-- **Música: ahora SÍ** (antes no llevaba): tensa o curiosa desde el segundo 0, baja a -12 dB en la explicación y sube en el dato. Solo con permiso de uso comprobado, o hecha por síntesis.
-- **Sonidos:** soplido en cada zoom o cambio, pop en cada texto, subida de tensión antes de cada revelación. (Cambia la regla de «pocos sonidos de cámara»: que sean suaves, porque el ruido de más ya le molestó.)
-- Color saturado y alto contraste; se entiende sin sonido. Duración: la que pida el tema. Nada de datos inventados.
+## FÓRMULA VIGENTE (31-12-2026, después de ver el chicle): la de siempre + los ganchos nuevos
+La persona vio el primer video con la fórmula rápida y dijo: «siento que va muy rápido, quita la música de fondo», «mejor sigue la fórmula que estaba antes, pero no cambien los ganchos y ya», «y el inicio».
+- **Inicio y ganchos (primeros 10 s): se quedan los nuevos.** Letreros gigantes palabra por palabra, zoom fuerte, cortes cortos, «comenta el segundo».
+- **Del gancho en adelante, la fórmula de antes:** cámara tranquila, cambios suaves (la toma anterior se acerca y se disuelve), subtítulo arriba con la palabra clave en azul, pocos letreros (Paso 1, 2, 3 y el dato).
+- **SIN MÚSICA.** Solo suena lo que se mueve en la escena, más los sonidos del reel (pop, tics, campanita, soplido). Sin soplidos de cámara fuera del gancho.
+- **Voz a velocidad normal** (no al 8 % más rápida) y un respiro de 0,2 a 0,4 s entre frases.
+- Siguen valiendo: pausa antes del dato, dos opciones con reloj 3-2-1, cierre para mandar, nunca «sígueme».
+- Cómo se hace: `ritmo.json` traduce los tiempos de las tomas al tiempo final; en `visuals.ts`, `HK` es el segundo donde acaba el gancho.
 
-## Aprendido con el chicle (primero con la fórmula nueva)
-- Base para los siguientes: `videos/chicle/visuals.ts` (letreros gigantes `LET`, subtítulos centrados palabra por palabra, barridos `barre`, golpes `tb`/`temb`, dos bandos con reloj 3-2-1) y `sonidos.py` (música propia por síntesis: `base`, `sub`; un pop automático por letrero).
-- Aquí los tiempos son finales (VEL 1): las pausas que pide el guion se meten en el audio antes de sacar los tiempos.
+## Aprendido con el chicle
+- Base para los siguientes: `videos/chicle/visuals.ts` (letreros gigantes `LET`, subtítulos centrados palabra por palabra, barridos `barre`, golpes `tb`/`temb`, dos bandos con reloj 3-2-1) y `sonidos.py` (un pop automático por letrero; la música quedó apagada).
+- Las pausas que pide el guion se meten en el audio antes de sacar los tiempos.
 - Un letrero que dice lo mismo que la voz tapa el subtítulo: nunca los dos a la vez (lista `TAPA`).
 - Los sonidos fuertes encima de una palabra clave la estropean («patito», «entera»): moverlos entre palabras.
 - Ningún letrero sobre los ojos; el protagonista va debajo de y 640. El subtítulo va en y 1215.
