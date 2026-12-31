@@ -535,6 +535,14 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - El 100 % arriba, para que se vean las caras; siempre «del grupo», porque el estudio tenía 19 personas.
 - El letrero final entra cuando termina la voz, no encima del último subtítulo.
 
+## Aprendido con los romanos (hecho con el escorpión como vara de medir)
+- **Un solo sitio y un solo vuelo:** toda la historia pasa en una plaza (`videos/roma/roma.ts`, ROMA) y la cámara es una lista de claves (`KG` gancho con cortes, `KV` vuelo sin cortes). Nada de fondos sueltos.
+- **Protagonista-objeto gigante** (la tinaja) presente casi siempre; al revelar, la cámara se ACERCA, no se aleja.
+- Lo que la voz nombra cae, rebota y levanta polvo delante del protagonista (jabón, perfume, limpiador, el número cifra por cifra).
+- Las personas que hay que escoger, a media pantalla cada una; saltan con cada número del reloj.
+- Quitar de la ruta de la cámara a los peatones (`sin`): si no, pasan tapando la cara o el letrero.
+- `ROMA.figura` = persona de pie con túnica o toga; `gente` = peatones con volumen que apoyan el pie; `pila`, `puesto`, `tela`, `chorro`, `tinaja` se reutilizan.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
