@@ -516,6 +516,13 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - **Sonidos:** soplido en cada zoom o cambio, pop en cada texto, subida de tensión antes de cada revelación. (Cambia la regla de «pocos sonidos de cámara»: que sean suaves, porque el ruido de más ya le molestó.)
 - Color saturado y alto contraste; se entiende sin sonido. Duración: la que pida el tema. Nada de datos inventados.
 
+## Aprendido con el chicle (primero con la fórmula nueva)
+- Base para los siguientes: `videos/chicle/visuals.ts` (letreros gigantes `LET`, subtítulos centrados palabra por palabra, barridos `barre`, golpes `tb`/`temb`, dos bandos con reloj 3-2-1) y `sonidos.py` (música propia por síntesis: `base`, `sub`; un pop automático por letrero).
+- Aquí los tiempos son finales (VEL 1): las pausas que pide el guion se meten en el audio antes de sacar los tiempos.
+- Un letrero que dice lo mismo que la voz tapa el subtítulo: nunca los dos a la vez (lista `TAPA`).
+- Los sonidos fuertes encima de una palabra clave la estropean («patito», «entera»): moverlos entre palabras.
+- Ningún letrero sobre los ojos; el protagonista va debajo de y 640. El subtítulo va en y 1215.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
