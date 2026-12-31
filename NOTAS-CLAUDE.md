@@ -507,6 +507,15 @@ Antes de cada video: mira el anterior con ojo crítico, elige 3 o 4 mejoras conc
 - Le gusta el mundo del escorpión: desierto inmenso, cielo morado y naranja, sol grande y pocas cosas regadas.
 - Época también en los objetos que explican: nada de reloj de arena en Egipto; reloj de agua de barro.
 
+## FÓRMULA NUEVA de la persona (31-12-2026): para TODOS los videos, manda sobre lo anterior
+- **Ritmo:** cortes cada 1 a 3 s, ningún plano de más de 3 s, nada estático. En el gancho (0–3 s), cortes de 0,5 a 1 s, zoom agresivo y leve temblor; nunca empezar con una imagen normal.
+- **Orden:** gancho 0–3 s · segundo gancho 3–10 s (lo escondido: «comenta el segundo») · giro mostrado, no explicado · tres pasos, cada uno con su texto de 3 o 4 palabras · un dato enorme que GOLPEA, con pausa antes · dos opciones, izquierda contra derecha, con 2 s para pensar · cierre para mandar por WhatsApp, nunca «sígueme».
+- **Cámara:** zooms rápidos, paneos, travellings, barridos entre pasos y acercamiento de golpe en cada dato.
+- **Subtítulos:** palabra por palabra, grandes, centrados; la palabra clave en amarillo o rojo. Nada importante en el tercio de abajo.
+- **Música: ahora SÍ** (antes no llevaba): tensa o curiosa desde el segundo 0, baja a -12 dB en la explicación y sube en el dato. Solo con permiso de uso comprobado, o hecha por síntesis.
+- **Sonidos:** soplido en cada zoom o cambio, pop en cada texto, subida de tensión antes de cada revelación. (Cambia la regla de «pocos sonidos de cámara»: que sean suaves, porque el ruido de más ya le molestó.)
+- Color saturado y alto contraste; se entiende sin sonido. Duración: la que pida el tema. Nada de datos inventados.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
