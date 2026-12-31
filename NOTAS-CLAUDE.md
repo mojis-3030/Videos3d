@@ -523,6 +523,13 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - Los sonidos fuertes encima de una palabra clave la estropean («patito», «entera»): moverlos entre palabras.
 - Ningún letrero sobre los ojos; el protagonista va debajo de y 640. El subtítulo va en y 1215.
 
+## Aprendido con el bichito de la cara
+- Mundo reutilizable: `videos/cara/piel.ts` (PIEL): piel enorme con poros, pelos como troncos, día y noche; `bicho` camina apoyando cada pata; con `corta` se esconde de verdad en el poro (no se dibuja lo que queda bajo el suelo).
+- Una sombra hecha de varias piezas transparentes sale como mancha: pintarla entera aparte y luego darle transparencia (`silueta`).
+- La mano que frena un beso va al pecho o a la barbilla, nunca sobre la nariz.
+- El 100 % arriba, para que se vean las caras; siempre «del grupo», porque el estudio tenía 19 personas.
+- El letrero final entra cuando termina la voz, no encima del último subtítulo.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
