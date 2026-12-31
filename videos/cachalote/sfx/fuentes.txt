@@ -1,0 +1,18 @@
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB
+burbujas: 539823 Bubbles 001.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+cloth: 493505 Clothes Rustling Movement 13_22
+creak: 559266 Reclinable_chair.wav
+ducha: 384411 Shower water running
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB
+goma: 876909 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber stretch by ottoojala | 21.655510 | mean_volume: -25.1 dB max_volume: 0.0 dB
+gomab: 792463 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber sound by hz37 | 2.400000 | mean_volume: -32.3 dB max_volume: -0.7 dB
+gota: 740288 water dripping in bathroom tub
+piedra: 431019 Stone hit
+plaf: 641046 Gore Impact
+stamp: 470710 traditional stamp.wav
+cruje: 495659 Floor Creak
+spray: 738893 | creativecommons.org/publicdomain/zero | <title>Freesound - WD-40 Near Full can - Hard short Spray 2 by Sadiquecat | 1.584000 | mean_volume: -23.3 dB max_volume: -3.7 dB 
+papers: 180244 shuffle-papers_1.wav
+gaviotas: 512099 seagulls lake wind

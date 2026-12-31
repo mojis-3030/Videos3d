@@ -548,6 +548,15 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - **Velocidad:** «quita menos la velocidad cuando lo animes, porque los videos no son largos». Voz a 1,04–1,05 y respiros cortos (0,16 s como mucho); ni 1,08 ni normal con pausas largas.
 - Las personas se ponen GIGANTES en el horizonte del mismo mundo (cortadas por el suelo), en vez de una escena aparte (`lejosC` en `cara/visuals.ts`).
 
+## Lección: el cachalote (`videos/cachalote`, 1:03)
+- `mar.ts` sirve para cualquier video de mar: cachalote con volumen, agua, fondo azul, burbujas, calamar, playa.
+- Gancho: después del primer plano gigante, no alejarse de golpe; el protagonista llena el ancho hasta que se va el título.
+- Cuando se dice su nombre, el protagonista va casi a ras del agua y llena la cabeza el ancho.
+- Si algo se come a otra cosa, se ve ENTRAR en la boca y la boca se cierra antes de que salga lo siguiente.
+- «Uno de cada cien»: se apagan los demás y se enciende solo ese.
+- Lo escondido tiene que reconocerse (cara y cola de la sirena), a un lado del protagonista, nunca detrás.
+- En una orden de terminal, nunca un `cat >` sin texto: se queda esperando para siempre.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
