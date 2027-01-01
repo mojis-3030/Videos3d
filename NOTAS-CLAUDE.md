@@ -557,6 +557,16 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - Lo escondido tiene que reconocerse (cara y cola de la sirena), a un lado del protagonista, nunca detrás.
 - En una orden de terminal, nunca un `cat >` sin texto: se queda esperando para siempre.
 
+## Lección: 438 días en el mar (`videos/lancha`, 2:29, primera historia larga)
+- **PEDIDO (1-1-2027): «que el día no se vea naranja», que se vea «medio verde» como el mar de la lancha.** Cielos de día verde agua; nada de atardecer naranja si no lo pide. Paletas en `OCE.PAL`.
+- **Velocidad en los largos:** pidió «un 7» → voz a 1,07. En los cortos sigue 1,04–1,05.
+- `mundo.ts` (OCE) sirve para cualquier historia de mar: olas que tapan de verdad, tormenta, lancha con volumen, hielera, personas con ropa de hoy, barba y pelo que crecen, isla plana, barco gigante, globo terráqueo (en `v4.ts`).
+- En historias largas el fallo es la lancha pequeña con media pantalla de agua: la persona mide al menos un tercio del alto y el punto lejano dura 1,5 s como mucho.
+- Cada tramo cambia de sitio la cámara (cerca de la cara, desde detrás, a ras del agua), no solo el zoom. Las acciones se ven completas: cae, se hunde, se levanta.
+- Lo que está sobre una isla va en la lista de la isla (`cosas`), o el mar lo tapa.
+- Muerte real: cuerpo tapado, solo sonido de mar, despedida lenta y flores de espuma.
+- Las escenas van en `v1…v5.ts` y los textos en `v9.ts`; `junta.sh` arma `visuals.ts`.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.

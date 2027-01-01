@@ -1,0 +1,27 @@
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB
+burb: 332597 | creativecommons.org/publicdomain/zero | <title>Freesound - Bubble.wav by megmcduffee | 9.552000 | mean_volume: -20.8 dB max_volume: -0.5 dB
+burbujas: 539823 Bubbles 001.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+cloth: 493505 Clothes Rustling Movement 13_22
+creak: 559266 Reclinable_chair.wav
+cruje: 495659 Floor Creak
+ducha: 384411 Shower water running
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB
+gomab: 792463 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber sound by hz37 | 2.400000 | mean_volume: -32.3 dB max_volume: -0.7 dB
+gota: 740288 water dripping in bathroom tub
+piedra: 431019 Stone hit
+plaf: 641046 Gore Impact
+stamp: 470710 traditional stamp.wav
+spray: 738893 | creativecommons.org/publicdomain/zero | <title>Freesound - WD-40 Near Full can - Hard short Spray 2 by Sadiquecat | 1.584000 | mean_volume: -23.3 dB max_volume: -3.7 dB 
+papers: 180244 shuffle-papers_1.wav
+gaviotas: 512099 seagulls lake wind
+rain: 616530 120503 Rain on skylight window, interior
+trueno: 744722 Thunder 07
+motorc: 369054 | creativecommons.org/publicdomain/zero | <title>Freesound - car_idle_ext_loop.wav by AndrewAlexander | 4.416000 | mean_volume: -35.8 dB max_volume: -23.6 dB
+radiobip: 701326 Walkie Talkie famous beep
+radiofin: 524205 Radio Sign Off / Squelch
+bocina: 507471 Long Distant Foghorn.aiff
+pajaros: 855953 03 - Birds_stereo
+puerta: 345311 Cottage Wooden Doors - Assorted Squeaks and Creaks
+puerta_abre: 390123 Door Creak 02
+viento: 675710 S41-20 Gusty desert wind.wav
