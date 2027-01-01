@@ -1,6 +1,6 @@
 import json,subprocess,re
 V=1.07; FIN=149.2   # pedido: «ponle la velocidad a este», «un 7»
-subprocess.run(f'ffmpeg -loglevel error -y -i original/audio-1x.mp3 -af "rubberband=tempo={V}:pitch=1:pitchq=quality,aresample=48000,apad" -t {FIN} -ac 1 -b:a 192k audio.mp3',shell=True,check=True)
+subprocess.run(f'ffmpeg -loglevel error -y -i original/audio-1x.mp3 -af "atempo={V},aresample=48000,apad" -t {FIN} -ac 1 -b:a 256k audio.mp3',shell=True,check=True)
 w=[]
 for l in open('original/palabras-104.txt'):
     p=l.split()

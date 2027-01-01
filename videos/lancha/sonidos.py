@@ -169,10 +169,17 @@ olas(135.4, 139, .13); campanita(135.65, .18); [en('piedra', 139.2 + .22 * i, .2
 # final
 aire(.5, 500, 2000, 1.3, 141.85); olas(141.9, 149.2, .18); tic(143.35, .3); pop(143.4, 640, .4); campanita(143.48, .24); aire(.5, 1600, 400, 1., 144.1); pop(145.65, 460, .4); pop(146.3, 560, .4); aire(1.2, 300, 1600, 1.2, 147.4)
 
-# --- mezcla: la voz manda
-def lee(f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(float)
-v_ = np.zeros(N); z = lee(D + '/audio.mp3'); v_[:min(N, len(z))] = z[:N]; v_ *= .13 / np.sqrt(np.mean(v_[np.abs(v_) > .01] ** 2)); sigue = lambda x, s_: np.sqrt(np.maximum(0, filt(x ** 2, 1 / s_, q=1))); ev = np.clip(sigue(v_, .12) / .10, 0, 1)[:, None]
-MU = np.tanh(M * .8) * float(os.environ.get('MU', .82)); MU = MU * (1 - .42 * ev); FX = np.tanh(X * .85) * float(os.environ.get('FX', 1.0)); vo = filt(filt(FX, 4200), 350, 'high'); FX = (FX - vo * .74 * ev) * (1 - .30 * ev)
-Y = v_[:, None] + FX + MU; f = int(.006 * SR); Y[:f] *= np.linspace(0, 1, f)[:, None]; Y[-f:] *= np.linspace(1, 0, f)[:, None]; Y /= max(1, np.abs(Y).max() / .98); assert np.isfinite(Y).all()
+# --- mezcla: la voz manda. Voz con compresión suave (sin aplastarla) y efectos siempre por debajo, bajando despacio para que el fondo no «respire»
+def lee(f, af=None): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f] + (['-af', af] if af else []) + ['-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(float)
+def media(x, k): k = max(1, int(k)) | 1; q = np.cumsum(np.concatenate([[0.], np.pad(x, k // 2, mode='edge')])); return (q[k:] - q[:-k]) / k
+def maxi(x, k): k = int(k) | 1; return np.lib.stride_tricks.sliding_window_view(np.pad(x, k // 2, mode='edge'), k).max(1)
+rep = lambda b: np.interp(np.arange(N), np.arange(len(b)) * 480 + 240, b)   # de bloques de 10 ms a muestras
+blo = lambda x: x[:N // 480 * 480].reshape(-1, 480).mean(1)
+v_ = np.zeros(N); z = lee(D + '/audio.mp3', 'acompressor=threshold=-22dB:ratio=2.2:attack=12:release=180:knee=6:makeup=1'); v_[:min(N, len(z))] = z[:N]; v_ *= .13 / np.sqrt(np.mean(v_[np.abs(v_) > .01] ** 2))
+rms = lambda x, k: np.sqrt(np.maximum(1e-12, media(blo(x ** 2), k)))   # k en bloques de 10 ms
+VR = rms(v_, 25); hay = media(media(maxi((VR > .025).astype(float), 55), 16), 16); hayN = rep(hay)
+FX = np.tanh(X * .85) * .8; vo = filt(filt(FX, 4500), 300, 'high'); FX = FX - vo * (.55 * hayN)[:, None]
+FR = rms(FX.mean(1), 7); techo = .13 * 10 ** (-10 / 20); g = np.minimum(1, techo / FR); g = 1 - hay * (1 - g); g = media(-maxi(-g, 9), 7); FX *= rep(g)[:, None]
+Y = v_[:, None] + FX; f = int(.006 * SR); Y[:f] *= np.linspace(0, 1, f)[:, None]; Y[-f:] *= np.linspace(1, 0, f)[:, None]; Y /= max(1, np.abs(Y).max() / .98); assert np.isfinite(Y).all()
 def guarda(n, Y): w = wave.open(f'{D}/{n}', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(Y, -1, 1) * 32000).astype(np.int16).tobytes()); w.close()
-guarda('mezcla.wav', Y); r = lambda x: round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1); usados = set(re.findall(r"'(\w+)'", open(__file__).read())); print('voz', r(v_), 'efectos', r(FX), 'música', r(MU), 'dB; sin usar:', [n for n in C_ if n not in usados])
+guarda('mezcla.wav', Y); r = lambda x: round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1); print('voz', r(v_), 'pico', round(np.abs(v_).max(), 2), 'efectos', r(FX))

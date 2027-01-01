@@ -567,6 +567,11 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - Muerte real: cuerpo tapado, solo sonido de mar, despedida lenta y flores de espuma.
 - Las escenas van en `v1…v5.ts` y los textos en `v9.ts`; `junta.sh` arma `visuals.ts`.
 
+## VOZ LIMPIA (2-1-2027): «siento que hay algo raro en la voz»
+- Causa: al subir la voz a −14 LUFS el limitador (0,66, rápido) le recortaba unos 9 dB y sonaba aplastada; además los efectos la pasaban en unos 40 medios segundos y el fondo subía y bajaba entre palabras.
+- Mezcla nueva, usarla SIEMPRE: copiar el final de `videos/lancha/sonidos.py` y su `hacer.sh` (compresión suave de la voz, efectos con techo 10 dB por debajo mientras habla, bajada lenta, −15 LUFS, limitador 0,84). Velocidad con `atempo`, no con `rubberband`.
+- Comprobación: la transcripción del final debe salir igual que el guion; si falla una palabra, algún efecto la está tapando.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
