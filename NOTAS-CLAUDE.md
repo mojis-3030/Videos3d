@@ -581,11 +581,19 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - Scripts sueltos: nunca nombres cortos como `h1.py` en la carpeta de trabajo; rompen otros programas.
 - El volumen final se sube con `volume` + limitador suave, no con `loudnorm` (ya está en `hacer.sh`).
 
+## Lección: encerrado en un baúl (`videos/baul`, 1:20, voz a 1,05)
+- `carro.ts` (AUT) sirve para carros con volumen: baúl que se abre, vista de rayos X, luces, manija que brilla, calle, árboles y postes, de día y de noche.
+- Con la tapa abierta se cambia el orden de lo que se dibuja (tapa, vidrio de atrás, personas): revisar cada toma con la tapa abierta en varios ángulos, sobre todo los muy de lado.
+- Preguntas de A, B o C al principio y la respuesta después: la gente elige y se queda a ver.
+- Primero sale el número solo; el nombre de la cosa, cuando la voz lo dice.
+- `OCE.figura` acepta `codoAb` (codos hacia afuera) para encoger los hombros.
+
 ## REGLA FIJA (2-1-2027): «el movimiento del principio no debe ser el mismo que los otros videos; similar, pero de otras formas»
 - Mismo nivel de fuerza en la cámara (rápida, con golpe), pero cada video arranca de una forma distinta. **Ya usado: NO repetir en el siguiente.**
   - Ojos en primer plano y alejarse: escorpión, cachalote, cara, 438 días. Gastado.
   - Bota que pisa y raja el hielo, subir por el cuerpo y caer por el suelo: ciudad de hielo.
-- Ideas por usar: caer del cielo girando; seguir un objeto lanzado; salir de dentro de algo (boca, bolsillo, botella); pasar por un agujero o cerradura; correr a ras del suelo; dar la vuelta completa al protagonista; algo que rompe la pantalla.
+  - Párpados que se abren desde adentro, oscuridad del baúl y salida por la cerradura a la calle de noche: el baúl.
+- Ideas por usar: caer del cielo girando; seguir un objeto lanzado; salir de dentro de algo (boca, bolsillo, botella); correr a ras del suelo; dar la vuelta completa al protagonista; algo que rompe la pantalla.
 - El final sigue volviendo al primer cuadro (bucle), así que se diseña junto con el inicio. Anotar aquí el arranque de cada video nuevo.
 
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones

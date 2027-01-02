@@ -1,0 +1,23 @@
+motorc: 369054 | creativecommons.org/publicdomain/zero | <title>Freesound - car_idle_ext_loop.wav by AndrewAlexander | 4.416000 | mean_volume: -35.8 dB max_volume: -23.6 dB
+heart: 815790 Fast heartbeats after 3000m run
+golpeg: 881741 | creativecommons.org/publicdomain/zero | <title>Freesound - Glitch Impact Hit by Qvantor | 2.112000 | mean_volume: -28.4 dB max_volume: -8.0 dB
+stamp: 470710 traditional stamp.wav
+cae: 569745 Gravel Stone Dirt Debris Falling Small 1 12
+piedra: 431019 Stone hit
+cloth: 493505 Clothes Rustling Movement 13_22
+creak: 559266 Reclinable_chair.wav
+cruje: 495659 Floor Creak
+puerta: 345311 Cottage Wooden Doors - Assorted Squeaks and Creaks
+bigswitch: 688743 Big switch
+bocina: 507471 Long Distant Foghorn.aiff
+brake: 540019 Nissan skyline Gtr Brakes
+coche_pasa: 465397 One car passing
+murmur: 480800 R08-53-Men Talking Indoors.wav
+aplauso: 884133 Crowd Applause 9
+papers: 180244 shuffle-papers_1.wav
+boing: 861361 | creativecommons.org/publicdomain/zero | <title>Freesound - Bwung? by Feraly_ | 1.176000 | mean_volume: -16.4 dB max_volume: -4.2 dB
+goma: 876909 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber stretch by ottoojala | 21.655510 | mean_volume: -25.1 dB max_volume: 0.0 dB
+gomab: 792463 | creativecommons.org/publicdomain/zero | <title>Freesound - Rubber sound by hz37 | 2.400000 | mean_volume: -32.3 dB max_volume: -0.7 dB
+plaf: 641046 Gore Impact
+viento: 675710 S41-20 Gusty desert wind.wav
+trago: 528182 Drink, gulp, and sigh
