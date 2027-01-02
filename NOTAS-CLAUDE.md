@@ -572,6 +572,15 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - Mezcla nueva, usarla SIEMPRE: copiar el final de `videos/lancha/sonidos.py` y su `hacer.sh` (compresión suave de la voz, efectos con techo 10 dB por debajo mientras habla, bajada lenta, −15 LUFS, limitador 0,84). Velocidad con `atempo`, no con `rubberband`.
 - Comprobación: la transcripción del final debe salir igual que el guion; si falla una palabra, algún efecto la está tapando.
 
+## Lección: la ciudad bajo el hielo (`videos/hieloc`, 1:29, voz a 1,06)
+- `nieve.ts` (NIV) sirve para nieve, túneles, casetas con letrero, soldados con parka, multitudes (dibujadas una vez y copiadas), reactor, avión y cine. `OCE.figura` ahora acepta `abrigo` (manga larga, guantes, bolsillos).
+- El mismo personaje acompaña toda la historia (presenta, se asusta, apaga la luz): sin él, las escenas de cosas vacías aburren.
+- El personaje mide casi medio alto al presentar el lugar; el plano lejano dura 1 s.
+- Lo que vuela o anda mira hacia donde avanza; revisarlo siempre (el avión iba de espaldas).
+- Lo que nunca existió (el tren de misiles) va dibujado como PLANO.
+- Scripts sueltos: nunca nombres cortos como `h1.py` en la carpeta de trabajo; rompen otros programas.
+- El volumen final se sube con `volume` + limitador suave, no con `loudnorm` (ya está en `hacer.sh`).
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
