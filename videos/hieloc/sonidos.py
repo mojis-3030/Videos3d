@@ -139,7 +139,7 @@ def luz_(t, v=.35, p=0.): en('bigswitch', t, v, p) if 'bigswitch' in C_ else tic
 def puerta_(t, p=0.): en('creak', t, .22, p, 1.3); pop(t + .12, 480, .3, p)
 def traca(a, b, v=.2, paso=.16): [(tic(t, v, 0, 1100), en('piedra', t, v * .6, 0, 1.3, .1)) for t in np.arange(a, b, paso)]
 # la llanura y la caída
-viento_(0, 3.2, .3); golpe(.03, .8); aire(.5, 400, 2600, 1.2, 2.55); nieve_(3.0, 1.); tramo('murmur', 3.6, 4.8, .2, 0, 1.); campanita(3.85, .25); nieve_(4.85, .8)
+viento_(0, 3.2, .3); [(golpe(a, 1.5), en('hielo', a + .02, .5, .1, .9), en('cruje', a + .03, .3, .1, 1.1)) for a in (.02, .5, 1.)]; aire(.7, 300, 1700, 1., .55); aire(.5, 400, 2600, 1.2, 2.5); nieve_(3.0, 1.); tramo('murmur', 3.6, 4.8, .2, 0, 1.); campanita(3.85, .25); nieve_(4.85, .8)
 # Groenlandia
 viento_(4.9, 11.2, .34); pop(5.4, 440, .35); pop(9.5, 520, .35); aire(.5, 500, 2200, 1., 10.0); pop(10.47, 600, .35); aire(.5, 500, 2200, 1., 10.9); en('puerta_abre', 10.95, .4) if 'puerta_abre' in C_ else en('creak', 10.9, .4)
 # la calle se enciende
@@ -165,7 +165,7 @@ en('creak', 65.7, .3, 0, .6); tramo('motorc', 65.5, 66.8, .12, 0, .4); [luz_(66.
 # 2024
 aire(2.2, 240, 900, 2.6, 72.15, -.8, .6, .8); pop(72.6, 520, .35); [(bip(a, .14), tono(a + .1, .5, 1900, 900, .03)) for a in (75., 75.5, 76., 76.5, 77.)]; aire(1.6, 400, 2400, 1.3, 75.8); campanita(76.2, .34); campanita(77.3, .2)
 # el celular y la factura
-aire(.5, 500, 2000, 1.2, 79.4); viento_(79.4, 88.9, .24); tic(81.62, .3); pop(81.7, 640, .4); campanita(81.78, .24); pop(83., 420, .35); tramo('papers', 85.5, 86.5, .25, -.2); pop(85.4, 460, .4); pop(86.05, 560, .4); aire(1., 300, 1600, 1.1, 87.2)
+aire(.5, 500, 2000, 1.2, 79.4); viento_(79.4, 88.9, .24); tic(81.62, .3); pop(81.7, 640, .4); campanita(81.78, .24); pop(83., 420, .35); tramo('papers', 85.5, 86.5, .25, -.2); pop(85.4, 460, .4); pop(86.05, 560, .4); aire(.8, 1600, 300, 1.1, 87.2); [(golpe(a, 1.4), en('hielo', a + .02, .45, .1, .9), en('cruje', a + .03, .3, .1, 1.1)) for a in (87.9, 88.4)]
 
 # --- mezcla: la voz manda. Voz con compresión suave (sin aplastarla) y efectos siempre por debajo, bajando despacio para que el fondo no «respire»
 def lee(f, af=None): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f] + (['-af', af] if af else []) + ['-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(float)

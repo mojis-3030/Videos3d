@@ -581,6 +581,13 @@ La persona vio el primer video con la fórmula rápida y dijo: «siento que va m
 - Scripts sueltos: nunca nombres cortos como `h1.py` en la carpeta de trabajo; rompen otros programas.
 - El volumen final se sube con `volume` + limitador suave, no con `loudnorm` (ya está en `hacer.sh`).
 
+## REGLA FIJA (2-1-2027): «el movimiento del principio no debe ser el mismo que los otros videos; similar, pero de otras formas»
+- Mismo nivel de fuerza en la cámara (rápida, con golpe), pero cada video arranca de una forma distinta. **Ya usado: NO repetir en el siguiente.**
+  - Ojos en primer plano y alejarse: escorpión, cachalote, cara, 438 días. Gastado.
+  - Bota que pisa y raja el hielo, subir por el cuerpo y caer por el suelo: ciudad de hielo.
+- Ideas por usar: caer del cielo girando; seguir un objeto lanzado; salir de dentro de algo (boca, bolsillo, botella); pasar por un agujero o cerradura; correr a ras del suelo; dar la vuelta completa al protagonista; algo que rompe la pantalla.
+- El final sigue volviendo al primer cuadro (bucle), así que se diseña junto con el inicio. Anotar aquí el arranque de cada video nuevo.
+
 ## Avance con porcentaje y pocos mensajes (pedido el 25-12-2026): en TODAS las animaciones
 - **Pedido el 29-12-2026: no escribir cosas sin importancia, le gastan los créditos.** Al entregar: el video, las escenas y una o dos líneas con lo imprescindible (por ejemplo, el segundo de lo escondido). Sin mensajes intermedios, sin lista de arreglos.
 - Mientras se dibuja, mandar solo un **cuadro con el porcentaje**, que va subiendo, con las últimas escenas dibujadas: `python3 core/avance.py videos/<tema> 25` espera hasta el 25 % y crea `rev/avance.png`. Mandarlo al 25, 50 y 75 % y, al final, el video.
